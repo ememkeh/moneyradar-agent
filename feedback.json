@@ -800,6 +800,34 @@
    "project": "spcxb",
    "summary": "Recurring invest ≥75 USDC in bStock by 12/24 → first 5,000 earn 0.01 SPCXB; CT contest also live.",
    "date": "2026-11-28"
+  },
+  "x_2126687476937035794": {
+   "author": "conso_zh",
+   "source": "x",
+   "project": "conso",
+   "summary": "Sign up Conso trading testnet, trade: up to 88 USDT first bonus + 888 USDT trading bonus.",
+   "date": "2026-11-28"
+  },
+  "x_2126686633680675153": {
+   "author": "Ouh_web1",
+   "source": "x",
+   "project": "polyester",
+   "summary": "Complete Polyester testnet checkpoints: $20 airdrop per period, login daily to claim.",
+   "date": "2026-11-28"
+  },
+  "x_2126679489333576126": {
+   "author": "TerraNewsEN",
+   "source": "x",
+   "project": "kcex",
+   "summary": "KCEX: $140 welcome bonus for new members, sign up and complete KYC.",
+   "date": "2026-11-28"
+  },
+  "x_2126670626639523888": {
+   "author": "chengzi909",
+   "source": "x",
+   "project": "bitfi",
+   "summary": "Bitfi $BFI airdrop: claim if you held bfUSD/bfBTC in Season 0 or joined public sale; window open until Jan 17 2027.",
+   "date": "2026-11-28"
   }
  },
  "likes": [],
@@ -819,7 +847,7 @@
  },
  "muted": [],
  "spend": {
-  "2026-11": 0.834241
+  "2026-11": 0.865259
  },
  "stats": {
   "2026-11-26": {
@@ -837,11 +865,11 @@
    "tweets": 1377
   },
   "2026-11-28": {
-   "alerts": 31,
-   "scanned": 970,
-   "runs": 21,
-   "ai": 0.2387,
-   "tweets": 734
+   "alerts": 35,
+   "scanned": 1104,
+   "runs": 22,
+   "ai": 0.269718,
+   "tweets": 824
   }
  },
  "history": [
@@ -1099,6 +1127,34 @@
   "talviogenerate.com": {
    "created": "2026-07-26",
    "checked": "2026-11-28"
+  },
+  "kcex.io": {
+   "created": null,
+   "checked": "2026-11-28"
+  },
+  "qyrolabs.space": {
+   "created": "2026-09-27",
+   "checked": "2026-11-28"
+  },
+  "bitfi.one": {
+   "created": "2024-08-19",
+   "checked": "2026-11-28"
+  },
+  "apple.com": {
+   "created": "1987-02-19",
+   "checked": "2026-11-28"
+  },
+  "conso.tg": {
+   "created": null,
+   "checked": "2026-11-28"
+  },
+  "google.com": {
+   "created": "1997-09-15",
+   "checked": "2026-11-28"
+  },
+  "polyester.com": {
+   "created": "1996-07-23",
+   "checked": "2026-11-28"
   }
  },
  "commands_version": 4,
@@ -1184,8 +1240,8 @@
   "chengzi909": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-27"
+   "alerts": 2,
+   "last": "2026-11-28"
   },
   "kerngutor_": {
    "up": 0,
@@ -1602,6 +1658,24 @@
    "last": "2026-11-28"
   },
   "0xleonard_eth": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-28"
+  },
+  "conso_zh": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-28"
+  },
+  "ouh_web1": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-28"
+  },
+  "terranewsen": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -4099,6 +4173,121 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2126684362884444437": {
+   "date": "2026-11-28",
+   "summary": "🔥 **The number that matters most isn't 50% or 6%. It's 100 USDC.** 🔥\n\nI only fully understood this c",
+   "reason": "Detailed cashback terms but no clear entry point; appears to be a review of existing card offer, not a live campaign.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$250,000.00",
+   "post": {
+    "id": "x_2126684362884444437",
+    "title": "🔥 **The number that matters most isn't 50% or 6%. It's 100 USDC.** 🔥\n\nI only fully understood this c",
+    "body": "🔥 **The number that matters most isn't 50% or 6%. It's 100 USDC.** 🔥\n\nI only fully understood this cap *after* paying for College Board SAT Online with my Binance Card during the November campaign. So I went back and read the fine print properly. 👇\n\n💡 **The big picture:** The campaign bundles three offers, but all your cashback, including regular monthly rewards, counts toward ONE ceiling of 100 USDC per user. That changes how you should think about everything.\n\n**🎁 Offer 1: 50% cashback for new cardholders**\nGet 50% instant cashback on your first qualifying everyday purchase, capped at 5 USDC.\n• Spend $5 → get $2.50\n• Spend $10 → get $5 ✅\n• Spend $20 → still $5\n\nThe sweet spot is a $10 purchase. Limited to the first 80,000 eligible users.\n\n**💳 Offer 2: 5 USDC for existing cardholders**\nAlready have the card? Spend over $50 during the campaign and you may qualify for 5 USDC back. My $111 transaction clears that bar, though eligibility and allocation still depend on campaign conditions. Limited to the first 10,000 eligible users.\n\n**🛍️ Offer 3: Black Friday Booster, extra 6%**\nThe extra 6% applies only to spending above $1,000.\n• Spend $1,100 → 6 USDC\n• Spend $1,200 → 12 USDC\n• At about $1,333.34 → maxes out at 20 USDC 🚫\n\n⚠️ The Booster is not a separate allowance. Every USDC from it counts toward the same 100 USDC cap, alongside your regular monthly cashback. Already hit the ceiling? The Booster pays nothing extra.\n\n**✅ What you need to qualify**\n• Complete KYC verification 🪪\n• Live in an eligible Binance Card market 🌍\n• Receive the campaign notification 🔔\n• Act fast, rewards are first come, first served ⏱️\n• The Booster pool is 250,000 USDC total 💰\n\n📅 **Campaign window:** 17 November to 1 December 2026 (UTC)\n\n🇵🇰 If you're exploring crypto cashback or wondering how to spend crypto in Pakistan, here's the lesson: a cashback percentage is just marketing until you check the thresholds, individual limits, and monthly cap. Real-world use is only half the story. The reward structure is the other half. 🧠\n\n🔗 Official details: https://t.co/IMaUM8if1N\n\n⚠️ *Not financial advice. Eligibility and availability vary by market. Rewards are not guaranteed.*\n\n#Binance #BinanceCard #CryptoCashback #BlackFriday #CryptoCard #SpendCrypto #PayWithCrypto #USDC",
+    "url": "https://x.com/Abbigail846/status/2126684362884444437",
+    "permalink": "https://x.com/Abbigail846/status/2126684362884444437",
+    "author": "Abbigail846",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.binance.com/en/events/binance-card-blackfriday-new"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126667756171133321": {
+   "date": "2026-11-28",
+   "summary": "Halo bang ayo gassss\n\nSign up: https://t.co/avzlues5tl\nSign up → Verify email → Complete tasks\n\n#PEX",
+   "reason": "No reward amount or project name stated; only 'Complete tasks' with no details or eligibility info.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126667756171133321",
+    "title": "Halo bang ayo gassss\n\nSign up: https://t.co/avzlues5tl\nSign up → Verify email → Complete tasks\n\n#PEX",
+    "body": "Halo bang ayo gassss\n\nSign up: https://t.co/avzlues5tl\nSign up → Verify email → Complete tasks\n\n#PEXELExchange #PEX #Airdrop #Web3 #Trading",
+    "url": "https://x.com/boypetrok2/status/2126667756171133321",
+    "permalink": "https://x.com/boypetrok2/status/2126667756171133321",
+    "author": "boypetrok2",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://pexelexchange.com/register?ref=24343626"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126663901991362927": {
+   "date": "2026-11-28",
+   "summary": "I know you're touching grass but do you know @MMIX_io is building a Layer 1 where companies and proj",
+   "reason": "Project description and quest hub link mentioned but no concrete airdrop task steps, reward amount, or snapshot/claim date stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126663901991362927",
+    "title": "I know you're touching grass but do you know @MMIX_io is building a Layer 1 where companies and proj",
+    "body": "I know you're touching grass but do you know @MMIX_io is building a Layer 1 where companies and projects have to pass through a review before they can build?\n\nbtw here's how it works...\n\nMMIX is designed around a simple idea: bring real businesses, payments and tokenised assets onchain without making the network a free-for-all\n\nanyone can use the apps built on it, but the companies and projects behind those apps have to be vetted first\n\n- it's EVM compatible, so builders can use Solidity and the Ethereum tools they're already familiar with\n\n- validators are appointed by the MMIX Foundation, with 3 planned at launch and blocks targeted every 2-3 seconds\n\n- compliance is built into the network through an onchain registry that records verification status, KYC tiers and regional transfer rules\n\n- MMIX Coin is the native asset used to pay network transaction fees. Apps can also sponsor those fees for their users\n\nThink about it for a second.... \n\nA tokenised property, a payment application and a loyalty platform could all operate within the same ecosystem, with project approval and compliance controls built into the network\n\nThat doesn't automatically make every asset risk-free, but it adds another layer of accountability before projects get access.\n\nThere's also a quest hub at https://t.co/yWt70LWTJ2 where you can complete tasks, earn points and work towards potential airdrop and NFT eligibility..... \n\nOne thing to keep in mind though.... mainnet is planned for 2027, so these are features MMIX is building towards.\n\nyou getttiii...✍️",
+    "url": "https://x.com/i_am_vickyd/status/2126663901991362927",
+    "permalink": "https://x.com/i_am_vickyd/status/2126663901991362927",
+    "author": "i_am_vickyd",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://hub.mmix.io"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126690052793307445": {
+   "date": "2026-11-28",
+   "summary": "🔥 The $HYPER Token and Claim is LIVE 🔥,if you are having issues with your claim,low liquidity or you",
+   "reason": "No concrete details; only mentions $HYPER token claim is live with no steps, eligibility, or reward amount stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126690052793307445",
+    "title": "🔥 The $HYPER Token and Claim is LIVE 🔥,if you are having issues with your claim,low liquidity or you",
+    "body": "🔥 The $HYPER Token and Claim is LIVE 🔥,if you are having issues with your claim,low liquidity or you didn’t the get the initial amount you purchased kindly send a DM!\n#BitcoinHyper #HYPER #BTC #CryptoClaim\n\nhttps://t.co/CVkfOJL1Hb",
+    "url": "https://x.com/EleanorisHayes/status/2126690052793307445",
+    "permalink": "https://x.com/EleanorisHayes/status/2126690052793307445",
+    "author": "EleanorisHayes",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://x.com/messages/compose?recipient_id=399491708"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126673707120652383": {
+   "date": "2026-11-28",
+   "summary": "Growing up as a kid in Nigeria, one problem that followed me into my 20s is the issue of moving mone",
+   "reason": "Post cuts off mid-sentence; appears to be a blog/feature article about Monica and Nigeria's fintech landscape, not an active earning offer.",
+   "project": "",
+   "tier": "cash",
+   "amount": "₦500,000",
+   "post": {
+    "id": "x_2126673707120652383",
+    "title": "Growing up as a kid in Nigeria, one problem that followed me into my 20s is the issue of moving mone",
+    "body": "Growing up as a kid in Nigeria, one problem that followed me into my 20s is the issue of moving money, getting cash, and making payments without physical cash in hand. \n\nThings are now changing, unlike in the past when traders hardly accept transfers. They only want you to pay them in cash. \n\nBut things started taking a different turn around  2022 – 2023 Naira redesign and the cash withdrawal restrictions which came just months before Nigeria’s February 2023 general election.\n\nDuring that period, traders and sellers started accepting transfers to their banks. Because on December 6, 2022, the CBN announced new cash withdrawal limits. \n\nInitially setting weekly over-the-counter limits at ₦100,000 for individuals and ₦500,000 for businesses. \n\nThat brought ease to not necessarily carrying cash around to settle purchases. But also started a story of how Nigeria’s changing financial landscape created a need for easier, faster, and more convenient way to move money. \n(It does not introduce cashless banking in Nigeria. Rather, it accelerated an existing push towards electronic transactions). \n\nAnd that’s where @Monicanigeria comes in, addressing a problem for Nigerian crypto users. (Which is converting cryptocurrencies into spendable Naira). \n\nWe all know Nigeria has been moving towards digital payment for years. But cryptocurrency users were facing a huge problem. \n\nHaving cryptocurrency isn’t necessarily the same as having money readily available in your Nigerian Bank account. \n\nThat’s the gap Monica closes by creating a simple bridge between your crypto wallets and Nigerian bank accounts. \n\nYou receive the supported crypto in your Monica wallet. It automatically converts it to Naira for you. And you can send directly to your bank. \n\nNo conversion fees or extra charges as withdrawal fees. \n\n   𝘕𝘪𝘨𝘦𝘳𝘪𝘢 𝘴𝘱𝘦𝘯𝘵 𝘺𝘦𝘢𝘳𝘴 𝘮𝘰𝘷𝘪𝘯𝘨 𝘧𝘳𝘰𝘮 𝘤𝘢𝘴𝘩 𝘵𝘰 𝘥𝘪𝘨𝘪𝘵𝘢𝘭 𝘱𝘢𝘺𝘮𝘦𝘯𝘵. 𝘕𝘰𝘸, 𝘔𝘰𝘯𝘪𝘤𝘢 𝘪𝘴 𝘮𝘢𝘬𝘪𝘯𝘨 𝘪𝘵 𝘦𝘢𝘴𝘪𝘦𝘳 𝘵𝘰 𝘮𝘰𝘷𝘦 𝘧𝘳𝘰𝘮 𝘤𝘳𝘺𝘱𝘵𝘰 𝘵𝘰 𝘧𝘪𝘢𝘵 𝘧𝘰𝘳 𝘰𝘶𝘳 𝘦𝘷𝘦𝘳𝘺𝘥𝘢𝘺 𝘯𝘦𝘦𝘥𝘴.\n\nSend crypto to your Monica address and it converts it to Naira with 0% conversion fee and 0% withdrawal fee. \n\n  (𝙕𝙚𝙧𝙤 𝙜𝙖𝙨 𝙛𝙚𝙚𝙨 𝙖𝙥𝙥𝙡𝙮 𝙤𝙣𝙡𝙮 𝙩𝙤 𝙨𝙪𝙥𝙥𝙤𝙧𝙩𝙚𝙙 𝙩𝙧𝙖𝙣𝙨𝙖𝙘𝙩𝙞𝙤𝙣𝙨 𝙖𝙣𝙙 𝙣𝙚𝙩𝙬𝙤𝙧𝙠𝙨. 𝙒𝙞𝙩𝙝 𝘽𝙞𝙩𝙘𝙤𝙞𝙣, 𝙣𝙚𝙩𝙬𝙤𝙧𝙠 𝙛𝙚𝙚 𝙢𝙖𝙮 𝙖𝙥𝙥𝙡𝙮).\n\nThe Naira will be credited to any Nigerian bank within 60 seconds of the network confirmation. \n\nSupported cryptocurrencies are BTC, USDT, USDC, TRX, SOL, and BNB. \n\nJoin Monica at https://t.co/d2LNHrhMWb Available on App Store and Google Play Store. Use my code MONI222779 to sign up  \n\n#Monica50MChallenge #CreateWithMonica\n#MonicaCreatorChallenge",
+    "url": "https://x.com/Daboy_111/status/2126673707120652383",
+    "permalink": "https://x.com/Daboy_111/status/2126673707120652383",
+    "author": "Daboy_111",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://monica.cash/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -4333,6 +4522,26 @@
   "okx.com": {
    "status": "unclear",
    "evidence": "couldn't read okx.com's terms — check manually",
+   "checked": "2026-11-28"
+  },
+  "conso.tg": {
+   "status": "unclear",
+   "evidence": "couldn't read conso.tg's terms — check manually",
+   "checked": "2026-11-28"
+  },
+  "polyester.com": {
+   "status": "unclear",
+   "evidence": "Nigeria not explicitly named. Restrictions apply to OFAC-sanctioned countries (Cuba, Iran, North Korea, Crimea regions) and jurisdictions wh (polyester.com)",
+   "checked": "2026-11-28"
+  },
+  "kcex.io": {
+   "status": "unclear",
+   "evidence": "couldn't read kcex.io's terms — check manually",
+   "checked": "2026-11-28"
+  },
+  "bitfi.one": {
+   "status": "unclear",
+   "evidence": "Excerpts discuss BFI token claims and eligibility based on points, but don't specify geographic restrictions or Nigeria support. (bitfi.one)",
    "checked": "2026-11-28"
   }
  }
