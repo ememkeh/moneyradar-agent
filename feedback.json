@@ -891,6 +891,27 @@
    "project": "wen",
    "summary": "$1–$10 instant reward: sign up, create wallet, bind referral code DGEAXRD, complete invite, reach $10 trading volume.",
    "date": "2026-11-28"
+  },
+  "x_2126781560913318295": {
+   "author": "HusherExchange",
+   "source": "x",
+   "project": "husher",
+   "summary": "Cashback points on every Husher exchange trade, redeemable for USDT anytime.",
+   "date": "2026-11-28"
+  },
+  "x_2126776032103436697": {
+   "author": "fomonazlim",
+   "source": "x",
+   "project": "entropy",
+   "summary": "Trade perpetuals at Entropy: meet volume tiers ($10K–$100M) to earn $10–$2,500 cash instantly, no token TGE needed.",
+   "date": "2026-11-28"
+  },
+  "x_2126760352125947965": {
+   "author": "Dhrubo830",
+   "source": "x",
+   "project": "",
+   "summary": "🚨 Scam alert: PEXEL Exchange \"Free USDT Bonus\"\n\nThe offer says you can claim up to $35 USDT. The cat",
+   "date": "2026-11-28"
   }
  },
  "likes": [],
@@ -910,7 +931,7 @@
  },
  "muted": [],
  "spend": {
-  "2026-11": 0.90726
+  "2026-11": 0.921819
  },
  "stats": {
   "2026-11-26": {
@@ -928,11 +949,11 @@
    "tweets": 1377
   },
   "2026-11-28": {
-   "alerts": 44,
-   "scanned": 1338,
-   "runs": 34,
-   "ai": 0.311719,
-   "tweets": 972
+   "alerts": 47,
+   "scanned": 1432,
+   "runs": 35,
+   "ai": 0.326278,
+   "tweets": 1023
   }
  },
  "history": [
@@ -1233,6 +1254,10 @@
   },
   "arch.network": {
    "created": "2021-01-01",
+   "checked": "2026-11-28"
+  },
+  "entropy.io": {
+   "created": null,
    "checked": "2026-11-28"
   }
  },
@@ -1809,6 +1834,24 @@
    "last": "2026-11-28"
   },
   "bashorunedward": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-28"
+  },
+  "husherexchange": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-28"
+  },
+  "fomonazlim": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-28"
+  },
+  "dhrubo830": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -4604,6 +4647,168 @@
    },
    "in_digest": true,
    "rescued": false
+  },
+  "x_2126777805996445957": {
+   "date": "2026-11-28",
+   "summary": "Complete tasks, earn points via spins, check in daily; exact token payout unclear.",
+   "reason": "Points-based system with no stated conversion rate or instant withdrawal; speculative airdrop farming.",
+   "project": "tonfish",
+   "tier": "cash",
+   "amount": "$156,000.00",
+   "post": {
+    "id": "x_2126777805996445957",
+    "title": "🪂 Tonfish Event Earn $2 to $10\n🎁Total Reward: $156k FISH\n\n✅Join Link:\nhttps://t.co/Fp7JxjmJq2\n\n🟢Go t",
+    "body": "🪂 Tonfish Event Earn $2 to $10\n🎁Total Reward: $156k FISH\n\n✅Join Link:\nhttps://t.co/Fp7JxjmJq2\n\n🟢Go to FEED \n🟢Complete Tasks &amp; Earn Spin \n🟢Do Spin and Earn Points \n🟢More Pts More FISH\n🟢Check in Daily \n🟢Connect Your Ton Wallet \n🟢Done\n\n#Telegramairdrop #Airdrop #Web3 https://t.co/kqypBQkUKk",
+    "url": "https://x.com/RubiMigration/status/2126777805996445957",
+    "permalink": "https://x.com/RubiMigration/status/2126777805996445957",
+    "author": "RubiMigration",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://t.me/FEEDonTONbot?startapp=gift-EWJngRkHSOB_D-YrC6A6JA"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126777034462704028": {
+   "date": "2026-11-28",
+   "summary": "Complete tasks, earn points via spins, check in daily; exact token payout unclear.",
+   "reason": "Points-based system with no stated conversion rate or instant withdrawal; speculative airdrop farming.",
+   "project": "tonfish",
+   "tier": "cash",
+   "amount": "$156,000.00",
+   "post": {
+    "id": "x_2126777034462704028",
+    "title": "🪂 Tonfish Event Earn $2 to $10\n🎁Total Reward: $156k FISH\n\n✅Join Link:\nhttps://t.co/1ZwQf6UDuu\n\n🟢Go t",
+    "body": "🪂 Tonfish Event Earn $2 to $10\n🎁Total Reward: $156k FISH\n\n✅Join Link:\nhttps://t.co/1ZwQf6UDuu\n\n🟢Go to FEED \n🟢Complete Tasks &amp; Earn Spin \n🟢Do Spin and Earn Points \n🟢More Pts More FISH\n🟢Check in Daily \n🟢Connect Your Ton Wallet \n🟢Done\n\n#Telegram #Airdrop #Web3 https://t.co/Bc0cNxQktI",
+    "url": "https://x.com/InterLinKDaily/status/2126777034462704028",
+    "permalink": "https://x.com/InterLinKDaily/status/2126777034462704028",
+    "author": "InterLinKDaily",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://t.me/FEEDonTONbot?startapp=gift-EWJngRkHSOB_D-YrC6A6JA"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126763946338373996": {
+   "date": "2026-11-28",
+   "summary": "Complete tasks to earn Move Points and gain airdrop eligibility; reward amount not stated.",
+   "reason": "No stated reward amount or conversion rate; vague 'airdrop eligibility' without concrete details.",
+   "project": "moviton",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126763946338373996",
+    "title": "Stop waiting for traditional couriers.\n@MovitOn_P2P uses AI to find someone traveling your route rig",
+    "body": "Stop waiting for traditional couriers.\n@MovitOn_P2P uses AI to find someone traveling your route right now.\n\nDownload MovitOn App:\n🔗 https://t.co/c5aPgNmPTC\n\nJoin MovitOn Loyalty Program\n🔗 https://t.co/9xTGc2jEoe\n\nComplete Tasks &gt; Earn Move Points &gt; Get Airdrop Eligibility",
+    "url": "https://x.com/cumariee/status/2126763946338373996",
+    "permalink": "https://x.com/cumariee/status/2126763946338373996",
+    "author": "cumariee",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://app.moviton.com/r/390019",
+     "https://hub.moviton.com/loyalty?referral_code=WT9HJIY2"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126754209253269698": {
+   "date": "2026-11-28",
+   "summary": "Free Ethereum NFT mint (3,000 supply), complete tasks for points toward future MMIX airdrop.",
+   "reason": "Free NFT mint but airdrop reward undefined; points system with no conversion rate stated.",
+   "project": "mmix",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126754209253269698",
+    "title": "Don't sleep on this upcoming mint 👀\n\n@MMIX_io is planning a FREE mint on Eth with a limited supply o",
+    "body": "Don't sleep on this upcoming mint 👀\n\n@MMIX_io is planning a FREE mint on Eth with a limited supply of just 3,000 NFTs\n\nBut there's more to it than just collecting an NFT 👇\n\nIt is building a blockchain focused on RWA, where real-world businesses and assets can be brought on-chain through tokenization\n\nThe MMIX ecosystem already features projects like BaliSol, Spirit Hills, Gateway and Remus Nation\n\nNow they're introducing MMIX Districts, a collection of miniature isometric city districts inspired by businesses across their ecosystem\n\nHere's how it works:\n\n• 1st, you mint your district and discover its land size, which is the main rarity trait\n\n• Once MMIX mainnet launches, your district will be airdropped to your wallet on MMIX, with no need to bridge it yourself\n\n• Then comes the second reveal, where you discover the buildings inside your district\n\nEach district will have a score based on the number, size and rarity of its buildings\n\nThis score determines the fixed rate at which holders earn credits during the rewards programme, which will unlock RWA rewards\n\nLooks unique for me definitely keeping this one on my radar 🫡\n____________\n\nJoin here:\n\nComplete Tasks → Earn Points → Become eligible for MMIX Airdrop & NFTs (as per the docs)\n\nhttps://t.co/eybHuwBSpN",
+    "url": "https://x.com/RealDropForge/status/2126754209253269698",
+    "permalink": "https://x.com/RealDropForge/status/2126754209253269698",
+    "author": "RealDropForge",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://hub.mmix.io/points?referral_code=H5T6ZW2B"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126754515064070297": {
+   "date": "2026-11-28",
+   "summary": "Complete Quest Hub tasks to earn MMIX Points and work toward airdrop eligibility.",
+   "reason": "No stated reward or conversion; vague 'eligibility for upcoming airdrop' without concrete steps or amount.",
+   "project": "mmix",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126754515064070297",
+    "title": "Real-world assets moving onchain is an interesting direction for blockchain adoption but how do we c",
+    "body": "Real-world assets moving onchain is an interesting direction for blockchain adoption but how do we create a trusted environment for it?\n\n@MMIX_io is approaching this differently with a permissioned Layer 1 where projects are vetted before launch, validators are known, and compliance is built into the network.\n\nWith a focus on RWA tokenization, financial services, eCommerce, DeFi and hospitality, MMIX aims to connect traditional businesses with blockchain infrastructure.\n\nThe MMIX Quest Hub is also live where users can complete tasks, earn MMIX Points and work toward eligibility for upcoming airdrop and NFT opportunities.\n\nExplore the ecosystem and join the first wave 👇\n\nhttps://t.co/lH40pyLDfC",
+    "url": "https://x.com/jaadasss/status/2126754515064070297",
+    "permalink": "https://x.com/jaadasss/status/2126754515064070297",
+    "author": "jaadasss",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://hub.mmix.io/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126765627897774524": {
+   "date": "2026-11-28",
+   "summary": "Play 30-sec game daily, complete tasks, earn XP for share of airdrop pool at Season 01 snapshot.",
+   "reason": "Speculative XP farming with no instant conversion; exact allocation proportion depends on future snapshot.",
+   "project": "qyrolabs",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126765627897774524",
+    "title": "🚀 QyroLabs Genesis Airdrop is LIVE! 🎮✨\n\n25% of the total $QYRO supply (12.5M tokens) is reserved for",
+    "body": "🚀 QyroLabs Genesis Airdrop is LIVE! 🎮✨\n\n25% of the total $QYRO supply (12.5M tokens) is reserved for the community airdrop! 🪂💰\n\nNo complicated steps:-just play, earn XP, and secure your allocation before the Season 01 snapshot! 📸🔥\n\n👉 Join here: https://t.co/9tKcbYizxG\n\nHow to maximize your $QYRO airdrop:\n✅ Sign up with your email & verify your account\n✅ Complete social & profile tasks (+4,000 XP instant boost!)\n✅ Play the 30-second Star Dogfight daily (+1,000 XP/day) 🛸\n✅ Open your Daily Loot Box every 24h (300–1,000 XP) 🎁\n✅ Invite friends for +1,500 XP per referral 🤝\n\n⚡ More XP = Bigger share of the airdrop pool!\n⏳ Don’t miss out on early Season 01 rewards-start stacking XP today! 🚀",
+    "url": "https://x.com/suryawanshi_pr/status/2126765627897774524",
+    "permalink": "https://x.com/suryawanshi_pr/status/2126765627897774524",
+    "author": "suryawanshi_pr",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://qyrolabs.space/?ref=QYRO-FBE51E5C47"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126767638705811504": {
+   "date": "2026-11-28",
+   "summary": "Sign up for MEXC $10K reward event, chance to earn $1–$15 USDT (FCFS).",
+   "reason": "FCFS brand giveaway with no stated qualification steps; unclear if sign-up alone qualifies or if rewards are drawn from limited pool.",
+   "project": "mexc",
+   "tier": "cash",
+   "amount": "$10,000.00",
+   "post": {
+    "id": "x_2126767638705811504",
+    "title": "🚀 New MEXC Reward Event!\n\n🎁 Get a chance to earn $1–$15 USDT Spot Rewards!\n\n✅ FCFS – First Come, Fir",
+    "body": "🚀 New MEXC Reward Event!\n\n🎁 Get a chance to earn $1–$15 USDT Spot Rewards!\n\n✅ FCFS – First Come, First Served!\n\n🔗 Sign Up &amp; Join the $10,000 USDC Reward Event:\nhttps://t.co/tDOVAWOdJ0\n\n🎉 Rewards will be distributed after the event ends.\n\n#Crypto #wed3 #Rewards #MEXC https://t.co/y2u3RMOVUi",
+    "url": "https://x.com/Noxen_6/status/2126767638705811504",
+    "permalink": "https://x.com/Noxen_6/status/2126767638705811504",
+    "author": "Noxen_6",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://s.mexc.com/share/cDuHl5RGmM"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -4883,6 +5088,11 @@
   "arch.network": {
    "status": "unclear",
    "evidence": "couldn't read arch.network's terms — check manually",
+   "checked": "2026-11-28"
+  },
+  "entropy.io": {
+   "status": "unclear",
+   "evidence": "couldn't read entropy.io's terms — check manually",
    "checked": "2026-11-28"
   }
  }
