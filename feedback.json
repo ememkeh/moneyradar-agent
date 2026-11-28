@@ -828,6 +828,55 @@
    "project": "bitfi",
    "summary": "Bitfi $BFI airdrop: claim if you held bfUSD/bfBTC in Season 0 or joined public sale; window open until Jan 17 2027.",
    "date": "2026-11-28"
+  },
+  "x_2126706387275387040": {
+   "author": "RWAI_Delivery",
+   "source": "x",
+   "project": "rwai",
+   "summary": "Connect wallet, complete daily on-chain entry, engage community, refer friends for airdrop.",
+   "date": "2026-11-28"
+  },
+  "x_2126705384371200312": {
+   "author": "Bagent_binance",
+   "source": "x",
+   "project": "bagent",
+   "summary": "Refer users to mint BAGENT NFTs; earn 1.5–5.5 USDT per valid referral (10 mints).",
+   "date": "2026-11-28"
+  },
+  "x_2126720377661596112": {
+   "author": "Rushindia1",
+   "source": "x",
+   "project": "worktoearn",
+   "summary": "Complete tasks, earn points; 1 Point = 1 TRX, withdraw with 2+ points.",
+   "date": "2026-11-28"
+  },
+  "x_2126700019721916850": {
+   "author": "chefcryptoz",
+   "source": "x",
+   "project": "bybit",
+   "summary": "Sign up and take quiz to claim 1 USDT bonus + up to 5000 in rewards.",
+   "date": "2026-11-28"
+  },
+  "x_2126709430183956895": {
+   "author": "tonikt",
+   "source": "x",
+   "project": "bitbase",
+   "summary": "Deposit up to 1,200 USDT, trade, and earn up to 1,640 USDT in bonus rewards.",
+   "date": "2026-11-28"
+  },
+  "x_2126720255032787329": {
+   "author": "zcy202411",
+   "source": "x",
+   "project": "binance",
+   "summary": "Sign up Binance, complete tasks, earn USDC bonus; also OKX up to 100 USDT.",
+   "date": "2026-11-28"
+  },
+  "x_2126707063153680465": {
+   "author": "DeeNFTist",
+   "source": "x",
+   "project": "",
+   "summary": "SCAM ALERT! SCAM ALERT! 🚨\n\nThe PEXEL Exchange Airdrop is raising serious red flags.\n\nDO NOT DEPOSIT ",
+   "date": "2026-11-28"
   }
  },
  "likes": [],
@@ -847,7 +896,7 @@
  },
  "muted": [],
  "spend": {
-  "2026-11": 0.865259
+  "2026-11": 0.89329
  },
  "stats": {
   "2026-11-26": {
@@ -865,11 +914,11 @@
    "tweets": 1377
   },
   "2026-11-28": {
-   "alerts": 35,
-   "scanned": 1111,
-   "runs": 25,
-   "ai": 0.269718,
-   "tweets": 831
+   "alerts": 42,
+   "scanned": 1228,
+   "runs": 26,
+   "ai": 0.297749,
+   "tweets": 905
   }
  },
  "history": [
@@ -1154,6 +1203,18 @@
   },
   "polyester.com": {
    "created": "1996-07-23",
+   "checked": "2026-11-28"
+  },
+  "icanfly.cyou": {
+   "created": "2026-06-30",
+   "checked": "2026-11-28"
+  },
+  "rwai.delivery": {
+   "created": "2025-11-12",
+   "checked": "2026-11-28"
+  },
+  "tapindgvwtd.com": {
+   "created": "2026-09-16",
    "checked": "2026-11-28"
   }
  },
@@ -1676,6 +1737,48 @@
    "last": "2026-11-28"
   },
   "terranewsen": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-28"
+  },
+  "rwai_delivery": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-28"
+  },
+  "bagent_binance": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-28"
+  },
+  "rushindia1": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-28"
+  },
+  "chefcryptoz": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-28"
+  },
+  "tonikt": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-28"
+  },
+  "zcy202411": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-28"
+  },
+  "deenftist": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -4288,6 +4391,143 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2126705872931897445": {
+   "date": "2026-11-28",
+   "summary": "We’ve talked about bringing real-world assets onchain for years\n\nbut the bigger question is\n\nwhat wi",
+   "reason": "Vague offer: mentions points and 'upcoming airdrop eligibility' but no concrete reward amount, claim date, or live tasks stated.",
+   "project": "mmix",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126705872931897445",
+    "title": "We’ve talked about bringing real-world assets onchain for years\n\nbut the bigger question is\n\nwhat wi",
+    "body": "We’ve talked about bringing real-world assets onchain for years\n\nbut the bigger question is\n\nwhat will make traditional businesses actually embrace blockchain?\n\nMeet @MMIX_io \n\nMMIX is building a permissioned Layer 1 focused on RWAs and real-world adoption\n\nwith verified participants, known validators and built-in compliance\n\nIts ecosystem spans financial services, eCommerce, DeFi, hospitality and asset tokenization\n\nYou can also get involved through the MMIX Quest Hub\n\nComplete tasks, earn points and work toward eligibility for upcoming airdrop and NFT opportunities\n\nThe ecosystem is taking shape, and there’s already a place to start exploring\n\nCheck out the trailer and Quest Hub here",
+    "url": "https://x.com/T_A_K_E_N_1/status/2126705872931897445",
+    "permalink": "https://x.com/T_A_K_E_N_1/status/2126705872931897445",
+    "author": "T_A_K_E_N_1",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126705176677613577": {
+   "date": "2026-11-28",
+   "summary": "🚨 My Age Airdrop: 6 Secret Codes Found! 🎁\n\nFarming $AGE? Don't miss these codes!\n\n👇 Submit all 6 cod",
+   "reason": "No reward amount stated; post provides codes for a live farming campaign but no payout details or token distribution date.",
+   "project": "myage",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126705176677613577",
+    "title": "🚨 My Age Airdrop: 6 Secret Codes Found! 🎁\n\nFarming $AGE? Don't miss these codes!\n\n👇 Submit all 6 cod",
+    "body": "🚨 My Age Airdrop: 6 Secret Codes Found! 🎁\n\nFarming $AGE? Don't miss these codes!\n\n👇 Submit all 6 codes one by one:\nAGE3C5B2\nAGEQBY98\nAGE3VF6H\nAGEKQ2QY\nAGEURVYT\nAGE4WTPL\n\n→ Open: https://t.co/pbDbznSqHL\n→ Complete tasks\n\nHappy farming! 🚀 https://t.co/VwR7KCv1YA",
+    "url": "https://x.com/crypto_neerajr/status/2126705176677613577",
+    "permalink": "https://x.com/crypto_neerajr/status/2126705176677613577",
+    "author": "crypto_neerajr",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://t.me/MyAgeApp?startapp=r1130791227"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126695063090843871": {
+   "date": "2026-11-28",
+   "summary": "@ama_protocol trust the airdrop🚀 Ready to explore the next wave of AI + blockchain? Join AMA Hub and",
+   "reason": "Vague hype: mentions joining and completing tasks but no concrete reward, payout rate, or distribution details.",
+   "project": "ama",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126695063090843871",
+    "title": "@ama_protocol trust the airdrop🚀 Ready to explore the next wave of AI + blockchain? Join AMA Hub and",
+    "body": "@ama_protocol trust the airdrop🚀 Ready to explore the next wave of AI + blockchain? Join AMA Hub and complete tasks to earn points : https://t.co/ndjoCRZmZ9 around the Amadeus ecosystem and its vision for autonomous AI agents #Amadeus #AMA #AMAHub #AI #Web3 #Airdrop",
+    "url": "https://x.com/raretyverse/status/2126695063090843871",
+    "permalink": "https://x.com/raretyverse/status/2126695063090843871",
+    "author": "raretyverse",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://amahub.ama.one/quests?ref=OJ85T0MHBuilt"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126722286350655758": {
+   "date": "2026-11-28",
+   "summary": "NEW SEASON 1 REWARDS ON SPECULATE!\n\nLooking for another way to earn XP on prediction markets\n\n@specu",
+   "reason": "XP farming with multipliers and streaks; no instant conversion rate stated; author notes 'airdrop speculation, nothing confirmed yet'.",
+   "project": "speculate",
+   "tier": "cash",
+   "amount": "$50.00",
+   "post": {
+    "id": "x_2126722286350655758",
+    "title": "NEW SEASON 1 REWARDS ON SPECULATE!\n\nLooking for another way to earn XP on prediction markets\n\n@specu",
+    "body": "NEW SEASON 1 REWARDS ON SPECULATE!\n\nLooking for another way to earn XP on prediction markets\n\n@speculate_today has launched its Season 1 rewards program on Elysium\n\nHere's what you can earn:\n• Daily check-in: 15 XP + free spin\n• 7-day streak: 1.5x XP multiplier\n• Packs & spins: Up to 20 XP, 3 times daily\n• $50+ prediction position: 25 XP\n• Complete 3 combo tasks: 30 bonus XP\n\nReach Level 5 to unlock the leaderboard\n\n🔗 https://t.co/rijskEjXkv\n\nHow to get started:\n> Create an account using your email\n> Check in daily\n> Claim your free spin\n> Complete available activities and build your streak\n\nAnother interesting detail: 100% of sequencer fee share goes to users\n\nThere's also some airdrop speculation, but nothing confirmed yet\n\nStay consistent and keep collecting XP\n\nAre you farming daily rewards or aiming for the leaderboard? 👀",
+    "url": "https://x.com/yerifinn/status/2126722286350655758",
+    "permalink": "https://x.com/yerifinn/status/2126722286350655758",
+    "author": "yerifinn",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://speculate.today/rewards"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126697403554340921": {
+   "date": "2026-11-28",
+   "summary": "Testnet DeFi project; $500 USDC raffle (not guaranteed); no token/airdrop confirmed.",
+   "reason": "Testnet exploration with a raffle (not guaranteed reward); no confirmed airdrop or token yet.",
+   "project": "florin",
+   "tier": "cash",
+   "amount": "$500.00",
+   "post": {
+    "id": "x_2126697403554340921",
+    "title": "Borrow stablecoins against the S&P 500 without selling your stock position 👀\n\nFound an early DeFi pr",
+    "body": "Borrow stablecoins against the S&P 500 without selling your stock position 👀\n\nFound an early DeFi project called @FlorinProtocol  on Robinhood Chain\n\nIt's basically Liquity V2 for tokenized stocks\n\nYou can:\n\n• Deposit $SPY and borrow FUSD\n• Choose your own borrowing interest rate\n• Get up to 6x exposure to SPY\n• Deposit FUSD to earn lending rewards\n\nFlorin is currently on testnet, so you can explore everything without risking real capital.\n\nFree testnet guide 🪂\n\n1. Claim 100 testnet SPY from https://t.co/0H6B2RmCFU\n2. Visit https://t.co/9WKSOfAq1T\n3. Deposit SPY and borrow FUSD\n4. Deposit FUSD in the Stability Pool\n5. Try the Multiply feature\n6. use burner wallet \n\nThere's also a $500 USDC raffle on Superboard until Dec 13\n\nNo Florin token or airdrop confirmed yet\n\nThe product itself is worth exploring",
+    "url": "https://x.com/FalchukAadmi/status/2126697403554340921",
+    "permalink": "https://x.com/FalchukAadmi/status/2126697403554340921",
+    "author": "FalchukAadmi",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://faucet.florin.so",
+     "https://florin.so/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126706471195013588": {
+   "date": "2026-11-28",
+   "summary": "Eligibility checker launching; mint phase rank check; no reward details.",
+   "reason": "No wallet connection required but asks to drop wallet address (engagement bait); no concrete airdrop tasks or reward stated.",
+   "project": "hypest",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126706471195013588",
+    "title": "🚀 HYPEST Eligibility Checker is launching soon!\n\nCheck your mint phase and ranking at 18:00 UTC.\n\n→ ",
+    "body": "🚀 HYPEST Eligibility Checker is launching soon!\n\nCheck your mint phase and ranking at 18:00 UTC.\n\n→ https://t.co/dPVYQW7ylK\n\nNo wallet connection required. Simply enter your wallet address.\n\n⏳ Mint opens for 24 hours.\n\nStay ready.",
+    "url": "https://x.com/hypestwin/status/2126706471195013588",
+    "permalink": "https://x.com/hypestwin/status/2126706471195013588",
+    "author": "hypestwin",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://hypest.win"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -4542,6 +4782,26 @@
   "bitfi.one": {
    "status": "unclear",
    "evidence": "Excerpts discuss BFI token claims and eligibility based on points, but don't specify geographic restrictions or Nigeria support. (bitfi.one)",
+   "checked": "2026-11-28"
+  },
+  "rwai.delivery": {
+   "status": "unclear",
+   "evidence": "Excerpts discuss account rules, points, and airdrops but contain no information about Nigeria eligibility or geographic restrictions. (rwai.delivery)",
+   "checked": "2026-11-28"
+  },
+  "icanfly.cyou": {
+   "status": "unclear",
+   "evidence": "couldn't read icanfly.cyou's terms — check manually",
+   "checked": "2026-11-28"
+  },
+  "bybit.com": {
+   "status": "unclear",
+   "evidence": "Restricted Countries section heading visible but no list of countries provided in excerpts. (bybit.com)",
+   "checked": "2026-11-28"
+  },
+  "bitbase.com": {
+   "status": "unclear",
+   "evidence": "couldn't read bitbase.com's terms — check manually",
    "checked": "2026-11-28"
   }
  }
