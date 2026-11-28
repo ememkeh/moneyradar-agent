@@ -877,6 +877,20 @@
    "project": "",
    "summary": "SCAM ALERT! SCAM ALERT! 🚨\n\nThe PEXEL Exchange Airdrop is raising serious red flags.\n\nDO NOT DEPOSIT ",
    "date": "2026-11-28"
+  },
+  "x_2126750914975596691": {
+   "author": "CryptoLakhan",
+   "source": "x",
+   "project": "archprime",
+   "summary": "Arch Prime airdrop live; connect X account, complete tasks, earn daily Arch Points; TGE confirmed.",
+   "date": "2026-11-28"
+  },
+  "x_2126751644360569211": {
+   "author": "bashorunedward",
+   "source": "x",
+   "project": "wen",
+   "summary": "$1–$10 instant reward: sign up, create wallet, bind referral code DGEAXRD, complete invite, reach $10 trading volume.",
+   "date": "2026-11-28"
   }
  },
  "likes": [],
@@ -896,7 +910,7 @@
  },
  "muted": [],
  "spend": {
-  "2026-11": 0.89329
+  "2026-11": 0.90726
  },
  "stats": {
   "2026-11-26": {
@@ -914,11 +928,11 @@
    "tweets": 1377
   },
   "2026-11-28": {
-   "alerts": 42,
-   "scanned": 1228,
-   "runs": 30,
-   "ai": 0.297749,
-   "tweets": 905
+   "alerts": 44,
+   "scanned": 1332,
+   "runs": 31,
+   "ai": 0.311719,
+   "tweets": 966
   }
  },
  "history": [
@@ -1215,6 +1229,10 @@
   },
   "tapindgvwtd.com": {
    "created": "2026-09-16",
+   "checked": "2026-11-28"
+  },
+  "arch.network": {
+   "created": "2021-01-01",
    "checked": "2026-11-28"
   }
  },
@@ -1779,6 +1797,18 @@
    "last": "2026-11-28"
   },
   "deenftist": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-28"
+  },
+  "cryptolakhan": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-28"
+  },
+  "bashorunedward": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -4253,7 +4283,7 @@
      "https://www.alphax.com/partner/Rushi"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2126658172740116645": {
@@ -4274,7 +4304,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2126684362884444437": {
@@ -4297,7 +4327,7 @@
      "https://www.binance.com/en/events/binance-card-blackfriday-new"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2126667756171133321": {
@@ -4320,7 +4350,7 @@
      "https://pexelexchange.com/register?ref=24343626"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2126663901991362927": {
@@ -4343,7 +4373,7 @@
      "http://hub.mmix.io"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2126690052793307445": {
@@ -4366,7 +4396,7 @@
      "https://x.com/messages/compose?recipient_id=399491708"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2126673707120652383": {
@@ -4389,7 +4419,7 @@
      "https://monica.cash/"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2126705872931897445": {
@@ -4410,7 +4440,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2126705176677613577": {
@@ -4433,7 +4463,7 @@
      "https://t.me/MyAgeApp?startapp=r1130791227"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2126695063090843871": {
@@ -4456,7 +4486,7 @@
      "https://amahub.ama.one/quests?ref=OJ85T0MHBuilt"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2126722286350655758": {
@@ -4479,7 +4509,7 @@
      "https://speculate.today/rewards"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2126697403554340921": {
@@ -4503,7 +4533,7 @@
      "https://florin.so/"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2126706471195013588": {
@@ -4526,12 +4556,58 @@
      "https://hypest.win"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
+   "rescued": false
+  },
+  "x_2126732039974256970": {
+   "date": "2026-11-28",
+   "summary": "🐟 $FISH Airdrop – Earn Free Rewards on TON! 🪂\n\nTON FISH is distributing community rewards through it",
+   "reason": "Vague airdrop with no stated reward amount or concrete steps; spin-to-earn is speculative.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126732039974256970",
+    "title": "🐟 $FISH Airdrop – Earn Free Rewards on TON! 🪂\n\nTON FISH is distributing community rewards through it",
+    "body": "🐟 $FISH Airdrop – Earn Free Rewards on TON! 🪂\n\nTON FISH is distributing community rewards through its FEED Mini App!\n\n✅ Complete tasks\n🎡 Spin and earn points\n\nDon't miss the opportunity to participate!\n\n👇 Join through my referral link:\nhttps://t.co/RdPQRVM5tu",
+    "url": "https://x.com/cryptowahab786/status/2126732039974256970",
+    "permalink": "https://x.com/cryptowahab786/status/2126732039974256970",
+    "author": "cryptowahab786",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://t.me/FEEDonTONbot?startapp=r_P_JduHbreUhQ"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false
+  },
+  "x_2126749249237135478": {
+   "date": "2026-11-28",
+   "summary": "🐟🚨 $FISH AIRDROP IS LIVE — $200,000 REWARD POOL! 💰🔥\n\nForget the noise. The fish is making waves! 🌊\n\n",
+   "reason": "Pool-based airdrop on TON; no stated individual reward amount or concrete eligibility steps.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$200,000.00",
+   "post": {
+    "id": "x_2126749249237135478",
+    "title": "🐟🚨 $FISH AIRDROP IS LIVE — $200,000 REWARD POOL! 💰🔥\n\nForget the noise. The fish is making waves! 🌊\n\n",
+    "body": "🐟🚨 $FISH AIRDROP IS LIVE — $200,000 REWARD POOL! 💰🔥\n\nForget the noise. The fish is making waves! 🌊\n\n❌ $AGE\n✅ $FISH\n\nWhy is everyone talking about $FISH?\n\n💰 $200K Airdrop Reward Pool\n🔥 Still backed by TON Developers\n📈 Listed on CoinMarketCap\n🐟 TON Ecosystem Meme Coin\n🚀 Community is getting louder!\n\nThe ocean is getting crowded, and smart fishermen are already casting their nets! 🎣😂\n\nDon't just watch the fish swim… it's time to catch your opportunity!\n\n🔗 JOIN AIRDROP:https://t.co/YA7CeMyNCJ\n\n📌 Contract Address:\n`EQATcUc69sGSCCMSadsVUKdGwM1BMKS-HKCWGPk60xZGgwsK`\n\n🐟 $FISH — LET'S MAKE SOME WAVES!\n\n#FISH #FISHAirdrop #TON #Airdrop #MemeCoin #Crypto",
+    "url": "https://x.com/AirdropVoyager1/status/2126749249237135478",
+    "permalink": "https://x.com/AirdropVoyager1/status/2126749249237135478",
+    "author": "AirdropVoyager1",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://t.me/FEEDonTONbot?startapp=r_B49QsLlsJuwl"
+    ]
+   },
+   "in_digest": true,
    "rescued": false
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-11-27",
+ "digest_sent": "2026-11-28",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
@@ -4802,6 +4878,11 @@
   "bitbase.com": {
    "status": "unclear",
    "evidence": "couldn't read bitbase.com's terms — check manually",
+   "checked": "2026-11-28"
+  },
+  "arch.network": {
+   "status": "unclear",
+   "evidence": "couldn't read arch.network's terms — check manually",
    "checked": "2026-11-28"
   }
  }
