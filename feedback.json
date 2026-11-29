@@ -1153,6 +1153,13 @@
    "project": "mbitcoin",
    "summary": "$MBTC airdrop: visit site, follow, connect X, join crack events, claim and open packs, free.",
    "date": "2026-11-29"
+  },
+  "x_2127064702647742653": {
+   "author": "krakenfx",
+   "source": "x",
+   "project": "kraken",
+   "summary": "Deposit ≥$1,000 fiat & trade on Kraken; unlock up to $100 BTC bonus. 48h left.",
+   "date": "2026-11-29"
   }
  },
  "likes": [
@@ -1187,7 +1194,7 @@
  },
  "muted": [],
  "spend": {
-  "2026-11": 1.167121
+  "2026-11": 1.170621
  },
  "stats": {
   "2026-11-26": {
@@ -1212,11 +1219,11 @@
    "tweets": 1023
   },
   "2026-11-29": {
-   "alerts": 34,
-   "scanned": 843,
-   "runs": 23,
-   "ai": 0.245302,
-   "tweets": 573
+   "alerts": 35,
+   "scanned": 850,
+   "runs": 24,
+   "ai": 0.248802,
+   "tweets": 580
   }
  },
  "history": [
@@ -2378,6 +2385,12 @@
    "last": "2026-11-29"
   },
   "joee1hek": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "krakenfx": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -6731,6 +6744,11 @@
   "triforge.fun": {
    "status": "unclear",
    "evidence": "couldn't read triforge.fun's terms — check manually",
+   "checked": "2026-11-29"
+  },
+  "kraken.com": {
+   "status": "unclear",
+   "evidence": "Excerpts mention geographic restrictions and location-based promotions, but Nigeria is not explicitly named as supported or restricted. (kraken.com)",
    "checked": "2026-11-29"
   }
  }
