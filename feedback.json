@@ -1038,6 +1038,41 @@
    "project": "gram",
    "summary": "Connect wallet to Telegram-based $FISH airdrop, complete daily tasks & spins to earn share of $216K pool by Dec 31.",
    "date": "2026-11-29"
+  },
+  "x_2126953377905213634": {
+   "author": "jkyoon090103_2",
+   "source": "x",
+   "project": "gmgn",
+   "summary": "GMGN: up to 50 USDC trial credit for users with 500+ USDC cumulative volume since Aug 23; open until Dec 9.",
+   "date": "2026-11-29"
+  },
+  "x_2126963633947394285": {
+   "author": "aling2000520",
+   "source": "x",
+   "project": "4dlabs",
+   "summary": "Complete social tasks (follow X, RT, join DC/TG) + daily sign-in to earn points; no token amount or conversion rate stated.",
+   "date": "2026-11-29"
+  },
+  "x_2126934775390765204": {
+   "author": "ebenezerox",
+   "source": "x",
+   "project": "htx",
+   "summary": "New users: sign up & trade for $100; referrers earn up to $300 on HTX.",
+   "date": "2026-11-29"
+  },
+  "x_2126960585468178718": {
+   "author": "BheeWeb3",
+   "source": "x",
+   "project": "alphaxdex",
+   "summary": "New users get 200 USDT voucher; sign up on AlphaX DEX, zero KYC needed.",
+   "date": "2026-11-29"
+  },
+  "x_2126945090882998534": {
+   "author": "QuadRynne",
+   "source": "x",
+   "project": "wahoopredict",
+   "summary": "$5 welcome bonus, zero deposit needed to claim on WahooPredict.",
+   "date": "2026-11-29"
   }
  },
  "likes": [],
@@ -1057,7 +1092,7 @@
  },
  "muted": [],
  "spend": {
-  "2026-11": 1.044583
+  "2026-11": 1.074201
  },
  "stats": {
   "2026-11-26": {
@@ -1082,11 +1117,11 @@
    "tweets": 1023
   },
   "2026-11-29": {
-   "alerts": 18,
-   "scanned": 360,
-   "runs": 9,
-   "ai": 0.122764,
-   "tweets": 270
+   "alerts": 23,
+   "scanned": 478,
+   "runs": 10,
+   "ai": 0.152382,
+   "tweets": 343
   }
  },
  "history": [
@@ -1415,6 +1450,18 @@
   },
   "panewslab.com": {
    "created": "2019-08-10",
+   "checked": "2026-11-29"
+  },
+  "4dlabs.space": {
+   "created": "2026-05-29",
+   "checked": "2026-11-29"
+  },
+  "reurl.cc": {
+   "created": "2017-07-20",
+   "checked": "2026-11-29"
+  },
+  "gmgn.ai": {
+   "created": "2023-04-28",
    "checked": "2026-11-29"
   }
  },
@@ -1909,8 +1956,8 @@
   "aling2000520": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-28"
+   "alerts": 2,
+   "last": "2026-11-29"
   },
   "djmllssnhq": {
    "up": 0,
@@ -2105,6 +2152,30 @@
    "last": "2026-11-29"
   },
   "ashim9988": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "jkyoon090103_2": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "ebenezerox": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "bheeweb3": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "quadrynne": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -5631,6 +5702,141 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2126940680119570538": {
+   "date": "2026-11-29",
+   "summary": "🚨 Joined the @Arch_Prime waitlist earlier? Your Arch Points are LIVE now! 🔥\n\nThe first wave is accep",
+   "reason": "Speculative points farming with no instant conversion or stated payout rate.",
+   "project": "archprime",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126940680119570538",
+    "title": "🚨 Joined the @Arch_Prime waitlist earlier? Your Arch Points are LIVE now! 🔥\n\nThe first wave is accep",
+    "body": "🚨 Joined the @Arch_Prime waitlist earlier? Your Arch Points are LIVE now! 🔥\n\nThe first wave is accepted, so check your spot &amp; track your points on the dashboard. 📊\n\nHold, trade, lend &amp; invite friends to keep stacking! ⚡\n\nNFA/DYOR ⚠️\n\n#ArchPrime #Bitcoin #Airdrop #Web3 #Crypto https://t.co/Bm4JXoNGiJ",
+    "url": "https://x.com/FutureFableEXE/status/2126940680119570538",
+    "permalink": "https://x.com/FutureFableEXE/status/2126940680119570538",
+    "author": "FutureFableEXE",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126949290811740490": {
+   "date": "2026-11-29",
+   "summary": "🪂 New Testnet Opportunity — ZayroTrade\n\nA new trading testnet is live with a chance to win real rewa",
+   "reason": "Prize pool from roulette spins and testnet with no guaranteed reward; not every user gets a stated amount.",
+   "project": "zayrotrade",
+   "tier": "cash",
+   "amount": "$30.00",
+   "post": {
+    "id": "x_2126949290811740490",
+    "title": "🪂 New Testnet Opportunity — ZayroTrade\n\nA new trading testnet is live with a chance to win real rewa",
+    "body": "🪂 New Testnet Opportunity — ZayroTrade\n\nA new trading testnet is live with a chance to win real rewards. 👀\n\n@zayrotrade is running a points-based campaign where users can trade, complete missions, and spin the roulette for prizes.\n\n🔗 Start here: https://t.co/MHZRjBZq30\n\n🎁 Potential rewards:\n• $10–$30 USDC\n• AirPods Max\n• Zayro merch\n• Bonus points & test tokens\n📝 How to get started:\n→ Connect wallet on GIWA Sepolia\n→ Enable One Click Trading\n→ Swap test tokens\n→ Explore perpetual trading\n→ Complete social quests\n→ Earn 500 points for each roulette spin\n\nFaucet: https://t.co/rq86Kqm1kf\n\nNo confirmed airdrop yet, and prizes are not guaranteed. Give it a try while it's free.",
+    "url": "https://x.com/MasumOnchain/status/2126949290811740490",
+    "permalink": "https://x.com/MasumOnchain/status/2126949290811740490",
+    "author": "MasumOnchain",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://zayro.trade/?ref=88707d12",
+     "https://faucet.giwa.io"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126949434206703742": {
+   "date": "2026-11-29",
+   "summary": "🚀 Introducing the #Rupor #Airdrop!\n\n💰 Get your chance to receive RPR tokens on the #TON network!\n\n💎 ",
+   "reason": "Vague airdrop post with no concrete steps or project details named.",
+   "project": "rupor",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126949434206703742",
+    "title": "🚀 Introducing the #Rupor #Airdrop!\n\n💰 Get your chance to receive RPR tokens on the #TON network!\n\n💎 ",
+    "body": "🚀 Introducing the #Rupor #Airdrop!\n\n💰 Get your chance to receive RPR tokens on the #TON network!\n\n💎 Become part of the Rupor ecosystem\n🎁 RPR Airdrop is live until 01.01.2027!\n\nDon't miss your chance! 🔥\n\n👇 Join now:\nhttps://t.co/2rc4CGubOA",
+    "url": "https://x.com/ruporlab/status/2126949434206703742",
+    "permalink": "https://x.com/ruporlab/status/2126949434206703742",
+    "author": "ruporlab",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://rupor.app/claim"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126938025724907797": {
+   "date": "2026-11-29",
+   "summary": "NEW $MONA AIRDROP IS LIVE! 🚨\n\n🎁 Reward: 100,000 $MONA + 0.15 $SOL\n\n⛓️ Chain: Solana ⚡\n\nT",
+   "reason": "Post is truncated and incomplete; no concrete steps or eligibility criteria stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$100,000.00",
+   "post": {
+    "id": "x_2126938025724907797",
+    "title": "NEW $MONA AIRDROP IS LIVE! 🚨\n\n🎁 Reward: 100,000 $MONA + 0.15 $SOL\n\n⛓️ Chain: Solana ⚡\n\nT",
+    "body": "NEW $MONA AIRDROP IS LIVE! 🚨\n\n🎁 Reward: 100,000 $MONA + 0.15 $SOL\n\n⛓️ Chain: Solana ⚡\n\nT",
+    "url": "https://x.com/konig0000/status/2126938025724907797",
+    "permalink": "https://x.com/konig0000/status/2126938025724907797",
+    "author": "konig0000",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126937141900988768": {
+   "date": "2026-11-29",
+   "summary": "Monday is picture day. Not for you. For your wallet.\n\nOn 30 Nov, @perpsonx takes a snapshot, a photo",
+   "reason": "NFT mint eligibility snapshot based on existing holdings; no reward or earning mechanism stated, unclear if live.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$5,000,000.00",
+   "post": {
+    "id": "x_2126937141900988768",
+    "title": "Monday is picture day. Not for you. For your wallet.\n\nOn 30 Nov, @perpsonx takes a snapshot, a photo",
+    "body": "Monday is picture day. Not for you. For your wallet.\n\nOn 30 Nov, @perpsonx takes a snapshot, a photo of every wallet, to decide who gets to mint their new NFT collection on Robinhood Chain. (Minting means being one of the first to get a new NFT.)\n\nYour Perps in your wallet that day? You're in the photo. When you bought them doesn't matter.\n\nWho are the Perps?\n\n6,000 cartoon creatures with big heads, thick black outlines and bright colours. Cute, but naughty. You'd let one hold your phone, then check your pockets.\n\nThey started on Cardano. They have their own coin ($PERP), rewards for locking up your NFTs (staking), and a comic, PERPs: Into the Factions. It has three teams: Genovault (the science nerds), Kraashers (the wild troublemakers) and AstroSchism (the dangerous ones).\n\nHow you get a spot\n\n• 5 Perps = 1 GTD (guaranteed mint)\n• 1 to 4 Perps = FCFS (first come, first served, so a race you might lose)\n• 5M $PERP = 1 GTD\n• 1 @TheSuitedApes or 6 @CCFF00club = GTD\n• @VaultlingsNFT and @RobinWifHat: details soon\n• @TMO_RH  is raffling spots\n\nMost GTD spots are already gone. More people hold FCFS than there are NFTs. Only GTD is a sure thing. Everything else is a very polite hope.\n\nStill unknown: mint date, supply, price, mint link, and whether the art is new or the same as Cardano. Yes, they're keeping us in suspense.\n\nDo this before 30 Nov\n\n1. Take any Perp that's up for sale off the market. A listed Perp has left the room. It won't be in the photo.\n2. Go to https://t.co/FFCpyjs2YM and add the Robinhood wallet you'll mint with.\n3. Connect every Cardano wallet that holds Perps. Yes, even the one you forgot about.\n\nYour Perps live on Cardano, but the new NFT mints on Robinhood Chain, which uses a different wallet. Steps 2 and 3 tell PERPs both wallets are yours.\n\nWho's behind it?\n• Mimi @PerpsIntern and JK @jkeartieco started the project.\n• Victor @Warrr9A draws the art, with help from @AOW_Studio.\n• Aesch @MasterAeschylus looks after the community.\n• Spanners @DamonOehlman and Bolo @bolo_dev build the tech.\n\nPicture day is Monday. Smile. Take your Perps off sale.",
+    "url": "https://x.com/Balentin_J/status/2126937141900988768",
+    "permalink": "https://x.com/Balentin_J/status/2126937141900988768",
+    "author": "Balentin_J",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://robinhood.perp.quest"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126936505096786297": {
+   "date": "2026-11-29",
+   "summary": "🪂 近期值得关注的零成本空投：Tronsell（TSM）\n\n波场生态项目 Tronsell 正在筹备 Genesis Airdrop，目前开放社区意见征集。\n\n📌 参与教程：\n\n🔴 1️⃣ 进入官网公",
+   "reason": "Airdrop in planning stage with no claim page open, no token amount, no distribution date, no concrete steps beyond community feedback.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126936505096786297",
+    "title": "🪂 近期值得关注的零成本空投：Tronsell（TSM）\n\n波场生态项目 Tronsell 正在筹备 Genesis Airdrop，目前开放社区意见征集。\n\n📌 参与教程：\n\n🔴 1️⃣ 进入官网公",
+    "body": "🪂 近期值得关注的零成本空投：Tronsell（TSM）\n\n波场生态项目 Tronsell 正在筹备 Genesis Airdrop，目前开放社区意见征集。\n\n📌 参与教程：\n\n🔴 1️⃣ 进入官网公告：\nhttps://t.co/sXUn4OTZSO📢-letter-to-the-community-tronsell-genesis-airdrop-is-coming-join-us-in-shaping-the-distribution-rules/\n🟠 2️⃣ 转发官方公告到 X。\n\n🟡 3️⃣ 添加话题 #TronsellAirdrop，发表你对空投分配规则的建议。\n\n🟢 4️⃣ 也可以通过官方公告中的邮箱提交建议。\n\n⏰ 截止时间：2026年12月31日。\n\n官方目前尚未开放领取页面，代币发放时间和具体规则也未确定。\n\n零成本参与，先关注项目进展，不要盲目充值！\n\n#Airdrop #Crypto #TRON #Web3 #TSM",
+    "url": "https://x.com/BillMilnce/status/2126936505096786297",
+    "permalink": "https://x.com/BillMilnce/status/2126936505096786297",
+    "author": "BillMilnce",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://tronsell.io/blog/wpen/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -5940,6 +6146,16 @@
   "eni-radr.com": {
    "status": "unclear",
    "evidence": "couldn't read eni-radr.com's terms — check manually",
+   "checked": "2026-11-29"
+  },
+  "gmgn.ai": {
+   "status": "unclear",
+   "evidence": "couldn't read gmgn.ai's terms — check manually",
+   "checked": "2026-11-29"
+  },
+  "4dlabs.space": {
+   "status": "unclear",
+   "evidence": "couldn't read 4dlabs.space's terms — check manually",
    "checked": "2026-11-29"
   }
  }
