@@ -996,6 +996,48 @@
    "project": "extended",
    "summary": "$XTEN airdrop live: sign terms by 16:30 Beijing time today, 3B total, 30% to points holders, TGE tomorrow.",
    "date": "2026-11-29"
+  },
+  "x_2126929202033430951": {
+   "author": "wavist_io",
+   "source": "x",
+   "project": "wavist",
+   "summary": "Listen to K-pop MVs, post with #WAVISTSupporters for 0.05 USDT/day + weekly top 10 rewards. Pool: 100 USDT, ends Dec 7.",
+   "date": "2026-11-29"
+  },
+  "x_2126925358876536979": {
+   "author": "ENI_CN",
+   "source": "x",
+   "project": "eni",
+   "summary": "ENI airdrop system live; claim allocations, exchange, and redeem via official platform.",
+   "date": "2026-11-29"
+  },
+  "x_2126917219732844717": {
+   "author": "Web300fa",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance U airdrop: 1.5M USDT over 4 weeks (Nov 27–Dec 25), hold/trade U for multiplier bonus.",
+   "date": "2026-11-29"
+  },
+  "x_2126919295129305512": {
+   "author": "gm_advice",
+   "source": "x",
+   "project": "zayro",
+   "summary": "Connect wallet, trade on Zayro Perps testnet with virtual funds, complete daily swaps and missions to earn points.",
+   "date": "2026-11-29"
+  },
+  "x_2126926762336825722": {
+   "author": "langmanyuni",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance USDT 5% APR (800u cap, to 12/11), USDC 4.5% (5000u cap), wallet trading fee 30% cut via invite code BNBCCC.",
+   "date": "2026-11-29"
+  },
+  "x_2126930798297362534": {
+   "author": "Ashim9988",
+   "source": "x",
+   "project": "gram",
+   "summary": "Connect wallet to Telegram-based $FISH airdrop, complete daily tasks & spins to earn share of $216K pool by Dec 31.",
+   "date": "2026-11-29"
   }
  },
  "likes": [],
@@ -1015,7 +1057,7 @@
  },
  "muted": [],
  "spend": {
-  "2026-11": 0.999028
+  "2026-11": 1.044583
  },
  "stats": {
   "2026-11-26": {
@@ -1040,11 +1082,11 @@
    "tweets": 1023
   },
   "2026-11-29": {
-   "alerts": 12,
-   "scanned": 223,
-   "runs": 4,
-   "ai": 0.077209,
-   "tweets": 178
+   "alerts": 18,
+   "scanned": 338,
+   "runs": 5,
+   "ai": 0.122764,
+   "tweets": 248
   }
  },
  "history": [
@@ -1361,6 +1403,18 @@
   },
   "acepyr.com": {
    "created": "2025-09-28",
+   "checked": "2026-11-29"
+  },
+  "wavist.io": {
+   "created": null,
+   "checked": "2026-11-29"
+  },
+  "eni-radr.com": {
+   "created": "2026-10-06",
+   "checked": "2026-11-29"
+  },
+  "panewslab.com": {
+   "created": "2019-08-10",
    "checked": "2026-11-29"
   }
  },
@@ -2015,6 +2069,42 @@
    "last": "2026-11-29"
   },
   "jpbtc777": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "wavist_io": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "eni_cn": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "web300fa": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "gm_advice": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "langmanyuni": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "ashim9988": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -5287,6 +5377,260 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2126913706844184750": {
+   "date": "2026-11-29",
+   "summary": "Receive $100 USD as an instant sign-up bonus, plus another $100 USD through your referral bonus.\nYou",
+   "reason": "No project name provided; vague hype with only a shortened URL.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2126913706844184750",
+    "title": "Receive $100 USD as an instant sign-up bonus, plus another $100 USD through your referral bonus.\nYou",
+    "body": "Receive $100 USD as an instant sign-up bonus, plus another $100 USD through your referral bonus.\nYou can also immediately exchange these for the cryptocurrency of your choice, such as BTC, ETH, BNB, Solana, XRP, and more.\n\nhttps://t.co/JWWvbrxicy\n\n#Crypto #Web3 #Bitcoin #ETH #BNB https://t.co/49eUkgeKVE",
+    "url": "https://x.com/AdiSolo_Real/status/2126913706844184750",
+    "permalink": "https://x.com/AdiSolo_Real/status/2126913706844184750",
+    "author": "AdiSolo_Real",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://atlantispro.io/register?refer=A1001012777"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126911391864934554": {
+   "date": "2026-11-29",
+   "summary": "🚀 Explore https://t.co/SUAuK8Feoy!\n\n🎁 $100 registration bonus for new users.\n📅 Withdrawals expected ",
+   "reason": "Project name unclear; withdrawals deferred to December with no current verification.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2126911391864934554",
+    "title": "🚀 Explore https://t.co/SUAuK8Feoy!\n\n🎁 $100 registration bonus for new users.\n📅 Withdrawals expected ",
+    "body": "🚀 Explore https://t.co/SUAuK8Feoy!\n\n🎁 $100 registration bonus for new users.\n📅 Withdrawals expected in December.\n\nJoin here 👇\nhttps://t.co/YtRxIPnWg0\n\n#AtlantisPro #Crypto #Web3 https://t.co/A1fIKUsO0M",
+    "url": "https://x.com/AsketMaks/status/2126911391864934554",
+    "permalink": "https://x.com/AsketMaks/status/2126911391864934554",
+    "author": "AsketMaks",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://AtlantisPro.io",
+     "https://atlantispro.io/register?refer=A1001001310"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126910559316590785": {
+   "date": "2026-11-29",
+   "summary": "🚀 Discover https://t.co/SUAuK8Feoy — a fast crypto trading platform!\n\n🎁 $100 registration bonus for ",
+   "reason": "Project name unclear; withdrawals deferred to December with no current verification.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2126910559316590785",
+    "title": "🚀 Discover https://t.co/SUAuK8Feoy — a fast crypto trading platform!\n\n🎁 $100 registration bonus for ",
+    "body": "🚀 Discover https://t.co/SUAuK8Feoy — a fast crypto trading platform!\n\n🎁 $100 registration bonus for new users.\n📅 Withdrawals expected in December.\n\nCheck it out and explore the opportunity!\n\nDetails 👇\nhttps://t.co/PtNruHx1wc\n\n#AtlantisPro #Crypto #Web3 https://t.co/OG9z8uTlR3",
+    "url": "https://x.com/AsketMaks/status/2126910559316590785",
+    "permalink": "https://x.com/AsketMaks/status/2126910559316590785",
+    "author": "AsketMaks",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://AtlantisPro.io",
+     "https://x.com/Atlantis_Ex/status/2126627412532191563"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126921689498059237": {
+   "date": "2026-11-29",
+   "summary": "🚀 Axis Robotics fuels $AXIS reward surge  \nCelebrating a $12M funding round, $AXIS scales AI data li",
+   "reason": "No confirmation of current live airdrop; vague hype around $12M funding round with minimal concrete steps.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$12,000,000.00",
+   "post": {
+    "id": "x_2126921689498059237",
+    "title": "🚀 Axis Robotics fuels $AXIS reward surge  \nCelebrating a $12M funding round, $AXIS scales AI data li",
+    "body": "🚀 Axis Robotics fuels $AXIS reward surge  \nCelebrating a $12M funding round, $AXIS scales AI data like $RNDR.  \nNext steps:  \n🔎 Open portal for allocation  \n🔗 Connect wallet for drop  \n💰 Claim tokens to pool  \n🔗 https://t.co/lQ1oAPmUIk  \n#AI #DePIN #Airdrop https://t.co/artFex0osP",
+    "url": "https://x.com/Fox_Looper/status/2126921689498059237",
+    "permalink": "https://x.com/Fox_Looper/status/2126921689498059237",
+    "author": "Fox_Looper",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://tr.ee/axi"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126916191960666521": {
+   "date": "2026-11-29",
+   "summary": "🚀 FREE TESTNET ALERT! 10,000 VIRTUAL FUNDS TO START TRADING!\n\nLooking for a free trading testnet? Ti",
+   "reason": "No confirmed airdrop; speculative points farming with no guaranteed conversion or payout.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126916191960666521",
+    "title": "🚀 FREE TESTNET ALERT! 10,000 VIRTUAL FUNDS TO START TRADING!\n\nLooking for a free trading testnet? Ti",
+    "body": "🚀 FREE TESTNET ALERT! 10,000 VIRTUAL FUNDS TO START TRADING!\n\nLooking for a free trading testnet? Titan Exchange is worth exploring, but don't assume an airdrop is guaranteed.\n\n💰 Participation: FREE\nNo real money required. Trading uses virtual test funds.\n\n⭐ My Rating: 6/10\n\nProject: Titan Exchange\nX: @TitanExchange_\n\n🌐 Overview\n\nTitan is building a privacy-focused perpetual futures exchange on Canton Network, using private order-book technology.\n\n💵 Funding: No info\n\n🎯 How to Join & Farm\n\n1. Visit the official testnet.\n2. Sign up and connect your wallet.\n3. Get 10,000 virtual test funds.\n4. Start trading and build your trading volume.\n5. Earn points through testnet activity.\n6. If liquidated, your virtual funds reset, according to the supplied announcement.\n\n🔗 Testnet: https://t.co/USK54P4eXQ\n\n🔥 Why I'm Interested\n\n• Free testnet participation.\n• Opportunity to explore private trading technology.\n• Points-based activity gives users a reason to test the platform.\n• Canton Network integration makes the project interesting to watch.\n\n⚠️ Why I'm Not Fully Convinced\n\n• No confirmed airdrop announcement.\n• Points' future utility is not confirmed.\n• No confirmed token allocation.\n• Future rewards remain uncertain.\n\n🔮 Project Future\n\nTitan could become interesting if its privacy-focused trading product develops successfully. However, mainnet success and future user rewards are not guaranteed.\n\nMy Opinion: Worth exploring as a free testnet, but don't waste excessive time chasing an unconfirmed airdrop.\n\n⚠️ NFA. DYOR before connecting your wallet.\n\n🔥 Follow @DropEmperor For more alpha!",
+    "url": "https://x.com/DropEmperor/status/2126916191960666521",
+    "permalink": "https://x.com/DropEmperor/status/2126916191960666521",
+    "author": "DropEmperor",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://testnet.titanx.cc/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126911535561752892": {
+   "date": "2026-11-29",
+   "summary": "🪂 New Testnet to Explore — RAFA Finance\n\nLooking for early testnets to farm? Keep an eye on RAFA Fin",
+   "reason": "No confirmed airdrop; speculative early-stage testnet farming with no guarantee of rewards or token distribution.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$21,000,000.00",
+   "post": {
+    "id": "x_2126911535561752892",
+    "title": "🪂 New Testnet to Explore — RAFA Finance\n\nLooking for early testnets to farm? Keep an eye on RAFA Fin",
+    "body": "🪂 New Testnet to Explore — RAFA Finance\n\nLooking for early testnets to farm? Keep an eye on RAFA Finance 👀\n\n@RAFA_AI is building an on-chain prediction and fund platform on Base, with $21M reportedly raised.\n\nVisit → https://t.co/npZbRA2SVc\n\nHow to get started:\n• Visit the platform and switch to Base Sepolia\n• Connect your wallet\n• Claim test tokens from the faucet\n• Explore available funds\n• Deposit test USDC or mock assets\n• Receive fund shares\n• Test performance tracking and redemptions\n\nEarly-stage product interaction is live. No guarantee of an airdrop, but worth exploring while it's still early.\nDYOR before connecting your wallet.",
+    "url": "https://x.com/MasumOnchain/status/2126911535561752892",
+    "permalink": "https://x.com/MasumOnchain/status/2126911535561752892",
+    "author": "MasumOnchain",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://rafa.ai/r/gje6mesh"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126914506215571936": {
+   "date": "2026-11-29",
+   "summary": "$10 voucher (non-withdrawable, in-game only); complete tasks, 50M QYRO XP-based allocation, snapshot Dec 1 2026.",
+   "reason": "10 USDT voucher explicitly stated as not real cash, not withdrawable, only usable to buy in-game Pass; airdrop outcome unclear.",
+   "project": "qyrolabs",
+   "tier": "cash",
+   "amount": "$50,000,000.00",
+   "post": {
+    "id": "x_2126914506215571936",
+    "title": "🪂 QyroLabs Genesis Airdrop – Last Chance!\n\n@QyroLabsofc is built on Base Chain\n📸 Snapshot Date: Dece",
+    "body": "🪂 QyroLabs Genesis Airdrop – Last Chance!\n\n@QyroLabsofc is built on Base Chain\n📸 Snapshot Date: December 1, 2026\n\n✅ Eligibility Requirements (Must complete all):\n\nWin 2 times in Star Dogfight Demo\nEarn at least 10,000 XP\nBuy at least 1 Pass from the Pass Shop\nComplete your profile + add Wallet Address\n\n💰 $10 Cash Voucher:\nNot real cash and not withdrawable.\nUse it only to buy Pass (Transfer to game balance is still marked as Soon).\n\n🎖️ Badge claim is live — claim your progression badges.\n\n🔹 Allocation Checker goes live a few days after the snapshot\n\n🔹 A special portion is reserved for active Base Chain users\n\n🔹 25% of 50M $QYRO supply allocated for XP-based airdrop\n\n Website: https://t.co/ZBUQa6dnrg\n\nTime is limited. Stay active before the snapshot!",
+    "url": "https://x.com/heymhk/status/2126914506215571936",
+    "permalink": "https://x.com/heymhk/status/2126914506215571936",
+    "author": "heymhk",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://qyrolabs.space/?ref=QYRO-2BC3D87119"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126912684545507682": {
+   "date": "2026-11-29",
+   "summary": "🐎 DarkHorse 最新进展\n官方刚确认：已通过 Utexo Mint 集成审核，并在 Bitcoin Signet 上完成了 USDT 关键流程测试（跨链铸造、资产验证、存取款等）。\n接下来：\n",
+   "reason": "Project progress update (testnet completion, wallet/launchpad features) with optional task link; no concrete live reward stated or distribut",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126912684545507682",
+    "title": "🐎 DarkHorse 最新进展\n官方刚确认：已通过 Utexo Mint 集成审核，并在 Bitcoin Signet 上完成了 USDT 关键流程测试（跨链铸造、资产验证、存取款等）。\n接下来：\n",
+    "body": "🐎 DarkHorse 最新进展\n官方刚确认：已通过 Utexo Mint 集成审核，并在 Bitcoin Signet 上完成了 USDT 关键流程测试（跨链铸造、资产验证、存取款等）。\n接下来：\n浏览器扩展钱包将支持接收、管理和发送 USDT；\nLaunchpad 也会接入 USDT 相关功能；\n具体上线时间会跟着 USDT 主网上线节奏走，官方确认后会公告；\n同时移动端 App 也在持续打磨，官方放出了原型界面（钱包、发行、图表、交易、Swap、空投等），还在优化中。\nApp 预览版目前已有超过 1.1 万下载，Launchpad 正式上线是下一步重点。\n\n想继续参与 Genesis 的可以先做任务和挖矿：\nhttps://t.co/leN1Nu7KkN\n#DarkHorse #Bitcoin #RGB\n（非投资建议，以官方最新公告为准）",
+    "url": "https://x.com/yuanpin29599/status/2126912684545507682",
+    "permalink": "https://x.com/yuanpin29599/status/2126912684545507682",
+    "author": "yuanpin29599",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://genesis.dhorse.fun/share?r=7CSTGE"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126907879492136965": {
+   "date": "2026-11-29",
+   "summary": "👁️ U 空投 1.3 倍加成合约交易任务教程\n\n任务时间：每周五 8:00 ~ 次周五 7:59\n\n流程：确保U放在合约/统一账户 → 选择 BTC/U 合约交易对 → 勾选只做 Maker → 货",
+   "reason": "Task guide for airdrop multiplier (1.3×) contingent on weekly trading; no stated cash reward, only bonus rate on unspecified pool.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$2,500.00",
+   "post": {
+    "id": "x_2126907879492136965",
+    "title": "👁️ U 空投 1.3 倍加成合约交易任务教程\n\n任务时间：每周五 8:00 ~ 次周五 7:59\n\n流程：确保U放在合约/统一账户 → 选择 BTC/U 合约交易对 → 勾选只做 Maker → 货",
+    "body": "👁️ U 空投 1.3 倍加成合约交易任务教程\n\n任务时间：每周五 8:00 ~ 次周五 7:59\n\n流程：确保U放在合约/统一账户 → 选择 BTC/U 合约交易对 → 勾选只做 Maker → 货币单位选订单金额 U → 在现价附近挂单 → 我挂的开多 1300U → 成交后 → 马上在持有仓位市价平仓 1300U → 合计订单成交额 ＞ 2500U\n\n磨损：挂单 0 手续费 + 市价吃单 0.52U 手续费 + 盈亏磨损 0.024U = 0.544U\n\n备注：如果本来就想玩合约的，可以平仓也挂单只做 Maker 免手续费；但如果只想完成任务的，求稳还是马上市价平仓，不然一旦单边，亏损远超这 0.5U 手续费\n\n其它：交易任务不仅限于合约，现货和杠杠也可以，但我这个方案应该是手续费磨损最低的，同期还有 ETH/U 合约也是挂单免手续费\n\n提醒：交易任务的 1.3 倍加成不适用于放活期理财的资金。而且每周都要完成一次交易任务，当周除活期理财之外的 U 才能享受 1.3 倍额外年化收益加成\n\n更多细节可看我引用推文，这里不再重复，没做交易任务的尽快去做吧~\n\n@USD8infinity #USD8 #usd8infinity",
+    "url": "https://x.com/0xduyan/status/2126907879492136965",
+    "permalink": "https://x.com/0xduyan/status/2126907879492136965",
+    "author": "0xduyan",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126910887810543926": {
+   "date": "2026-11-29",
+   "summary": "我挖的算比较多了吧？\n我就喜欢这种0撸的项目，\n坚持就会有结果，\nBNB链的LONGYU项目，纯网页挖矿，\n不用算力，不用钱包授权，\n登录就可以挖，我挖了128个了，\n你们呢？？？\n\n传送门：http",
+   "reason": "Personal farming post about LONGYU mining; no official campaign details, reward amount, or distribution date stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126910887810543926",
+    "title": "我挖的算比较多了吧？\n我就喜欢这种0撸的项目，\n坚持就会有结果，\nBNB链的LONGYU项目，纯网页挖矿，\n不用算力，不用钱包授权，\n登录就可以挖，我挖了128个了，\n你们呢？？？\n\n传送门：http",
+    "body": "我挖的算比较多了吧？\n我就喜欢这种0撸的项目，\n坚持就会有结果，\nBNB链的LONGYU项目，纯网页挖矿，\n不用算力，不用钱包授权，\n登录就可以挖，我挖了128个了，\n你们呢？？？\n\n传送门：https://t.co/HgfOOvaceB https://t.co/jWYSB2B2Pj",
+    "url": "https://x.com/yuanxs1341/status/2126910887810543926",
+    "permalink": "https://x.com/yuanxs1341/status/2126910887810543926",
+    "author": "yuanxs1341",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://mine.longyu.network/?invite=R3JMR8UA"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126918443735949717": {
+   "date": "2026-11-29",
+   "summary": "FLOP Network testnet faucet live; no reward details or eligibility rules disclosed.",
+   "reason": "Official security notice with testnet faucet link; no concrete airdrop tasks, eligibility criteria, or reward amount stated.",
+   "project": "flop",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126918443735949717",
+    "title": "2⃣FLOP Network 官方链接汇总（防钓鱼核实通道）\n参与测试网时，请只认准官方发布渠道（目前官方尚未发行任何主网代币，切勿轻信任何非官方代币合约或空投链接）\n\n项目官方推特： @flop_l",
+    "body": "2⃣FLOP Network 官方链接汇总（防钓鱼核实通道）\n参与测试网时，请只认准官方发布渠道（目前官方尚未发行任何主网代币，切勿轻信任何非官方代币合约或空投链接）\n\n项目官方推特： @flop_labs \n项目官网主页：https://t.co/VoUVU8ZZuo\n测试网水龙头接口：https://t.co/xFl4SEUFFu\n\n大家赶紧试试吧，如果有不理解或者卡住的地方，欢迎留言一起探讨交",
+    "url": "https://x.com/su23096601/status/2126918443735949717",
+    "permalink": "https://x.com/su23096601/status/2126918443735949717",
+    "author": "su23096601",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://flop.finance",
+     "http://faucet.flop.network"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -5361,7 +5705,7 @@
   "zayro.trade": {
    "status": "unclear",
    "evidence": "couldn't read zayro.trade's terms — check manually",
-   "checked": "2026-11-27"
+   "checked": "2026-11-29"
   },
   "ift.tt": {
    "status": "unclear",
@@ -5586,6 +5930,16 @@
   "acepyr.com": {
    "status": "unclear",
    "evidence": "couldn't read acepyr.com's terms — check manually",
+   "checked": "2026-11-29"
+  },
+  "wavist.io": {
+   "status": "unclear",
+   "evidence": "couldn't read wavist.io's terms — check manually",
+   "checked": "2026-11-29"
+  },
+  "eni-radr.com": {
+   "status": "unclear",
+   "evidence": "couldn't read eni-radr.com's terms — check manually",
    "checked": "2026-11-29"
   }
  }
