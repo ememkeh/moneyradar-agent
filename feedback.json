@@ -1132,6 +1132,27 @@
    "project": "plunderport",
    "summary": "Free Plunderport mint 3 tiers (whitelist 22:00, FCFS 23:00, public 00:00), Robinhood chain, gas only. TRIFORGE free mint, .ai holders, gas only.",
    "date": "2026-11-29"
+  },
+  "x_2127027767665480085": {
+   "author": "atoma_fi",
+   "source": "x",
+   "project": "atoma",
+   "summary": "21,305 $XTEN airdrop claim live for Atoma depositors until Dec 29; claim on Portfolio, Arc network.",
+   "date": "2026-11-29"
+  },
+  "x_2127052227323855071": {
+   "author": "sancus_africa",
+   "source": "x",
+   "project": "sancus",
+   "summary": "[Nigeria] Refer a friend via your code; earn 1500 Naira per referral signup instantly.",
+   "date": "2026-11-29"
+  },
+  "x_2127030274336977282": {
+   "author": "joee1hek",
+   "source": "x",
+   "project": "mbitcoin",
+   "summary": "$MBTC airdrop: visit site, follow, connect X, join crack events, claim and open packs, free.",
+   "date": "2026-11-29"
   }
  },
  "likes": [
@@ -1166,7 +1187,7 @@
  },
  "muted": [],
  "spend": {
-  "2026-11": 1.124068
+  "2026-11": 1.167121
  },
  "stats": {
   "2026-11-26": {
@@ -1191,11 +1212,11 @@
    "tweets": 1023
   },
   "2026-11-29": {
-   "alerts": 31,
-   "scanned": 729,
-   "runs": 21,
-   "ai": 0.202249,
-   "tweets": 504
+   "alerts": 34,
+   "scanned": 842,
+   "runs": 22,
+   "ai": 0.245302,
+   "tweets": 572
   }
  },
  "history": [
@@ -2339,6 +2360,24 @@
    "last": "2026-11-29"
   },
   "ryewhisky0_0": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "atoma_fi": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "sancus_africa": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "joee1hek": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -6086,6 +6125,258 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2127050687720898882": {
+   "date": "2026-11-29",
+   "summary": "Exploring @AmmoraHQ   a liquidity layer built on @GIWA_by_Upbit.\n\nAmmora is bringing multiple DeFi f",
+   "reason": "Vague hype with no stated reward amount; leaderboard and prize pool not individual guarantees.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$20,000,000.00",
+   "post": {
+    "id": "x_2127050687720898882",
+    "title": "Exploring @AmmoraHQ   a liquidity layer built on @GIWA_by_Upbit.\n\nAmmora is bringing multiple DeFi f",
+    "body": "Exploring @AmmoraHQ   a liquidity layer built on @GIWA_by_Upbit.\n\nAmmora is bringing multiple DeFi features together:\n\n🔹 Token launches\n🔹 Decentralized trading\n🔹 Liquidity management\n🔹 Staking rewards\n🔹 Trading fee sharing\n\nSeason 2 is LIVE!\nYou can participate through:  $0\n• Daily and weekly missions\n• Complete swaps\n• Stake $tAMM\n• Earn AP\n• Climb the leaderboard\n• Invite friends\n\n🎁 Season 2 Reward Pool: SBT + 20M $tAMM\nI'm joining the ecosystem and exploring what Ammora has to offer.\n\nWant to participate?\n\n👇 Join using my referral link:\nhttps://t.co/AupohnZXHV\n\nLet's explore Ammora together!\n#Ammora #GIWA #DeFi #Web3",
+    "url": "https://x.com/Prashan29308252/status/2127050687720898882",
+    "permalink": "https://x.com/Prashan29308252/status/2127050687720898882",
+    "author": "Prashan29308252",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://ammora.org/waitlist?ref=7zjkzk"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127046711352942971": {
+   "date": "2026-11-29",
+   "summary": "Earn Your Wins. Invite Friends to Share $550,000 in #USDT https://t.co/0FAlHVCCC3",
+   "reason": "No concrete steps, project name, or how to earn; only a link.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$550,000.00",
+   "post": {
+    "id": "x_2127046711352942971",
+    "title": "Earn Your Wins. Invite Friends to Share $550,000 in #USDT https://t.co/0FAlHVCCC3",
+    "body": "Earn Your Wins. Invite Friends to Share $550,000 in #USDT https://t.co/0FAlHVCCC3",
+    "url": "https://x.com/sangeeta0401/status/2127046711352942971",
+    "permalink": "https://x.com/sangeeta0401/status/2127046711352942971",
+    "author": "sangeeta0401",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.binance.com/referral/mystery-box/south-asia-referral-rush-2026/claim?ref=GRO_100031195_XPHKZ&utm_medium=app_share_link_twitter"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127027802465587628": {
+   "date": "2026-11-29",
+   "summary": "DeshiGram referral leaderboard: invite friends, top 10 share $300 USDT prize pool.",
+   "reason": "Prize pool ($300 total) distributed to top 10 by leaderboard rank, not a guaranteed per-user reward.",
+   "project": "deshichain",
+   "tier": "cash",
+   "amount": "$300.00",
+   "post": {
+    "id": "x_2127027802465587628",
+    "title": "🔥 THE FINAL STRETCH IS HERE!\n\nDeshiGram's Monthly Referral Champions is getting closer to the finish",
+    "body": "🔥 THE FINAL STRETCH IS HERE!\n\nDeshiGram's Monthly Referral Champions is getting closer to the finish line, and the competition is heating up.\n\nIf you've been thinking about inviting your friends, this is a good time to get involved.\n\nThere's a $300 USDT prize pool waiting for the Top 10 qualified participants.\n\n🏆 1st place — $100 USDT 🥈 2nd & 3rd — $50 each 🎯 4th & 5th — $25 each 🔥 6th–10th — $10 each\n\nYou don't need a paid plan to participate. Just invite active miner friends and make sure your referrals meet the campaign requirements.\n\nHere's how to get started:\n\nDownload DeshiChain. Open DeshiGram. Go to Referral. Use my referral code: SHUBEE23 Invite friends and follow your leaderboard progress. \n\nThe first cycle closes on November 30 at 11:59 PM, with rewards scheduled for December 1, 2026.\n\nI believe community growth is more meaningful when people bring others along and give them a chance to explore something new.\n\nLet's make these final days count. See you on the leaderboard!\n\n📲 Download the app: https://t.co/8g73xdemRu\n\nReferral Code: SHUBEE23\n\n#DeshiChain #AmbassadorProgram #GlobalCommunity #Web3 #Blockchain #CommunityBuilders",
+    "url": "https://x.com/Shubee0ne/status/2127027802465587628",
+    "permalink": "https://x.com/Shubee0ne/status/2127027802465587628",
+    "author": "Shubee0ne",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://play.google.com/store/apps/details?id=com.aribaasventure.deshichain"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127049750394610040": {
+   "date": "2026-11-29",
+   "summary": "VIP applications on Crypto Girls open Nov 30 with up to a $100 welcome bonus for authentic creators!",
+   "reason": "VIP application with vague conditions ('authentic creators', '20 quality posts'); not a clear guarantee.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2127049750394610040",
+    "title": "VIP applications on Crypto Girls open Nov 30 with up to a $100 welcome bonus for authentic creators!",
+    "body": "VIP applications on Crypto Girls open Nov 30 with up to a $100 welcome bonus for authentic creators! Share real value, 20 quality posts, and 7-tier network rewards.\nReady to stand out?Join early here:👇👇👇👇👇👇\nhttps://t.co/GjcPWdDLUo https://t.co/wVc75aFXJg",
+    "url": "https://x.com/rh_rokib891/status/2127049750394610040",
+    "permalink": "https://x.com/rh_rokib891/status/2127049750394610040",
+    "author": "rh_rokib891",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://cryptogirls.net/rokib891?ref=E3NW1R7K"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127051187279069587": {
+   "date": "2026-11-29",
+   "summary": "SL Labs: daily check-in and tasks for credits; 300M token airdrop at Q1 2027 TGE.",
+   "reason": "Speculative airdrop with no live eligibility check; TGE in Q1 2027, scoring not started, points farming potential only.",
+   "project": "slabs",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127051187279069587",
+    "title": "SL Labs Project 🇰🇷🇸🇬\nAI Project | Building on opBNB\n\nhttps://t.co/gOZ78FKy4i\n\n• Total Supply: 2B\n• C",
+    "body": "SL Labs Project 🇰🇷🇸🇬\nAI Project | Building on opBNB\n\nhttps://t.co/gOZ78FKy4i\n\n• Total Supply: 2B\n• Community Airdrop: 300M\n• 100% claimable at TGE \n• TGE: Q1 2027\n\nRef Code : SL-AF37CB\n\nGet 1,000 credits to start\n\n✅ Daily Check-in\n✅ Complete Tasks https://t.co/FDYXcsadom",
+    "url": "https://x.com/C2_12d/status/2127051187279069587",
+    "permalink": "https://x.com/C2_12d/status/2127051187279069587",
+    "author": "C2_12d",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://thor.savethelife.io/auth/signup?ref=SL-AF37CB"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127042225855234319": {
+   "date": "2026-11-29",
+   "summary": "AmericanFortress: connect wallet, complete social tasks, check daily; claim $AF token airdrop.",
+   "reason": "No stated reward amount; daily check-ins and social tasks without specific airdrop allocation or distribution date.",
+   "project": "americanfortress",
+   "tier": "airdrop",
+   "amount": "$8,000,000.00",
+   "post": {
+    "id": "x_2127042225855234319",
+    "title": "New Airdrop is live @Americanfort_io Total Raised $8M Funds\n🪂AmericanFortress Airdrop \n🎁Reward: $AF ",
+    "body": "New Airdrop is live @Americanfort_io Total Raised $8M Funds\n🪂AmericanFortress Airdrop \n🎁Reward: $AF Token\n\n✅Join Link:\nhttps://t.co/7FwpWC8Zc6\n🟢Connect Wallet \n🟢Complete Socal Tasks \n🟢Check in Daily \n🟢Done\n\nWait for next update join my Teligram https://t.co/mfnosgCc9E https://t.co/OAKalzljTQ",
+    "url": "https://x.com/retiredmafiya/status/2127042225855234319",
+    "permalink": "https://x.com/retiredmafiya/status/2127042225855234319",
+    "author": "retiredmafiya",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://quests.americanfortress.io/loyalty?referral_code=Z6ANC1UA",
+     "https://t.me/earning_with_web_3"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127027153606967717": {
+   "date": "2026-11-29",
+   "summary": "Elyon Chain x BTCgold testnet missions: earn points for chance to win share of $100 USDT prize pool.",
+   "reason": "Prize pool ($100 USDT) for testnet missions; leaderboard-based, not guaranteed per-user reward.",
+   "project": "elyonchain",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2127027153606967717",
+    "title": "New campaign is live! 🔥\n@Elyon_Chain x @BTCgold_News missions on testnet with $100 USDT prize pool.\n",
+    "body": "New campaign is live! 🔥\n@Elyon_Chain x @BTCgold_News missions on testnet with $100 USDT prize pool.\nComplete tasks, earn points and get a chance to win. Let’s go! 💰\n$ELN #Airdrop #Giveaway #Web3",
+    "url": "https://x.com/BigDcgmg/status/2127027153606967717",
+    "permalink": "https://x.com/BigDcgmg/status/2127027153606967717",
+    "author": "BigDcgmg",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127051154043666733": {
+   "date": "2026-11-29",
+   "summary": "Complete tasks in Primy airdrop bot, earn up to 650 PRIMY (≈$10), $2–$5 per referral.",
+   "reason": "Vague reward estimate (≈$10 at listing); unclear if tasks are concrete or speculative farming.",
+   "project": "primy",
+   "tier": "cash",
+   "amount": "$650.00",
+   "post": {
+    "id": "x_2127051154043666733",
+    "title": "Primy airdrop is live\n\nComplete the tasks in the Primy airdrop bot and earn up to 650 $PRIMY (≈ $10 ",
+    "body": "Primy airdrop is live\n\nComplete the tasks in the Primy airdrop bot and earn up to 650 $PRIMY (≈ $10 at listing). Every referral you bring earns $2 to $5.\n\nOpen the bot at https://t.co/HXljW8r3Ov\n\n#primy #PrimyWallet #PRIMY #Airdrop #Solana #DeFi #Crypto #Web3 #Wallet https://t.co/4kceMuNOUB",
+    "url": "https://x.com/primywallet/status/2127051154043666733",
+    "permalink": "https://x.com/primywallet/status/2127051154043666733",
+    "author": "primywallet",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://t.me/PrimyAirdropBot"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127050909834416504": {
+   "date": "2026-11-29",
+   "summary": "Zayro testnet: trade perpetuals, spin for $10/$30 USDC (500/200 prizes FCFS), earn points via trading.",
+   "reason": "Real USDC rewards limited & first-come-first-served (not guaranteed). Mostly speculative testnet points farming with roulette spin mechanic.",
+   "project": "zayro",
+   "tier": "cash",
+   "amount": "$1,000,000,000.00",
+   "post": {
+    "id": "x_2127050909834416504",
+    "title": "Free 10$-30$ usdc earn opportunity \n\nHow to join full explain here👇👇\n\n🚀 Zayro Testnet is Live — Trad",
+    "body": "Free 10$-30$ usdc earn opportunity \n\nHow to join full explain here👇👇\n\n🚀 Zayro Testnet is Live — Trade Free & Spin for Real Rewards!\n\n@zayrotrade just launched a unique perpetual trading platform on GIWA Sepolia (Upbit’s L2).\n\nUnlike normal DEXs, you trade against the house at the mid-price:\n\n✅ Zero spread\n✅ Zero funding fees\n✅ Zero entry fees\n✅ Up to 1000x leverage\n✅ One-click trading (after one signature)\n\nWhat can you win?\n\n💰 $10 USDC (500 prizes)\n💰 $30 USDC (200 prizes)\n🎧 AirPods Max\n👕 Zayro Hoodies & Caps\n\nBonus points + Test USDC.\n\nReal USDC is limited and given on a first-come, first-served basis.\n\nHow to join:\n\n🔗 https://t.co/PokcVfsCLG\n\nConnect wallet → Switch to GIWA Sepolia\nEnable One-Click Trading\nGet test ETH from faucet → Swap to USDC (max 10,000 USDC/day)\nTrade perpetuals (BTC, ETH, SOL, XRP)\nComplete social missions for extra points\nSpend 500 points = 1 Roulette spin\n\nPoints rate:\n\n0.1 point for every $1 of realised trading result (win or loss).\n\nFaucets:\nhttps://t.co/QQUa3GAMOM\nhttps://t.co/kNmIehtVaD\n\nThe platform already hit $1B+ volume on testnet in just a few days. Early activity usually gets rewarded the most.\n\nI'm already farming points.\n\nYou joining?",
+    "url": "https://x.com/heymhk/status/2127050909834416504",
+    "permalink": "https://x.com/heymhk/status/2127050909834416504",
+    "author": "heymhk",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://zayro.trade",
+     "https://faucet.giwa.io",
+     "https://www.alchemy.com/faucets/giwa-sepolia"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127054505074458632": {
+   "date": "2026-11-29",
+   "summary": "Complete tasks (comment, verify wallet, hold OSHI, Discord, weekly quests) to earn $OSHI points; distribution date TBA.",
+   "reason": "Task-based airdrop but distribution date and exact token reward not stated; allocation method vague.",
+   "project": "oshi",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127054505074458632",
+    "title": "Oshi Labs 是 IZANA 下面做动画卡牌和 NFT 的工作室\n现在官方在发 $OSHI 空投\n参加分两块\n\n一块是留言登记\n去 @oshitokens 置顶那条下面留言\n再到 https:/",
+    "body": "Oshi Labs 是 IZANA 下面做动画卡牌和 NFT 的工作室\n现在官方在发 $OSHI 空投\n参加分两块\n\n一块是留言登记\n去 @oshitokens 置顶那条下面留言\n再到 https://t.co/2ncpRYs1fI 用 X 登录\n发放时间官方还没公布\n\n赛季积分\n官网叫 $OSHI AIRDROP Season\n从日本时间 10 月 25 日 15:00 重新计分\n迎接一只 OSHI 或 POD 加 100 分 要用已登记钱包买才算\n第一次迎接再加 50 分\n持有后每周 3 个任务 每个 10 分\n当天没挂单并打开网站加 10 分\n首次验证 Discord 加 100 分\n做任务和答题也能加分\n邀请好友官方说双方各加 50 分 但任务榜不算邀请和登录奖励\n积分能换多少代币官方还没公布\n挖掘力是另一套 按拿了多少和拿了多久算 跟积分不是一回事   #OSHI #OshiLabs",
+    "url": "https://x.com/BUJUBUSHAN/status/2127054505074458632",
+    "permalink": "https://x.com/BUJUBUSHAN/status/2127054505074458632",
+    "author": "BUJUBUSHAN",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://studio.oshi-labs.com/airdrop"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127052492676747586": {
+   "date": "2026-11-29",
+   "summary": "从USDT到USDD再到sUSDD，一条清晰路径叠加基础年化与双链奖励池\n\n很多稳定币活动喜欢把步骤绕得很复杂，用户忙活半天却未必看得清基础收益和活动补贴是怎么叠加的。从2026年11月27日18:0",
+   "reason": "Vague staking/yield offer with no fixed reward amount; APY and pool shares are dynamic and unspecified.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$1.00",
+   "post": {
+    "id": "x_2127052492676747586",
+    "title": "从USDT到USDD再到sUSDD，一条清晰路径叠加基础年化与双链奖励池\n\n很多稳定币活动喜欢把步骤绕得很复杂，用户忙活半天却未必看得清基础收益和活动补贴是怎么叠加的。从2026年11月27日18:0",
+    "body": "从USDT到USDD再到sUSDD，一条清晰路径叠加基础年化与双链奖励池\n\n很多稳定币活动喜欢把步骤绕得很复杂，用户忙活半天却未必看得清基础收益和活动补贴是怎么叠加的。从2026年11月27日18:00至2027年1月26日18:00（SGT），USDD与GateDEX联合开启的BNB Chain第8季与Ethereum第6季Bonus活动正式上线，带来整整60天的双链生息窗口。\n\n在Gate DEX依次进入Earn、Stablecoins与Bonus页面后，操作路径非常直观：按USDT兑换USDD再转入sUSDD的节奏配置，系统会根据你的质押份额实时计算奖励。其中Ethereum池在当前4%基础APY之上叠加72,000 USDD奖金池，BNB Chain池则在4%基础APY之外再享90,000 USDD奖金池。老用户无需任何手动操作即可自动延续参与，新用户只需在钱包预留充足的ETH或BNB支付Gas费即可上手。\n\n把基础生息与60天额外奖金池顺畅打通，闲置稳定币的资金效率自然更高。\n\n支撑这一切的底盘依然是去中心化超额抵押稳定币USDD，依托链上透明机制稳稳守住1:1美元锚定。当然，基础APY与奖池份额会随参与规模动态变化，操作前在Gate DEX页面核对细则并结合自身风险承受力做安排依然重要。\n\n这一轮60天的USDT到USDD再到sUSDD生息路径，你更打算在Ethereum还是BNB Chain上开启？\n\n@justinsuntron @DecentralizeUSD #TRONEcostar",
+    "url": "https://x.com/CelesteHue_/status/2127052492676747586",
+    "permalink": "https://x.com/CelesteHue_/status/2127052492676747586",
+    "author": "CelesteHue_",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -6120,7 +6411,7 @@
   "memebitcoin.org": {
    "status": "unclear",
    "evidence": "couldn't read memebitcoin.org's terms — check manually",
-   "checked": "2026-11-27"
+   "checked": "2026-11-29"
   },
   "flop.network": {
    "status": "unclear",
