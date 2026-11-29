@@ -1,5 +1,5 @@
 {
- "offset": 100371395,
+ "offset": 100371436,
  "alerts": {
   "x_2126041814427931130": {
    "author": "ashfisarkar",
@@ -953,21 +953,24 @@
    "source": "x",
    "project": "binance",
    "summary": "Hold ≥0.01 RLUSD on Binance, receive proportional share of 600k XRP, zero steps, until Dec 18.",
-   "date": "2026-11-29"
+   "date": "2026-11-29",
+   "voted": "up"
   },
   "x_2126882365972857151": {
    "author": "airdropdesk_1",
    "source": "x",
    "project": "aligned",
    "summary": "$ALIGN airdrop eligibility check live now; free to verify and see allocation.",
-   "date": "2026-11-29"
+   "date": "2026-11-29",
+   "voted": "down"
   },
   "x_2126846353611583724": {
    "author": "yujuhao",
    "source": "x",
    "project": "acepyr",
    "summary": "Complete testnet tasks on Acepyr prediction market; 15% of token supply distributed to participants; sign up, claim, unlock badges daily.",
-   "date": "2026-11-29"
+   "date": "2026-11-29",
+   "voted": "down"
   },
   "x_2126892520802324647": {
    "author": "yibulishou",
@@ -1131,7 +1134,12 @@
    "date": "2026-11-29"
   }
  },
- "likes": [],
+ "likes": [
+  {
+   "summary": "Hold ≥0.01 RLUSD on Binance, receive proportional share of 600k XRP, zero steps, until Dec 18.",
+   "date": "2026-11-29"
+  }
+ ],
  "dislikes": [
   {
    "summary": "Complete testnet tasks to earn ORB Credits, share 20M ORB (2%) by point proportion; snapshot pre-mainnet.",
@@ -1140,11 +1148,21 @@
   {
    "summary": "35 PEX reward. Sign up, verify email, complete tasks, withdraw instantly to Web3 wallet.",
    "date": "2026-11-27"
+  },
+  {
+   "summary": "$ALIGN airdrop eligibility check live now; free to verify and see allocation.",
+   "date": "2026-11-29"
+  },
+  {
+   "summary": "Complete testnet tasks on Acepyr prediction market; 15% of token supply distributed to participants; sign up, claim, unlock badges daily.",
+   "date": "2026-11-29"
   }
  ],
  "bad_authors": {
   "gzj12345678": 1,
-  "salamcryptobro": 1
+  "salamcryptobro": 1,
+  "airdropdesk_1": 1,
+  "yujuhao": 1
  },
  "muted": [],
  "spend": {
@@ -1174,10 +1192,10 @@
   },
   "2026-11-29": {
    "alerts": 31,
-   "scanned": 723,
-   "runs": 18,
+   "scanned": 724,
+   "runs": 19,
    "ai": 0.199466,
-   "tweets": 498
+   "tweets": 499
   }
  },
  "history": [
@@ -1188,6 +1206,17 @@
   {
    "kind": "dislike",
    "author": "salamcryptobro"
+  },
+  {
+   "kind": "like"
+  },
+  {
+   "kind": "dislike",
+   "author": "airdropdesk_1"
+  },
+  {
+   "kind": "dislike",
+   "author": "yujuhao"
   }
  ],
  "paused": false,
@@ -1896,14 +1925,14 @@
    "last": "2026-11-28"
   },
   "candacej47942": {
-   "up": 0,
+   "up": 1,
    "down": 0,
    "alerts": 2,
    "last": "2026-11-29"
   },
   "yujuhao": {
    "up": 0,
-   "down": 0,
+   "down": 1,
    "alerts": 2,
    "last": "2026-11-29"
   },
@@ -2185,7 +2214,7 @@
   },
   "airdropdesk_1": {
    "up": 0,
-   "down": 0,
+   "down": 1,
    "alerts": 1,
    "last": "2026-11-29"
   },
