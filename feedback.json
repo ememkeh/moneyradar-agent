@@ -1161,6 +1161,62 @@
    "project": "kraken",
    "summary": "Deposit ≥$1,000 fiat & trade on Kraken; unlock up to $100 BTC bonus. 48h left.",
    "date": "2026-11-29"
+  },
+  "x_2127052930813677810": {
+   "author": "qscopeai",
+   "source": "x",
+   "project": "qscope",
+   "summary": "Complete tasks on Telegram bot; earn up to 730 $SCOPE (~$22) + $2–$5 per referral.",
+   "date": "2026-11-29"
+  },
+  "x_2127071195036311635": {
+   "author": "jochef1995",
+   "source": "x",
+   "project": "gmgnai",
+   "summary": "Futures launch event (by 12/9 21:00 UTC): existing users get 50 USDC bonus; trade ≥1000 USDC daily to enter product raffle.",
+   "date": "2026-11-29"
+  },
+  "x_2127076019140182238": {
+   "author": "cryptobullart",
+   "source": "x",
+   "project": "sweep",
+   "summary": "Join Sweep Finance, complete tasks, earn share of 27% SWEEP airdrop allocation; zero cost.",
+   "date": "2026-11-29"
+  },
+  "x_2127069594057900376": {
+   "author": "Leonardoasd26",
+   "source": "x",
+   "project": "ammora",
+   "summary": "Connect wallet, complete Season 2 missions, claim 300 tAMM welcome reward on Ammora.",
+   "date": "2026-11-29"
+  },
+  "x_2127059630568432088": {
+   "author": "RobinJa14978932",
+   "source": "x",
+   "project": "42space",
+   "summary": "Trade ≥20 USDC on 42 by 12/10, earn 0.5 USDC minimum + top 20 earn up to 100 USDC + tokens.",
+   "date": "2026-11-29"
+  },
+  "x_2127066531196543008": {
+   "author": "SharkyWeb3",
+   "source": "x",
+   "project": "blofin",
+   "summary": "10% deposit bonus up to $1,000 + volume rewards scaling to $1,125 USDT on BloFin futures.",
+   "date": "2026-11-29"
+  },
+  "x_2127070078743220255": {
+   "author": "initialcontact",
+   "source": "x",
+   "project": "polymarket",
+   "summary": "[US/EU only] Download Polymarket app, use code INITIAL for $25 bonus.",
+   "date": "2026-11-29"
+  },
+  "x_2127062855753285883": {
+   "author": "jojeangsaing",
+   "source": "x",
+   "project": "telegramresourcechannel",
+   "summary": "Share referral link; earn 0.3 USDT per friend who joins & stays 1 day; withdraw at 1 USDT to wallet.",
+   "date": "2026-11-29"
   }
  },
  "likes": [
@@ -1199,7 +1255,7 @@
  },
  "muted": [],
  "spend": {
-  "2026-11": 1.170621
+  "2026-11": 1.198112
  },
  "stats": {
   "2026-11-26": {
@@ -1224,11 +1280,11 @@
    "tweets": 1023
   },
   "2026-11-29": {
-   "alerts": 35,
-   "scanned": 854,
-   "runs": 26,
-   "ai": 0.248802,
-   "tweets": 584
+   "alerts": 43,
+   "scanned": 974,
+   "runs": 27,
+   "ai": 0.276293,
+   "tweets": 659
   }
  },
  "history": [
@@ -1620,6 +1676,14 @@
   "grvt.io": {
    "created": null,
    "checked": "2026-11-29"
+  },
+  "chaingpt.org": {
+   "created": "2023-01-26",
+   "checked": "2026-11-29"
+  },
+  "ammora.org": {
+   "created": "2026-08-26",
+   "checked": "2026-11-29"
   }
  },
  "commands_version": 4,
@@ -1693,8 +1757,8 @@
   "jochef1995": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-27"
+   "alerts": 2,
+   "last": "2026-11-29"
   },
   "ericsonsui": {
    "up": 0,
@@ -2399,6 +2463,48 @@
    "last": "2026-11-29"
   },
   "krakenfx": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "qscopeai": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "cryptobullart": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "leonardoasd26": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "robinja14978932": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "sharkyweb3": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "initialcontact": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "jojeangsaing": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -6398,6 +6504,99 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2127071589703590212": {
+   "date": "2026-11-29",
+   "summary": "Discover Arch Prime – Your Next Web3 Opportunity!\n\nLooking for a new DeFi ecosystem to explore? Take",
+   "reason": "Speculative points farming with no instant conversion or stated payout; unclear if live or just exploratory.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127071589703590212",
+    "title": "Discover Arch Prime – Your Next Web3 Opportunity!\n\nLooking for a new DeFi ecosystem to explore? Take",
+    "body": "Discover Arch Prime – Your Next Web3 Opportunity!\n\nLooking for a new DeFi ecosystem to explore? Take a look at @Arch_Prime.\n\nArch Prime is building an on-chain financial platform that brings multiple financial activities into one ecosystem.\n\nWhat can you explore?\n\nHold digital assets\nTrade supported assets\nExplore margin trading\nLend and borrow\nParticipate in the rewards program\nEarn Arch Points through eligible activities\n\nHow to get started?\n\nJoin using the referral link below.\nRegister with your email or supported wallet.\nComplete the available social tasks.\nExplore the dashboard and platform.\nTrack your Arch Points and leaderboard position.\nInvite friends and grow your network.\n\nEarly participation gives you a chance to explore the ecosystem before its next growth phase.\n\nJoin Arch Prime here:\n\nhttps://t.co/1eYMQTx2JH\n\nDon't just watch Web3 grow. Explore the opportunities yourself!\n\nDYOR | NFA\n#ArchPrime #DeFi #Web3 #Crypto #Airdrop",
+    "url": "https://x.com/Prashan29308252/status/2127071589703590212",
+    "permalink": "https://x.com/Prashan29308252/status/2127071589703590212",
+    "author": "Prashan29308252",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://app.arch.network/waitlist?ref=8499610b997c2f179f571cfc86970ad0"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127067433584447708": {
+   "date": "2026-11-29",
+   "summary": "💰 OG Telegram Users Airdrop – $FISH Airdrop is Live With a $239.9K Reward Pool! 💰\n\nJoin Here:\nhttps:",
+   "reason": "Pool-based reward with vague points collection; no stated per-user amount.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$239,900.00",
+   "post": {
+    "id": "x_2127067433584447708",
+    "title": "💰 OG Telegram Users Airdrop – $FISH Airdrop is Live With a $239.9K Reward Pool! 💰\n\nJoin Here:\nhttps:",
+    "body": "💰 OG Telegram Users Airdrop – $FISH Airdrop is Live With a $239.9K Reward Pool! 💰\n\nJoin Here:\nhttps://t.co/1JnGHoM50y\n\n• Join the Telegram Bot\n• Connect Your TON/Gram Wallet (Don't Use Your Main Wallet)\n• Spin and Collect Points\n\nEnd Date: 31 DEC\n\nJoin Early.",
+    "url": "https://x.com/MJEJ537859/status/2127067433584447708",
+    "permalink": "https://x.com/MJEJ537859/status/2127067433584447708",
+    "author": "MJEJ537859",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://t.me/FEEDonTONbot?startapp=r_ZPqPJZ5-olvx"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127062668406333454": {
+   "date": "2026-11-29",
+   "summary": "$ZNR 不仅可以在手机浏览器免费挖矿，每周还空投200个免费服务器节点挖矿名额，赶快来抢吧！\n\n点击👉https://t.co/kgJ0NXvrQu注册、登录首页启动挖矿，就开始挖币了！\n\n不要下载",
+   "reason": "Vague mining and airdrop claims; speculative points farming with no instant conversion.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127062668406333454",
+    "title": "$ZNR 不仅可以在手机浏览器免费挖矿，每周还空投200个免费服务器节点挖矿名额，赶快来抢吧！\n\n点击👉https://t.co/kgJ0NXvrQu注册、登录首页启动挖矿，就开始挖币了！\n\n不要下载",
+    "body": "$ZNR 不仅可以在手机浏览器免费挖矿，每周还空投200个免费服务器节点挖矿名额，赶快来抢吧！\n\n点击👉https://t.co/kgJ0NXvrQu注册、登录首页启动挖矿，就开始挖币了！\n\n不要下载APP，浏览器挖矿！\n每隔8小时登陆领取一次奖励即可！\n不用24小时挂机，人人都可以挖\n\n#挖矿 #空投 #零撸 #Mining #Airdrop",
+    "url": "https://x.com/huangwenyu99999/status/2127062668406333454",
+    "permalink": "https://x.com/huangwenyu99999/status/2127062668406333454",
+    "author": "huangwenyu99999",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://app.zenoranetwork.com/register?ref=ZNR99999"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127058294468653267": {
+   "date": "2026-11-29",
+   "summary": "Complete tasks (email, socials, daily check-in) to earn Loyalty Points; referral bonus; future token conversion unconfirmed.",
+   "reason": "Speculative points farming with no instant conversion or stated reward; loyalty points future value uncertain.",
+   "project": "cereebree",
+   "tier": "cash",
+   "amount": "$70,000.00",
+   "post": {
+    "id": "x_2127058294468653267",
+    "title": "又发现一个完全零撸的 AI 积分项目：@Cere_Bree\n\n这次是 CereBree，主打 AI + Web3，正在通过 Hub 社区开放积分活动。\n\n项目希望打造一个统一的 AI 智能生态，覆盖企",
+    "body": "又发现一个完全零撸的 AI 积分项目：@Cere_Bree\n\n这次是 CereBree，主打 AI + Web3，正在通过 Hub 社区开放积分活动。\n\n项目希望打造一个统一的 AI 智能生态，覆盖企业服务、医疗健康以及个人职业发展等领域，核心产品包括 Cognie、uWork 等。\n\n目前最值得关注的是它已经开放的 Community Hub，可以通过完成任务积累 Loyalty Points，还有邀请机制。\n\n整理了一下目前的参与流程，想撸的朋友可以直接跟着操作。\n\n👇 CereBree 积分获取教程\n\n第一步：注册加入\n\n🔗 我的邀请链接：\nhttps://t.co/ehfOkgG9YU\n打开链接，进入 CereBree Hub，按照页面提示注册并登录账号。\n\n第二步：完成新手任务\n\n目前公开的基础任务包括：\n\n绑定邮箱：5 Points\n\n加入 Discord：10 Points\n\n加入 Telegram：10 Points\n\n关注官方 X：20 Points\n\n完成对应操作后，返回 Hub 检查任务状态并领取积分。\n\n新手任务合计最高 45 Points。\n\n第三步：完成限时社交任务\n\n目前还可以关注限时任务：\n\n转发官方推文：10 Points\n\n发布带有 #CereBree 的引用推文：30 Points\n\n点赞指定推文：10 Points\n\n全部完成最高可以获得额外 50 Points。\n\n第四步：每日签到\n\n这个比较重要！\n\n每天进入 Hub 查看 Daily Check-in，完成签到，持续积累 Loyalty Points。\n\n不要只做完新手任务就放着不管，后续如果开放新的每日任务，也要及时完成。\n\n第五步：邀请好友\n\n使用自己的专属邀请链接邀请其他用户加入。\n\n邀请机制也是目前值得关注的积分获取方式之一，具体奖励以 Hub 页面显示为准。\n\n📌 为什么值得关注？\n\nCereBree 属于 AI 赛道，重点布局企业智能、医疗健康和个人职业发展。\n\n$CRX 是项目生态代币，值得持续关注其后续应用和激励机制。\n\nHub 已经开放积分活动，可以提前积累社区参与记录。\n\n目前还有独立的 $70,000 内容贡献活动，适合喜欢写项目分析和体验分享的用户参与。\n\n我的建议是先把免费的基础任务全部完成，然后每天签到，关注后续是否增加新的任务。\n\n目前不需要为了积分盲目投入资金，先把能免费做的部分做好。\n\n当然，Loyalty Points 不等于已经确认的空投额度，最终奖励和兑换规则还是要以官方公告为准。\n\n有兴趣的可以一起参与，早点占个位置，持续关注后续进展！\n\n🔗 参与入口：\nhttps://t.co/ehfOkgG9YU\n\n@Cere_Bree\n#CereBree #CRX #Airdrop #Web3 #AI",
+    "url": "https://x.com/0xzhuyouzhaXG/status/2127058294468653267",
+    "permalink": "https://x.com/0xzhuyouzhaXG/status/2127058294468653267",
+    "author": "0xzhuyouzhaXG",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://hub.cerebree.com?invite_code=NHFmp9ap",
+     "https://hub.cerebree.com?invite_code=NHFmp9ap"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -6757,6 +6956,16 @@
   "kraken.com": {
    "status": "unclear",
    "evidence": "Excerpts mention geographic restrictions and location-based promotions, but Nigeria is not explicitly named as supported or restricted. (kraken.com)",
+   "checked": "2026-11-29"
+  },
+  "chaingpt.org": {
+   "status": "unclear",
+   "evidence": "couldn't read chaingpt.org's terms — check manually",
+   "checked": "2026-11-29"
+  },
+  "ammora.org": {
+   "status": "unclear",
+   "evidence": "couldn't read ammora.org's terms — check manually",
    "checked": "2026-11-29"
   }
  }
