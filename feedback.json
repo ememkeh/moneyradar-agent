@@ -1,5 +1,5 @@
 {
- "offset": 100371436,
+ "offset": 100371443,
  "alerts": {
   "x_2126041814427931130": {
    "author": "ashfisarkar",
@@ -1145,7 +1145,8 @@
    "source": "x",
    "project": "sancus",
    "summary": "[Nigeria] Refer a friend via your code; earn 1500 Naira per referral signup instantly.",
-   "date": "2026-11-29"
+   "date": "2026-11-29",
+   "voted": "up"
   },
   "x_2127030274336977282": {
    "author": "joee1hek",
@@ -1165,6 +1166,10 @@
  "likes": [
   {
    "summary": "Hold ≥0.01 RLUSD on Binance, receive proportional share of 600k XRP, zero steps, until Dec 18.",
+   "date": "2026-11-29"
+  },
+  {
+   "summary": "[Nigeria] Refer a friend via your code; earn 1500 Naira per referral signup instantly.",
    "date": "2026-11-29"
   }
  ],
@@ -1221,7 +1226,7 @@
   "2026-11-29": {
    "alerts": 35,
    "scanned": 854,
-   "runs": 25,
+   "runs": 26,
    "ai": 0.248802,
    "tweets": 584
   }
@@ -1245,6 +1250,9 @@
   {
    "kind": "dislike",
    "author": "yujuhao"
+  },
+  {
+   "kind": "like"
   }
  ],
  "paused": false,
@@ -2379,7 +2387,7 @@
    "last": "2026-11-29"
   },
   "sancus_africa": {
-   "up": 0,
+   "up": 1,
    "down": 0,
    "alerts": 1,
    "last": "2026-11-29"
