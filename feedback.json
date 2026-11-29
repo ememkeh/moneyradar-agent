@@ -1217,6 +1217,13 @@
    "project": "telegramresourcechannel",
    "summary": "Share referral link; earn 0.3 USDT per friend who joins & stays 1 day; withdraw at 1 USDT to wallet.",
    "date": "2026-11-29"
+  },
+  "x_2127094740063519119": {
+   "author": "primywallet",
+   "source": "x",
+   "project": "primy",
+   "summary": "Earn 10% $PRIMY on each referred friend's purchase; share referral link.",
+   "date": "2026-11-29"
   }
  },
  "likes": [
@@ -1255,7 +1262,7 @@
  },
  "muted": [],
  "spend": {
-  "2026-11": 1.198112
+  "2026-11": 1.215297
  },
  "stats": {
   "2026-11-26": {
@@ -1280,11 +1287,11 @@
    "tweets": 1023
   },
   "2026-11-29": {
-   "alerts": 43,
-   "scanned": 977,
-   "runs": 30,
-   "ai": 0.276293,
-   "tweets": 662
+   "alerts": 44,
+   "scanned": 1087,
+   "runs": 31,
+   "ai": 0.293478,
+   "tweets": 728
   }
  },
  "history": [
@@ -1683,6 +1690,10 @@
   },
   "ammora.org": {
    "created": "2026-08-26",
+   "checked": "2026-11-29"
+  },
+  "primywallet.com": {
+   "created": "2026-11-23",
    "checked": "2026-11-29"
   }
  },
@@ -2505,6 +2516,12 @@
    "last": "2026-11-29"
   },
   "jojeangsaing": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "primywallet": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -6342,7 +6359,7 @@
      "https://cryptogirls.net/rokib891?ref=E3NW1R7K"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127051187279069587": {
@@ -6365,7 +6382,7 @@
      "https://thor.savethelife.io/auth/signup?ref=SL-AF37CB"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127042225855234319": {
@@ -6389,7 +6406,7 @@
      "https://t.me/earning_with_web_3"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127027153606967717": {
@@ -6410,7 +6427,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127051154043666733": {
@@ -6433,7 +6450,7 @@
      "https://t.me/PrimyAirdropBot"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127050909834416504": {
@@ -6458,7 +6475,7 @@
      "https://www.alchemy.com/faucets/giwa-sepolia"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127054505074458632": {
@@ -6481,7 +6498,7 @@
      "http://studio.oshi-labs.com/airdrop"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127052492676747586": {
@@ -6502,7 +6519,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127071589703590212": {
@@ -6525,7 +6542,7 @@
      "https://app.arch.network/waitlist?ref=8499610b997c2f179f571cfc86970ad0"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127067433584447708": {
@@ -6548,7 +6565,7 @@
      "https://t.me/FEEDonTONbot?startapp=r_ZPqPJZ5-olvx"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127062668406333454": {
@@ -6571,7 +6588,7 @@
      "https://app.zenoranetwork.com/register?ref=ZNR99999"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127058294468653267": {
@@ -6595,12 +6612,82 @@
      "https://hub.cerebree.com?invite_code=NHFmp9ap"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
+   "rescued": false
+  },
+  "x_2127087193663664427": {
+   "date": "2026-11-29",
+   "summary": "Complete waitlist tasks & referrals to earn points; unlock rewards via leaderboard tiers.",
+   "reason": "Points/leaderboard farming with no stated conversion rate or payout; speculative future rewards.",
+   "project": "laserbeamxyz",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127087193663664427",
+    "title": "💎 @Laserbeamxyz Waitlist Campaign Is Live!\n\nLaserbeam is building an AI trading platform on LayerZer",
+    "body": "💎 @Laserbeamxyz Waitlist Campaign Is Live!\n\nLaserbeam is building an AI trading platform on LayerZero ATLAS where users create trading strategies using natural language, while AI agents backtest and execute trades 24/7 with built-in safeguards. \n\n👉 How to Join (FREE):\n1️⃣ Visit the waitlist: https://t.co/qyxLSCV6fq\n2️⃣ Sign up using your email\n3️⃣ Verify your email address\n4️⃣ Complete all available waitlist tasks\n5️⃣ Invite friends using your referral link\n6️⃣ Earn points and climb the leaderboard to unlock higher tiers\n\n💡 The campaign rewards active participation through task completion and referrals. Users can earn points, improve their leaderboard ranking, and unlock exclusive rewards such as the Black Card.\n\n🔔 DYOR & take responsibility before joining!\n#Crypto #Airdrop #Web3",
+    "url": "https://x.com/Milania_Cult/status/2127087193663664427",
+    "permalink": "https://x.com/Milania_Cult/status/2127087193663664427",
+    "author": "Milania_Cult",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://waitlist.laserbeam.xyz"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false
+  },
+  "x_2127105958665203877": {
+   "date": "2026-11-29",
+   "summary": "Complete MovitOn loyalty tasks to earn Move Points and airdrop eligibility.",
+   "reason": "Vague 'Complete Tasks > Earn Points > Get Airdrop Eligibility' with no concrete steps, project name unclear, or stated reward.",
+   "project": "moviton",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127105958665203877",
+    "title": "With @MovitOn_P2P, your luggage is an asset.\nTurn empty space into income on your next trip.\n\nMovitO",
+    "body": "With @MovitOn_P2P, your luggage is an asset.\nTurn empty space into income on your next trip.\n\nMovitOn App Download:\n🔗 https://t.co/c5aPgNmPTC\n\nTake Part On MovitOn Loyalty Program:\n🔗 https://t.co/9xTGc2jEoe\n\nComplete Tasks &gt; Earn Move Points &gt; Get Airdrop Eligibility",
+    "url": "https://x.com/cumariee/status/2127105958665203877",
+    "permalink": "https://x.com/cumariee/status/2127105958665203877",
+    "author": "cumariee",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://app.moviton.com/r/390019",
+     "https://hub.moviton.com/loyalty?referral_code=WT9HJIY2"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false
+  },
+  "x_2127101602381365527": {
+   "date": "2026-11-29",
+   "summary": "Connect wallet, complete social tasks, mine ore daily to earn Credit Points for future $MPC conversion.",
+   "reason": "Credit Points expected to convert to $MPC in future (Q4 2026–Q1 2027); speculative, no instant conversion or payout.",
+   "project": "mpc",
+   "tier": "cash",
+   "amount": "$7,500,000.00",
+   "post": {
+    "id": "x_2127101602381365527",
+    "title": "Global MPC Mining Airdrop Is LIVE\n\n@MPC_RWA_Global is bringing real-world mining and commodity asset",
+    "body": "Global MPC Mining Airdrop Is LIVE\n\n@MPC_RWA_Global is bringing real-world mining and commodity assets into the blockchain ecosystem through tokenization.\n\nQuick Project Overview:\n→ Cost: $0 (FREE)\n→ Funding: $7.5M \n→ Potential Reward: $MPC Airdrop\n→ Backers: Asva Capital, Titans Ventures, MH Ventures, Genesis Capital & others\n→ Pre TGE: Q4 2026 – Q1 2027\n\nHow to Get Started\n\nJoin here: https://t.co/5WizRfjd6W\n\n1. Connect your wallet, Telegram and email.\n2. Claim your badge.\n3. Complete all available social tasks.\n4. Earn Crew to unlock mining.\n5. Tap the ore to dig and collect Credit Points.\n6.  Complete daily check-ins.\n\nWhat's the Mining Strategy? \n\n→ To earn maximum ore to earn Credit Points.\n→ Complete daily activities consistently.\n→ Explore new tasks as they become available.\n\nThe project says Credit Points are expected to convert into $MPC tokens in the future. \n\nMy final verdict:\n\nFREE entry, mining activities and potential token rewards make this one worth checking out.\n\nBookmark this guide for later.\n\n❤️ Like | 🔁 Repost | 💬 Share your thoughts\n\nDYOR before connecting your wallet or participating.",
+    "url": "https://x.com/KiraHODL/status/2127101602381365527",
+    "permalink": "https://x.com/KiraHODL/status/2127101602381365527",
+    "author": "KiraHODL",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://app.globalmpc.tech/?ref=20403"
+    ]
+   },
+   "in_digest": true,
    "rescued": false
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-11-28",
+ "digest_sent": "2026-11-29",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
@@ -6966,6 +7053,11 @@
   "ammora.org": {
    "status": "unclear",
    "evidence": "couldn't read ammora.org's terms — check manually",
+   "checked": "2026-11-29"
+  },
+  "primywallet.com": {
+   "status": "unclear",
+   "evidence": "couldn't read primywallet.com's terms — check manually",
    "checked": "2026-11-29"
   }
  }
