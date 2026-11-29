@@ -1015,7 +1015,7 @@
  },
  "muted": [],
  "spend": {
-  "2026-11": 0.997004
+  "2026-11": 0.999028
  },
  "stats": {
   "2026-11-26": {
@@ -1041,10 +1041,10 @@
   },
   "2026-11-29": {
    "alerts": 12,
-   "scanned": 216,
-   "runs": 3,
-   "ai": 0.075185,
-   "tweets": 171
+   "scanned": 223,
+   "runs": 4,
+   "ai": 0.077209,
+   "tweets": 178
   }
  },
  "history": [
@@ -5260,6 +5260,29 @@
     "lang": null,
     "links": [
      "https://www.kucoin.com/campaigns/Happy_Holidays?utm_source=Happy_Holidays&utm_medium=Community&utm_campaign=Happy_Holidays"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126919158289911996": {
+   "date": "2026-11-29",
+   "summary": "Trade on KuCoin Futures for a share of 100 USDT pool on World Science Day.",
+   "reason": "Vague prize pool offer with no stated per-user reward or eligibility criteria.",
+   "project": "kucoin",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2126919158289911996",
+    "title": "The stars are aligned. Is your next move? 🌟\n\nTrade and grab your share of 100 USDT in Futures Bonus ",
+    "body": "The stars are aligned. Is your next move? 🌟\n\nTrade and grab your share of 100 USDT in Futures Bonus this World Science Day!\n\nReady to take part? 👇\nhttps://t.co/O6EvxC5FCx\n\n#KuCoin #YoureNotAlone https://t.co/0djhuR3v9A",
+    "url": "https://x.com/kucoincom/status/2126919158289911996",
+    "permalink": "https://x.com/kucoincom/status/2126919158289911996",
+    "author": "kucoincom",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.kucoin.com/campaigns/World_Science_Day?utm_source=World_Science_Day&utm_medium=Social&utm_campaign=World_Science_Day"
     ]
    },
    "in_digest": false,
