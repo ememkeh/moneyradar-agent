@@ -912,6 +912,90 @@
    "project": "",
    "summary": "🚨 Scam alert: PEXEL Exchange \"Free USDT Bonus\"\n\nThe offer says you can claim up to $35 USDT. The cat",
    "date": "2026-11-28"
+  },
+  "x_2126863559519011056": {
+   "author": "GateUS_Official",
+   "source": "x",
+   "project": "gateus",
+   "summary": "Up to $370 combined: $60 deposit bonus, $10 first Spot trade (first 200 users), $300 trading rewards. Nov 26 – Dec 8.",
+   "date": "2026-11-29"
+  },
+  "x_2126888885527449726": {
+   "author": "zmo_intl",
+   "source": "x",
+   "project": "zmo",
+   "summary": "ZMO: new users get $2–$10 bonus, up to $500 deposit bonus, $15 per referral; pool closes Nov 29, 23:59 UTC.",
+   "date": "2026-11-29"
+  },
+  "x_2126903161604690310": {
+   "author": "mir_mudassir872",
+   "source": "x",
+   "project": "binance",
+   "summary": "[Global] Binance new users: deposit $1+, earn up to 35% Bonus APR on USDT Flexible (~$1.34 on $200 for 7 days).",
+   "date": "2026-11-29"
+  },
+  "x_2126865144659767550": {
+   "author": "johnking_eth",
+   "source": "x",
+   "project": "canborsa",
+   "summary": "Refer traders to Canborsa DEX; earn 15–30% of their trading fees in USDT (capped $2,500/ref, 12 mo), 30% rate first 30 days.",
+   "date": "2026-11-29"
+  },
+  "x_2126895641884553453": {
+   "author": "wen394428142129",
+   "source": "x",
+   "project": "",
+   "summary": "Link wallet, claim test token, trade once to earn $20 USD; live daily rounds.",
+   "date": "2026-11-29"
+  },
+  "x_2126855690891534433": {
+   "author": "CandaceJ47942",
+   "source": "x",
+   "project": "binance",
+   "summary": "Hold ≥0.01 RLUSD on Binance, receive proportional share of 600k XRP, zero steps, until Dec 18.",
+   "date": "2026-11-29"
+  },
+  "x_2126882365972857151": {
+   "author": "airdropdesk_1",
+   "source": "x",
+   "project": "aligned",
+   "summary": "$ALIGN airdrop eligibility check live now; free to verify and see allocation.",
+   "date": "2026-11-29"
+  },
+  "x_2126846353611583724": {
+   "author": "yujuhao",
+   "source": "x",
+   "project": "acepyr",
+   "summary": "Complete testnet tasks on Acepyr prediction market; 15% of token supply distributed to participants; sign up, claim, unlock badges daily.",
+   "date": "2026-11-29"
+  },
+  "x_2126892520802324647": {
+   "author": "yibulishou",
+   "source": "x",
+   "project": "entropyio",
+   "summary": "Trade on Hyperliquid via Entropy; earn $10–$2,500 based on volume tiers, 14-day hold or instant.",
+   "date": "2026-11-29"
+  },
+  "x_2126872260841459893": {
+   "author": "Hbcrypto21",
+   "source": "x",
+   "project": "binancecard",
+   "summary": "$5 instant cashback after $10 spend on eligible merchants (Foodpanda, KFC, petrol, shopping).",
+   "date": "2026-11-29"
+  },
+  "x_2126877243439997077": {
+   "author": "rontee20",
+   "source": "x",
+   "project": "feed",
+   "summary": "FEED (TON FISH) airdrop live until Dec 31: daily spins, check-ins, missions earn points for $FISH allocation.",
+   "date": "2026-11-29"
+  },
+  "x_2126866446890209413": {
+   "author": "JPBTC777",
+   "source": "x",
+   "project": "extended",
+   "summary": "$XTEN airdrop live: sign terms by 16:30 Beijing time today, 3B total, 30% to points holders, TGE tomorrow.",
+   "date": "2026-11-29"
   }
  },
  "likes": [],
@@ -931,7 +1015,7 @@
  },
  "muted": [],
  "spend": {
-  "2026-11": 0.921819
+  "2026-11": 0.997004
  },
  "stats": {
   "2026-11-26": {
@@ -954,6 +1038,13 @@
    "runs": 36,
    "ai": 0.326278,
    "tweets": 1023
+  },
+  "2026-11-29": {
+   "alerts": 12,
+   "scanned": 213,
+   "runs": 1,
+   "ai": 0.075185,
+   "tweets": 168
   }
  },
  "history": [
@@ -1259,6 +1350,18 @@
   "entropy.io": {
    "created": null,
    "checked": "2026-11-28"
+  },
+  "byethost31.com": {
+   "created": "2006-02-06",
+   "checked": "2026-11-29"
+  },
+  "zmo.com": {
+   "created": "2000-01-09",
+   "checked": "2026-11-29"
+  },
+  "acepyr.com": {
+   "created": "2025-09-28",
+   "checked": "2026-11-29"
   }
  },
  "commands_version": 4,
@@ -1602,14 +1705,14 @@
   "candacej47942": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-28"
+   "alerts": 2,
+   "last": "2026-11-29"
   },
   "yujuhao": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-28"
+   "alerts": 2,
+   "last": "2026-11-29"
   },
   "huobiglobal": {
    "up": 0,
@@ -1856,6 +1959,66 @@
    "down": 0,
    "alerts": 1,
    "last": "2026-11-28"
+  },
+  "gateus_official": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "zmo_intl": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "mir_mudassir872": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "johnking_eth": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "wen394428142129": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "airdropdesk_1": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "yibulishou": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "hbcrypto21": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "rontee20": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "jpbtc777": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
   }
  },
  "watched": [],
@@ -4809,6 +4972,298 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2126894665853018517": {
+   "date": "2026-11-29",
+   "summary": "Complete tasks and earn Credits toward potential future MPC airdrop; no confirmed reward or distribution date.",
+   "reason": "Speculative points farming with no instant conversion or confirmed airdrop allocation; credits are unproven future value.",
+   "project": "globalmpc",
+   "tier": "cash",
+   "amount": "$7,500,000.00",
+   "post": {
+    "id": "x_2126894665853018517",
+    "title": "⛏️ Global MPC ($MPC) Airdrop Opportunity | $7.5M Funding!\n@MPC_RWA_Global is an RWA project aiming t",
+    "body": "⛏️ Global MPC ($MPC) Airdrop Opportunity | $7.5M Funding!\n@MPC_RWA_Global is an RWA project aiming to bring real-world mining activities and commodity assets into the blockchain ecosystem.\n\nThe project has announced $7.5 million in funding, backed by investors including Asva Capital, Titans Ventures, MH Ventures and Genesis Capital.\n\n🚀 How to participate:\n\n🔗 https://t.co/vOjuc0eFPF\n\n• Connect your wallet.\n• Link your Telegram and submit your email.\n• Claim your badge.\n• Complete social tasks.\n• Explore the My Mine section and participate in the mining simulation.\n• Invite friends to build your team.\n• Play Daily Word to earn Credits.\n• Complete daily check-ins and other available tasks.\n\n$MPC has not launched yet. Credits may potentially contribute to future rewards, but no confirmed airdrop allocation or guaranteed rewards have been announced.\nI'd explore the ecosystem early, complete the available tasks and keep an eye on official updates.\nGood luck, everyone! 🫶\n#Airdrop #RWA #Web3",
+    "url": "https://x.com/bugraysm/status/2126894665853018517",
+    "permalink": "https://x.com/bugraysm/status/2126894665853018517",
+    "author": "bugraysm",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://app.globalmpc.tech/?ref=20361"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126903355565879422": {
+   "date": "2026-11-29",
+   "summary": "Complete Quest Hub tasks for points toward potential MMIX airdrop eligibility; no confirmed reward amount or distribution date.",
+   "reason": "Quest-platform campaign (Quest Hub) with points toward unconfirmed airdrop; resembles rejected testnet/points-farming pattern.",
+   "project": "mmix",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126903355565879422",
+    "title": "An RWA is only as trusted as the chain it sits on.\n\nPublic chains let anyone deploy. Tokenized real ",
+    "body": "An RWA is only as trusted as the chain it sits on.\n\nPublic chains let anyone deploy. Tokenized real estate, payments, and loyalty need known issuers, transfer controls, and compliance from day one.\n\n@MMIX_io is building a permissioned, EVM-compatible Layer 1 for businesses and real-world assets:\n\n‣ Projects and issuers are vetted before launch\n‣ Validators appointed by the MMIX Foundation\n‣ Built-in compliance, with a planned on-chain registry for KYC tiers, issuer permissions, and transfer restrictions\n‣ MMIX Coin for transaction fees and ecosystem utility\n‣ Targeting RWA tokenization, financial services, eCommerce, DeFi, and hospitality\n\nThe Quest Hub is open. Complete tasks, earn points, and work toward eligibility for the upcoming MMIX airdrop and NFT opportunities, subject to campaign rules.\n\nExplore the quests: https://t.co/4eHc9fWMcf\n\nClean assets. Clear standards. Real-world adoption.",
+    "url": "https://x.com/HBO_data/status/2126903355565879422",
+    "permalink": "https://x.com/HBO_data/status/2126903355565879422",
+    "author": "HBO_data",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://hub.mmix.io/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126902456705831292": {
+   "date": "2026-11-29",
+   "summary": "Join AMA Hub and complete tasks to earn points toward Amadeus ecosystem; no reward amount or distribution details stated.",
+   "reason": "Vague hype with no named reward, no concrete steps, no confirmation of live tasks or airdrop details.",
+   "project": "amaprotocol",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126902456705831292",
+    "title": "@ama_protocol trust the airdrop🚀 Ready to explore the next wave of AI + blockchain? Join AMA Hub and",
+    "body": "@ama_protocol trust the airdrop🚀 Ready to explore the next wave of AI + blockchain? Join AMA Hub and complete tasks to earn points : https://t.co/ndjoCRZmZ9 around the Amadeus ecosystem and its vision for autonomous AI agents #Amadeus #AMA #AMAHub #AI #Web3 #Airdrop",
+    "url": "https://x.com/raretyverse/status/2126902456705831292",
+    "permalink": "https://x.com/raretyverse/status/2126902456705831292",
+    "author": "raretyverse",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://amahub.ama.one/quests?ref=OJ85T0MHBuilt"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126784368228409720": {
+   "date": "2026-11-29",
+   "summary": "Sign up, verify email, complete tasks for PEX rewards; amount unclear.",
+   "reason": "Vague steps with no stated reward amount; resembles disliked testnet/points farming post.",
+   "project": "pexel",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126784368228409720",
+    "title": "PEXEL EXCHANGE Airdrop: PEX rewards for the community.\n\nSign up: https://t.co/09s0zj2aGP\nSign up → V",
+    "body": "PEXEL EXCHANGE Airdrop: PEX rewards for the community.\n\nSign up: https://t.co/09s0zj2aGP\nSign up → Verify email → Complete tasks\n\n#PEXELExchange #PEX #Airdrop #Web3 #Trading",
+    "url": "https://x.com/CreatorJoy2024/status/2126784368228409720",
+    "permalink": "https://x.com/CreatorJoy2024/status/2126784368228409720",
+    "author": "CreatorJoy2024",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://pexelexchange.com/register?ref=28478432"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126831302259495286": {
+   "date": "2026-11-29",
+   "summary": "Testnet access with 10,000 USDC play funds; no airdrop or reward confirmed.",
+   "reason": "Testnet exploration with play funds only; poster explicitly states no confirmed airdrop or guaranteed reward.",
+   "project": "titanexchange",
+   "tier": "cash",
+   "amount": "$10,000.00",
+   "post": {
+    "id": "x_2126831302259495286",
+    "title": "You don't always need real money to explore a trading platform. 👀\n\nThat's one thing I like about wha",
+    "body": "You don't always need real money to explore a trading platform. 👀\n\nThat's one thing I like about what @TitanExchange_ is building.\n\nTheir testnet gives you the opportunity to experience the platform, explore its trading features and experiment with different strategies without risking your actual capital.\n\nYou get 10,000 USDC in test funds to start exploring.\n\nGetting started is simple:\n\n🔗https://t.co/u7pHxtNuDs\n\n• Connect your wallet or sign up with email.\n• Claim your 10,000 USDC test funds.\n• Explore the available trading features.\n• Experiment with different trading strategies.\n• Join the waitlist for future updates.\n\nIt takes roughly 5–10 minutes to get started.\n\nOne thing worth mentioning: there's no confirmed airdrop or guaranteed reward announced. My interest is simply in exploring the product, understanding its features and following its development.\n\nSometimes, the smartest move is to understand the product before chasing the incentives.\n\nHave you explored Titan Exchange yet?",
+    "url": "https://x.com/sadikumusa2/status/2126831302259495286",
+    "permalink": "https://x.com/sadikumusa2/status/2126831302259495286",
+    "author": "sadikumusa2",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://testnet.titanx.cc/?ref=4FF6354E3E"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126872880205988041": {
+   "date": "2026-11-29",
+   "summary": "Memebitcoin (MBTC) airdrop referral; reward amount not stated.",
+   "reason": "Vague referral post with no stated reward amount or link; unconfirmed airdrop status.",
+   "project": "memebitcoin",
+   "tier": "cash",
+   "amount": "1096361BTC",
+   "post": {
+    "id": "x_2126872880205988041",
+    "title": "Memebitcoin (MBTC) is Airdrop is live, Join memebitcoin (MBTC) today with my referral code: zk4zprg8",
+    "body": "Memebitcoin (MBTC) is Airdrop is live, Join memebitcoin (MBTC) today with my referral code: zk4zprg8 @1096361BTC Airdrop still going strong and solid, Don't forget to join the MBTC family using my referral code above. #mbtc #MemeBitcoin #memebitcoin #MBTC https://t.co/YXZuFNi2MO",
+    "url": "https://x.com/biggest_hater3/status/2126872880205988041",
+    "permalink": "https://x.com/biggest_hater3/status/2126872880205988041",
+    "author": "biggest_hater3",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126903571119579440": {
+   "date": "2026-11-29",
+   "summary": "Register free to learn and earn daily on Satsman; no reward amount stated.",
+   "reason": "Vague learn-and-earn offer; no stated reward amount or conversion rate; 'learn and earn daily' is speculative.",
+   "project": "satsman",
+   "tier": "cash",
+   "amount": "$249.00",
+   "post": {
+    "id": "x_2126903571119579440",
+    "title": "Did you know AirPods Pro costs $249.00, which is 420,402 sats? You get more of such gist from Satsma",
+    "body": "Did you know AirPods Pro costs $249.00, which is 420,402 sats? You get more of such gist from Satsman daily. Register free, learn and earn daily. Details here 👇 \n\nhttps://t.co/4HFBTZq8XW\n#satsman #bitcoin #education #sats https://t.co/h5n70pIFFp",
+    "url": "https://x.com/sensesolar/status/2126903571119579440",
+    "permalink": "https://x.com/sensesolar/status/2126903571119579440",
+    "author": "sensesolar",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://satsman.com/?ref=senses18"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126903618372776176": {
+   "date": "2026-11-29",
+   "summary": "User received 10 FLOP from testnet faucet; seeking guidance on interaction tasks.",
+   "reason": "Personal farming update asking for advice on next steps; no official campaign details, concrete steps, or stated reward provided.",
+   "project": "flop",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126903618372776176",
+    "title": "Flop 测试网水龙头领水成功，拿到 10 FLOP\n有没有大佬知道接下来要做哪些交互任务？激活区块大概什么时候开启？\n@flop_labs \n#Flop #测试网撸毛 https://t.co/EG",
+    "body": "Flop 测试网水龙头领水成功，拿到 10 FLOP\n有没有大佬知道接下来要做哪些交互任务？激活区块大概什么时候开启？\n@flop_labs \n#Flop #测试网撸毛 https://t.co/EGkfsldO6M",
+    "url": "https://x.com/yumeng9963/status/2126903618372776176",
+    "permalink": "https://x.com/yumeng9963/status/2126903618372776176",
+    "author": "yumeng9963",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126862461659983898": {
+   "date": "2026-11-29",
+   "summary": "今天着重整理了@primus_labs 对于普通用户而言其中蕴含的赚钱机会和能用得上的产品模块\n\n（主要是之前有不少的人说这个产品主要面向机构啥的，对于普通用户感知不够，所以这篇内容我特意整理一下）\n",
+   "reason": "Personal farming review; no official link, exact task steps unclear, rewards vague (points proportion, snapshot timing undefined).",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126862461659983898",
+    "title": "今天着重整理了@primus_labs 对于普通用户而言其中蕴含的赚钱机会和能用得上的产品模块\n\n（主要是之前有不少的人说这个产品主要面向机构啥的，对于普通用户感知不够，所以这篇内容我特意整理一下）\n",
+    "body": "今天着重整理了@primus_labs 对于普通用户而言其中蕴含的赚钱机会和能用得上的产品模块\n\n（主要是之前有不少的人说这个产品主要面向机构啥的，对于普通用户感知不够，所以这篇内容我特意整理一下）\n\n1️⃣肯定是AlphaNet活动，积分一直在\n\n大家务必都参与一下\n\n目前总计28个任务，全部完成\n\n2️⃣去参与一波年化9.92%的收益机会\n\n用户可以将 USDT、U转化为隐私版本的 eUSDT、eU，再存入金库赚取收益\n\n这个收益真的很不错了，比多数交易所年化收益都高了\n\n3️⃣这个是我觉得很具备出圈潜力的功能\n\n只要对方的推特账号，就能给他转钱\n\nhttps://t.co/FIzIUxXEFe\n\n目前支持小红书、推特、Tiktok、谷歌账号\n\n对于KOL商单结算、社区抽奖、项目方空投、自由职业者收款，这个功能非常实用\n\n4️⃣两个社区运营的激励\n\n主要在Kaito上，0.3% $PRIM 总供应量拿来做激励\n\n然后在Discord里面还上了一个Community XP玩法\n\n四个身份，四个参与方式：\nCreator去撰写文章、制作视频、教程\nAdvocate去社区互动、帮助新人\nBuilder去技术开发、产品贡献\nConnector去引荐合作伙伴、生态资源\n\n记得先在Discord完成身份验证并绑定X账号，然后注意内容不要重复，每周最多提交3-5篇高质量稿件即可",
+    "url": "https://x.com/one_snowball/status/2126862461659983898",
+    "permalink": "https://x.com/one_snowball/status/2126862461659983898",
+    "author": "one_snowball",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://pay.primuslabs.xyz/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126798492001808572": {
+   "date": "2026-11-29",
+   "summary": "借钱要挑美股开盘，挺有意思。\n\nFlorin 测试网 V2 建在 Robinhood Chain，存测试 SPY 借 FUSD，每任务 10 SUPR 积分，另有 500 USDC 抽奖，12/13 ",
+   "reason": "Testnet points (SUPR) with no instant conversion; FUSD is only a stablecoin, no token issuance promised; speculative airdrop potential only.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$500.00",
+   "post": {
+    "id": "x_2126798492001808572",
+    "title": "借钱要挑美股开盘，挺有意思。\n\nFlorin 测试网 V2 建在 Robinhood Chain，存测试 SPY 借 FUSD，每任务 10 SUPR 积分，另有 500 USDC 抽奖，12/13 ",
+    "body": "借钱要挑美股开盘，挺有意思。\n\nFlorin 测试网 V2 建在 Robinhood Chain，存测试 SPY 借 FUSD，每任务 10 SUPR 积分，另有 500 USDC 抽奖，12/13 收。\n\n大家都盯空投，可 FUSD 只是稳定币，没承诺发币。积分不等于币。\n#Florin https://t.co/B8nlX2CB4Y",
+    "url": "https://x.com/cloudi66/status/2126798492001808572",
+    "permalink": "https://x.com/cloudi66/status/2126798492001808572",
+    "author": "cloudi66",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126882621657673975": {
+   "date": "2026-11-29",
+   "summary": "@flop_labs 官方昨天把测试网空投怎么拿讲清楚了。矿工拿消费级或企业级GPU登记，算的是通过验证的AI推理；验证者不用GPU，跑节点就行。\n\n但今早打开测试网页，仍写着Live · unsco",
+   "reason": "Testnet airdrop framework described but explicitly states current phase is 'unscored opening' and does not yet count; not live for earning.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126882621657673975",
+    "title": "@flop_labs 官方昨天把测试网空投怎么拿讲清楚了。矿工拿消费级或企业级GPU登记，算的是通过验证的AI推理；验证者不用GPU，跑节点就行。\n\n但今早打开测试网页，仍写着Live · unsco",
+    "body": "@flop_labs 官方昨天把测试网空投怎么拿讲清楚了。矿工拿消费级或企业级GPU登记，算的是通过验证的AI推理；验证者不用GPU，跑节点就行。\n\n但今早打开测试网页，仍写着Live · unscored opening，这个开口阶段还不计分。先别为了空投去砸真钱或上大机器。这不是领主网币。\n\n官方说明：\nhttps://t.co/11vVnr2UIb\n\n测试网入口：\nhttps://t.co/YaVlXHiuAP",
+    "url": "https://x.com/chengzi909/status/2126882621657673975",
+    "permalink": "https://x.com/chengzi909/status/2126882621657673975",
+    "author": "chengzi909",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://x.com/flop_labs/status/2126547742914740448",
+     "https://flop.finance/testnet/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126870993381822475": {
+   "date": "2026-11-29",
+   "summary": "据 The Defiant 披露，Tempo 在 Moderato 测试网上线原生多签。\n\n11/24 上线，12/8 主网激活，三签两过不用另部署合约，Passkey、P-256、以太坊密钥都能用，",
+   "reason": "Feature launch note with passive farming implication ('躺平领不到') but no concrete airdrop tasks, amounts, or distribution date stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2126870993381822475",
+    "title": "据 The Defiant 披露，Tempo 在 Moderato 测试网上线原生多签。\n\n11/24 上线，12/8 主网激活，三签两过不用另部署合约，Passkey、P-256、以太坊密钥都能用，",
+    "body": "据 The Defiant 披露，Tempo 在 Moderato 测试网上线原生多签。\n\n11/24 上线，12/8 主网激活，三签两过不用另部署合约，Passkey、P-256、以太坊密钥都能用，老账户还得自己开。\n\n都冲空投，可这功能要手动 opt-in，躺平领不到。\n#Tempo https://t.co/JlAfcDq3JA",
+    "url": "https://x.com/cloudi66/status/2126870993381822475",
+    "permalink": "https://x.com/cloudi66/status/2126870993381822475",
+    "author": "cloudi66",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2126843595462475930": {
+   "date": "2026-11-29",
+   "summary": "Cold air, warm lights and one more lap around the rink. ❄️\n\nThe best holiday moments are often the s",
+   "reason": "Prize pool with random winners, not a guaranteed per-user reward.",
+   "project": "kucoin",
+   "tier": "cash",
+   "amount": "$20,000.00",
+   "post": {
+    "id": "x_2126843595462475930",
+    "title": "Cold air, warm lights and one more lap around the rink. ❄️\n\nThe best holiday moments are often the s",
+    "body": "Cold air, warm lights and one more lap around the rink. ❄️\n\nThe best holiday moments are often the simplest ones.\nThere's more to celebrate on KuCoin this season. Join the campaign, complete the task and stand a chance to receive a 100 USDT Bonus from the 20,000 USDT prize pool.\n\nhttps://t.co/ssy7HZCaOd\n\n#KuCoin #HolidayRewards #HappyHolidaysBegin",
+    "url": "https://x.com/kucoincom/status/2126843595462475930",
+    "permalink": "https://x.com/kucoincom/status/2126843595462475930",
+    "author": "kucoincom",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.kucoin.com/campaigns/Happy_Holidays?utm_source=Happy_Holidays&utm_medium=Community&utm_campaign=Happy_Holidays"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -4833,7 +5288,7 @@
   "gate.com": {
    "status": "unclear",
    "evidence": "couldn't read gate.com's terms — check manually",
-   "checked": "2026-11-27"
+   "checked": "2026-11-29"
   },
   "singo.fans": {
    "status": "unclear",
@@ -4873,7 +5328,7 @@
   "binance.com": {
    "status": "unclear",
    "evidence": "couldn't read binance.com's terms — check manually",
-   "checked": "2026-11-27"
+   "checked": "2026-11-29"
   },
   "mec.me": {
    "status": "unclear",
@@ -5094,6 +5549,21 @@
    "status": "unclear",
    "evidence": "couldn't read entropy.io's terms — check manually",
    "checked": "2026-11-28"
+  },
+  "zmo.com": {
+   "status": "unclear",
+   "evidence": "couldn't read zmo.com's terms — check manually",
+   "checked": "2026-11-29"
+  },
+  "byethost31.com": {
+   "status": "unclear",
+   "evidence": "couldn't read byethost31.com's terms — check manually",
+   "checked": "2026-11-29"
+  },
+  "acepyr.com": {
+   "status": "unclear",
+   "evidence": "couldn't read acepyr.com's terms — check manually",
+   "checked": "2026-11-29"
   }
  }
 }
