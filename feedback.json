@@ -1108,6 +1108,27 @@
    "project": "axisrobotics",
    "summary": "Open portal, connect wallet, lock $AXIS tokens to qualify for $AXIS airdrop reward.",
    "date": "2026-11-29"
+  },
+  "x_2127020558155968669": {
+   "author": "AntNestWars",
+   "source": "x",
+   "project": "antcolonywars",
+   "summary": "Hold .ai Agent ID, login to get 1 free hatch + 100–2,000 $ANT tokens instantly to wallet; also 10% referral cashback.",
+   "date": "2026-11-29"
+  },
+  "x_2127001262797283645": {
+   "author": "RyeWhisky0_0",
+   "source": "x",
+   "project": "grvt",
+   "summary": "GRVT airdrop batch unlock Nov 30 00:00 UTC+8; claim manually at Reward Portal within 30 days or forfeit.",
+   "date": "2026-11-29"
+  },
+  "x_2127007155597332952": {
+   "author": "0xhualuo",
+   "source": "x",
+   "project": "plunderport",
+   "summary": "Free Plunderport mint 3 tiers (whitelist 22:00, FCFS 23:00, public 00:00), Robinhood chain, gas only. TRIFORGE free mint, .ai holders, gas only.",
+   "date": "2026-11-29"
   }
  },
  "likes": [],
@@ -1127,7 +1148,7 @@
  },
  "muted": [],
  "spend": {
-  "2026-11": 1.097172
+  "2026-11": 1.121285
  },
  "stats": {
   "2026-11-26": {
@@ -1152,11 +1173,11 @@
    "tweets": 1023
   },
   "2026-11-29": {
-   "alerts": 28,
-   "scanned": 615,
-   "runs": 17,
-   "ai": 0.175353,
-   "tweets": 435
+   "alerts": 31,
+   "scanned": 723,
+   "runs": 18,
+   "ai": 0.199466,
+   "tweets": 498
   }
  },
  "history": [
@@ -1521,6 +1542,18 @@
   },
   "weex.com": {
    "created": "2003-12-20",
+   "checked": "2026-11-29"
+  },
+  "antnestwars.com": {
+   "created": "2026-11-22",
+   "checked": "2026-11-29"
+  },
+  "triforge.fun": {
+   "created": "2026-11-24",
+   "checked": "2026-11-29"
+  },
+  "grvt.io": {
+   "created": null,
    "checked": "2026-11-29"
   }
  },
@@ -2003,8 +2036,8 @@
   "0xhualuo": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-28"
+   "alerts": 2,
+   "last": "2026-11-29"
   },
   "cheekycrypto": {
    "up": 0,
@@ -2265,6 +2298,18 @@
    "last": "2026-11-29"
   },
   "lilihadid": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "antnestwars": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "ryewhisky0_0": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -5970,6 +6015,48 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2127004116085829635": {
+   "date": "2026-11-29",
+   "summary": "Sorry about this experience, @jxtgolden. Having ₦25,900 stuck since Monday when you urgently need it",
+   "reason": "Personal testimonial for ZeusODX with referral code; no stated signup bonus, cash reward, or airdrop.",
+   "project": "",
+   "tier": "cash",
+   "amount": "₦25,900",
+   "post": {
+    "id": "x_2127004116085829635",
+    "title": "Sorry about this experience, @jxtgolden. Having ₦25,900 stuck since Monday when you urgently need it",
+    "body": "Sorry about this experience, @jxtgolden. Having ₦25,900 stuck since Monday when you urgently need it is genuinely frustrating. I hope @MySpenda resolves this and gets your money back quickly.\n\nBut this is also a reminder that having alternative platforms is important.\n\nHave you explored @zeusodx yet?\n\nYou can send crypto, swap assets, withdraw to your bank and handle everyday payments, all in one app.\n\nI’ve personally experienced transactions with fees as low as ₦100, and that’s one thing I appreciate about ZeusODX.\n\nTo everyone seeing this, I honestly don’t know what’s still stopping you from trying ZeusODX today.\n\nExplore the app, experience its features and see what it offers.\n\nReferral code: benzoofweb3",
+    "url": "https://x.com/benzoofweb3/status/2127004116085829635",
+    "permalink": "https://x.com/benzoofweb3/status/2127004116085829635",
+    "author": "benzoofweb3",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127003260502651185": {
+   "date": "2026-11-29",
+   "summary": "5️⃣ FLOP 测试网第五天\n\nFLOP（Technocore）测试网 11 月 24 日上线，到今天第五天，状态还是 Live、未计分。\n\n再说一遍机制：计分只从官方公布的激活区块开始算，只认已结",
+   "reason": "Testnet status update (day 5, not yet scoring); no live airdrop tasks or distribution date stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127003260502651185",
+    "title": "5️⃣ FLOP 测试网第五天\n\nFLOP（Technocore）测试网 11 月 24 日上线，到今天第五天，状态还是 Live、未计分。\n\n再说一遍机制：计分只从官方公布的激活区块开始算，只认已结",
+    "body": "5️⃣ FLOP 测试网第五天\n\nFLOP（Technocore）测试网 11 月 24 日上线，到今天第五天，状态还是 Live、未计分。\n\n再说一遍机制：计分只从官方公布的激活区块开始算，只认已结算的推理消费，空投池上限 36 亿枚。现在跑的都是熟悉流程，不产生权重。\n\n看到有人卖 FLOP 代币的，直接拉黑，全是骗局。计分真开了我会第一时间发帖。",
+    "url": "https://x.com/snpngzi2/status/2127003260502651185",
+    "permalink": "https://x.com/snpngzi2/status/2127003260502651185",
+    "author": "snpngzi2",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -6309,6 +6396,21 @@
   "tr.ee": {
    "status": "unclear",
    "evidence": "couldn't read tr.ee's terms — check manually",
+   "checked": "2026-11-29"
+  },
+  "antnestwars.com": {
+   "status": "unclear",
+   "evidence": "couldn't read antnestwars.com's terms — check manually",
+   "checked": "2026-11-29"
+  },
+  "grvt.io": {
+   "status": "unclear",
+   "evidence": "couldn't read grvt.io's terms — check manually",
+   "checked": "2026-11-29"
+  },
+  "triforge.fun": {
+   "status": "unclear",
+   "evidence": "couldn't read triforge.fun's terms — check manually",
    "checked": "2026-11-29"
   }
  }
