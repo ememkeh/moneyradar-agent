@@ -1224,6 +1224,13 @@
    "project": "primy",
    "summary": "Earn 10% $PRIMY on each referred friend's purchase; share referral link.",
    "date": "2026-11-29"
+  },
+  "x_2127134066046616017": {
+   "author": "prestonarcai",
+   "source": "x",
+   "project": "moove",
+   "summary": "Sign up with invite code, complete KYC (NIN/BVN), deposit $10.1+ via on-ramp; earn $6–$42 USDC instantly claimable.",
+   "date": "2026-11-29"
   }
  },
  "likes": [
@@ -1262,7 +1269,7 @@
  },
  "muted": [],
  "spend": {
-  "2026-11": 1.215297
+  "2026-11": 1.229132
  },
  "stats": {
   "2026-11-26": {
@@ -1287,11 +1294,11 @@
    "tweets": 1023
   },
   "2026-11-29": {
-   "alerts": 44,
-   "scanned": 1093,
-   "runs": 34,
-   "ai": 0.293478,
-   "tweets": 734
+   "alerts": 45,
+   "scanned": 1169,
+   "runs": 35,
+   "ai": 0.307313,
+   "tweets": 766
   }
  },
  "history": [
@@ -1694,6 +1701,10 @@
   },
   "primywallet.com": {
    "created": "2026-11-23",
+   "checked": "2026-11-29"
+  },
+  "moove.xyz": {
+   "created": "2020-02-24",
    "checked": "2026-11-29"
   }
  },
@@ -2522,6 +2533,12 @@
    "last": "2026-11-29"
   },
   "primywallet": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-29"
+  },
+  "prestonarcai": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -6684,6 +6701,27 @@
    },
    "in_digest": true,
    "rescued": false
+  },
+  "x_2127141640020050402": {
+   "date": "2026-11-29",
+   "summary": "Complete tasks and climb leaderboard on Sweepbird to increase Solana airdrop allocation; no stated reward or date.",
+   "reason": "Vague leaderboard/XP farming with no stated reward amount or distribution date; speculative airdrop potential.",
+   "project": "sweepbird",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127141640020050402",
+    "title": "Play Sweepbird, complete tasks, earn XP, climb the leaderboard, and increase your final solana:Bnw9H",
+    "body": "Play Sweepbird, complete tasks, earn XP, climb the leaderboard, and increase your final solana:Bnw9HxyfUwUsJ6qtTrLme954SWBi4WEvZVe5CL83pump allocation through exclusive airdrop rewardss letss goooo",
+    "url": "https://x.com/CharlotteK4T4/status/2127141640020050402",
+    "permalink": "https://x.com/CharlotteK4T4/status/2127141640020050402",
+    "author": "CharlotteK4T4",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -7058,6 +7096,11 @@
   "primywallet.com": {
    "status": "unclear",
    "evidence": "couldn't read primywallet.com's terms — check manually",
+   "checked": "2026-11-29"
+  },
+  "moove.xyz": {
+   "status": "yes",
+   "evidence": "Moove Ramp is live in Australia, Canada, Czechia, Denmark, France, Germany, Hong Kong, Indonesia, Ireland, Italy, Japan, Mexico, Netherlands (moove.xyz)",
    "checked": "2026-11-29"
   }
  }
