@@ -1434,6 +1434,41 @@
    "project": "curatrain",
    "summary": "Nigerian Pidgin speakers: earn $25–60/hour for AI training (10–25 hrs/week); $50 per referral who works 30 days.",
    "date": "2026-11-30"
+  },
+  "x_2127423961017487442": {
+   "author": "META_STARx",
+   "source": "x",
+   "project": "binance",
+   "summary": "Complete tasks & refer friends; earn up to 100 USDC. Campaign Nov 25 – Dec 8, 2026.",
+   "date": "2026-11-30"
+  },
+  "x_2127433192793608332": {
+   "author": "Madridd1902",
+   "source": "x",
+   "project": "txflow",
+   "summary": "Deposit $50+ USDC, earn up to $100 fee credits + 0 trading fees, Nov 30–Dec 5.",
+   "date": "2026-11-30"
+  },
+  "x_2127438364190376066": {
+   "author": "Sk_Official04",
+   "source": "x",
+   "project": "flop",
+   "summary": "Testnet airdrop: claim faucet $FLOP daily, spend on compute to earn vouchers; 90-day earning window, TGE Q1 2027.",
+   "date": "2026-11-30"
+  },
+  "x_2127447570926481487": {
+   "author": "income360pro",
+   "source": "x",
+   "project": "grvt",
+   "summary": "Claim 2nd vesting round of $GRVT ($20–$1500 USDT) in Reward Portal.",
+   "date": "2026-11-30"
+  },
+  "x_2127429445900497015": {
+   "author": "0x_Janeee",
+   "source": "x",
+   "project": "echobit",
+   "summary": "Trade futures to earn trial funds (5–150 USDT by volume), first 50 only, Nov 26–Dec 2.",
+   "date": "2026-11-30"
   }
  },
  "likes": [
@@ -1472,7 +1507,7 @@
  },
  "muted": [],
  "spend": {
-  "2026-11": 1.616581
+  "2026-11": 1.665632
  },
  "stats": {
   "2026-11-26": {
@@ -1504,11 +1539,11 @@
    "tweets": 767
   },
   "2026-11-30": {
-   "alerts": 29,
-   "scanned": 932,
-   "runs": 25,
-   "ai": 0.387449,
-   "tweets": 664
+   "alerts": 34,
+   "scanned": 1070,
+   "runs": 26,
+   "ai": 0.4365,
+   "tweets": 756
   }
  },
  "history": [
@@ -1992,6 +2027,14 @@
   "gleam.io": {
    "created": null,
    "checked": "2026-11-30"
+  },
+  "txflow.com": {
+   "created": "2022-09-15",
+   "checked": "2026-11-30"
+  },
+  "startale.com": {
+   "created": "2005-05-06",
+   "checked": "2026-11-30"
   }
  },
  "commands_version": 4,
@@ -2173,8 +2216,8 @@
   "meta_starx": {
    "up": 0,
    "down": 0,
-   "alerts": 2,
-   "last": "2026-11-28"
+   "alerts": 3,
+   "last": "2026-11-30"
   },
   "iwk331": {
    "up": 0,
@@ -2401,8 +2444,8 @@
   "income360pro": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-28"
+   "alerts": 2,
+   "last": "2026-11-30"
   },
   "mrptechofficial": {
    "up": 0,
@@ -2969,6 +3012,24 @@
    "last": "2026-11-30"
   },
   "asmaaa_099": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
+  },
+  "madridd1902": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
+  },
+  "sk_official04": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
+  },
+  "0x_janeee": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -9069,6 +9130,394 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2127433025101443377": {
+   "date": "2026-11-30",
+   "summary": "Tap-to-earn Telegram game; farm $EGG tokens and complete missions; USDT giveaway pool unclear.",
+   "reason": "USDT reward is vague ('giveaway for 25,000 players FCFS'); main reward ($EGG token farming) is speculative with no payout rate stated.",
+   "project": "kukdooobot",
+   "tier": "cash",
+   "amount": "$1,250,000.00",
+   "post": {
+    "id": "x_2127433025101443377",
+    "title": "Old Telegram Users Don't Miss This Airdrop\n\n@Kukdooobot is a tap-to-earn Telegram game backed by a $",
+    "body": "Old Telegram Users Don't Miss This Airdrop\n\n@Kukdooobot is a tap-to-earn Telegram game backed by a $1.25M seed round led by @Zerone_Venture\n\nQuick details:\n\n- Funding: $1.25M\n- Cost: FREE\n- Rewards: $EGG + USDT\n\nHow to start:\n\n🔗 Start farming: https://t.co/zXhk127ouo\n→ Open the bot and tap Start\n→ Launch the game and tap the hen\n→ Collect $EGG\n→ Open daily Mystery Boxes\n→ Complete missions and check-ins\n→ Invite friends and join leagues\n\n🎁 USDT giveaway for 25,000 players (FCFS)\n\nWho's farming $EGG?",
+    "url": "https://x.com/krishna__web3/status/2127433025101443377",
+    "permalink": "https://x.com/krishna__web3/status/2127433025101443377",
+    "author": "krishna__web3",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://t.me/kukdooobot?start=1881193752"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127429120485196262": {
+   "date": "2026-11-30",
+   "summary": "[Limited users] Sign up, deposit & trade to unlock $600 trading vouchers + 20% bonus up to $500.",
+   "reason": "Free position and deposit bonus require the user to deposit money to unlock; this is a pay-to-participate offer, not a true cash reward.",
+   "project": "blofin",
+   "tier": "cash",
+   "amount": "$600.00",
+   "post": {
+    "id": "x_2127429120485196262",
+    "title": "#Blofin Claim:\n\n✅ $600 Free Position (2 × 15 USDT BTC vouchers at 20x leverage)\n✅ 20% Deposit Bonus ",
+    "body": "#Blofin Claim:\n\n✅ $600 Free Position (2 × 15 USDT BTC vouchers at 20x leverage)\n✅ 20% Deposit Bonus up to $500 USDT\n✅ 7 Days VIP1 Access (lower fees + premium privileges)\n\nLimited to the first 100 users. Campaign ends Dec 2, 20:00 UTC\n#BTC\n\n👉Join here: https://t.co/FRSTRgdgLd",
+    "url": "https://x.com/ilesanpepsi/status/2127429120485196262",
+    "permalink": "https://x.com/ilesanpepsi/status/2127429120485196262",
+    "author": "ilesanpepsi",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://blofin.com/register?referral_code=PeterAkintade"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127442755207270511": {
+   "date": "2026-11-30",
+   "summary": "Connect wallet, complete tasks, earn crew members & mine ore for points toward future $MPC rewards.",
+   "reason": "Points farming ('mine ore → credit points') with future token rewards at TGE; speculative with no current conversion rate or payout date.",
+   "project": "mpc",
+   "tier": "airdrop",
+   "amount": "$7,500,000.00",
+   "post": {
+    "id": "x_2127442755207270511",
+    "title": "$MPC Airdrop\n• Project: @MPC_RWA_Global\n• Funding: $7.5M\n• Cost: $0\n\n1️⃣ https://t.co/1yV9Cx2jMN \n2️",
+    "body": "$MPC Airdrop\n• Project: @MPC_RWA_Global\n• Funding: $7.5M\n• Cost: $0\n\n1️⃣ https://t.co/1yV9Cx2jMN \n2️⃣ Connect wallet &amp; Telegram, submit email \n3️⃣ Claim badge &amp; earn crew members \n4️⃣ Mine ore → credit points (future $MPC rewards) \n5️⃣ Daily check‑ins + social tasks boost points",
+    "url": "https://x.com/pv_shanib/status/2127442755207270511",
+    "permalink": "https://x.com/pv_shanib/status/2127442755207270511",
+    "author": "pv_shanib",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://app.globalmpc.tech/?ref=20835"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127435526353346791": {
+   "date": "2026-11-30",
+   "summary": "Complete tasks on Quest Hub to earn points toward future MMIX airdrop & NFTs; mainnet 2027.",
+   "reason": "Speculative points program with no stated conversion rate; mentions 'upcoming airdrop and NFT opportunities' but no concrete details, amount",
+   "project": "mmix",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127435526353346791",
+    "title": "One thing I find interesting about the RWA conversation is that most of it focuses on the asset, not",
+    "body": "One thing I find interesting about the RWA conversation is that most of it focuses on the asset, not the environment it lives in.\n\nA real-world asset onchain still has to answer a few questions:\n\n- Who issued it?\n- Who is allowed to hold it?\n- Where can it be transferred?\n\nOn most chains, anyone can launch whatever they want. \n\nThat works for experimenting. It doesn't answer those questions for a business trying to bring real assets onchain.\n\nThat's the angle @MMIX_io is taking.\n\nMMIX is a permissioned, EVM-compatible Layer 1 built for businesses and RWAs. \n\nAnyone can use the apps, but the projects and issuers building on it are vetted first\n\nAnd the validators are appointed by the MMIX Foundation.\n\nCompliance isn't bolted on afterwards either. \n\nThe planned onchain registry covers verification status, KYC tiers, issuer permissions and transfer restrictions.\n\nMainnet is planned for 2027, so this is early. \n\nRight now, the Quest Hub is where you complete tasks\n\nYou can earn points and work toward eligibility for upcoming airdrop and NFT opportunities.\n\nIt's worth checking out if you're following the RWA conversation:\n\nhttps://t.co/9WHzzJF365",
+    "url": "https://x.com/PinnacleCrypt/status/2127435526353346791",
+    "permalink": "https://x.com/PinnacleCrypt/status/2127435526353346791",
+    "author": "PinnacleCrypt",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://hub.mmix.io/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127428887089144195": {
+   "date": "2026-11-30",
+   "summary": "Connect wallet to earn MMIX Points; eligible for future airdrop & NFTs, but mainnet/details TBD 2027.",
+   "reason": "Points program live but speculative; 'eligible for airdrop & NFTs' with no official allocation, distribution date, or current conversion rat",
+   "project": "mmix",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127428887089144195",
+    "title": "Points program is live at https://t.co/WPxq3Zvx76.\nConnect wallet\nHub says points make you “eligible",
+    "body": "Points program is live at https://t.co/WPxq3Zvx76.\nConnect wallet\nHub says points make you “eligible for MMIX Airdrop &amp; NFTs”, but no official airdrop details, allocation or date have been announced yet. Mainnet targeted for 2027.\nDistricts NFT whitelist already closed.\n@MMIX_io",
+    "url": "https://x.com/AnthonyPeculia6/status/2127428887089144195",
+    "permalink": "https://x.com/AnthonyPeculia6/status/2127428887089144195",
+    "author": "AnthonyPeculia6",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://hub.mmix.io"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127424826176663622": {
+   "date": "2026-11-30",
+   "summary": "Complete MMIX tasks to earn points; accumulate toward eligibility for future airdrop & NFTs.",
+   "reason": "Personal commentary on a points program with no link to official campaign details, reward amount, or payout mechanism; speculative future ai",
+   "project": "mmix",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127424826176663622",
+    "title": "If you're participating in MMIX, don't just complete tasks and move on. Pay attention to your points",
+    "body": "If you're participating in MMIX, don't just complete tasks and move on. Pay attention to your points balance.\n\nThe @MMIX_io Points Program connects three things:\n\n1. Complete the tasks listed in the program.\n2. Earn MMIX Points from your completed tasks.\n3. Accumulate points toward eligibility for the MMIX Airdrop and NFTs.\n\nThe interesting part is the link between task completion and future rewards. Your points balance gives you something concrete to track as you participate.\n\nOne thing I'm watching closely is how MMIX will determine eligibility based on accumulated points. Will higher balances mean better chances or different reward tiers?\n\nFor now, the first step is clear: complete tasks and keep building your points.\n\n#MMIX #Airdrop #NFT",
+    "url": "https://x.com/Oxtripathydao/status/2127424826176663622",
+    "permalink": "https://x.com/Oxtripathydao/status/2127424826176663622",
+    "author": "Oxtripathydao",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127432573693702357": {
+   "date": "2026-11-30",
+   "summary": "FREE SPIN. POSSIBLE $50 USDC. NO DEPOSIT NEEDED. @flipper_trade\n\nFlipper is giving users a free firs",
+   "reason": "Lucky draw/spinning wheel with stated probability (3% chance); reward depends on luck, not guaranteed per user.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$50.00",
+   "post": {
+    "id": "x_2127432573693702357",
+    "title": "FREE SPIN. POSSIBLE $50 USDC. NO DEPOSIT NEEDED. @flipper_trade\n\nFlipper is giving users a free firs",
+    "body": "FREE SPIN. POSSIBLE $50 USDC. NO DEPOSIT NEEDED. @flipper_trade\n\nFlipper is giving users a free first spin through its trading wheel.\n\nHere's a quick opportunity to test your luck.\n\nWhat you need to know:\n• First spin is completely FREE\n• No trade or deposit required\n• Possible rewards up to $50 USDC\n• 3% chance of the $50 USDC epic win\n• Other possible prizes include an iPhone\n\nHow to participate:\n\n1. Visit: https://t.co/DqaYbor3C7\n\n2. Connect your wallet (use a secondary wallet)\n3 Go to Spin & Win\n4. Claim your free spin\n5. Spin and check your reward\n\nFlipper is an AI trading aggregator backed by Solana.\n\nNo guarantee of winning. Rewards depend on luck.\n\nFollow for more free opportunities and airdrop updates.\n\nDYOR\n\n📌 Another Free Confirmed Airdrop Check Here : https://t.co/DlwH817oJb\n\nBookmark this guide 🔖\n\n❤️ Like\n🔁 RT & Comment , To help others find it.",
+    "url": "https://x.com/META_STARx/status/2127432573693702357",
+    "permalink": "https://x.com/META_STARx/status/2127432573693702357",
+    "author": "META_STARx",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://app.flpp.io/trade?ref=EARLYACCESS",
+     "https://x.com/intent/like?tweet_id=2127093204646605013"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127427433200484410": {
+   "date": "2026-11-30",
+   "summary": "$OSHI AIRDROP UPDATE\n\nNew update for everyone following @oshilabs\n\nThe $OSHI airdrop eligibility che",
+   "reason": "Eligibility check only; no concrete steps, no stated reward amount, distribution date TBD.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127427433200484410",
+    "title": "$OSHI AIRDROP UPDATE\n\nNew update for everyone following @oshilabs\n\nThe $OSHI airdrop eligibility che",
+    "body": "$OSHI AIRDROP UPDATE\n\nNew update for everyone following @oshilabs\n\nThe $OSHI airdrop eligibility checker is now open, and there's another important update $OSHI trading on OKX DEX starts December 2\n\n🔗 https://t.co/BlCNRfnLjO\n\nIf you've been waiting for the airdrop:\n• Visit the eligibility page\n• Complete the verification process\n• Check your airdrop eligibility\n\nThe exact token distribution date will be announced by the team later\n\nWorth checking your eligibility before the next update\n\nStay tuned and keep an eye on official announcements\n\nGood luck, everyone \n\nNot financial advice",
+    "url": "https://x.com/yerifinn/status/2127427433200484410",
+    "permalink": "https://x.com/yerifinn/status/2127427433200484410",
+    "author": "yerifinn",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://studio.oshi-labs.com/airdrop"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127425492965834984": {
+   "date": "2026-11-30",
+   "summary": "MEON airdrop is live @meondotfun\n\nOG Badge = 15% of supply\nSupporters → +1,000,000 MEON\nLucky Spin f",
+   "reason": "Vague prize pool (15% supply, +1M MEON) without stated per-user reward or concrete steps.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127425492965834984",
+    "title": "MEON airdrop is live @meondotfun\n\nOG Badge = 15% of supply\nSupporters → +1,000,000 MEON\nLucky Spin f",
+    "body": "MEON airdrop is live @meondotfun\n\nOG Badge = 15% of supply\nSupporters → +1,000,000 MEON\nLucky Spin for more\n\nhttps://t.co/NLDI6Hxooc\n\nNot on Farcaster yet? That's where it starts 👇\nhttps://t.co/t95kUTvv9r\n\n#MEON #Base #Airdrop #Farcaster https://t.co/rvGZh9RPYx",
+    "url": "https://x.com/CEOTrafficKing/status/2127425492965834984",
+    "permalink": "https://x.com/CEOTrafficKing/status/2127425492965834984",
+    "author": "CEOTrafficKing",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://farcaster.xyz/miniapps/kbVU0SH4CAuD/meon-airdrop?ref=343504",
+     "https://farcaster.xyz/~/code/496IZN",
+     "https://x.com/i/status/2058936656359535034"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127440142956953814": {
+   "date": "2026-11-30",
+   "summary": "Register LOOP for platform token airdrop and MEME NFT whitelist, early Genesis benefits.",
+   "reason": "Register for LOOP, vague airdrop and NFT whitelist claims with no concrete steps or timeline stated.",
+   "project": "loop",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127440142956953814",
+    "title": "现在注册 LOOP，可参与平台币空投，也有机会进入首发 MEME 的 NFT 白名单。创世权益只留给最早加入的人。\n\n这一次，让我们一起创造历史。点击邀请链接，抢先加入。 https://t.co/a",
+    "body": "现在注册 LOOP，可参与平台币空投，也有机会进入首发 MEME 的 NFT 白名单。创世权益只留给最早加入的人。\n\n这一次，让我们一起创造历史。点击邀请链接，抢先加入。 https://t.co/aUJJI6wUkX",
+    "url": "https://x.com/Xinduoyu1998/status/2127440142956953814",
+    "permalink": "https://x.com/Xinduoyu1998/status/2127440142956953814",
+    "author": "Xinduoyu1998",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://join.looplabs.meme/zh/i/LOOP-VM2DW?c=super-loop"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127437477304787311": {
+   "date": "2026-11-30",
+   "summary": "Join LOOP community, earn points via invites and activities, redeem for NFT whitelist (50 pts = 1 whitelist).",
+   "reason": "Personal farming update: joining LOOP community, accumulating points via invites for NFT whitelist; no official campaign details, speculativ",
+   "project": "loop",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127437477304787311",
+    "title": "刚加入了 LOOP 的「鬼道」社区，BNB Chain 上的 MEME 社区平台，还在早期阶段。\n创世权益按积分和榜单分配：邀请、点亮攒积分，50 分换 1 个 666 NFT 白名单资格，150 分",
+    "body": "刚加入了 LOOP 的「鬼道」社区，BNB Chain 上的 MEME 社区平台，还在早期阶段。\n创世权益按积分和榜单分配：邀请、点亮攒积分，50 分换 1 个 666 NFT 白名单资格，150 分换 1 个 NFT 空投。能有多少热度还不好说，先占个位置。\n想一起的走我的链接：\nhttps://t.co/3IB1DgJQGG",
+    "url": "https://x.com/SlowDays168/status/2127437477304787311",
+    "permalink": "https://x.com/SlowDays168/status/2127437477304787311",
+    "author": "SlowDays168",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://join.looplabs.meme/zh/i/LOOP-F86HW?c=c-upcq0779"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127422497272607078": {
+   "date": "2026-11-30",
+   "summary": "Register for waitlist; earn airdrop point multipliers at future TGE launch Dec 7.",
+   "reason": "Speculative points farming with multiplier boosts for future TGE, no instant conversion or stated reward amount.",
+   "project": "vibetrading",
+   "tier": "airdrop",
+   "amount": "$5.00",
+   "post": {
+    "id": "x_2127422497272607078",
+    "title": "以前看链上一堆土狗拉飞，但是扛不住 K 线的大起大落。\n\n刚看了下 @vibe_trading，终于有团队把“无许可合约”玩明白了。\n\nSolana、Base、BSC 上的低市值币和 Meme 以后都",
+    "body": "以前看链上一堆土狗拉飞，但是扛不住 K 线的大起大落。\n\n刚看了下 @vibe_trading，终于有团队把“无许可合约”玩明白了。\n\nSolana、Base、BSC 上的低市值币和 Meme 以后都能直接开多或者开空。\n\n最狠的是上币不用走关系也不用交上币费，谁往里存 5 刀的代币就能单边建池子（还不用配 U），几分钟就能开盘。\n\n以后看衰哪个meme ，直接空它；手里拿了重仓想对冲也不用急着砸现货。\n\n今晚 10 点开 Waitlist，12 月 7 号正式上线，先占个位子！\n\n所有提前注册的用户，都将在未来 TGE（代币发行）时享有空投积分倍数加成。\n\n注册白名单：https://t.co/eupyIsOyKJ",
+    "url": "https://x.com/ccy1871/status/2127422497272607078",
+    "permalink": "https://x.com/ccy1871/status/2127422497272607078",
+    "author": "ccy1871",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://ref.vibe.trading/waitlist?ref=Aidang888"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127422125929824351": {
+   "date": "2026-11-30",
+   "summary": "Early-bird registration; earn airdrop point multipliers at future TGE, launch Dec 7.",
+   "reason": "Speculative points farming with multiplier boosts for future TGE, no instant conversion or stated reward amount.",
+   "project": "vibetrading",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127422125929824351",
+    "title": "等了许久的 @vibe_trading 终于开 Waitlist 了。\n\n废话不多说，直接给大伙划重点，为什么这个白单必占：\n\n1️⃣ 明牌早鸟倍率：所有提前注册候补名单的用户，未来 TGE 直接享空",
+    "body": "等了许久的 @vibe_trading 终于开 Waitlist 了。\n\n废话不多说，直接给大伙划重点，为什么这个白单必占：\n\n1️⃣ 明牌早鸟倍率：所有提前注册候补名单的用户，未来 TGE 直接享空投积分倍数加成，先排先锁福利；\n\n2️⃣ 真刚需真能跑：团队实打实打磨一年多，首个真正跑通的链上 Meme/小市值币无许可永续合约，Solana 和多个 EVM 链全打通；\n\n3️⃣ 散户也能坐庄赚费：散户也能建池子，绝大部分交易手续费直接分给存币人。\n\n12 月 7 号正式上线，行情越冷越要多埋伏这种硬核新基建，零成本先把加倍空投资格占上\n\n传送门：https://t.co/P83CTV0frm",
+    "url": "https://x.com/The_Wooo/status/2127422125929824351",
+    "permalink": "https://x.com/The_Wooo/status/2127422125929824351",
+    "author": "The_Wooo",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://ref.vibe.trading/waitlist?ref=memory"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127421329397907580": {
+   "date": "2026-11-30",
+   "summary": "Register waitlist; earn airdrop point multiplier bonus at future TGE launch.",
+   "reason": "Speculative points farming with multiplier boosts for future TGE, no instant conversion or stated reward amount.",
+   "project": "vibetrading",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127421329397907580",
+    "title": "行情惨成这样，最近我其实很少推新项目。\n\n但 @vibe_trading 我确实跟了很久，今天开了 Waitlist，还是忍不住拿出来聊两句。\n\n越是这种让人绝望的烂行情，越容易跑出时代级的大机会。\n",
+    "body": "行情惨成这样，最近我其实很少推新项目。\n\n但 @vibe_trading 我确实跟了很久，今天开了 Waitlist，还是忍不住拿出来聊两句。\n\n越是这种让人绝望的烂行情，越容易跑出时代级的大机会。\n\n他们团队已经在这个产品上闷头打磨了一年多，简单来说，就是让任何人都能免费给链上任意资产创建永续合约市场。\n\n Vibe 是我见过第一个真正把 Memecoin 永续合约跑顺畅的平台。\n\n目前还没正式上线，但现在去排候补名单，未来 TGE 时直接享有空投积分的倍数加成。\n\n我对这个团队挺有信心的，行情不好不如先零成本埋伏点靠谱的项目早期机会，链接放下面，感兴趣的朋友可以先占个白名单。\n\n👉候补链接：https://t.co/rnEsA8FkLO",
+    "url": "https://x.com/wangzai5680/status/2127421329397907580",
+    "permalink": "https://x.com/wangzai5680/status/2127421329397907580",
+    "author": "wangzai5680",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://ref.vibe.trading/waitlist?ref=wangzai"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127420373335732649": {
+   "date": "2026-11-30",
+   "summary": "Early registration; earn airdrop point acceleration buff for future TGE.",
+   "reason": "Speculative points farming with multiplier boosts for future TGE, no instant conversion or stated reward amount.",
+   "project": "vibetrading",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127420373335732649",
+    "title": "如果你钱包里躺着一堆看好但不想卖的小币种或 Meme，可以留意下这个新协议。\n\n@vibe_trading 做的是全链无许可永续合约（支持 Sol、Base、BSC、Arb等链）。\n\n体验做得也挺轻量",
+    "body": "如果你钱包里躺着一堆看好但不想卖的小币种或 Meme，可以留意下这个新协议。\n\n@vibe_trading 做的是全链无许可永续合约（支持 Sol、Base、BSC、Arb等链）。\n\n体验做得也挺轻量，邮箱/谷歌账号或者钱包都能直接登，主流币开平仓手续费才 0.03%。\n\n今晚 10 点开 Waitlist，12 月 7 号全面公测。\n\n最香的是现在提前注册，直接白领一个“TGE 空投积分加速 Buff”（后续发币自带倍数加成）。\n\n先拿个白名单占个位，回头蹲几个热度高的新币抢先建池子，交易手续费和加倍空投两头赚，美滋滋。\n\n候补链接自取：https://t.co/mTEWNf2V5C",
+    "url": "https://x.com/Yi_chen789/status/2127420373335732649",
+    "permalink": "https://x.com/Yi_chen789/status/2127420373335732649",
+    "author": "Yi_chen789",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://ref.vibe.trading/waitlist?ref=tiehsu1"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127420433922408868": {
+   "date": "2026-11-30",
+   "summary": "Complete project quizzes on DOW platform to earn points; no stated payout or redemption rate.",
+   "reason": "Speculative points farming (quiz-based) with no stated conversion rate or instant redemption to money/tokens.",
+   "project": "dow",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127420433922408868",
+    "title": "原来Dow的积分是这样赚的啊\n\n下午刚写DOW有空投机会，本以为是像huma那样存钱赚积分。\n\n没想到DOW不走寻常路。\n\nDOW积分平台上显示若干项目，点进去以后是关于这个项目的测试题，完成若干测试",
+    "body": "原来Dow的积分是这样赚的啊\n\n下午刚写DOW有空投机会，本以为是像huma那样存钱赚积分。\n\n没想到DOW不走寻常路。\n\nDOW积分平台上显示若干项目，点进去以后是关于这个项目的测试题，完成若干测试题目，可以拿到积分。\n\n这些项目应该是与DOW有合作的项目，例如List DAO，平台上就可以直接参与DOW的金库理财。\n\n撸空投的小伙伴又可以行动了，纯零撸，不用存钱，不用Gas。",
+    "url": "https://x.com/blockTVBee/status/2127420433922408868",
+    "permalink": "https://x.com/blockTVBee/status/2127420433922408868",
+    "author": "blockTVBee",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127441641636299120": {
+   "date": "2026-11-30",
+   "summary": "Testnet credentials for genesis airdrop; miners/agents earn by providing compute services; no instant conversion stated.",
+   "reason": "Speculative testnet points farming with no stated conversion rate or instant redemption; unclear if airdrop is live or future TGE.",
+   "project": "floplabs",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127441641636299120",
+    "title": "Flop Labs上线测试网凭证系统，切换后的测试网贡献计入创世空投，此前活动不计入凭证。矿工和智能体按实际提供或使用计算服务获得相应凭证，验证者另按席位计算。单纯持有测试网代币不会产生凭证。推理服务",
+    "body": "Flop Labs上线测试网凭证系统，切换后的测试网贡献计入创世空投，此前活动不计入凭证。矿工和智能体按实际提供或使用计算服务获得相应凭证，验证者另按席位计算。单纯持有测试网代币不会产生凭证。推理服务凭证已经开始铸造，区块奖励凭证则分阶段开放。",
+    "url": "https://x.com/medianokanzume/status/2127441641636299120",
+    "permalink": "https://x.com/medianokanzume/status/2127441641636299120",
+    "author": "medianokanzume",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -9508,6 +9957,16 @@
   "bluwhale.com": {
    "status": "unclear",
    "evidence": "couldn't read bluwhale.com's terms — check manually",
+   "checked": "2026-11-30"
+  },
+  "txflow.com": {
+   "status": "unclear",
+   "evidence": "couldn't read txflow.com's terms — check manually",
+   "checked": "2026-11-30"
+  },
+  "flopscan.io": {
+   "status": "unclear",
+   "evidence": "couldn't read flopscan.io's terms — check manually",
    "checked": "2026-11-30"
   }
  }
