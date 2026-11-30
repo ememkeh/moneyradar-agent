@@ -1322,6 +1322,34 @@
    "project": "tronsellplxnetworkzoionrefinancetellerprotocolflorinprotocol",
    "summary": "Six DePIN/DeFi airdrops live: follow, sign daily, mine, refer, connect wallet, complete testnet tasks.",
    "date": "2026-11-30"
+  },
+  "x_2127300882454708469": {
+   "author": "Tradewithusexc",
+   "source": "x",
+   "project": "tradewithus",
+   "summary": "Sign up and receive ₦3,000 welcome bonus instantly.",
+   "date": "2026-11-30"
+  },
+  "x_2127323839218823245": {
+   "author": "Airdrop_Farming",
+   "source": "x",
+   "project": "kucoin",
+   "summary": "$1.5–$8 $GAIB for new users; trade 300 USDT volume on spot by Dec 14.",
+   "date": "2026-11-30"
+  },
+  "x_2127308111321186775": {
+   "author": "yzq6868",
+   "source": "x",
+   "project": "flop",
+   "summary": "Flop Network testnet: miners earn 2 vouchers, agents earn via compute spend, validators earn seat rewards; snapshot Feb 2027.",
+   "date": "2026-11-30"
+  },
+  "x_2127323400607842660": {
+   "author": "Phurcat",
+   "source": "x",
+   "project": "flopnetwork",
+   "summary": "Complete testnet activities, earn vouchers for genesis airdrop eligibility.",
+   "date": "2026-11-30"
   }
  },
  "likes": [
@@ -1360,7 +1388,7 @@
  },
  "muted": [],
  "spend": {
-  "2026-11": 1.404013
+  "2026-11": 1.465954
  },
  "stats": {
   "2026-11-26": {
@@ -1392,11 +1420,11 @@
    "tweets": 767
   },
   "2026-11-30": {
-   "alerts": 13,
-   "scanned": 372,
-   "runs": 8,
-   "ai": 0.174881,
-   "tweets": 283
+   "alerts": 17,
+   "scanned": 518,
+   "runs": 9,
+   "ai": 0.236822,
+   "tweets": 387
   }
  },
  "history": [
@@ -2745,6 +2773,30 @@
    "last": "2026-11-30"
   },
   "soap0718": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
+  },
+  "tradewithusexc": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
+  },
+  "airdrop_farming": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
+  },
+  "yzq6868": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
+  },
+  "phurcat": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -7746,6 +7798,191 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2127307155812364620": {
+   "date": "2026-11-30",
+   "summary": "Connect wallet, check in daily, spin wheels for unspecified airdrop rewards.",
+   "reason": "Vague hype ('only BELIEVERS will be happy'); no stated reward amount or concrete airdrop details.",
+   "project": "tonfish",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127307155812364620",
+    "title": "🚇JOIN THE MOVING TRAIN \n\nTelegram Airdrop is back through @tonfish_tg but only BELIEVERS will be hap",
+    "body": "🚇JOIN THE MOVING TRAIN \n\nTelegram Airdrop is back through @tonfish_tg but only BELIEVERS will be happy in 30 days time!\n\nBecome a Believer:https://t.co/bP1Jr9dFuX\n\n🎯 Follow the Link\n🎯 Connect Wallet \n🎯 Check-in Daily \n🎯Claim Codes\n🎯Spin wheels\n And much more 🎉\n#fish #feed https://t.co/6ReFnCy4rI",
+    "url": "https://x.com/Barry_white999/status/2127307155812364620",
+    "permalink": "https://x.com/Barry_white999/status/2127307155812364620",
+    "author": "Barry_white999",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://t.me/FEEDonTONbot?startapp=r_iZfLTrqpDsEN"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127298704155570415": {
+   "date": "2026-11-30",
+   "summary": "Connect wallet, check in daily, spin wheels for unspecified airdrop rewards.",
+   "reason": "Vague hype ('only BELIEVERS will be happy'); no stated reward amount or concrete airdrop details.",
+   "project": "tonfish",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127298704155570415",
+    "title": "🚇JOIN THE MOVING TRAIN \n\nTelegram Airdrop is back through @tonfish_tg but only BELIEVERS will be hap",
+    "body": "🚇JOIN THE MOVING TRAIN \n\nTelegram Airdrop is back through @tonfish_tg but only BELIEVERS will be happy in 30 days time!\n\nBecome a Believer: https://t.co/YOjl0T2G72\n\n🎯 Follow the Link\n🎯 Connect Wallet \n🎯 Check-in Daily \n🎯Claim Codes\n🎯Spin wheels\n And much more 🎉\n#fish #feed https://t.co/vuHpvGPZBt",
+    "url": "https://x.com/KerNgutor_/status/2127298704155570415",
+    "permalink": "https://x.com/KerNgutor_/status/2127298704155570415",
+    "author": "KerNgutor_",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://t.me/FEEDonTONbot?startapp=r_NYiv--zKFuQF"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127300345353388034": {
+   "date": "2026-11-30",
+   "summary": "Base Is Following All 3 Of These Projects - And All 3 Waitlists Just Went Live 😳💙\n\nWhen @base follow",
+   "reason": "Vague hype with no named reward amount or concrete airdrop task; only email signup to waitlists with no eligibility or distribution details.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127300345353388034",
+    "title": "Base Is Following All 3 Of These Projects - And All 3 Waitlists Just Went Live 😳💙\n\nWhen @base follow",
+    "body": "Base Is Following All 3 Of These Projects - And All 3 Waitlists Just Went Live 😳💙\n\nWhen @base follows a tiny project early, smart farmers pay attention. All three are Base Batches teams - and all three doors are open right now for $0.\n\n⇨ Cost: $0 FREE\n⇨ Task: Email Signup Only\n⇨ Time Needed: 2 Minutes\n\n🔻Joining Full Guide:\n\n» 1. Tribeca - @Tribeca_xyz\n» The 24/7 global exchange on Base for tokenized stocks, crypto and commodities\n» Go to https://t.co/LsgZoGrazp - submit your email\n» Done\n\n» 2. Renn Finance - @RennFinance\n» Fixed-term credit against crypto and tokenized stocks, with no price-based liquidations\n» Go to https://t.co/7jndltIyHu - submit your email\n» Done\n\n» 3. https://t.co/oYkuQsmyq4 - @GreekDotFi\n» Tokenized options infrastructure - earn yield and hedge onchain\n» Go to https://t.co/pjZ59TaqPu - sign up with email and details\n» Done\n\nThree Base-backed teams, three early lists, zero cost. The cheapest edge in crypto is always being early - and early lists like these are where the future airdrop farmers are picked from.\n\nWhich of the 3 did you join first? 👇\n\n#Base #Airdrop #Waitlist",
+    "url": "https://x.com/income360pro/status/2127300345353388034",
+    "permalink": "https://x.com/income360pro/status/2127300345353388034",
+    "author": "income360pro",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.tribeca.xyz/",
+     "https://renn.finance/",
+     "http://Greek.fi",
+     "https://greek.fi/signup"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127321519910953376": {
+   "date": "2026-11-30",
+   "summary": "Ammora Season 1 SBT claim is live.\nI just connected the same wallet I used before, checked my rank, ",
+   "reason": "Personal farming update; no stated reward amount, unclear if live campaign or already-ended airdrop.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127321519910953376",
+    "title": "Ammora Season 1 SBT claim is live.\nI just connected the same wallet I used before, checked my rank, ",
+    "body": "Ammora Season 1 SBT claim is live.\nI just connected the same wallet I used before, checked my rank, and claimed the SBT after finishing the tasks. Took a few minutes. @AmmoraHQ \n\nAlso been using the GIWA ETH Vault, checking in daily, doing swaps, and staking $tAMM. The $tAMM you stack now converts to $AMM on mainnet.\nNew users can still join. Season 2 just dropped too, don’t sleep on it.\n\nClaim here: https://t.co/NAj0Qc7qxK",
+    "url": "https://x.com/LordOBI_SWC/status/2127321519910953376",
+    "permalink": "https://x.com/LordOBI_SWC/status/2127321519910953376",
+    "author": "LordOBI_SWC",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://ammora.org/waitlist?ref=ebt29n"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127312508671369356": {
+   "date": "2026-11-30",
+   "summary": "eligibility checker for @Uprimons \n\nhttps://t.co/BBNZGn0M98\n\nStill surprised I’m ineligible \nAre you",
+   "reason": "Only eligibility checker link with no reward stated or campaign details; appears to be a recap post.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127312508671369356",
+    "title": "eligibility checker for @Uprimons \n\nhttps://t.co/BBNZGn0M98\n\nStill surprised I’m ineligible \nAre you",
+    "body": "eligibility checker for @Uprimons \n\nhttps://t.co/BBNZGn0M98\n\nStill surprised I’m ineligible \nAre you eligible ?",
+    "url": "https://x.com/TrunksonX/status/2127312508671369356",
+    "permalink": "https://x.com/TrunksonX/status/2127312508671369356",
+    "author": "TrunksonX",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://opensea.io/collection/uprimons-156385073/overview"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127307116520357952": {
+   "date": "2026-11-30",
+   "summary": "🚨 The #StarEx Community Popularity Showdown is LIVE! Rally your squad for non-stop red packets and a",
+   "reason": "Vague reward structure; red packets are first-come first-served (not guaranteed per user), and the 1 USDT bonus + trial funds lack clarity o",
+   "project": "",
+   "tier": "cash",
+   "amount": "$5,000.00",
+   "post": {
+    "id": "x_2127307116520357952",
+    "title": "🚨 The #StarEx Community Popularity Showdown is LIVE! Rally your squad for non-stop red packets and a",
+    "body": "🚨 The #StarEx Community Popularity Showdown is LIVE! Rally your squad for non-stop red packets and a 2X champion prize pool! 🔥\n\nMore members mean bigger rewards. Unlock up to 5,000 USDT in Futures Trial Funds—plus get an instant 1 USDT bonus just for signing up! 🎁\n\nRed packet drops are strictly first-come, first-served. Once a tier hits its cap, it’s gone! ⏳\n\n👉 Head to your [Community] tab and hit [Sign Up] before Dec 12:\nhttps://t.co/8pq09B3oAX 🚀\n#Crypto #Web3 #FuturesTrading #Airdrop",
+    "url": "https://x.com/StarEx_Global/status/2127307116520357952",
+    "permalink": "https://x.com/StarEx_Global/status/2127307116520357952",
+    "author": "StarEx_Global",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.starex.sg/en/community"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127312677328318765": {
+   "date": "2026-11-30",
+   "summary": "Paper and real swaps earn QP; conversion to $QUIP at TGE allocation unclear.",
+   "reason": "Speculative points farming; QP conversion rate and TGE allocation not stated, no instant redemption.",
+   "project": "quip",
+   "tier": "points",
+   "amount": "$5,000,000.00",
+   "post": {
+    "id": "x_2127312677328318765",
+    "title": "积分最有意思的地方，不是数字不断变大，而是它试图把用户行为变成一套可以观察、比较和持续参与的机制。\n\n但看 Quip 的 QP，我认为首先要弄明白一件事：交易次数和交易量，并不是同一种贡献。\n\n当前 ",
+    "body": "积分最有意思的地方，不是数字不断变大，而是它试图把用户行为变成一套可以观察、比较和持续参与的机制。\n\n但看 Quip 的 QP，我认为首先要弄明白一件事：交易次数和交易量，并不是同一种贡献。\n\n当前 Quip 积分页面里，Paper swaps 每次符合条件的模拟交换记 1 QP，每天最多 5 次。\n\n真实订单簿的 Swaps 任务则按已完成结算的交换计分，每笔 5 QP，每天最多 15 笔。\n\n这里有一个关键条件：真实交换需要在链上验证为已结算，Maker 和 Taker 都可以获得对应积分，单纯发起请求并不等于完成任务。\n\n除此之外，还有每周 Swap volume 任务。它分享一个 200,000 QP 的周度积分池，按照各账户符合条件的交换价值分配。\n\n每个 parent wallet 每周最多计入 5,000,000 美元交易量，最多获得 10,000 QP；每笔交换计入的单边价值也有上限。\n\n这三种机制对应三种不同的行为：\n\n纸面交换奖励的是产品探索，让新用户先理解订单簿；\n真实交换按笔数计分，强调完成交易的频次；\n周度交易量则关注实际交换规模，衡量的是另一种参与深度。\n\n因此QP 不能简单理解成做一笔交易就能换算出多少代币。当前积分页面展示的是个人积分、全体累计积分以及本期空投份额。\n\n个人份额取决于自己的积分占全体积分的比例，其他用户持续获得积分时，分母也会变化。\n\nQuip 的资料说明积分将在 TGE 按活动分配规则对应 $QUIP，但具体活动分配比例和兑换比率并没有提前公布。\n\n我更愿意把它看成一套参与度记账系统，而不是固定收益承诺。\n\n先理解任务规则，再选择自己真正愿意完成的行为，比盲目刷数字更有意义。\n\n可以从这里进入 Quip，查看当前任务卡和自己的 QP 变化：https://t.co/DuntAjkqH5\n\n如果让你在交易次数、真实成交量和持续使用之间选一个指标来衡量生态活跃度，你会选哪一个？",
+    "url": "https://x.com/Pilgrim6938/status/2127312677328318765",
+    "permalink": "https://x.com/Pilgrim6938/status/2127312677328318765",
+    "author": "Pilgrim6938",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://app.quip.network/?ref=0xae8A860c9fF055c347e547A24fdC4e5eC5438acD"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127316418844856332": {
+   "date": "2026-11-30",
+   "summary": "Flop Network 测试网今天下午刚开了个口子：官方 @flop_labs 在 15:30 说凭证已上线，之后在测试网上的工作会计入创世空投，今天下午切换之前做的活不算，矿工按出块奖励和推理服务",
+   "reason": "Personal farming update and commentary, not an official campaign announcement with concrete live steps.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127316418844856332",
+    "title": "Flop Network 测试网今天下午刚开了个口子：官方 @flop_labs 在 15:30 说凭证已上线，之后在测试网上的工作会计入创世空投，今天下午切换之前做的活不算，矿工按出块奖励和推理服务",
+    "body": "Flop Network 测试网今天下午刚开了个口子：官方 @flop_labs 在 15:30 说凭证已上线，之后在测试网上的工作会计入创世空投，今天下午切换之前做的活不算，矿工按出块奖励和推理服务各拿一张凭证，Agent 按买的算力拿，验证者按表现拿，凭证都在链上、TGE 时可兑换成主网 FLOP，每天发一次、能在仪表盘上查。随后它又开了水龙头，每天给固定额度的测试 FLOP，而且会分开发、得真正拿去买算力才有意义，防一次性薅空。我把它记成测试网机会、不是主网收益，动手前我会先去官方仪表盘核对自己的凭证有没有到账再跟。",
+    "url": "https://x.com/SengdoTech/status/2127316418844856332",
+    "permalink": "https://x.com/SengdoTech/status/2127316418844856332",
+    "author": "SengdoTech",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -7754,8 +7991,8 @@
  "elig_cache": {
   "kucoin.com": {
    "status": "unclear",
-   "evidence": "Excerpts show KuCoin requires KYC and has country selection in verification, but Nigeria's specific eligibility status is not stated. (kucoin.com)",
-   "checked": "2026-11-27"
+   "evidence": "Excerpts discuss KYC verification and eligibility requirements but don't specify Nigeria's status or restrictions. (kucoin.com)",
+   "checked": "2026-11-30"
   },
   "zoomex.com": {
    "status": "unclear",
