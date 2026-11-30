@@ -1231,6 +1231,83 @@
    "project": "moove",
    "summary": "Sign up with invite code, complete KYC (NIN/BVN), deposit $10.1+ via on-ramp; earn $6–$42 USDC instantly claimable.",
    "date": "2026-11-29"
+  },
+  "x_2127232021114372430": {
+   "author": "CoinstoreExc",
+   "source": "x",
+   "project": "coinstore",
+   "summary": "Spot trade MNR/USDT: new users earn up to $45, referrers earn $2 per friend, top traders earn up to $3,000. Nov 29–Dec 10.",
+   "date": "2026-11-30"
+  },
+  "x_2127243947252859255": {
+   "author": "Gate__Square",
+   "source": "x",
+   "project": "gate",
+   "summary": "Gate Square: post to earn; TOP 1 wins 50 USDT, new creators double points & bonus.",
+   "date": "2026-11-30"
+  },
+  "x_2127206120708317328": {
+   "author": "Lithos__x",
+   "source": "x",
+   "project": "gmgn",
+   "summary": "[Korea] Sign up, open futures account, earn 10–50 USDC free credit; trade to enter raffle for Apple products.",
+   "date": "2026-11-30"
+  },
+  "x_2127212256119398677": {
+   "author": "Basekx_Global",
+   "source": "x",
+   "project": "",
+   "summary": "Trade perpetuals daily: earn up to 24 USDT for check-ins; invite friends for 5 USDT + 3 USDT bonus each. Dec 1–12.",
+   "date": "2026-11-30"
+  },
+  "x_2127245608084033687": {
+   "author": "MS_Capitall",
+   "source": "x",
+   "project": "bingx",
+   "summary": "BingX Card: deposit ≥10 USDT ($100 voucher), trade futures ≥10 USDT ($100 voucher), spend card to earn tokens. Ends Nov 30.",
+   "date": "2026-11-30"
+  },
+  "x_2127211411969540135": {
+   "author": "Basekx_cn",
+   "source": "x",
+   "project": "unnamed",
+   "summary": "Sign in daily (10k USDT perpetual trade), earn up to 24 USDT; refer friends, earn 5 USDT each.",
+   "date": "2026-11-30"
+  },
+  "x_2127222338919797197": {
+   "author": "Mark87390491",
+   "source": "x",
+   "project": "ondoperpsextendedvariationalzestprotocolfloplabs",
+   "summary": "Ondo Perps: trade/hold/refer until S1 snapshot 11.30 23:59 UTC, claim 12/01+. Extended: TGE today, staking live. Variational: trading contest $50K pool, 32% allocation at Q4 TGE.",
+   "date": "2026-11-30"
+  },
+  "x_2127215685919260793": {
+   "author": "chengzi909",
+   "source": "x",
+   "project": "standx",
+   "summary": "StandX $DUSD airdrop (no lockup), connect eligible wallet to claim until Dec 31 15:00 UTC (Beijing time).",
+   "date": "2026-11-30"
+  },
+  "x_2127255308888371358": {
+   "author": "zhfeat521",
+   "source": "x",
+   "project": "openhype",
+   "summary": "Complete social tasks to claim free card pack on xLayer, sell for cash. 2-day limit.",
+   "date": "2026-11-30"
+  },
+  "x_2127251444046934254": {
+   "author": "CandaceJ47942",
+   "source": "x",
+   "project": "gatebinanceagentcards",
+   "summary": "Gate: 15–20 pts→0.017 QQQG or 100 USDT voucher tonight. Binance: hold ≥0.01 RLUSD, share 600k XRP by Dec 18. Agent Cards: season ends tonight, claim Dec 3.",
+   "date": "2026-11-30"
+  },
+  "x_2127198608265183692": {
+   "author": "00Q__",
+   "source": "x",
+   "project": "singo",
+   "summary": "Sign up to Singo messaging app, claim 1,000 $SINGO and 10 BTC lottery tickets.",
+   "date": "2026-11-30"
   }
  },
  "likes": [
@@ -1269,7 +1346,7 @@
  },
  "muted": [],
  "spend": {
-  "2026-11": 1.229132
+  "2026-11": 1.363214
  },
  "stats": {
   "2026-11-26": {
@@ -1299,6 +1376,13 @@
    "runs": 36,
    "ai": 0.307313,
    "tweets": 767
+  },
+  "2026-11-30": {
+   "alerts": 11,
+   "scanned": 234,
+   "runs": 1,
+   "ai": 0.134082,
+   "tweets": 188
   }
  },
  "history": [
@@ -1706,6 +1790,42 @@
   "moove.xyz": {
    "created": "2020-02-24",
    "checked": "2026-11-29"
+  },
+  "coinstore.com": {
+   "created": "2002-04-29",
+   "checked": "2026-11-30"
+  },
+  "basekx.com": {
+   "created": "2026-08-05",
+   "checked": "2026-11-30"
+  },
+  "mmix.io": {
+   "created": null,
+   "checked": "2026-11-30"
+  },
+  "bingx.com": {
+   "created": "2015-04-29",
+   "checked": "2026-11-30"
+  },
+  "bitcoin.com": {
+   "created": "2008-01-04",
+   "checked": "2026-11-30"
+  },
+  "playagentcards.com": {
+   "created": "2026-10-30",
+   "checked": "2026-11-30"
+  },
+  "ondoperps.xyz": {
+   "created": null,
+   "checked": "2026-11-30"
+  },
+  "standx.com": {
+   "created": "2008-12-31",
+   "checked": "2026-11-30"
+  },
+  "openhype.com": {
+   "created": "2020-03-06",
+   "checked": "2026-11-30"
   }
  },
  "commands_version": 4,
@@ -1791,8 +1911,8 @@
   "chengzi909": {
    "up": 0,
    "down": 0,
-   "alerts": 2,
-   "last": "2026-11-28"
+   "alerts": 3,
+   "last": "2026-11-30"
   },
   "kerngutor_": {
    "up": 0,
@@ -2049,8 +2169,8 @@
   "candacej47942": {
    "up": 1,
    "down": 0,
-   "alerts": 2,
-   "last": "2026-11-29"
+   "alerts": 3,
+   "last": "2026-11-30"
   },
   "yujuhao": {
    "up": 0,
@@ -2073,8 +2193,8 @@
   "mark87390491": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-28"
+   "alerts": 2,
+   "last": "2026-11-30"
   },
   "ji_shao4138": {
    "up": 0,
@@ -2543,6 +2663,54 @@
    "down": 0,
    "alerts": 1,
    "last": "2026-11-29"
+  },
+  "coinstoreexc": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
+  },
+  "gate__square": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
+  },
+  "lithos__x": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
+  },
+  "basekx_global": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
+  },
+  "ms_capitall": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
+  },
+  "basekx_cn": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
+  },
+  "zhfeat521": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
+  },
+  "00q__": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
   }
  },
  "watched": [],
@@ -6722,6 +6890,532 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2127260492867702872": {
+   "date": "2026-11-30",
+   "summary": "Be Part of CoinW's 10M $CWC Airdrop! 🚨\n\nYour CWL determines your share of the upcoming $CWC airdrop.",
+   "reason": "Airdrop allocation is proportional to points (CWL) earned, not a fixed per-user reward; speculative points farming.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$10,000,000.00",
+   "post": {
+    "id": "x_2127260492867702872",
+    "title": "Be Part of CoinW's 10M $CWC Airdrop! 🚨\n\nYour CWL determines your share of the upcoming $CWC airdrop.",
+    "body": "Be Part of CoinW's 10M $CWC Airdrop! 🚨\n\nYour CWL determines your share of the upcoming $CWC airdrop. The more CWL you accumulate, the larger your airdrop allocation.\n\nHere's how to earn CWL:\n\n1/ Trade Futures\nEarn CWL from eligible Futures trading losses.\n\n2/ Sign up\nNew users who deposit at least 20 USDT (net deposit) receive 500 CWL.\n\n3/ Invite friends\n➔ Earn 200 CWL when your friend trades 20 USDT in Spot.\n➔ Earn 300 CWL when your friend trades 300 USDT in Futures.\n➔ Get an additional 10% of their eligible CWL.\n\n📅 November 26 - December 10\n\nImportant 📢\nJoin the campaign through the event page before trading so your eligible activity gets counted.\n\nRegister your CoinW account:\nhttps://t.co/dcZIJQ4Utc\n\nJoin the event here:\nhttps://t.co/5q9P6Qxnhn",
+    "url": "https://x.com/0xArkane/status/2127260492867702872",
+    "permalink": "https://x.com/0xArkane/status/2127260492867702872",
+    "author": "0xArkane",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.coinw.com/en_US/register?r=26665269",
+     "https://www.coinw.com/help-center/announcement-center/event/latest-event/2026-11-24/cwl-mining-season/8243"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127238828574527931": {
+   "date": "2026-11-30",
+   "summary": "👀 Don’t miss the next Web3 opportunity!\n\n🚀 Join @MMIX_io and explore the RWA ecosystem.\n\n💎 Complete ",
+   "reason": "Vague points/airdrop with no reward amount, distribution date, or concrete eligibility steps stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127238828574527931",
+    "title": "👀 Don’t miss the next Web3 opportunity!\n\n🚀 Join @MMIX_io and explore the RWA ecosystem.\n\n💎 Complete ",
+    "body": "👀 Don’t miss the next Web3 opportunity!\n\n🚀 Join @MMIX_io and explore the RWA ecosystem.\n\n💎 Complete tasks\n🔥 Earn points\n🤝 Invite friends\n🌐 Be part of the growing MMIX community!\n\nStart here 👇\nhttps://t.co/NDEJYJAooV\n\n#MMIX #RWA #Web3 #Crypto #Airdrop https://t.co/yOfOuEkMGD",
+    "url": "https://x.com/anandsolanki09/status/2127238828574527931",
+    "permalink": "https://x.com/anandsolanki09/status/2127238828574527931",
+    "author": "anandsolanki09",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://hub.mmix.io/points?referral_code=CUER1DWN"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127233812299972818": {
+   "date": "2026-11-30",
+   "summary": "🏙️ MMIX – Bringing Real-World Assets to Blockchain!\n\nMost blockchains focus on digital assets, but w",
+   "reason": "Points farming with no stated conversion rate or instant redemption; speculative airdrop eligibility only.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127233812299972818",
+    "title": "🏙️ MMIX – Bringing Real-World Assets to Blockchain!\n\nMost blockchains focus on digital assets, but w",
+    "body": "🏙️ MMIX – Bringing Real-World Assets to Blockchain!\n\nMost blockchains focus on digital assets, but what about real estate, businesses and financial assets?\n\nMMIX is building a permissioned, EVM-compatible Layer 1 blockchain focused on bringing Real-World Assets (RWA) and business applications on-chain.\n\nIts goal is to connect traditional business activities with blockchain technology through compliance-focused infrastructure.\n\n🚀 Main Use Cases\n\n- 🏠 RWA Tokenization: Bringing real-world assets on-chain.\n- 🏢 Business Applications: Supporting financial and commercial use cases.\n- 🔐 On-Chain Compliance: Integrating compliance into blockchain applications.\n- ⚙️ EVM Compatibility: Making it easier for Ethereum developers to build on MMIX.\n\n📝 How to Join & Earn MMIX Points\n\n🔗 Join here: https://t.co/x5gKXmQ2Hn\n\n1. Open the MMIX Points Hub.\n2. Connect your X account and EVM wallet.\n3. Follow MMIX on X and join its Discord and Telegram.\n4. Complete available social and campaign tasks.\n5. Check in daily to earn 5 points.\n6. Publish a weekly quality post tagging @MMIX_io for 100 points.\n7. Invite friends to earn referral rewards.\n\n🎁 Points & Rewards\n\n- Daily check-in: 5 points.\n- Weekly X post: 100 points.\n- Referral rewards: 20% of direct referrals' earnings and 5% from their referrals.\n- Eligible new referrals receive 200 XP.\n\nMMIX Points Program offers potential eligibility for future airdrop and NFT opportunities. Rewards are not guaranteed.\n\nI'm exploring MMIX to learn more about its RWA ecosystem and contribute early! 🌱\n\n#MMIX #RWA #Blockchain #Web3 #Crypto #Airdrop",
+    "url": "https://x.com/khanusman26541/status/2127233812299972818",
+    "permalink": "https://x.com/khanusman26541/status/2127233812299972818",
+    "author": "khanusman26541",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://hub.mmix.io/points?referral_code=6ISLOVCQ"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127192243555774628": {
+   "date": "2026-11-30",
+   "summary": "Connect wallet to Zeru, preview points (50 zaps) but no stated payout or airdrop claim live.",
+   "reason": "50 Zaps described as points preview, not a payout; speculative airdrop potential with no instant conversion or stated distribution.",
+   "project": "zeru",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127192243555774628",
+    "title": "Ten wallets can share one Zaps account and one welcome bonus.\n\nI pasted a public wallet address into",
+    "body": "Ten wallets can share one Zaps account and one welcome bonus.\n\nI pasted a public wallet address into the @zerufinance checker. It showed 50 welcome zaps before sign-in.\nThe small print: once per account, not per wallet.\n\nYou can link up to 10 wallets so Zaps can read activity across the addresses you already use.\nThat gives the app more history to read without turning each address into another welcome claim.\n\n50 was the result for one wallet. A preview is points, not a payout or a promised airdrop.\n\n#ZeruAI #Zaps #Hyperliquid #DeFi #Airdrop #zScore\n\nCheck your wallet: https://t.co/Qt596ruHsy",
+    "url": "https://x.com/CoderJunkie/status/2127192243555774628",
+    "permalink": "https://x.com/CoderJunkie/status/2127192243555774628",
+    "author": "CoderJunkie",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://zaps.markets/zscore"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127171665910014287": {
+   "date": "2026-11-30",
+   "summary": "Provide feedback on Callit platform; share 4 SOL pool (~$300) across 30 users plus 100 points for first 100 users.",
+   "reason": "Pool-based giveaway (4 SOL shared across 30 users, ~$300 total, not per-user amount); speculative points farming with vague weighting.",
+   "project": "callit",
+   "tier": "cash",
+   "amount": "$300.00",
+   "post": {
+    "id": "x_2127171665910014287",
+    "title": "Giveaway update.\n\nRound 1 has ended and it taught us something: most of the replies weren't people. ",
+    "body": "Giveaway update.\n\nRound 1 has ended and it taught us something: most of the replies weren't people. Recycled feedback, empty wallets, zero activity on the product. We're not rewarding that.\n\nHere's what happens next:\n\n*Genuine users from round 1 have been identified. Rewards start going out tomorrow, points first, SOL after.\n*The giveaway is extended to Wednesday.\n*The pool is now 4 SOL (~$300), shared across 30 users.\n*The first 100 new users get +100 points. That's already running.\n\nPoints are how Callit measures who actually showed up early. They feed directly into what we're coming next. Treat them accordingly.\n\nTo qualify: use https://t.co/M2cKArP5Zd and tell us what's working, what's broken, what's missing. Specific feedback gets noticed. On-platform activity gets weighted.\n\nWe review every calls, wallet, profile, and every reply made on callit ourselves.",
+    "url": "https://x.com/CallitdotBuzz/status/2127171665910014287",
+    "permalink": "https://x.com/CallitdotBuzz/status/2127171665910014287",
+    "author": "CallitdotBuzz",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://callit.buzz"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127264176246792531": {
+   "date": "2026-11-30",
+   "summary": "Connect X, complete tasks on MemeBitcoin; claim points and tokens after TGE (future distribution).",
+   "reason": "Speculative airdrop: points and token distribution only after TGE (future event), not live or claimable now.",
+   "project": "memebitcoin",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127264176246792531",
+    "title": "New #airdrop: MemeBitcoin (Raised 8M &amp; For All)\nReward: Points &amp; Token (Confirmed)\nNews: Rai",
+    "body": "New #airdrop: MemeBitcoin (Raised 8M &amp; For All)\nReward: Points &amp; Token (Confirmed)\nNews: Raised8M, M2M Capital\nDistribution date: After TGE\n\n🔗Airdrop Link: https://t.co/cNRfehhMhF\n\n1: Connect X and open your pack, Click alliance and complete task\n2: Claim your pack",
+    "url": "https://x.com/Vikrams52923091/status/2127264176246792531",
+    "permalink": "https://x.com/Vikrams52923091/status/2127264176246792531",
+    "author": "Vikrams52923091",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://raffle.memebitcoin.org"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127222943277346959": {
+   "date": "2026-11-30",
+   "summary": "🔥 @zayrotrade Testnet – Chance to win up to $30 Reward! 😍\n\n🎁 You can earn Points and Rewards by part",
+   "reason": "Vague reward cap ('up to $30'), points-based with no instant conversion or stated token amount, unclear if actually live.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$30.00",
+   "post": {
+    "id": "x_2127222943277346959",
+    "title": "🔥 @zayrotrade Testnet – Chance to win up to $30 Reward! 😍\n\n🎁 You can earn Points and Rewards by part",
+    "body": "🔥 @zayrotrade Testnet – Chance to win up to $30 Reward! 😍\n\n🎁 You can earn Points and Rewards by participating in this Testnet Event for free.\n\n🔗 https://t.co/rgSye2OJet\n\n🚰 Testnet Faucet: \nhttps://t.co/GXG85WpEfU\n\nHow to participate:\n\n• Enroll from the given link.\n• Connect Wallet.\n• Claim Testnet Tokens from Faucet.\n• Open Dashboard.\n• Create Trading Account and Set Username.\n• Complete Tasks in Points Section.\n• Spin Roulette and Win Rewards.\n\n🎯 Important Information:\n\n• 500 Points will be required for 1 Spin.\n• At least 1 Trade Settlement must be completed.\n• You can use Tokens received from Faucet to complete Trade.\n\n🚀 Explore Testnet and start collecting Points and Rewards!\n\n Follow for more updates: https://t.co/B3dETAy6wt",
+    "url": "https://x.com/alamingpt/status/2127222943277346959",
+    "permalink": "https://x.com/alamingpt/status/2127222943277346959",
+    "author": "alamingpt",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://zayro.trade/?ref=b21f3059",
+     "https://faucet.giwa.io/",
+     "https://t.me/drop_channelX"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127219384339075350": {
+   "date": "2026-11-30",
+   "summary": "☠️ CeraBree Airdrop is LIVE! 🪂\n\n💰 $1.2M Funding Raised!\n\n✅ Connect Wallet &amp; Join\n✅ Complete Soci",
+   "reason": "No concrete reward amount stated, points-based with no conversion rate, 'potential rewards' is speculative.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$1,200,000.00",
+   "post": {
+    "id": "x_2127219384339075350",
+    "title": "☠️ CeraBree Airdrop is LIVE! 🪂\n\n💰 $1.2M Funding Raised!\n\n✅ Connect Wallet &amp; Join\n✅ Complete Soci",
+    "body": "☠️ CeraBree Airdrop is LIVE! 🪂\n\n💰 $1.2M Funding Raised!\n\n✅ Connect Wallet &amp; Join\n✅ Complete Social Tasks\n✅ Daily Check-in &amp; Earn Points\n\n🔥 More Points = More Potential Rewards!\n\nDon't miss out 👀👇\nhttps://t.co/cusomfo5hf https://t.co/VIAkuPc0xF",
+    "url": "https://x.com/Zyra_Eth/status/2127219384339075350",
+    "permalink": "https://x.com/Zyra_Eth/status/2127219384339075350",
+    "author": "Zyra_Eth",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://hub.cerebree.com?invite_code=9LFunKkR"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127218702630392110": {
+   "date": "2026-11-30",
+   "summary": "☠️ CeraBree Airdrop is LIVE! 🪂\n\n💰 $1.2M Funding Raised!\n\n✅ Connect Wallet &amp; Join\n✅ Complete Soci",
+   "reason": "Points-based with no stated conversion rate or instant redemption; 'potential rewards' is speculative.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$1,200,000.00",
+   "post": {
+    "id": "x_2127218702630392110",
+    "title": "☠️ CeraBree Airdrop is LIVE! 🪂\n\n💰 $1.2M Funding Raised!\n\n✅ Connect Wallet &amp; Join\n✅ Complete Soci",
+    "body": "☠️ CeraBree Airdrop is LIVE! 🪂\n\n💰 $1.2M Funding Raised!\n\n✅ Connect Wallet &amp; Join\n✅ Complete Social Quests\n✅ Daily Check-in &amp; Earn Points\n\nMore points = More potential rewards! 👀\n\n🚀 Don't miss this opportunity!\n\n🔗 Join Now: https://t.co/W0zYGxEWuv https://t.co/I0Q2JVi0Sl",
+    "url": "https://x.com/zencryptohq_24/status/2127218702630392110",
+    "permalink": "https://x.com/zencryptohq_24/status/2127218702630392110",
+    "author": "zencryptohq_24",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://hub.cerebree.com?invite_code=9LFunKkR"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127199139377426853": {
+   "date": "2026-11-30",
+   "summary": "I know it’s been a while since I brought you guys any Gem but I found one so let’s do this.\n\nIntrodu",
+   "reason": "Points farming (RP) with no token or airdrop officially announced; poster explicitly states 'RP are just points for now'—speculative.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$1.00",
+   "post": {
+    "id": "x_2127199139377426853",
+    "title": "I know it’s been a while since I brought you guys any Gem but I found one so let’s do this.\n\nIntrodu",
+    "body": "I know it’s been a while since I brought you guys any Gem but I found one so let’s do this.\n\nIntroducing @raycashxyz  \nA private beta powered by @zama  self-custody, confidential balances, and fiat/crypto payments in one place.\n\nRight now most people are still using three separate things to spend: a wallet for crypto, a bank for day-to-day, and a transfer app in between. On-chain balances and amounts stay public. Raycash is trying to fix that.\n\nYou wrap USDC 1:1 into confidential tokens (Zama’s FHE). Balances and payment amounts stay encrypted on Ethereum. You still control the keys. Gas is handled for you. Yield comes through Morpho. Fiat on/off ramps + Raycard in the works.\n\nPrivate beta is already live on Ethereum mainnet. Waitlist is past 100k.\n\nNo deposit. No complicated setup. Just complete tasks and collect Raycash Points (RP).\n\n5 simple tasks = 500 RP  \n- Follow on X → 100 RP  \n- Join the waitlist → 100 RP  \n- Subscribe to the newsletter → 100 RP  \n- Post about Raycash → 100 RP  \n- Join Telegram → 100 RP  \n\nBonus video post = +500 RP. Referrals = +120 RP each.\n\nHow to get started:\n\nVisit: https://t.co/jYTPdqT1Rr\n\n1. Sign up with your email.  \n2. Connect your X and Telegram.  \n3. Complete the tasks.  \n4. Collect your RP.  \n5. Check back for new missions.\n\n⚠️ No token or airdrop has been officially announced. RP are just points for now. Treat it as early activity.\n\nRemember, always DYOR…🫡  \nI spot gold, you check and thank me later.🤝\n\nAre you collecting RP? 👇",
+    "url": "https://x.com/Opiwixzy1/status/2127199139377426853",
+    "permalink": "https://x.com/Opiwixzy1/status/2127199139377426853",
+    "author": "Opiwixzy1",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.raycash.xyz/r/QV4W5X"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127259821028389151": {
+   "date": "2026-11-30",
+   "summary": "🪂 Start Farming → Polyester Testnet\n\n▸ No referral required.\n▸ No real money required.\n▸ 100% free t",
+   "reason": "Testnet farming with paper assets (no real value); no airdrop confirmed, only speculative 'in the works' giveaways.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127259821028389151",
+    "title": "🪂 Start Farming → Polyester Testnet\n\n▸ No referral required.\n▸ No real money required.\n▸ 100% free t",
+    "body": "🪂 Start Farming → Polyester Testnet\n\n▸ No referral required.\n▸ No real money required.\n▸ 100% free to explore.\n\nI’ve discovered @polyester which offers much more to explore than just basic trading.\n\nIt is building a multi chain order book DEX where you can trade and lend native assets.\n\nInstructions to get started:\n\n→ Goto: https://t.co/m2TA66w9GC\n→ Connect your wallet and create a Polyester account.\n→ Claim free \"paper\" assets like BTC, USDT and USDC.\n→ You can claim them again every 24 hours.\n→ Obtain testnet tokens such as BTC, XRP, LTC, DOGE, BCH and ZEC from official faucets.\n→ Deposit these assets into Polyester and explore the spot markets.\n→ Try out various order types, trading tools and sub accounts.\n→ Test transfers between accounts as well as withdrawals to external wallets.\n→ Explore its support for 16+ chains and continue testing the various features available.\n\nAdditional Opportunity:\n\nTrading competitions, giveaways and community events with real crypto rewards are also in the works.\n\nNo airdrop has been confirmed yet. Paper assets and testnet tokens have no real monetary value.\n\nI’ve added Polister to my daily testnet routine.\n\nDYOR. NFA.\n\nAre you exploring it too?",
+    "url": "https://x.com/0xSibzb/status/2127259821028389151",
+    "permalink": "https://x.com/0xSibzb/status/2127259821028389151",
+    "author": "0xSibzb",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://testnet.polyester.com/markets/spot"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127241390468087980": {
+   "date": "2026-11-30",
+   "summary": "Sign up, complete tasks, withdraw PEX to Web3 wallet instantly.",
+   "reason": "Vague reward amount (no specific PEX quantity stated), resembles disliked pattern of task-based airdrop with unclear allocation.",
+   "project": "pexelexchange",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127241390468087980",
+    "title": "Just joined the PEXEL Exchange airdrop - free PEX for completing simple tasks, withdraws instantly t",
+    "body": "Just joined the PEXEL Exchange airdrop - free PEX for completing simple tasks, withdraws instantly to any Web3 wallet. Sign up here: https://t.co/SEa72MVqVF #PEXELExchange #PEX #Airdrop #Web3 #Trading",
+    "url": "https://x.com/MasukKuran/status/2127241390468087980",
+    "permalink": "https://x.com/MasukKuran/status/2127241390468087980",
+    "author": "MasukKuran",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://pexelexchange.com/register?ref=26039985"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127220421196206358": {
+   "date": "2026-11-30",
+   "summary": "Follow, repost, post; earn 35 $PEX, withdraw instantly.",
+   "reason": "Exact reward stated (35 PEX) but matches disliked alert pattern: simple social tasks with instant withdrawal, low task barrier resembles sca",
+   "project": "pexelexchange",
+   "tier": "airdrop",
+   "amount": "$35.00",
+   "post": {
+    "id": "x_2127220421196206358",
+    "title": "PEXEL Exchange airdrop is live and the tasks are quick - follow, repost, post, done. 35 $PEX on the ",
+    "body": "PEXEL Exchange airdrop is live and the tasks are quick - follow, repost, post, done. 35 $PEX on the table for a few minutes of work. Sign up here: https://t.co/6lMnUbn10u #PEXELExchange #PEX #Airdrop #Web3 #Trading",
+    "url": "https://x.com/BolaDadar/status/2127220421196206358",
+    "permalink": "https://x.com/BolaDadar/status/2127220421196206358",
+    "author": "BolaDadar",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://pexelexchange.com/register?ref=54938088"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127158608521548112": {
+   "date": "2026-11-30",
+   "summary": "Complete testnet tasks, spin Roulette for $10–$30 USDC (lucky draw, 500 pts per spin).",
+   "reason": "Roulette/lucky draw with prize pool ($10–$30 USDC from a pool), not a guaranteed per-user reward; matches disliked pattern of speculative te",
+   "project": "zayro",
+   "tier": "cash",
+   "amount": "$30.00",
+   "post": {
+    "id": "x_2127158608521548112",
+    "title": "🚨 FREE $10–$30 USDC REWARDS — ZAYRO ROULETTE!\n\nYou could win real USDC by completing free testnet ac",
+    "body": "🚨 FREE $10–$30 USDC REWARDS — ZAYRO ROULETTE!\n\nYou could win real USDC by completing free testnet activities and spinning the Zayro Roulette!\n\n💸 Cost: 100% FREE to try\n🎯 Cost per spin: 500 points\n💰 Potential prizes: $10–$30 USDC\n\n🔗 **START HERE:**\nhttps://t.co/9iu7PF9XLF\n\n🔥 **REPORTED REMAINING PRIZES**\n\n→ $30 USDC: 70+ prizes\n→ $10 USDC: 200+ prizes\n\n**HOW TO PARTICIPATE**\n\n1️⃣ Register using the link above\n2️⃣ Connect your testnet wallet\n3️⃣ Claim free Sepolia ETH from the faucet\n4️⃣ Deposit testnet funds and start trading\n5️⃣ Complete daily and weekly missions\n6️⃣ Accumulate at least 500 points\n7️⃣ Open Roulette and spin!\n\n🔗 **FREE FAUCET:**\nhttps://t.co/FIqrCbOvqH\n\n💎 **WHY I'M FARMING ZAYRO**\n\nInstead of simply accumulating points for potential future rewards, Zayro offers participants a chance to win real USDC through its Roulette campaign.\n\nNo real trading capital is required for the testnet.\n\n👇 Have you won anything from Zayro Roulette yet?\n\n#Airdrop #Zayro",
+    "url": "https://x.com/DevonMMurray/status/2127158608521548112",
+    "permalink": "https://x.com/DevonMMurray/status/2127158608521548112",
+    "author": "DevonMMurray",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://zayro.trade/?ref=215de28a",
+     "https://faucet.giwa.io/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127231391121432728": {
+   "date": "2026-11-30",
+   "summary": "[PopDEX] Trade, earn PopTickets (bonus 1:1), invite 3+ users (share $3k pool), or rank on leaderboard (top 5 get $1k each).",
+   "reason": "Pool-based leaderboard and referral offers with unclear exact payouts; Early Bird bonus is 'limited supply' (not every user gets stated amou",
+   "project": "popdex",
+   "tier": "cash",
+   "amount": "$490,000.00",
+   "post": {
+    "id": "x_2127231391121432728",
+    "title": "Yesterday I got 24 tickets for $490k volume on @popdex_\n\nToday the Closed Beta retro bonus dropped a",
+    "body": "Yesterday I got 24 tickets for $490k volume on @popdex_\n\nToday the Closed Beta retro bonus dropped and I got 70 more 🎟️\n\nAlmost 4x just for being early. Not many teams take care of their OGs like this.\n\nNow it's the new users' turn, and the rewards are wild 👇\n\n1. Early Bird Bonus: 2,000 PopTickets\n→ Earn 1 PopTicket, get 1 free. Earn 5, get 5 free\n→ PopTicket holders share 40% of platform fees in MegaPop, a pool of about $150k\n→ Limited supply, first come first served\n2. Invite & Earn: $5,000 USDT\n→ Invite 3+ valid users and claim $10 (from a $2k pool, first come first served)\n→ The other $3k is split by your share of valid invites\n3. Leaderboard Challenge: $12,000 USDT\n→ Top 5: $1,000 each\n→ Top 6–10: $500 each\n→ Top 11–20: $150 each\n→ Top 21–50: $100 each\nOnly for addresses trading on PopDEX for the first time.\n\nEarly users already got paid. If you're still on the sidelines, this is your early 👀\nhttps://t.co/273dqv9OZZ",
+    "url": "https://x.com/asyndefi/status/2127231391121432728",
+    "permalink": "https://x.com/asyndefi/status/2127231391121432728",
+    "author": "asyndefi",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://app.popdex.xyz/en/tools/app-launch?referralCode=REBATE"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127199171178303521": {
+   "date": "2026-11-30",
+   "summary": "[Genesis Airdrop] New users claim 1,000 $SINGO + 10 BTC lottery tickets; existing users earn 200 daily (limited, first come first served).",
+   "reason": "No concrete steps, unclear if claim is live now or when, 'limited first come first served' means not all users eligible for stated 1,000 tok",
+   "project": "singo",
+   "tier": "cash",
+   "amount": "$1,000,000.00",
+   "post": {
+    "id": "x_2127199171178303521",
+    "title": "🚀 Web3 meets privacy with $SINGO!\n\nSingo is celebrating its Genesis Airdrop with a massive 1,000,000",
+    "body": "🚀 Web3 meets privacy with $SINGO!\n\nSingo is celebrating its Genesis Airdrop with a massive 1,000,000 $SINGO reward pool.\n\nNew users can claim 1,000 $SINGO and 10 free BTC lottery tickets, while existing users can earn 200 $SINGO through daily participation.\n\nRewards are limited and available on a first come, first served basis.\n\nExplore the app and check the original post to participate!\n\n🌐 https://t.co/PO0SMqwunx\n\n#SINGO #Web3 #Airdrop #Polygon #ad",
+    "url": "https://x.com/0o20_/status/2127199171178303521",
+    "permalink": "https://x.com/0o20_/status/2127199171178303521",
+    "author": "0o20_",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://singo.fans"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127196866966086096": {
+   "date": "2026-11-30",
+   "summary": "termix x 42 is live and there is a $500 pool on the table \n\nquick rundown:\n>> @termix_ai is where ag",
+   "reason": "Prize pool split by leaderboard rank; not every user gets a stated amount.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$500.00",
+   "post": {
+    "id": "x_2127196866966086096",
+    "title": "termix x 42 is live and there is a $500 pool on the table \n\nquick rundown:\n>> @termix_ai is where ag",
+    "body": "termix x 42 is live and there is a $500 pool on the table \n\nquick rundown:\n>> @termix_ai is where agents get hired and paid onchain\n>> @42space is where you trade open markets on crypto and real-world events\n>> now they're linked, so the money you earn can go straight into trades\n\nthe trading challenge runs until dec 10, 11am wat\n\nhow to get in : \n\n>> claim 1 of 100 slots with a termix wallet linked to your x account (first come first served)\n\n>> trade at least 20 usdt in valid volume on 42. do it yourself or let your agent do it\n\n>> follow @42space + @termix_ai\n\n>> submit proof within 72 hours of claiming, or you lose the slot\n\nthe payout:\n>> every eligible slot gets 0.5 usdt\n>> top 20 by volume get extra: 1st takes 100 usdt + 100 tp, and 11th–20th get 12 usdt + 12 tp each\n>> wash trading doesn't count. only real volume does\n>> rewards go to the wallet you claimed with, so don't switch wallets\n\n20 usdt of volume puts you on a usdt + tp leaderboard before tge. \n\nare you going for top 20, or just grabbing a slot?",
+    "url": "https://x.com/XammieCrypt/status/2127196866966086096",
+    "permalink": "https://x.com/XammieCrypt/status/2127196866966086096",
+    "author": "XammieCrypt",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127223801851392178": {
+   "date": "2026-11-30",
+   "summary": "每日一个Web3潜力项目推荐（2026.11.30）                    \n点个关注！每日更新哦😄       \n\n GTE（Global Token Exchange） @GTE_",
+   "reason": "Vague project recommendation with testnet tasks mentioned but no concrete steps, reward amount, or live claim date.",
+   "project": "gte",
+   "tier": "airdrop",
+   "amount": "$25,000,000.00",
+   "post": {
+    "id": "x_2127223801851392178",
+    "title": "每日一个Web3潜力项目推荐（2026.11.30）                    \n点个关注！每日更新哦😄       \n\n GTE（Global Token Exchange） @GTE_",
+    "body": "每日一个Web3潜力项目推荐（2026.11.30）                    \n点个关注！每日更新哦😄       \n\n GTE（Global Token Exchange） @GTE_XYZ  \n\n简要描述：高性能CLOB DEX（自称“最快DEX”），支持spot/perps/股票等，非托管。正构建自有链，解决链上交易延迟与CEX体验差距。\n\n热度原因：Paradigm独家领投1500万美元Series A（总融资约2500万美元，含Maven 11、Wintermute等）；测试网曾吸引大量用户，现聚焦自有链与产品。早期阶段高潜力。\n\n参与方式：关注官方测试网/任务（faucet、swap、LP、交易等），持续互动。官方：https://t.co/VxTyaOs6vE / https://t.co/TyAQjrBIhL。\n\n风险评估：自有链进度不确定，积分/空投规则未完全公开；从MegaETH转向自有链有执行风险。\n  #空投 #潜力项目 #Web3‌‌",
+    "url": "https://x.com/devin1278/status/2127223801851392178",
+    "permalink": "https://x.com/devin1278/status/2127223801851392178",
+    "author": "devin1278",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://gte.xyz",
+     "http://docs.gte.xyz"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127217557686137312": {
+   "date": "2026-11-30",
+   "summary": "这段时间我一直在关注 @primus_labs  \n\n现在区块链项目不少，但真正让我觉得有实际应用价值的方向，还是链上隐私和数据验证。\n\n为什么这么说？\n\n我们都知道，公链最大的特点就是公开透明。任何",
+   "reason": "Long-form article about Primus Labs technology and vision with no current earning steps, tasks, or airdrop campaign mentioned.",
+   "project": "primoslabs",
+   "tier": "airdrop",
+   "amount": "$6,500,000.00",
+   "post": {
+    "id": "x_2127217557686137312",
+    "title": "这段时间我一直在关注 @primus_labs  \n\n现在区块链项目不少，但真正让我觉得有实际应用价值的方向，还是链上隐私和数据验证。\n\n为什么这么说？\n\n我们都知道，公链最大的特点就是公开透明。任何",
+    "body": "这段时间我一直在关注 @primus_labs  \n\n现在区块链项目不少，但真正让我觉得有实际应用价值的方向，还是链上隐私和数据验证。\n\n为什么这么说？\n\n我们都知道，公链最大的特点就是公开透明。任何人都可以查看链上地址的余额、交易记录、资金流向，甚至可以通过这些数据分析一个账户的投资策略。\n\n对普通用户来说，这可能没什么问题，但如果换成机构、做市商、基金或者企业财务部门，情况就不一样了。\n\n想象一下，你管理着一笔上千万美元的资金，每次交易、仓位变化和资金调配都能被竞争对手实时观察，这显然不是一件好事。\n\n所以我一直觉得，区块链要真正进入传统金融领域，隐私是绕不开的一关。\n\n公开透明和金融隐私，其实并不冲突\n\n目前市场上的解决方案，大致有两个方向。\n\n一种是完全透明，所有交易数据公开，方便任何人审计和验证，但用户没有多少隐私。\n\n另一种是通过混币器或者隐私链隐藏交易信息，虽然保护了隐私，却可能增加审计、监管和资产验证的难度。\n\n我认为这两种方式都不够理想。\n\n真正需要的不是把所有信息都公开，也不是把所有信息都藏起来，而是让该保密的信息保密，该验证的信息依然能够验证。\n\n比如，你不想让别人知道自己的具体资产余额，但你可以证明自己确实拥有足够的资产。\n\n你不想公开整个资金运作策略，但第三方依然能够验证储备是否真实、资金是否充足。\n\n这才是机构金融真正需要的隐私。\n\n而 Primus 想做的，就是解决这个问题。\n\nPrimus 到底在做什么？\n\nPrimus Labs  前身是 PADO，主要定位是面向链上金融和 AI Agent 经济的隐私与验证基础设施。\n\n它不是重新建立一条公链，而是希望把隐私计算和数据验证能力接入现有区块链生态，目前重点布局 BNB Chain。\n\n它的核心技术主要有两个：zkTLS 和 FHE。\n\n1. zkTLS：证明数据真实，但不交出原始信息\n\n简单理解，就是让用户能够证明某些数据确实来自指定网站或者 API，而且没有被篡改。\n\n例如，你想证明自己在某个交易平台拥有一定资产，或者证明某个社交账号确实属于自己。\n\n传统方式可能需要提交截图、账户信息，甚至暴露更多隐私。\n\n通过 zkTLS，可以在不直接公开原始数据的情况下生成相应证明。\n\n我觉得这个技术很有实际意义。\n\n因为 Web2 里有大量真实数据，比如银行账户、交易所余额、社交账号和用户身份，这些数据本来就有价值，只是很难安全地带到链上。\n\nzkTLS 做的事情，就是让这些数据能够被验证和使用，同时尽可能减少隐私泄露。\n\n2. FHE：数据加密之后，依然可以计算\n\n另一个重点是 FHE，也就是全同态加密。\n\n这个概念听起来比较复杂，但可以简单理解为：数据即使处于加密状态，也能够直接进行计算。\n\n比如余额、转账金额和收益分配，都可以在加密状态下完成，不需要先把数据解密给计算节点。\n\n这样一来，外部观察者看到的就不再是用户具体的资产和交易金额。\n\nPrimus 还结合 zkFHE 等技术，尝试让这些计算结果具备可验证性。\n\n在我看来，zkTLS 解决的是数据来源是否可信，FHE 解决的是数据使用过程中如何保护隐私。\n\n两者结合，才有机会把真正有价值的隐私金融应用做起来。\n\n产品已经开始落地，不只是讲故事\n\n我比较看重 Primus 的一点，是它并不只是停留在技术概念上，目前已经有一些实际产品和合作。\n\n1. Confidential Vault\n\n这是 Primus 比较值得关注的产品。\n\n用户可以把稳定币转换成加密资产形式，再存入 Vault，参与收益产品或者进行私密转账。\n\n整个过程中，用户的具体仓位和金额不会像普通公链交易那样直接暴露。\n\n部分结算还采用批次处理的方式，进一步降低外部观察者通过交易时间和金额追踪个人资金的可能性。\n\n对于不希望公开资金规模和操作习惯的用户来说，这类产品确实有需求。\n\n2. Proof of Reserves\n\n储备证明也是一个很重要的应用场景。\n\n尤其是交易平台、稳定币和各种金融协议，用户最关心的问题之一就是：你说自己有这么多储备，究竟是不是真的？\n\nPrimus 与 Unitas、Brevis 等项目合作，通过 zkTLS 获取链上和链下数据，再结合 zkVM 等技术进行验证和计算。\n\n据项目披露，相关合作已经完成数千万美元级别的储备验证，储备率超过100%。\n\n这里我觉得最有价值的不是简单公布一个数字，而是让外部能够验证数字是否真实，同时不必把所有敏感运营信息都公开。\n\n3. AlphaNet\n\nAlphaNet 则更偏向普通用户参与。\n\n用户可以通过浏览器扩展，验证社交账号和部分 Web2 身份信息，生成对应的 zkTLS 证明。\n\n这些证明可以用于后续的链上身份、声誉和积分体系。\n\n如果后续 Agent 经济继续发展，我认为这种身份验证能力也会有更多应用空间。\n\n毕竟未来不只是人与人交互，AI Agent 之间也需要判断对方是谁、是否可信，以及是否具备履约能力。\n\n为什么我会继续关注 Primus？\n\n除了产品本身，我也会关注项目背后的资金和生态资源。\n\n目前 Primus 已经获得多轮融资支持。\n\n2025 年 Pre-seed 和 Seed 阶段累计融资约650万美元，参与机构包括 Dispersion Capital、Symbolic Capital、VanEck，以及 Samsung Next、Alchemy、Maelstrom、Amber Group 等。\n\n2026 年，项目又获得 YZi Labs 投资，并进入其孵化计划。\n\n从融资背景来看，Primus 获得了一些有实力的机构和生态资源支持。\n\n另外，它的方向也比较明确：\n\n机构金融需要保护交易策略和资产信息。\n\nDeFi 需要在隐私和可验证性之间找到平衡。\n\nAI Agent 需要可靠的数据来源和身份验证。\n\nWeb2 数据进入 Web3，需要解决真实性和隐私问题。\n\n这些需求不是短期炒作出来的，而是随着链上金融发展逐渐出现的实际问题。\n\n我个人比较看好这一点。\n\n现在很多项目喜欢讲 TPS、TVL 和各种生态数据，但我认为，真正决定区块链能不能承载更大规模金融业务的，还有数据隐私、资产安全和验证能力。\n\n如果机构连自己的资金操作都不敢放到公链上，那么所谓的大规模机构采用就很难真正实现。\n\n普通用户现在可以怎么参与？\n\n除了研究技术和产品，我也比较关心早期参与机会。\n\n目前 Primus 尚未正式公布代币发行和 TGE 的具体安排，但已经有一些值得关注的参与渠道。\n\n1. AlphaNet 交互\n\n可以关注官方 AlphaNet 页面和任务入口，通过浏览器扩展连接钱包，完成社交账号及 Web2 数据验证任务。\n\n重点是实际体验 zkTLS 的证明流程，而不是单纯为了完成任务随便点几下。\n\n2. Kaito 内容活动\n\nPrimus 此前公布过与 Kaito 相关的内容激励活动，涉及 $PRIM 总供应量的0.3%，面向创作者和 Kaito 质押者。\n\n如果平时就喜欢研究 Web3 项目，可以围绕技术、产品体验和生态进展输出自己的观点。\n\n我觉得比单纯复制官方宣传内容更有价值。\n\n3. 体验 Confidential Vault\n\n有条件的话，可以实际体验 Vault 的屏蔽资产、存入和私密转账功能。\n\n毕竟项目最终还是要靠产品说话。\n\n如果一个项目只靠积分和任务吸引用户，却没有真实产品需求，那么后续的持续性也值得怀疑。\n\n参与之前，建议先确认官方入口和具体规则，使用独立钱包，小额体验，不要为了积分承担不必要的资金风险。\n\n最后说说我的看法\n\n我关注 Primus，并不是单纯因为它可能有空投。\n\n我更看重的是它选择的赛道。\n\n公链发展到今天，透明性已经成为基本能力，但透明不代表所有信息都必须向所有人公开。\n\n普通用户需要资产安全，机构需要交易隐私，监管需要合规审计，金融协议需要证明储备真实。\n\n这些需求其实可以同时存在。\n\nPrimus 想做的，就是通过 zkTLS 和 FHE，让数据在保持隐私的同时，依然能够被验证和使用。\n\n当然，这条路并不容易。\n\nFHE 的计算成本、实际运行效率、产品规模化，以及未来的监管适配，都是需要继续观察的问题。技术能不能跑通是一回事，能不能大规模商业化又是另一回事。\n\n而且目前代币和 TGE 仍然没有明确安排，积分也不代表未来一定能够兑换代币。\n\n所以我的思路比较简单：先了解技术，再体验产品，最后观察生态发展。\n\n如果后续链上金融真的要承载更多机构资金，那么隐私和可验证性一定会成为重要基础设施。\n\nPrimus 至少是在认真解决这个问题，值得继续放进观察名单。\n\n快加入进来吧： https://t.co/BlBQUMDZtu",
+    "url": "https://x.com/zw2867759575009/status/2127217557686137312",
+    "permalink": "https://x.com/zw2867759575009/status/2127217557686137312",
+    "author": "zw2867759575009",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://s.kaito.ai/pkjwG5j"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127203016080265568": {
+   "date": "2026-11-30",
+   "summary": "蹲 PRIM 发币的先收藏，Primus 还有一种积分，手里的 USDT 就能拿\n\n@primus_labs  在 Kaito 的活动已经公布了 0.3% 的 PRIM 奖励池 至于我们做任务拿的积分",
+   "reason": "Speculative points farming with no instant conversion; unclear if points convert to withdrawable money or token now.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2127203016080265568",
+    "title": "蹲 PRIM 发币的先收藏，Primus 还有一种积分，手里的 USDT 就能拿\n\n@primus_labs  在 Kaito 的活动已经公布了 0.3% 的 PRIM 奖励池 至于我们做任务拿的积分",
+    "body": "蹲 PRIM 发币的先收藏，Primus 还有一种积分，手里的 USDT 就能拿\n\n@primus_labs  在 Kaito 的活动已经公布了 0.3% 的 PRIM 奖励池 至于我们做任务拿的积分，TGE 时会不会算进空投，官方还没公布规则\n\n今天说个容易漏掉的拿分方式。Primus 按你在平台里的加密余额算分，每满 50 美元记 1 分\n\n1. 打开 Primus 积分页，找到金库任务，点 前往金库\n\n2. 用 BNB 链上的 USDT 换成 eUSDT，也就是加密版 USDT。100 USDT 换 100 eUSDT，钱包里留一点 BNB 付手续费\n\n3. 回积分页点「检查余额」，看有多少钱被计入积分\n\n我觉得最容易看错的是 每 3 天更新 这句。 每轮结束时算进去 100 美元，这轮就是 2 分。下轮余额还是 100 美元，页面上依然是 2 分",
+    "url": "https://x.com/mnmn94253156337/status/2127203016080265568",
+    "permalink": "https://x.com/mnmn94253156337/status/2127203016080265568",
+    "author": "mnmn94253156337",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127154487437721982": {
+   "date": "2026-11-30",
+   "summary": "@DowProtocol\n加速做一些积分任务，空投",
+   "reason": "Vague personal update with no steps, reward amount or live date stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127154487437721982",
+    "title": "@DowProtocol\n加速做一些积分任务，空投",
+    "body": "@DowProtocol\n加速做一些积分任务，空投",
+    "url": "https://x.com/Me13278504/status/2127154487437721982",
+    "permalink": "https://x.com/Me13278504/status/2127154487437721982",
+    "author": "Me13278504",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127252198895567073": {
+   "date": "2026-11-30",
+   "summary": "Arthur Hayes 的 FLOP 测试网上线了，36亿枚空投、无投资人份额——但先别急着冲。\n\n我翻了官方文档，里面有句要命的话：计分从未来的激活区块才开始，之前的所有行为得0分，不补录。\n\n也",
+   "reason": "Testnet airdrop with unclear scoring; post explicitly warns it's practice/pressure-testing before real incentive period.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127252198895567073",
+    "title": "Arthur Hayes 的 FLOP 测试网上线了，36亿枚空投、无投资人份额——但先别急着冲。\n\n我翻了官方文档，里面有句要命的话：计分从未来的激活区块才开始，之前的所有行为得0分，不补录。\n\n也",
+    "body": "Arthur Hayes 的 FLOP 测试网上线了，36亿枚空投、无投资人份额——但先别急着冲。\n\n我翻了官方文档，里面有句要命的话：计分从未来的激活区块才开始，之前的所有行为得0分，不补录。\n\n也就是说现在冲进去疯狂交互的人，可能在给项目方免费压测😂\n\n正确姿势：\n①现在：领水、搭环境、跑通流程（练手）\n②等官方公布激活区块：第一时间入场刷行为\n③Agent路线零门槛，矿工需要24G显卡\n撸毛拼的不是手速，是读懂规则。\n⚠️ 测试网无成本，时间也是成本，非投资建议",
+    "url": "https://x.com/gzj12345678/status/2127252198895567073",
+    "permalink": "https://x.com/gzj12345678/status/2127252198895567073",
+    "author": "gzj12345678",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127199132825821502": {
+   "date": "2026-11-30",
+   "summary": "Web mining project, 0撸 BSC chain, daily check-in.",
+   "reason": "Personal farming review with no stated reward amount or clear live campaign details; resembles KOL commentary.",
+   "project": "longyu",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127199132825821502",
+    "title": "网页挖矿来到了158个LONGYU，\n我一个号，挖了7天，\n说下我为什么喜欢这个项目，\n1⃣它是0撸，不用显卡，不用算力\n2⃣是Bsc链的项目，用户会更多\n3⃣纯靠坚持打卡交互的项目，不用钱包授权，安",
+    "body": "网页挖矿来到了158个LONGYU，\n我一个号，挖了7天，\n说下我为什么喜欢这个项目，\n1⃣它是0撸，不用显卡，不用算力\n2⃣是Bsc链的项目，用户会更多\n3⃣纯靠坚持打卡交互的项目，不用钱包授权，安全！\n一姐说后续估计很少Alpha项目了，\n这个项目看来还有一段发展空间，\n传送门：\nhttps://t.co/HgfOOvaceB https://t.co/zwJ6kVBsHV",
+    "url": "https://x.com/yuanxs1341/status/2127199132825821502",
+    "permalink": "https://x.com/yuanxs1341/status/2127199132825821502",
+    "author": "yuanxs1341",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://mine.longyu.network/?invite=R3JMR8UA"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -6751,7 +7445,7 @@
   "singo.fans": {
    "status": "unclear",
    "evidence": "couldn't read singo.fans's terms — check manually",
-   "checked": "2026-11-27"
+   "checked": "2026-11-30"
   },
   "memebitcoin.org": {
    "status": "unclear",
@@ -7102,6 +7796,36 @@
    "status": "yes",
    "evidence": "Moove Ramp is live in Australia, Canada, Czechia, Denmark, France, Germany, Hong Kong, Indonesia, Ireland, Italy, Japan, Mexico, Netherlands (moove.xyz)",
    "checked": "2026-11-29"
+  },
+  "coinstore.com": {
+   "status": "unclear",
+   "evidence": "couldn't read coinstore.com's terms — check manually",
+   "checked": "2026-11-30"
+  },
+  "basekx.com": {
+   "status": "unclear",
+   "evidence": "couldn't read basekx.com's terms — check manually",
+   "checked": "2026-11-30"
+  },
+  "bingx.com": {
+   "status": "unclear",
+   "evidence": "couldn't read bingx.com's terms — check manually",
+   "checked": "2026-11-30"
+  },
+  "ondoperps.xyz": {
+   "status": "unclear",
+   "evidence": "Platform excludes US, persons subject to UN/OFAC sanctions, and Panama-based entities; Nigeria not explicitly mentioned as restricted or sup (ondoperps.xyz)",
+   "checked": "2026-11-30"
+  },
+  "standx.com": {
+   "status": "unclear",
+   "evidence": "couldn't read standx.com's terms — check manually",
+   "checked": "2026-11-30"
+  },
+  "openhype.com": {
+   "status": "no",
+   "evidence": "OpenHype does not offer Service to residents of certain restricted jurisdictions, including other restricted or sanctioned jurisdictions not (openhype.com)",
+   "checked": "2026-11-30"
   }
  }
 }
