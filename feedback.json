@@ -1346,7 +1346,7 @@
  },
  "muted": [],
  "spend": {
-  "2026-11": 1.363214
+  "2026-11": 1.366317
  },
  "stats": {
   "2026-11-26": {
@@ -1379,10 +1379,10 @@
   },
   "2026-11-30": {
    "alerts": 11,
-   "scanned": 238,
-   "runs": 3,
-   "ai": 0.134082,
-   "tweets": 192
+   "scanned": 244,
+   "runs": 4,
+   "ai": 0.137185,
+   "tweets": 198
   }
  },
  "history": [
@@ -7412,6 +7412,29 @@
     "lang": "zh",
     "links": [
      "https://mine.longyu.network/?invite=R3JMR8UA"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127287843374686454": {
+   "date": "2026-11-30",
+   "summary": "🏃♂️ READY, SET… RELAY!\n\nThe KuKu Relay Game is officially ON! Pass the baton and race for a share of",
+   "reason": "Prize pool with random winners (100 USDT Futures Trial Fund to some), not a stated per-user reward; resembles disliked leaderboard/raffle fo",
+   "project": "",
+   "tier": "cash",
+   "amount": "$100,000.00",
+   "post": {
+    "id": "x_2127287843374686454",
+    "title": "🏃♂️ READY, SET… RELAY!\n\nThe KuKu Relay Game is officially ON! Pass the baton and race for a share of",
+    "body": "🏃♂️ READY, SET… RELAY!\n\nThe KuKu Relay Game is officially ON! Pass the baton and race for a share of $100,000 in rewards!\n\n🏁 Sign up & trade ≥ 200 USDT in Futures\n🤝 Invite 1 friend to sign up & trade\n🔥 Invite 5 friends to sign up & trade\nEach mission gives you a chance to win a 100 USDT Futures Trial Fund!\n\nJoin the relay 👇 https://t.co/fTFsbvldCM\n#KuCoin #KuKuRelay",
+    "url": "https://x.com/kucoincom/status/2127287843374686454",
+    "permalink": "https://x.com/kucoincom/status/2127287843374686454",
+    "author": "kucoincom",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.kucoin.com/campaigns/Relay_Game?utm_source=Relay_Game&utm_medium=Social&utm_campaign=Relay_Game&rcode=CXEEPG3P"
     ]
    },
    "in_digest": false,
