@@ -1540,8 +1540,8 @@
   },
   "2026-11-30": {
    "alerts": 34,
-   "scanned": 1070,
-   "runs": 29,
+   "scanned": 1116,
+   "runs": 30,
    "ai": 0.4365,
    "tweets": 756
   }
@@ -9197,7 +9197,7 @@
      "https://app.globalmpc.tech/?ref=20835"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127435526353346791": {
@@ -9220,7 +9220,7 @@
      "https://hub.mmix.io/"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127428887089144195": {
@@ -9243,7 +9243,7 @@
      "https://hub.mmix.io"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127424826176663622": {
@@ -9264,7 +9264,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127432573693702357": {
@@ -9288,7 +9288,7 @@
      "https://x.com/intent/like?tweet_id=2127093204646605013"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127427433200484410": {
@@ -9311,7 +9311,7 @@
      "https://studio.oshi-labs.com/airdrop"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127425492965834984": {
@@ -9336,7 +9336,7 @@
      "https://x.com/i/status/2058936656359535034"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127440142956953814": {
@@ -9359,7 +9359,7 @@
      "https://join.looplabs.meme/zh/i/LOOP-VM2DW?c=super-loop"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127437477304787311": {
@@ -9382,7 +9382,7 @@
      "https://join.looplabs.meme/zh/i/LOOP-F86HW?c=c-upcq0779"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127422497272607078": {
@@ -9405,7 +9405,7 @@
      "https://ref.vibe.trading/waitlist?ref=Aidang888"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127422125929824351": {
@@ -9428,7 +9428,7 @@
      "https://ref.vibe.trading/waitlist?ref=memory"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127421329397907580": {
@@ -9451,7 +9451,7 @@
      "https://ref.vibe.trading/waitlist?ref=wangzai"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127420373335732649": {
@@ -9474,7 +9474,7 @@
      "https://ref.vibe.trading/waitlist?ref=tiehsu1"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127420433922408868": {
@@ -9495,7 +9495,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127441641636299120": {
@@ -9516,12 +9516,12 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-11-29",
+ "digest_sent": "2026-11-30",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
