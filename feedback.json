@@ -1308,6 +1308,20 @@
    "project": "singo",
    "summary": "Sign up to Singo messaging app, claim 1,000 $SINGO and 10 BTC lottery tickets.",
    "date": "2026-11-30"
+  },
+  "x_2127274098292305920": {
+   "author": "CM77801",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance Black Friday: earn 0.05–32.88 USDC per task, trade, or deposit; new users up to 2.64 USDC.",
+   "date": "2026-11-30"
+  },
+  "x_2127294695424590189": {
+   "author": "soap0718",
+   "source": "x",
+   "project": "tronsellplxnetworkzoionrefinancetellerprotocolflorinprotocol",
+   "summary": "Six DePIN/DeFi airdrops live: follow, sign daily, mine, refer, connect wallet, complete testnet tasks.",
+   "date": "2026-11-30"
   }
  },
  "likes": [
@@ -1346,7 +1360,7 @@
  },
  "muted": [],
  "spend": {
-  "2026-11": 1.366317
+  "2026-11": 1.404013
  },
  "stats": {
   "2026-11-26": {
@@ -1378,11 +1392,11 @@
    "tweets": 767
   },
   "2026-11-30": {
-   "alerts": 11,
-   "scanned": 244,
-   "runs": 4,
-   "ai": 0.137185,
-   "tweets": 198
+   "alerts": 13,
+   "scanned": 361,
+   "runs": 5,
+   "ai": 0.174881,
+   "tweets": 272
   }
  },
  "history": [
@@ -1825,6 +1839,18 @@
   },
   "openhype.com": {
    "created": "2020-03-06",
+   "checked": "2026-11-30"
+  },
+  "zoi.network": {
+   "created": "2026-08-28",
+   "checked": "2026-11-30"
+  },
+  "onre.finance": {
+   "created": "2025-02-10",
+   "checked": "2026-11-30"
+  },
+  "teller.org": {
+   "created": "2003-04-16",
    "checked": "2026-11-30"
   }
  },
@@ -2707,6 +2733,18 @@
    "last": "2026-11-30"
   },
   "00q__": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
+  },
+  "cm77801": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
+  },
+  "soap0718": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -7439,6 +7477,275 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2127295528002007551": {
+   "date": "2026-11-30",
+   "summary": "🚀 Grow with @DeshiChainOrg!\n\nInvite friends to @DeshiGram and compete for $300 USDT in referral rewa",
+   "reason": "Prize pool / leaderboard competition, not a guaranteed per-user reward.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$300.00",
+   "post": {
+    "id": "x_2127295528002007551",
+    "title": "🚀 Grow with @DeshiChainOrg!\n\nInvite friends to @DeshiGram and compete for $300 USDT in referral rewa",
+    "body": "🚀 Grow with @DeshiChainOrg!\n\nInvite friends to @DeshiGram and compete for $300 USDT in referral rewards! 💰\n\n🏆 1st: $100\n🥈 2nd: $50\n🥉 3rd: $50\n4th–5th: $25 each\n6th–10th: $10 each\n\nLet's grow together! 🔥\n\n#DeshiChain #DeshiGram #DESHI #DeshiCoin",
+    "url": "https://x.com/Sylvanus_Defi/status/2127295528002007551",
+    "permalink": "https://x.com/Sylvanus_Defi/status/2127295528002007551",
+    "author": "Sylvanus_Defi",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127296472106545426": {
+   "date": "2026-11-30",
+   "summary": "Complete tasks on AMA Hub to earn points for undefined airdrop eligibility.",
+   "reason": "Speculative points farming with no stated reward amount or instant conversion; airdrop potential unclear.",
+   "project": "ama",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127296472106545426",
+    "title": "@ama_protocol confirm airdrop and trus🚀 Ready to explore the next wave of AI + blockchain? Join AMA ",
+    "body": "@ama_protocol confirm airdrop and trus🚀 Ready to explore the next wave of AI + blockchain? Join AMA Hub and complete tasks to earn points : https://t.co/ndjoCRZmZ9 around the Amadeus ecosystem and its vision for autonomous AI agents #Amadeus #AMA #AMAHub #AI #Web3 #Airdrop https://t.co/zfEhAicfnd",
+    "url": "https://x.com/raretyverse/status/2127296472106545426",
+    "permalink": "https://x.com/raretyverse/status/2127296472106545426",
+    "author": "raretyverse",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://amahub.ama.one/quests?ref=OJ85T0MHBuilt"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127295937072767105": {
+   "date": "2026-11-30",
+   "summary": "Complete tasks on AMA Hub to earn points for undefined airdrop eligibility.",
+   "reason": "Speculative points farming with no stated reward amount or instant conversion; airdrop potential unclear.",
+   "project": "ama",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127295937072767105",
+    "title": "@ama_protocol confirm airdrop and trus🚀 Ready to explore the next wave of AI + blockchain? Join AMA ",
+    "body": "@ama_protocol confirm airdrop and trus🚀 Ready to explore the next wave of AI + blockchain? Join AMA Hub and complete tasks to earn points : https://t.co/ndjoCRZmZ9 around the Amadeus ecosystem and its vision for autonomous AI agents #Amadeus #AMA #AMAHub #AI #Web3 #Airdrop",
+    "url": "https://x.com/raretyverse/status/2127295937072767105",
+    "permalink": "https://x.com/raretyverse/status/2127295937072767105",
+    "author": "raretyverse",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://amahub.ama.one/quests?ref=OJ85T0MHBuilt"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127277501420568630": {
+   "date": "2026-11-30",
+   "summary": "MMIX Points Program: complete tasks, earn points to become eligible for future airdrop and NFTs.",
+   "reason": "Speculative points farming with no stated reward amount; airdrop eligibility and distribution amount unclear.",
+   "project": "mmix",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127277501420568630",
+    "title": "MMIX Points Program LIVE\n\nComplete tasks, earn points, and boost your eligibility for the upcoming M",
+    "body": "MMIX Points Program LIVE\n\nComplete tasks, earn points, and boost your eligibility for the upcoming MMIX Airdrop &amp; NFTs.\n\nThe more you participate, the better your chances! 🔥\n\n@MMIX_io\n\n#MMIX #Airdrop #NFTs #Web3",
+    "url": "https://x.com/MudassarIshtiaq/status/2127277501420568630",
+    "permalink": "https://x.com/MudassarIshtiaq/status/2127277501420568630",
+    "author": "MudassarIshtiaq",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127276416643498184": {
+   "date": "2026-11-30",
+   "summary": "MMIX points program: complete tasks to increase eligibility for future airdrop and NFT opportunities.",
+   "reason": "Speculative points farming; no stated reward; eligibility for future airdrops is conditional and unconfirmed.",
+   "project": "mmix",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127276416643498184",
+    "title": "MMIX is building an engaging points program where users complete tasks, earn points, and increase th",
+    "body": "MMIX is building an engaging points program where users complete tasks, earn points, and increase their participation. Consistent activity may help community members become eligible for future airdrop opportunities and exclusive NFTs within the ecosystem. @MMIX_io https://t.co/gpGqEP9nQg",
+    "url": "https://x.com/ThuHoang101102/status/2127276416643498184",
+    "permalink": "https://x.com/ThuHoang101102/status/2127276416643498184",
+    "author": "ThuHoang101102",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127274537272082844": {
+   "date": "2026-11-30",
+   "summary": "MMIX Points Program: complete tasks, earn points to become eligible for airdrop and NFTs.",
+   "reason": "Speculative points farming with no stated reward; eligibility for airdrop and NFTs unconfirmed.",
+   "project": "mmix",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127274537272082844",
+    "title": "MMIX Points Program\nComplete Tasks  Earn Points Become eligible for MMIX Airdrop &amp; NFTs\nhttps://",
+    "body": "MMIX Points Program\nComplete Tasks  Earn Points Become eligible for MMIX Airdrop &amp; NFTs\nhttps://t.co/sdIOvRsTGp\n@MMIX_io",
+    "url": "https://x.com/AbrymAb/status/2127274537272082844",
+    "permalink": "https://x.com/AbrymAb/status/2127274537272082844",
+    "author": "AbrymAb",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://hub.mmix.io/points?referral_code=RNSEBOEV"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127271115160691107": {
+   "date": "2026-11-30",
+   "summary": "MMIX Districts: free NFT mint on Ethereum, two-phase reveal; earn points via tasks for airdrop eligibility.",
+   "reason": "Free mint NFT with speculative points farming; no stated reward amount or confirmed airdrop details.",
+   "project": "mmix",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127271115160691107",
+    "title": "What are MMIX Districts?\n\nNot just another NFT land drop.\n\nMMIX Districts is a collection of 3,000 i",
+    "body": "What are MMIX Districts?\n\nNot just another NFT land drop.\n\nMMIX Districts is a collection of 3,000 isometric districts, free to mint on Ethereum.\n\nAnd it works in two phases — that's the part most people miss:\n\nPhase 1 — On Ethereum, you discover the size of your land.\nPhase 2 — On MMIX, you discover what's built on it.\n\nSo your district isn't revealed all at once. First the plot, then what it becomes when it migrates to the MMIX network at mainnet, planned for 2027.\n\nWhy does that matter?\n\nBecause on MMIX, districts aren't meant to sit alone as collectibles. They're meant to connect to the wider ecosystem — the same network built for vetted businesses and real-world assets.\n\nAnd you don't just wait for it. The MMIX Points Program runs alongside it:\nComplete tasks > Earn Points > Become eligible for MMIX Airdrop & NFTs.\n\nDaily check-ins, weekly posts about @MMIX_io referrals — they all add up in the Hub, and your activity is what keeps you in the early wave.\n\n3,000 districts. Free mint. Two reveals. One network to build on.\n\nThat's how MMIX is turning an early community into a real place onchain.\n\n#MMIX #RWA",
+    "url": "https://x.com/Tuna_bbh/status/2127271115160691107",
+    "permalink": "https://x.com/Tuna_bbh/status/2127271115160691107",
+    "author": "Tuna_bbh",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127294097446908076": {
+   "date": "2026-11-30",
+   "summary": "Your First USDT on Binance? Understand Simple Earn Before You Start\n\nStarting with crypto can feel c",
+   "reason": "Educational explainer about Binance Simple Earn offer, no concrete live reward stated or link provided.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$200.00",
+   "post": {
+    "id": "x_2127294097446908076",
+    "title": "Your First USDT on Binance? Understand Simple Earn Before You Start\n\nStarting with crypto can feel c",
+    "body": "Your First USDT on Binance? Understand Simple Earn Before You Start\n\nStarting with crypto can feel confusing. You open Binance, see different features, and wonder where to begin. But sometimes, the best first step is simply understanding what each feature does.\n\nOne feature worth exploring is \"Binance Simple Earn\", especially USDT Flexible.\n\nWith the Binance Starter Carnival, eligible new users can access an exclusive \"up to 35% Bonus Tiered APR for 7 days\" on USDT Simple Earn Flexible, in addition to the Real-Time APR.\n\nBut let's break down what this actually means.\n\nHow can a new user participate?\n\n1. Sign up for a Binance account after 23 November 2026, 12:00 UTC.\n2. Complete identity verification (KYC).\n3. Make your first qualifying deposit or purchase of at least $1 equivalent through crypto deposit, P2P Buy, fiat deposit, or Buy Crypto.\n4. Open Simple Earn, search for USDT, select Flexible, and subscribe.\n\nWhat makes this offer interesting?\n\nHere are the details every beginner should understand:\n\n• The 35% is a Bonus APR, not a guaranteed 35% return.\n• It applies only to the first 200 USDT subscribed.\n• The bonus lasts for 7 days only.\n• Any amount above 200 USDT receives the Real-Time APR only.\n• The minimum subscription is 0.1 USDT.\n• USDT Flexible has no lock-up, and redemption is available instantly.\n• Bonus rewards start accruing the following day at 00:00 UTC and are paid daily to your Spot Account.\n• Real-Time APR accrues every minute in your Earn Account.\n\nLet's make the 35% easier to understand.\n\nIf an eligible new user subscribes 200 USDT, the calculation for the bonus component is approximately:\n\n200 × 35% × 7 ÷ 365 =  1.34 USDT\n\nThat's the estimated bonus for seven days, plus the Real-Time APR. Actual rewards may vary.\n\nMy biggest suggestion for beginners is simple: don't focus only on the headline percentage. Understand the duration, eligible amount, redemption rules, and changing APR before subscribing.\n\nThe Binance Starter Carnival runs from 23 November 2026 to 31 January 2027, but this offer is first come, first served.\n\nIf you're exploring Binance kaise use karein or learning how to earn USDT, take the time to understand the product before getting started.\n\nSometimes, a better crypto journey begins with asking better questions. \n\nOfficial announcement and full Terms & Conditions: Check the Binance Starter Carnival announcement and USDT Flexible Products page.\nhttps://t.co/9s9NB764Ka\n\n#Binance #BinanceEarn #SimpleEarn #USDT #BinanceStarterCarnival #NewUserBonus #CryptoPakistan #CryptoForBeginners\n\nThis is a general announcement and not financial advice. Eligibility and product availability vary by region.  Please read Binance's Terms of Use and Risk Warning before participating.",
+    "url": "https://x.com/jeeya_awan/status/2127294097446908076",
+    "permalink": "https://x.com/jeeya_awan/status/2127294097446908076",
+    "author": "jeeya_awan",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.binance.com/en/support/announcement/detail/b9738c47408844a6a5545d7623eb394e"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127273336392798311": {
+   "date": "2026-11-30",
+   "summary": "🚀 NEW TO CRYPTO? BINANCE HAS A STARTER OPPORTUNITY WORTH EXPLORING! 💛🖤\n\nWhat if your first steps int",
+   "reason": "Educational explainer; no live campaign link or concrete entry point; repeats Post 3 content.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$200.00",
+   "post": {
+    "id": "x_2127273336392798311",
+    "title": "🚀 NEW TO CRYPTO? BINANCE HAS A STARTER OPPORTUNITY WORTH EXPLORING! 💛🖤\n\nWhat if your first steps int",
+    "body": "🚀 NEW TO CRYPTO? BINANCE HAS A STARTER OPPORTUNITY WORTH EXPLORING! 💛🖤\n\nWhat if your first steps into crypto could also introduce you to a simple way of earning rewards?\n\nThat's the idea behind the BINANCE STARTER CARNIVAL 2026! 🎉\n\nBinance is giving eligible new users an opportunity to explore USDT Simple Earn Flexible Products with an additional 35% BONUS TIERED APR for 7 days, on top of the applicable Real-Time APR.\n\nBut before jumping in, let's understand how this opportunity actually works. 👇\n\n💎 1️⃣ THE 35% BONUS: WHAT DOES IT REALLY MEAN?\n\nEligible new users can enjoy:\n\n🔥 Up to 35% Bonus Tiered APR for 7 days.\n💰 Applicable to the first 200 USDT subscribed.\n📈 Additional rewards on top of Real-Time APR.\n🔄 Flexible subscription with instant redemption.\n📌 Minimum subscription: 0.1 USDT.\n♾️ No maximum subscription limit.\n\nRemember:\n\n- First 200 USDT: Real-Time APR + 35% Bonus Tiered APR.\n- Amount above 200 USDT: Real-Time APR only.\n\nThe bonus is limited to the eligible subscription amount, not your entire balance.\n\n🧮 2️⃣ HOW MUCH CAN YOU ACTUALLY EARN?\n\nLet's make the calculation easier for beginners.\n\nIf you subscribe 200 USDT and the 35% Bonus APR applies for the full 7 days:\n\n200 × 35% × 7 ÷ 365\n\n= Approximately 1.34 USDT in bonus rewards.\n\nAnd that's before adding the applicable Real-Time APR rewards.\n\n⚠️ Important: APR is an annualized rate, not a guaranteed 35% profit in seven days. Actual rewards depend on eligibility, subscription timing and applicable rates.\n\n👤 3️⃣ WHO CAN PARTICIPATE?\n\nThis promotion is designed for eligible new Binance users.\n\nYou need to:\n\n✅ Register on Binance after November 23, 2026, 12:00 UTC.\n✅ Complete identity verification (KYC).\n✅ Make your first eligible deposit or crypto purchase worth at least $1 equivalent.\n✅ Subscribe to USDT Simple Earn Flexible Products.\n\nOnly master accounts qualify for promotional rewards. Sub-accounts are excluded.\n\n💳 4️⃣ HOW CAN YOU COMPLETE YOUR FIRST DEPOSIT?\n\nBinance supports these eligible methods:\n\n🔹 Crypto Deposit – Minimum $1 equivalent.\n🔹 P2P Buy – Minimum $1 equivalent.\n🔹 Fiat Deposit – Minimum $1 equivalent.\n🔹 Buy Crypto – Minimum $1 equivalent.\n\nOne important detail:\nPurchases made using an existing Binance fiat balance do NOT count as an eligible first deposit or purchase.\n\n📲 5️⃣ HOW TO ACTIVATE YOUR SIMPLE EARN OFFER?\n\nFollow these steps:\n\n1. Open the Binance app and register a new account.\n2. Complete your KYC verification.\n3. Make your first eligible deposit or purchase of at least $1 equivalent.\n4. Navigate to the Earn section.\n5. Select Simple Earn.\n6. Search for USDT.\n7. Choose the Flexible option.\n8. Check the available promotional offer and subscribe.\n\nThat's it! You're ready to explore the product, provided your account meets all campaign requirements.\n\n⏰ 6️⃣ UNDERSTANDING THE REWARD DISTRIBUTION\n\nThere are two different reward mechanisms:\n\n📌 Bonus Tiered APR:\n\n- Starts accruing from the next day at 00:00 UTC after subscription.\n- Distributed daily to your Spot Account.\n- The first distribution comes two days after subscription.\n\n📌 Real-Time APR:\n\n- Accrues every minute.\n- Added directly to your Earn Account.\n- The rate can change over time.\n\n⚠️ If you redeem your subscribed assets during the promotional period, bonus accrual stops on the redeemed amount from the redemption day.\n\n📅 7️⃣ CAMPAIGN DEADLINE\n\n🟢 Start: November 23, 2026 – 12:00 UTC\n\n🔴 End: January 31, 2027 – 23:59:59 UTC\n\nSubscriptions are subject to campaign limits and availability on a first-come, first-served basis.\n\n🌱 8️⃣ MY TAKE: LEARN BEFORE YOU EARN!\n\n🔗 OFFICIAL BINANCE RESOURCES\n\n📌 Official Starter Carnival Announcement & Full Terms:\nhttps://t.co/x6CT2mOGUg\n\n📌 Binance Simple Earn – Explore Flexible Products:\nhttps://t.co/qQGg7YcOH9 \n\n@binance @BinancePk @BinanceAcademy\n\n#Binance #BinanceStarterCarnival #BinanceEarn #SimpleEarn #USDT #LearnWithBinance #BinanceAcademy #CryptoPakistan #CryptoForBeginners #PassiveIncome",
+    "url": "https://x.com/MuhammadAs7ad/status/2127273336392798311",
+    "permalink": "https://x.com/MuhammadAs7ad/status/2127273336392798311",
+    "author": "MuhammadAs7ad",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.binance.com/en/support/announcement/detail/b9738c47408844a6a5545d7623eb394e",
+     "https://www.binance.com/en/earn/simple-earn"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127270648619888913": {
+   "date": "2026-11-30",
+   "summary": "𝗜𝘀 𝘁𝗵𝗲 𝟯𝟱% 𝗼𝗻 𝘆𝗼𝘂𝗿 𝘄𝗵𝗼𝗹𝗲 𝗯𝗮𝗹𝗮𝗻𝗰𝗲?\n\nNope not even close\n\nBinance Starter Carnival is giving new users",
+   "reason": "Vague explainer; ≈1.34 USDT is a rough calculation, not a stated guaranteed reward; no entry link.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$200.00",
+   "post": {
+    "id": "x_2127270648619888913",
+    "title": "𝗜𝘀 𝘁𝗵𝗲 𝟯𝟱% 𝗼𝗻 𝘆𝗼𝘂𝗿 𝘄𝗵𝗼𝗹𝗲 𝗯𝗮𝗹𝗮𝗻𝗰𝗲?\n\nNope not even close\n\nBinance Starter Carnival is giving new users",
+    "body": "𝗜𝘀 𝘁𝗵𝗲 𝟯𝟱% 𝗼𝗻 𝘆𝗼𝘂𝗿 𝘄𝗵𝗼𝗹𝗲 𝗯𝗮𝗹𝗮𝗻𝗰𝗲?\n\nNope not even close\n\nBinance Starter Carnival is giving new users up to 35% Bonus APR on USDT Flexible in Binance Simple Earn, on top of the normal Real-Time APR.\n\n𝗪𝗵𝗼 𝗰𝗮𝗻 𝗴𝗲𝘁 𝗶𝘁?\n\n-Only for new users registered after 23 Nov 2026 who complete KYC\n-Bonus applies to your first 200 USDT only\n-It runs for 7 days\n-First come, first served\n\n𝗛𝗼𝘄 𝗺𝘂𝗰𝗵 𝗰𝗮𝗻 𝘆𝗼𝘂 𝗲𝗮𝗿𝗻?\n\nAround 1.34 USDT in bonus rewards\n\n(200 × 35% × 7 ÷ 365)\n\nSmall number, I know\n\nBut it's a simple way to see how you can earn USDT with no lock-up.\n\n𝗛𝗼𝘄 𝘁𝗼 𝗴𝗲𝘁 𝘀𝘁𝗮𝗿𝘁𝗲𝗱?\n\n-Sign up and complete verification\n-Make your first deposit or purchase worth at least $1\n-Go to Simple Earn → USDT → Flexible → Subscribe\n\n𝗪𝗵𝗮𝘁 𝗮𝗯𝗼𝘂𝘁 𝗿𝗲𝗱𝗲𝗲𝗺𝗶𝗻𝗴?\n\nYou can redeem anytime\n\nJust know the bonus stops from the day you redeem\n\nReal-Time APR changes daily, and rewards come in crypto, not cash\n\nStart small and learn how Binance Simple Earn works.\n\nDYOR always.\n\nFull T&Cs: https://t.co/pkallHhmuc\n\n#Binance #BinanceEarn #SimpleEarn #USDT #BinanceStarterCarnival",
+    "url": "https://x.com/AliraWeb3/status/2127270648619888913",
+    "permalink": "https://x.com/AliraWeb3/status/2127270648619888913",
+    "author": "AliraWeb3",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.binance.com/en/support/announcement/detail/b9738c47408844a6a5545d7623eb394e"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127282611995431370": {
+   "date": "2026-11-30",
+   "summary": "$OSHI 空投任务\n\n https://t.co/kSRPeuMoJ3\n\n没参与赶紧参与一下",
+   "reason": "No project name, reward amount, or task details provided; only a link with vague encouragement.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127282611995431370",
+    "title": "$OSHI 空投任务\n\n https://t.co/kSRPeuMoJ3\n\n没参与赶紧参与一下",
+    "body": "$OSHI 空投任务\n\n https://t.co/kSRPeuMoJ3\n\n没参与赶紧参与一下",
+    "url": "https://x.com/Zikey9898/status/2127282611995431370",
+    "permalink": "https://x.com/Zikey9898/status/2127282611995431370",
+    "author": "Zikey9898",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://studio.oshi-labs.com/airdrop"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127270153297809527": {
+   "date": "2026-11-30",
+   "summary": "Complete tasks on X Layer card project; connect X wallet. Reward unclear.",
+   "reason": "Vague steps, no named reward, unclear if live, resembles disliked quest-platform format.",
+   "project": "openhype",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127270153297809527",
+    "title": "零撸一个X layer上的卡牌项目： @openhypecom \n\n入口：https://t.co/kEbmhcwLrA\n\n进去之后点进入活动  然后完成旁边的任务\n\n再填写你的X 连接登记就行\n\n就",
+    "body": "零撸一个X layer上的卡牌项目： @openhypecom \n\n入口：https://t.co/kEbmhcwLrA\n\n进去之后点进入活动  然后完成旁边的任务\n\n再填写你的X 连接登记就行\n\n就那么简单~！ https://t.co/w7cfRn6R06",
+    "url": "https://x.com/Big_Tea_Rice/status/2127270153297809527",
+    "permalink": "https://x.com/Big_Tea_Rice/status/2127270153297809527",
+    "author": "Big_Tea_Rice",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://openhype.com/zh-Hans/?referral_code=010733a286ac"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -7848,6 +8155,11 @@
   "openhype.com": {
    "status": "no",
    "evidence": "OpenHype does not offer Service to residents of certain restricted jurisdictions, including other restricted or sanctioned jurisdictions not (openhype.com)",
+   "checked": "2026-11-30"
+  },
+  "zoi.network": {
+   "status": "unclear",
+   "evidence": "Services may be unavailable or restricted in some jurisdictions; no specific country list provided. (zoi.network)",
    "checked": "2026-11-30"
   }
  }
