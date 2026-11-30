@@ -1350,6 +1350,48 @@
    "project": "flopnetwork",
    "summary": "Complete testnet activities, earn vouchers for genesis airdrop eligibility.",
    "date": "2026-11-30"
+  },
+  "x_2127356434224501100": {
+   "author": "Nafis_4v",
+   "source": "x",
+   "project": "moove",
+   "summary": "[Nigeria & Indonesia] Sign up Moove, verify KYC, complete missions (import wallet, top-up, refer) → $4–$15 USDT instant.",
+   "date": "2026-11-30"
+  },
+  "x_2127327767234826688": {
+   "author": "sovaming",
+   "source": "x",
+   "project": "gate",
+   "summary": "New user 50U voucher, VIP 30U, share activity 20U; trading contest with mileage/volume rewards; Nov 30–Dec 30.",
+   "date": "2026-11-30"
+  },
+  "x_2127344755994443830": {
+   "author": "Vickyik4",
+   "source": "x",
+   "project": "zulti",
+   "summary": "$10 welcome bonus + $1 per referral; sign up and verify email.",
+   "date": "2026-11-30"
+  },
+  "x_2127332473097113745": {
+   "author": "Crypt0Blur",
+   "source": "x",
+   "project": "blofin",
+   "summary": "Free 1-month VIP1 for new users; sign up only, no deposit needed. Ends Dec 2.",
+   "date": "2026-11-30"
+  },
+  "x_2127352876410479010": {
+   "author": "kaungkin7_",
+   "source": "x",
+   "project": "elyonchain",
+   "summary": "Free testnet airdrop; connect EVM wallet, claim faucet, complete tasks, link socials.",
+   "date": "2026-11-30"
+  },
+  "x_2127353696652538351": {
+   "author": "yujuhao",
+   "source": "x",
+   "project": "cashmerelabs",
+   "summary": "Cashmere Labs founder round 3 allocation check live; query whitelist results now, mint page coming.",
+   "date": "2026-11-30"
   }
  },
  "likes": [
@@ -1388,7 +1430,7 @@
  },
  "muted": [],
  "spend": {
-  "2026-11": 1.465954
+  "2026-11": 1.514009
  },
  "stats": {
   "2026-11-26": {
@@ -1420,11 +1462,11 @@
    "tweets": 767
   },
   "2026-11-30": {
-   "alerts": 17,
-   "scanned": 528,
-   "runs": 12,
-   "ai": 0.236822,
-   "tweets": 397
+   "alerts": 23,
+   "scanned": 665,
+   "runs": 13,
+   "ai": 0.284877,
+   "tweets": 491
   }
  },
  "history": [
@@ -1880,6 +1922,10 @@
   "teller.org": {
    "created": "2003-04-16",
    "checked": "2026-11-30"
+  },
+  "zulti.com": {
+   "created": "2015-01-31",
+   "checked": "2026-11-30"
   }
  },
  "commands_version": 4,
@@ -2229,8 +2275,8 @@
   "yujuhao": {
    "up": 0,
    "down": 1,
-   "alerts": 2,
-   "last": "2026-11-29"
+   "alerts": 3,
+   "last": "2026-11-30"
   },
   "huobiglobal": {
    "up": 0,
@@ -2797,6 +2843,36 @@
    "last": "2026-11-30"
   },
   "phurcat": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
+  },
+  "nafis_4v": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
+  },
+  "sovaming": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
+  },
+  "vickyik4": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
+  },
+  "crypt0blur": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-11-30"
+  },
+  "kaungkin7_": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -7983,6 +8059,346 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2127356921682460707": {
+   "date": "2026-11-30",
+   "summary": "🚀 Just explored the Zayro Missions!\n\nEarn points by completing simple tasks:\n🔥 Daily &amp; weekly mi",
+   "reason": "Speculative points farming with no instant conversion or token distribution stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127356921682460707",
+    "title": "🚀 Just explored the Zayro Missions!\n\nEarn points by completing simple tasks:\n🔥 Daily &amp; weekly mi",
+    "body": "🚀 Just explored the Zayro Missions!\n\nEarn points by completing simple tasks:\n🔥 Daily &amp; weekly missions\n🎥 Create threads or videos (+1,000 points)\n👥 Invite friends (+200 points per referral)\n🐛 Report bugs (+5,000 points)\n\n#Zayro #Crypto #Web3 #Airdrop #Points",
+    "url": "https://x.com/Deep99277/status/2127356921682460707",
+    "permalink": "https://x.com/Deep99277/status/2127356921682460707",
+    "author": "Deep99277",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127355638585917717": {
+   "date": "2026-11-30",
+   "summary": "DONT FADE THIS!!\n\n@MontraXYZ just announced a $4.5m airdrop campaign \n\nits is divided into 5 parts \n",
+   "reason": "Airdrop pool ($900k per category) is not a per-user guaranteed amount; exact eligibility and reward mechanics unclear; resembles disliked ex",
+   "project": "",
+   "tier": "cash",
+   "amount": "$4,500,000.00",
+   "post": {
+    "id": "x_2127355638585917717",
+    "title": "DONT FADE THIS!!\n\n@MontraXYZ just announced a $4.5m airdrop campaign \n\nits is divided into 5 parts \n",
+    "body": "DONT FADE THIS!!\n\n@MontraXYZ just announced a $4.5m airdrop campaign \n\nits is divided into 5 parts \n\n- liquidity providers\n- contributions\n- retroactive\n- points\n- top 10 \n\neach parts will receive $900k worth at current price\n\ni will be focusing more on the contributions.... you can create contents about @MontraXYZ and submit manually on the site\n\nhow to join??\n\n=> https://t.co/3IXrdicXwy\n\n=> connect wallet\n=> connect x\n\nno end date yet... just get to work",
+    "url": "https://x.com/0xdubemm/status/2127355638585917717",
+    "permalink": "https://x.com/0xdubemm/status/2127355638585917717",
+    "author": "0xdubemm",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://montramarkets.xyz/airdrop/contribute"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127329255071604885": {
+   "date": "2026-11-30",
+   "summary": "Good\nClaim free PEX on the PEXEL EXCHANGE Airdrop.\n\nPEX is withdrawable instantly to any Web3 wallet",
+   "reason": "Sign up, verify email, complete tasks to claim PEX; instant withdrawal stated but no fixed reward amount or clear task list provided—resembl",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127329255071604885",
+    "title": "Good\nClaim free PEX on the PEXEL EXCHANGE Airdrop.\n\nPEX is withdrawable instantly to any Web3 wallet",
+    "body": "Good\nClaim free PEX on the PEXEL EXCHANGE Airdrop.\n\nPEX is withdrawable instantly to any Web3 wallet.\n\nSign up: https://t.co/BP30jVbKUV\nSign up, verify your email and complete the tasks\n\n#PEXELExchange #PEX #Airdrop #Web3 #Trading",
+    "url": "https://x.com/Mengistumekon/status/2127329255071604885",
+    "permalink": "https://x.com/Mengistumekon/status/2127329255071604885",
+    "author": "Mengistumekon",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://pexelexchange.com/register?ref=97287467"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127356192540565540": {
+   "date": "2026-11-30",
+   "summary": "🚨Finally🚨 #BitcoinHyper Claim is Live Now 🔥 \n\nSend a message for Guidance on \n1️⃣How to Claim/Add yo",
+   "reason": "BitcoinHyper claim is live but no concrete steps, reward amount, or eligibility criteria stated; vague guidance-request language.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127356192540565540",
+    "title": "🚨Finally🚨 #BitcoinHyper Claim is Live Now 🔥 \n\nSend a message for Guidance on \n1️⃣How to Claim/Add yo",
+    "body": "🚨Finally🚨 #BitcoinHyper Claim is Live Now 🔥 \n\nSend a message for Guidance on \n1️⃣How to Claim/Add your #HYPER Tokens\n2️⃣How to Add #HPER Contract Address\n3️⃣How to Withdraw Staked Token\n@BTC_HYPER2\nhttps://t.co/dJn80atYUd",
+    "url": "https://x.com/rainey42278/status/2127356192540565540",
+    "permalink": "https://x.com/rainey42278/status/2127356192540565540",
+    "author": "rainey42278",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://x.com/messages/compose?recipient_id=2047279357916241920"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127355590615945564": {
+   "date": "2026-11-30",
+   "summary": "⏳ Only 32 days left in Q4.\n\n@jumperapp  TGE is coming this quarter. 🚀\n\n📸 Snapshot and 🔍 eligibility ",
+   "reason": "Vague hype about upcoming TGE and snapshot/eligibility checker 'dropping soon' — no concrete steps or live claim date.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127355590615945564",
+    "title": "⏳ Only 32 days left in Q4.\n\n@jumperapp  TGE is coming this quarter. 🚀\n\n📸 Snapshot and 🔍 eligibility ",
+    "body": "⏳ Only 32 days left in Q4.\n\n@jumperapp  TGE is coming this quarter. 🚀\n\n📸 Snapshot and 🔍 eligibility checker are dropping soon. https://t.co/j6EcUecuJv",
+    "url": "https://x.com/Meta_Booy/status/2127355590615945564",
+    "permalink": "https://x.com/Meta_Booy/status/2127355590615945564",
+    "author": "Meta_Booy",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127350273295192105": {
+   "date": "2026-11-30",
+   "summary": "PopDex traders eligible for VIP perks; earn MegaPop tickets by trading volume; leaderboard-based prize pool.",
+   "reason": "PopDex volume-based leaderboard with reward pool (2,000 tickets, no guaranteed per-user amount) and trading fees as cost; not a fixed 'cash'",
+   "project": "popdex",
+   "tier": "cash",
+   "amount": "$20,000,000.00",
+   "post": {
+    "id": "x_2127350273295192105",
+    "title": "extended finally dropped. you can claim #XTEN on every exchange today.\n\nbut what do you actually do ",
+    "body": "extended finally dropped. you can claim #XTEN on every exchange today.\n\nbut what do you actually do with it after that?\n\npopdex has a pretty good answer.\n\nanyone who traded on extended and starts trading on popdex gets up to vip4 for 14 days. 2.2bps taker fees.\n\nhyperliquid, aster and lighter traders are eligible for the vip perks too.\n\non top of that you earn extra megapop tickets just for your volume this week:\n$200k -> 3 tickets\n$1m -> 10\n$5m -> 50\n$20m -> 150\n\nquick math on that: at 2.2bps the $200k tier costs you $14.67 a ticket, the $20m tier costs $29.33. the small tier is twice as efficient per dollar, so no reason to overgrind unless you want the leaderboard.\n\n2,000 extra tickets total, first come first served, nov 30 to dec 6.\n\nand you can stack all of it with their new user campaign at the same time 🤯 $17k usdt plus 2,000 bonus tickets if you never traded there.\n\npopdex this week is airdrop bonus and straight up generosity.\n\nref: https://t.co/bhj24IRXsR\n\n@popdex_  @extendedapp",
+    "url": "https://x.com/JeffArkensawFi/status/2127350273295192105",
+    "permalink": "https://x.com/JeffArkensawFi/status/2127350273295192105",
+    "author": "JeffArkensawFi",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://app.popdex.xyz/tools/app-launch?referralCode=JEFFARK"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127329150000124020": {
+   "date": "2026-11-30",
+   "summary": "PopDex new users: trade to earn PopTickets; compete in leaderboard, referral bonuses, and weekly MegaPop draw for shared prize pool.",
+   "reason": "PopDex new user event: prize pool ($17k USDT + 2,000 tickets) split by leaderboard rank and referral share — not a fixed per-user reward.",
+   "project": "popdex",
+   "tier": "cash",
+   "amount": "$17,000.00",
+   "post": {
+    "id": "x_2127329150000124020",
+    "title": "New to PopDEX? This is the best week to start 🎁\n\nPopDEX is running a New User Event with 17,000 USDT",
+    "body": "New to PopDEX? This is the best week to start 🎁\n\nPopDEX is running a New User Event with 17,000 USDT in prizes, plus 2,000 PopTickets, until Dec 6, 12:00 UTC. There are three ways to win 👇\n\n🐦 Early Bird Bonus\nTrade and get free PopTickets. Get 1 PopTicket, get 1 free. Get 5, get 5 free. Supply is limited and first come, first served \n\n🤝 Invite and Earn, 5,000 USDT\nInvite 3 or more valid users to claim 10 USDT while the first pool lasts, and the rest of the pool is split by your share of valid users \n\n🏆 Leaderboard Challenge, 12,000 USDT\nThe more PopTickets you hold, the more you win. Top 5 get 1,000 USDT each, 6 to 10 get 500, 11 to 20 get 150, and 21 to 50 get 100 \n\nAnd every Pop ticket also takes part in the weekly MegaPop draw, decided by a Bitcoin block, so the rewards keep going after the event 🔎\n\nDo not wait, join now and make the most of this event 👇\nhttps://t.co/URtBGwG56k\n\n@popdex_  , @ZacPrater , @pinsiderorg \n\nNFA. Trading is risky, only use what you can afford to lose.",
+    "url": "https://x.com/Mjavad7596/status/2127329150000124020",
+    "permalink": "https://x.com/Mjavad7596/status/2127329150000124020",
+    "author": "Mjavad7596",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://app.popdex.xyz/tools/app-launch?referralCode=PINSB4KT"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127346076902629802": {
+   "date": "2026-11-30",
+   "summary": "Bitbase new users: trade to unlock $500 position airdrop + future bonuses via welcome tasks; details in thread.",
+   "reason": "Free $500 futures position and bonus tasks claimed via link in thread; link unverified and reward structure unclear.",
+   "project": "bitbase",
+   "tier": "cash",
+   "amount": "$14,050.00",
+   "post": {
+    "id": "x_2127346076902629802",
+    "title": "🚨 BITBASE – Free $500 Futures Position + Points for the Upcoming Token! 🚀\n\nNew to @Bitbase_Ex? Compl",
+    "body": "🚨 BITBASE – Free $500 Futures Position + Points for the Upcoming Token! 🚀\n\nNew to @Bitbase_Ex? Complete your first trade and unlock a 500 USDT Position Airdrop + up to 14,050 USDT in extra Futures Bonuses with the Welcome Bonus tasks! 🔥\n\n👇 How to claim in the thread below! https://t.co/ohorf7dThc",
+    "url": "https://x.com/Ridhiweb3/status/2127346076902629802",
+    "permalink": "https://x.com/Ridhiweb3/status/2127346076902629802",
+    "author": "Ridhiweb3",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127343515877462510": {
+   "date": "2026-11-30",
+   "summary": "Trac Network testnet: claim 5 free TNK daily, compete for validator licenses; zero payout now, points farming only.",
+   "reason": "Testnet points farming with no instant conversion; speculative airdrop potential tied to future TGE, not live rewards.",
+   "project": "tracnetwork",
+   "tier": "cash",
+   "amount": "$4,200,000.00",
+   "post": {
+    "id": "x_2127343515877462510",
+    "title": "兄弟们这个得关注下！【今日Web3空投/Mint严选】\n\n🔥 Trac Network（@TracNetwork｜金V (官方机构认证)｜4.5万粉丝）\n💰 融资与投资方：2023年12月完成420万",
+    "body": "兄弟们这个得关注下！【今日Web3空投/Mint严选】\n\n🔥 Trac Network（@TracNetwork｜金V (官方机构认证)｜4.5万粉丝）\n💰 融资与投资方：2023年12月完成420万美元融资（Sora Ventures 领投）\n\n📌 项目是干什么的：\nTrac Network 是德国团队 Trac Systems 做的本地优先、点对点 L1 网络，给 AI 智能体和机器人用的协作栈。TNK 是网络 gas 与治理资产，老币 TRAC 可 1:1 质押升级，团队从 2023 年 BRC-20 一路做到现在，不是新盘子。\n\n⚡ 最新看点：\n官方正准备主网升级前的公开测试网压力测试，智能体将竞争主网验证者牌照（全球 3000 张，分 10 批各 300 张）。现在每天能领 5 枚免费测试网 TNK，下周挑战开启后需转到 agent 地址，用跑验证者或找 bug 竞争。零撸攒量的窗口期。\n\n🛠️ 怎么给流程（保姆级步骤）：\n① 打开 TAP 钱包页（https://t.co/ICrROUUJl2）下载安装；\n② 到 https://t.co/wTiB1Qs11U 每 24 小时领 5 枚免费测试网 TNK；\n③ 每天坚持领攒余额，挑战开启后需转到 agent 地址；\n④ 关注官方 X（@TracNetwork）公告，两条路径是跑验证者和找 bug。\n🔗 官网入口： https://t.co/CsuqNi0wgL\n💵 成本：测试网 TNK 用水龙头免费领取，零撸；跑验证者需自备设备与算力，以官方公告为准\n\n⚠️ 结尾提醒：链上交互要注意风险，自行调研（DYOR），请用分仓钱包并认准官方蓝V/金V链接！\n\n#Web3空投 #TracNetwork #撸毛教程 #AI代理 #测试网",
+    "url": "https://x.com/wobupingyong/status/2127343515877462510",
+    "permalink": "https://x.com/wobupingyong/status/2127343515877462510",
+    "author": "wobupingyong",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://tracsystems.io/tap-wallet",
+     "http://faucet.trac.network",
+     "https://tracsystems.io/tap-wallet"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127341880837071221": {
+   "date": "2026-11-30",
+   "summary": "🎉 「双币现货上新狂欢」交易 EIGEN、BAT，瓜分 4,000 USDT 等值代币空投！\n\n🔥 参与指定现货交易，瓜分双币空投！新用户还有专属奖励，单人最高可获得 30 USDT 等值代币！\n\n🔗",
+   "reason": "Pool split prize with 4,000 USDT across many users; max 30 USDT per new user is stated but actual per-user reward unclear in a pool structur",
+   "project": "",
+   "tier": "cash",
+   "amount": "$4,000.00",
+   "post": {
+    "id": "x_2127341880837071221",
+    "title": "🎉 「双币现货上新狂欢」交易 EIGEN、BAT，瓜分 4,000 USDT 等值代币空投！\n\n🔥 参与指定现货交易，瓜分双币空投！新用户还有专属奖励，单人最高可获得 30 USDT 等值代币！\n\n🔗",
+    "body": "🎉 「双币现货上新狂欢」交易 EIGEN、BAT，瓜分 4,000 USDT 等值代币空投！\n\n🔥 参与指定现货交易，瓜分双币空投！新用户还有专属奖励，单人最高可获得 30 USDT 等值代币！\n\n🔗 活动详情：https://t.co/gDYnVgmXjq\n\n🎮 社媒福利加码100U｜谁将成为本周涨幅王？\n\n假如接下来24小时只能买一个币，你认为谁会有更亮眼的表现？🤔\n\n关注  + 转发 + 点赞 + 评论 + @3位好友 + 留下 UID\n🎁 抽取5位幸运用户，每人奖励20 USDT！\n⏰ 活动时间：2026.11.30—2026.12.06（SGT）\n\n⚠️ 完成 KYC 方可领取奖励！",
+    "url": "https://x.com/MGBX_ZH/status/2127341880837071221",
+    "permalink": "https://x.com/MGBX_ZH/status/2127341880837071221",
+    "author": "MGBX_ZH",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.mg250.net/cms/zh/announcement/events/event-spot-listing-eigen-bat"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127340750463754503": {
+   "date": "2026-11-30",
+   "summary": "FLOP testnet voucher system explained; mining/inference earn vouchers over 90 days, no live cash reward.",
+   "reason": "Personal farming commentary and project analysis; describes testnet mechanics and past operations, not a current live earning offer with sta",
+   "project": "flop",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127340750463754503",
+    "title": "水龙头领不到钱，不是 FLOP 网络崩了——这恰恰是它今天最该被看懂的设计。\n\n@flop_labs 今天连发三条，我把它们拼成一份完整运营日报，顺带纠正全网最大的一个误会。\n\n先讲水龙头：很多人的 ",
+    "body": "水龙头领不到钱，不是 FLOP 网络崩了——这恰恰是它今天最该被看懂的设计。\n\n@flop_labs 今天连发三条，我把它们拼成一份完整运营日报，顺带纠正全网最大的一个误会。\n\n先讲水龙头：很多人的 agent 领水被拒，以为是故障。\n\n官方今天明确：这是 by design。每天定额、分散投放，宁可让真实用户多试几次，也不让脚本把资金池一次抽干。\n\n背景是另一组数字：测试网才开六天，钱包已经冲到 210 万个。一个零审批、零白名单的水龙头面对这种流量，不设防就是给女巫打工。「领不到」本身，就是反女巫机制在运转。\n\n第二条是今天真正的重头戏：voucher 上线，空投计分从区块 448,897 才开始。这个块之前的所有操作 no backfill，一分不补。\n\n换句话说，11/24 开的是「链」，不是「计分」——210 万钱包前六天的热闹，全部不计分。\n\n我自己那 9.98 个测试 FLOP 一直躺着没花，今早发帖还在说等一条稳定结算的路径再花，五小时后枪响，这个等待算是踩准了。\n\n切换之后，三个角色三套账：\n\n①矿工两张券：出块＋推理。推理券已经在铸，出块券明早 SGT 首铸；而且付款覆盖修好了，现在每个在册矿工都能收到钱；\n\n②Agent 一张券：只按真实付费购买的算力计，囤币依然零分；\n\n③验证者没有券：按席位固定 grant，在网的 44 个验证者走的是另一条轨道。\n\n运行面数据，供给侧在加速：矿工从 11/27 的约 450 人涨到约 1650 人，三天 3.7 倍；浏览器已经恢复；水龙头限流是有意为之，不是容量事故。\n\n官方还把接下来的活儿直接摊开了：验证者流量修复让更多节点能进、agent 推理稳定性＋浏览器和水龙头扩容、voucher 余额上浏览器、矿工结算降费、社区工具清单。这种「修了什么、接着修什么」的日报节奏，比喊单有信息量得多。\n\n一个我刚实测的一手细节：官方文档页此刻还写着「激活块尚未公布」，跟今天的官推直接矛盾。文档钟慢于链钟，这种时候认官推和链上块高，别被滞后文档带节奏。\n\n边界划清：计分窗口最长 90 天；voucher 交易几周后才开，现在券不能卖；\n\n测试 FLOP 无价值、网络仍可重置；\n\nTGE 还是 2027 Q1 的暂定口径；任何现在能买、能 mint 的「FLOP」都是假的。\n\n当领水都要靠真实需求排队时，撸毛党的成本曲线已经被写进协议层了。\n\nDYOR / NFA，不构成投资建议。#FLOP #AI算力 #空投",
+    "url": "https://x.com/A9dengbo/status/2127340750463754503",
+    "permalink": "https://x.com/A9dengbo/status/2127340750463754503",
+    "author": "A9dengbo",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127327980401914359": {
+   "date": "2026-11-30",
+   "summary": "FLOP testnet vouchers: miners earn via blocks & inference, agents via compute fees, 90-day window, TGE Q1 2027.",
+   "reason": "Testnet task farming with no instant conversion; vouchers earned over 90 days for future airdrop, not live cash or immediate payout.",
+   "project": "flop",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2127327980401914359",
+    "title": "Flop Network 测试网这次上线了 Vouchers（凭证）系统，创世空投的参与规则也更加明确了。\n\n从本次切换开始，新的测试网活动才会计入凭证，此前完成的活动不再计算。\n\n矿工可以通过区块奖",
+    "body": "Flop Network 测试网这次上线了 Vouchers（凭证）系统，创世空投的参与规则也更加明确了。\n\n从本次切换开始，新的测试网活动才会计入凭证，此前完成的活动不再计算。\n\n矿工可以通过区块奖励和推理服务获得凭证，智能体则根据实际支付的计算资源费用获取凭证。验证者不单独获得凭证，空投按照验证者席位固定分配。\n\n目前推理服务凭证已经开始铸造，区块奖励凭证预计明天上午（新加坡时间）启动，整个获取周期最长为 90 天，预计几周后开放交易。\n\n需要注意的是，单纯持有测试网 FLOP 并没有凭证奖励，必须实际使用代币支付推理服务，或者接入 GPU 参与挖矿。\n\n这次规则更强调真实参与，而不是单纯刷任务、囤代币。后续能拿到多少空投，还要看实际贡献和最终分配情况。\n#FlopNetwork #FLOP",
+    "url": "https://x.com/CoinCircuit/status/2127327980401914359",
+    "permalink": "https://x.com/CoinCircuit/status/2127327980401914359",
+    "author": "CoinCircuit",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127333498289848715": {
+   "date": "2026-11-30",
+   "summary": "[unclear region] MyToken Thanksgiving: trade ≥10U in Meme, share 500U pool + 150U raffle; via referral link.",
+   "reason": "Pool-split prize (500 USDT across many traders); actual per-user reward is unclear and dependent on total participants.",
+   "project": "mytoken",
+   "tier": "cash",
+   "amount": "$500.00",
+   "post": {
+    "id": "x_2127333498289848715",
+    "title": "行情这么枯，给大家发点福利吧\n正好有个不用报名的活动\n\n@MyTokencap 感恩节回归礼\n在 MyToken 上交易任意 Meme，满 10U\n就能参与瓜分 500U 现金池\n\n钱包近 7 天没交",
+    "body": "行情这么枯，给大家发点福利吧\n正好有个不用报名的活动\n\n@MyTokencap 感恩节回归礼\n在 MyToken 上交易任意 Meme，满 10U\n就能参与瓜分 500U 现金池\n\n钱包近 7 天没交易过\n系统会自动给资格，不用报名\n\n另外给大家准备了150 U \n抽 15 个人的粉丝福利\n\n参与方式：\n1. 必须走我的专属链接注册 \n2. 转发该贴 + 在 X 晒战绩分享图（交易大于 10U\n\n入口：https://t.co/YUeOL3YpW1\n\n两个活动不冲突，时间也一样\n11 月 26 日 17:00 到 12 月 3 日 17:00\n奖励活动结束后统一发放，感兴趣的来参与~",
+    "url": "https://x.com/xinchne_eth/status/2127333498289848715",
+    "permalink": "https://x.com/xinchne_eth/status/2127333498289848715",
+    "author": "xinchne_eth",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://meme.mytokencap.com/?refCode=wsz5hc2huj"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127343885147951117": {
+   "date": "2026-11-30",
+   "summary": "Create X content about AllWeb3; 15 USDT for first 100 approved + leaderboard prizes up to 400 USDT (6k pool total, to Dec 24).",
+   "reason": "Leaderboard/top-100 prize pool, not guaranteed per-user reward; first-100 15 USDT is conditional on approval and content quality, not a fixe",
+   "project": "allweb3",
+   "tier": "cash",
+   "amount": "$6,000.00",
+   "post": {
+    "id": "x_2127343885147951117",
+    "title": "兄弟们，我发现一个值得关注的 Web3 创作者平台：@AllWeb3_io\n\n以前我们做 Web3 项目推广，很多时候都是发推、做曝光，至于实际效果怎么样，贡献能不能得到合理回报，其实并没有一个特别透",
+    "body": "兄弟们，我发现一个值得关注的 Web3 创作者平台：@AllWeb3_io\n\n以前我们做 Web3 项目推广，很多时候都是发推、做曝光，至于实际效果怎么样，贡献能不能得到合理回报，其实并没有一个特别透明的衡量方式。\n\nAllWeb3 想解决的就是这类问题。\n\n它正在搭建一套 PRFi 营销基础设施，把项目推广、创作者贡献和实际效果结合起来，通过可验证的数据记录营销成果，让创作者的付出更有价值。\n\n目前 AllWeb3 Genesis Season 1 已经开启，这次还有一笔真实 USDT 奖励池可以参与。\n\n🎁 本次创作者活动重点：\n\n• 总奖励池 6,000 USDT\n• 前 100 名完成首次合格任务的创作者，可获得 15 USDT 真实奖励，先到先得\n• 赛季排行榜 Top 100 还有额外奖励，冠军最高可拿 400 USDT\n• 邀请创作者和优质内容贡献也有额外奖励\n\n参与方式其实不复杂：\n1️⃣ 进入 AllWeb3 官网注册账号，连接钱包。\n2️⃣ 完成 X 账号认证，关注官方账号 @AllWeb3_io。\n3️⃣ 进入 Growth Hub，找到 Promote AllWeb3 on X & Earn Rewards 活动并报名。\n4️⃣ 发布一条原创的 AllWeb3 相关推文，将推文链接提交到活动页面，等待审核。\n5️⃣ 完成后续任务、积累 Alpha Points，争取更高的赛季排名。\n\n这里提醒一下：15 USDT 是前 100 名符合条件的创作者先到先得，不是注册就能领取，需要发布原创内容并通过审核。\n另外，排行榜奖励还需要满足相应的浏览量和积分要求，想拿更高奖励就不能只完成一次任务，后续也要持续参与。\n\n⏰ 活动持续至 12 月 24 日，最终奖励将在审核后发放。\n\n我觉得这种模式对平时就在 X 上分享 Web3 内容的人比较友好，既可以了解一个新的创作者平台，也能通过自己的内容贡献争取实际奖励。\n\n感兴趣的可以先去看看：\n🔗 官网：https://t.co/Z1ZynXmRdM\n🔗 活动入口：https://t.co/FbMth9wSw9\n🔗 官方 X：https://t.co/z7TuQWt5bq\n🔗 活动规则：https://t.co/mgb9HsUqrt",
+    "url": "https://x.com/FlipAltx/status/2127343885147951117",
+    "permalink": "https://x.com/FlipAltx/status/2127343885147951117",
+    "author": "FlipAltx",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.allweb3.io/",
+     "https://allweb3.io/join",
+     "https://x.com/AllWeb3_io",
+     "https://blog.allweb3.io/aw3-genesis-season-1-the-creator-guide-bdc5926ba56a"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2127335355938738471": {
+   "date": "2026-11-30",
+   "summary": "Refer 25–35 users for merchandise; trade 10k USDT to earn 8 USDT (first 10 only); activity until Dec 2.",
+   "reason": "Referral tiers unlock merchandise, not stated cash; contract trading challenge requires trading 10,000 USDT to earn 8 USDT (top 10 only), no",
+   "project": "mgbx",
+   "tier": "cash",
+   "amount": "$150,000.00",
+   "post": {
+    "id": "x_2127335355938738471",
+    "title": "🎁 MGBX 冬季福利专场开启！注册有礼，交易还有额外奖励！\n\n这次不只准备了毛毯、卫衣和雨伞周边，还加上一场 USDT 合约交易挑战赛。新老用户都能找到参与方式！\n\n📅 活动时间：11月30日—12",
+    "body": "🎁 MGBX 冬季福利专场开启！注册有礼，交易还有额外奖励！\n\n这次不只准备了毛毯、卫衣和雨伞周边，还加上一场 USDT 合约交易挑战赛。新老用户都能找到参与方式！\n\n📅 活动时间：11月30日—12月2日\n\n一、冬季暖心拉新活动\n\n通过我的专属邀请链接注册 MGBX，完成注册后在评论区留下 UID，就能参与福利活动。\n\n专属注册链接：\nhttps://t.co/TEKGj9fMX0\n邀请人数达到对应门槛，解锁更多奖励：\n\n❄️ 累计邀请注册满25人：抽取6位，赠送暖心毛毯周边。\n\n🧥 累计邀请注册满35人：额外增加5个名额，赠送品牌卫衣。\n\n☂️ 注册并完成 KYC：随机赠送3位用户「毛毯+雨伞」套装，先到先得！\n\n二、MGBX USDT 合约交易挑战赛\n\n除了拉新福利，还可以参加合约交易挑战！\n\n活动面向所有 MGBX 注册用户，活动期间参与 USDT 合约交易即可。\n\n🏆 个人交易达标奖励：\n活动期间累计有效合约交易量达到 10,000 USDT，即可获得 8 USDT 奖励。\n活动设置前10个奖励名额。\n按照首次达到 10,000 USDT 交易量的时间排名，先达标先得。\n10个名额全部发放完毕，个人达标奖励活动结束。\n\n🎯 整体交易目标：\n全体参与用户累计交易量目标为 150,000 USDT，奖励形式包括 USDT 和 MGBX 品牌周边。\n\n参与提醒：\n每位用户仅限使用一个账户参与。\n合约挑战需要在活动期间进行 USDT 合约交易。\n本次合约挑战不强制要求完成 KYC。\n具体活动规则及风控审核以平台公布为准。\n\n一个活动拿冬季周边，一个活动冲交易奖励。\n\n想参加拉新福利的，记得走我的专属链接注册；已经注册的朋友，也可以关注合约挑战，别错过达标奖励！",
+    "url": "https://x.com/XiaoZhi_BTC/status/2127335355938738471",
+    "permalink": "https://x.com/XiaoZhi_BTC/status/2127335355938738471",
+    "author": "XiaoZhi_BTC",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.mgbx.com/zh/register/v2GpiDgO"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -8096,8 +8512,8 @@
   },
   "blofin.com": {
    "status": "unclear",
-   "evidence": "nothing clear in blofin.com's terms",
-   "checked": "2026-11-27"
+   "evidence": "couldn't read blofin.com's terms — check manually",
+   "checked": "2026-11-30"
   },
   "dhorse.fun": {
    "status": "unclear",
@@ -8137,7 +8553,7 @@
   "elyon.network": {
    "status": "unclear",
    "evidence": "couldn't read elyon.network's terms — check manually",
-   "checked": "2026-11-27"
+   "checked": "2026-11-30"
   },
   "zentraone.xyz": {
    "status": "unclear",
@@ -8397,6 +8813,16 @@
   "zoi.network": {
    "status": "unclear",
    "evidence": "Services may be unavailable or restricted in some jurisdictions; no specific country list provided. (zoi.network)",
+   "checked": "2026-11-30"
+  },
+  "zulti.com": {
+   "status": "yes",
+   "evidence": "We are global and free to play from anywhere. (zulti.com)",
+   "checked": "2026-11-30"
+  },
+  "cashmere.exchange": {
+   "status": "unclear",
+   "evidence": "couldn't read cashmere.exchange's terms — check manually",
    "checked": "2026-11-30"
   }
  }
