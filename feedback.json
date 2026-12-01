@@ -1469,6 +1469,13 @@
    "project": "echobit",
    "summary": "Trade futures to earn trial funds (5–150 USDT by volume), first 50 only, Nov 26–Dec 2.",
    "date": "2026-11-30"
+  },
+  "tg_Bybit_Announcements/10214": {
+   "author": "Bybit_Announcements",
+   "source": "telegram",
+   "project": "bybit",
+   "summary": "[MENA & South Asia] Complete P2P deposit and spot trading; earn share of 30,000 USDT coupons, Dec 2026–Feb 2027.",
+   "date": "2026-12-01"
   }
  },
  "likes": [
@@ -1508,7 +1515,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.0
+  "2026-12": 0.003981
  },
  "stats": {
   "2026-11-26": {
@@ -1547,10 +1554,10 @@
    "tweets": 756
   },
   "2026-12-01": {
-   "alerts": 0,
-   "scanned": 48,
-   "runs": 5,
-   "ai": 0.0,
+   "alerts": 1,
+   "scanned": 96,
+   "runs": 6,
+   "ai": 0.003981,
    "tweets": 0
   }
  },
