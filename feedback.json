@@ -1555,8 +1555,8 @@
   },
   "2026-12-01": {
    "alerts": 1,
-   "scanned": 356,
-   "runs": 29,
+   "scanned": 410,
+   "runs": 30,
    "ai": 0.008541,
    "tweets": 0
   }
@@ -7294,7 +7294,7 @@
      "https://t.me/kukdooobot?start=8486326924"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127369842907107578": {
@@ -7315,7 +7315,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "tg_binance_announcements/9184": {
@@ -7336,7 +7336,7 @@
     "lang": null,
     "links": null
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127412926281617531": {
@@ -7362,7 +7362,7 @@
      "https://x.com/SEVN_Network"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127405362613452983": {
@@ -7385,7 +7385,7 @@
      "https://t.me/kukdooobot?start=1925670813"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127412026230374871": {
@@ -7408,7 +7408,7 @@
      "https://app.dowprotocol.com/points?invite_code=LGBJP"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127405951196221874": {
@@ -7429,7 +7429,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127403773442027598": {
@@ -7452,7 +7452,7 @@
      "http://montramarkets.xyz/airdrop/contribute"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127417783851843666": {
@@ -7475,7 +7475,7 @@
      "https://join.looplabs.meme/zh/i/LOOP-JXYF8?c=c-upcq0779"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127415113393312024": {
@@ -7498,7 +7498,7 @@
      "https://join.looplabs.meme/zh/i/LOOP-FEVTP?c=c-k8nkm10v"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127403129654345830": {
@@ -7521,7 +7521,7 @@
      "https://join.looplabs.meme/zh/i/LOOP-XEYF6?c=c-upcq0779"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127401717658522054": {
@@ -7544,7 +7544,7 @@
      "https://join.looplabs.meme/zh/i/LOOP-JXYF8?c=c-upcq0779"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127391417723187535": {
@@ -7567,7 +7567,7 @@
      "http://hub.mmix.io"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127433025101443377": {
@@ -7590,7 +7590,7 @@
      "https://t.me/kukdooobot?start=1881193752"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127429120485196262": {
@@ -7613,7 +7613,7 @@
      "https://blofin.com/register?referral_code=PeterAkintade"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127442755207270511": {
@@ -7960,7 +7960,7 @@
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-11-30",
+ "digest_sent": "2026-12-01",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
