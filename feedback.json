@@ -1562,8 +1562,8 @@
   },
   "2026-12-02": {
    "alerts": 0,
-   "scanned": 415,
-   "runs": 28,
+   "scanned": 476,
+   "runs": 29,
    "ai": 0.0,
    "tweets": 0
   }
@@ -5578,7 +5578,7 @@
      "https://meme.mytokencap.com/?refCode=wsz5hc2huj"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127343885147951117": {
@@ -5604,7 +5604,7 @@
      "https://blog.allweb3.io/aw3-genesis-season-1-the-creator-guide-bdc5926ba56a"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127335355938738471": {
@@ -5627,7 +5627,7 @@
      "https://www.mgbx.com/zh/register/v2GpiDgO"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127387182671204821": {
@@ -5650,7 +5650,7 @@
      "https://t.me/kukdooobot?start=5439677501"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127381514845581312": {
@@ -5673,7 +5673,7 @@
      "https://t.me/MasumOnchainCrypto/50"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127385412163547166": {
@@ -5697,7 +5697,7 @@
      "https://x.com/intent/like?tweet_id=2127093204646605013"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127378263844790547": {
@@ -5720,7 +5720,7 @@
      "https://waitlist.titanx.vip"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127374205733715992": {
@@ -5744,7 +5744,7 @@
      "https://x.com/MMIX_io"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127381844337246651": {
@@ -5767,7 +5767,7 @@
      "https://app.atoma.fi/?ref=ZYAK19911"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127367972918374483": {
@@ -5788,7 +5788,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127380988904808556": {
@@ -5812,7 +5812,7 @@
      "http://vibevibe.fun/links"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127381602657288352": {
@@ -5836,7 +5836,7 @@
      "http://app.callput.app"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127376641961959672": {
@@ -5859,7 +5859,7 @@
      "http://memebitcoin.org"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127367781964460411": {
@@ -5882,7 +5882,7 @@
      "https://join.looplabs.meme/zh/i/LOOP-N6ZW6?c=dev-dao"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127363986597527896": {
@@ -5905,7 +5905,7 @@
      "https://acepyr.com"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127382641075003610": {
@@ -6594,7 +6594,7 @@
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-12-01",
+ "digest_sent": "2026-12-02",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
