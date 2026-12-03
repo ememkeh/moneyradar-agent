@@ -1515,7 +1515,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.015432
+  "2026-12": 0.01785
  },
  "stats": {
   "2026-11-26": {
@@ -1569,9 +1569,9 @@
   },
   "2026-12-03": {
    "alerts": 0,
-   "scanned": 430,
-   "runs": 28,
-   "ai": 0.006891,
+   "scanned": 488,
+   "runs": 29,
+   "ai": 0.009309,
    "tweets": 0
   }
  },
@@ -4024,7 +4024,7 @@
      "https://www.starex.sg/en/community"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127312677328318765": {
@@ -4047,7 +4047,7 @@
      "https://app.quip.network/?ref=0xae8A860c9fF055c347e547A24fdC4e5eC5438acD"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127316418844856332": {
@@ -4068,7 +4068,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127356921682460707": {
@@ -4089,7 +4089,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127355638585917717": {
@@ -4112,7 +4112,7 @@
      "https://montramarkets.xyz/airdrop/contribute"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127329255071604885": {
@@ -4135,7 +4135,7 @@
      "https://pexelexchange.com/register?ref=97287467"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127356192540565540": {
@@ -4158,7 +4158,7 @@
      "https://x.com/messages/compose?recipient_id=2047279357916241920"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127355590615945564": {
@@ -4179,7 +4179,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127350273295192105": {
@@ -4202,7 +4202,7 @@
      "http://app.popdex.xyz/tools/app-launch?referralCode=JEFFARK"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127329150000124020": {
@@ -4225,7 +4225,7 @@
      "https://app.popdex.xyz/tools/app-launch?referralCode=PINSB4KT"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127346076902629802": {
@@ -4246,7 +4246,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127343515877462510": {
@@ -4271,7 +4271,7 @@
      "https://tracsystems.io/tap-wallet"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127341880837071221": {
@@ -4294,7 +4294,7 @@
      "https://www.mg250.net/cms/zh/announcement/events/event-spot-listing-eigen-bat"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127340750463754503": {
@@ -4315,7 +4315,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127327980401914359": {
@@ -4336,7 +4336,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2127333498289848715": {
@@ -5375,7 +5375,7 @@
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-12-02",
+ "digest_sent": "2026-12-03",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
