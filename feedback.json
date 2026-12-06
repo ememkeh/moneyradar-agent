@@ -1515,7 +1515,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.029875
+  "2026-12": 0.032116
  },
  "stats": {
   "2026-11-26": {
@@ -1590,9 +1590,9 @@
   },
   "2026-12-06": {
    "alerts": 0,
-   "scanned": 143,
-   "runs": 13,
-   "ai": 0.002163,
+   "scanned": 190,
+   "runs": 14,
+   "ai": 0.004404,
    "tweets": 0
   }
  },
@@ -3088,7 +3088,29 @@
  },
  "watched": [],
  "unwatched": [],
- "near_misses": {},
+ "near_misses": {
+  "tg_Bybit_Announcements/10246": {
+   "date": "2026-12-06",
+   "summary": "Complete tasks, earn points for share of 100k USDT pool; unclear exact payout per user.",
+   "reason": "Pool-based reward with no guaranteed per-user payout; exact eligibility unclear and points farming mechanics resemble disliked alerts.",
+   "project": "bybit",
+   "tier": "cash",
+   "amount": "$100,000.00",
+   "post": {
+    "id": "tg_Bybit_Announcements/10246",
+    "title": "The first weekly pool of our 8th anniversary campaign is open! 🎉",
+    "body": "The first weekly pool of our 8th anniversary campaign is open! 🎉\n\nComplete eligible tasks and reach 8 points to qualify for a share of up to 100,000 USDT.\n\nTrade through Bybit AI to complete this week’s featured task and earn bonus points.\n\n#NewFinancialPlatform #Bybit",
+    "url": "https://t.me/Bybit_Announcements/10246",
+    "permalink": null,
+    "author": "Bybit_Announcements",
+    "source": "telegram",
+    "lang": null,
+    "links": null
+   },
+   "in_digest": false,
+   "rescued": false
+  }
+ },
  "rescue_queue": [],
  "digest_sent": "2026-12-05",
  "digest_now": false,
