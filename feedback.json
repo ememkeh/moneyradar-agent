@@ -1522,7 +1522,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.053682
+  "2026-12": 0.056682
  },
  "stats": {
   "2026-11-26": {
@@ -1618,9 +1618,9 @@
   },
   "2026-12-09": {
    "alerts": 1,
-   "scanned": 290,
-   "runs": 21,
-   "ai": 0.006476,
+   "scanned": 349,
+   "runs": 22,
+   "ai": 0.009476,
    "tweets": 0
   }
  },
@@ -3136,6 +3136,27 @@
     "links": null
    },
    "in_digest": true,
+   "rescued": false
+  },
+  "tg_Bybit_Announcements/10269": {
+   "date": "2026-12-09",
+   "summary": "🪙 PIECES OF 8: SHARE YOUR BYBIT STORY - DAY 8 (FINAL DAY)",
+   "reason": "Prize pool with random selection, not a fixed per-user reward.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$8.00",
+   "post": {
+    "id": "tg_Bybit_Announcements/10269",
+    "title": "🪙 PIECES OF 8: SHARE YOUR BYBIT STORY - DAY 8 (FINAL DAY)",
+    "body": "🪙 PIECES OF 8: SHARE YOUR BYBIT STORY - DAY 8 (FINAL DAY)\n\nDay 7 is done, and your pay-it-forward stories were truly inspiring! Here are our winners: [https://t.me/BybitEnglish/4933862/4940971]\n\nWe've reached the final piece. Answer today's prompt to complete your set! 🧩\n\nWish List: If you could add one feature to Bybit, what would it be, and how would it make your life easier?\n\n❗ Rules\n\n✅ Register for the event\n\n✅ Reply with a few lines and include #PiecesOf8\n\n✅ Answer today's prompt to complete all 8 days and qualify for the bonus\n\n🎁 8 winners × 5 USDT for today's prompt\n\n🏆 8 randomly selected participants who answer all 8 prompts will win an extra 8 USDT each\n\n📅 Dec 2 - 10, 2026\n\n📍https://t.me/BybitEnglish/4933862\n\nThank you for sharing your Bybit story with us over the past 8 days. Happy 8th anniversary! 🎉",
+    "url": "https://t.me/Bybit_Announcements/10269",
+    "permalink": null,
+    "author": "Bybit_Announcements",
+    "source": "telegram",
+    "lang": null,
+    "links": null
+   },
+   "in_digest": false,
    "rescued": false
   }
  },
