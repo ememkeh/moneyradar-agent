@@ -1476,6 +1476,13 @@
    "project": "bybit",
    "summary": "[MENA & South Asia] Complete P2P deposit and spot trading; earn share of 30,000 USDT coupons, Dec 2026–Feb 2027.",
    "date": "2026-12-01"
+  },
+  "tg_Bybit_Announcements/10267": {
+   "author": "Bybit_Announcements",
+   "source": "telegram",
+   "project": "bybit",
+   "summary": "Bybit Card: earn up to 120 USDT in first 30 days, up to 10% cashback, free virtual designs.",
+   "date": "2026-12-09"
   }
  },
  "likes": [
@@ -1515,7 +1522,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.049346
+  "2026-12": 0.053682
  },
  "stats": {
   "2026-11-26": {
@@ -1610,10 +1617,10 @@
    "tweets": 0
   },
   "2026-12-09": {
-   "alerts": 0,
-   "scanned": 171,
-   "runs": 13,
-   "ai": 0.00214,
+   "alerts": 1,
+   "scanned": 231,
+   "runs": 14,
+   "ai": 0.006476,
    "tweets": 0
   }
  },
