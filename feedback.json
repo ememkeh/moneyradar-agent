@@ -1483,6 +1483,13 @@
    "project": "bybit",
    "summary": "Bybit Card: earn up to 120 USDT in first 30 days, up to 10% cashback, free virtual designs.",
    "date": "2026-12-09"
+  },
+  "tg_Bybit_Announcements/10273": {
+   "author": "Bybit_Announcements",
+   "source": "telegram",
+   "project": "bybit",
+   "summary": "Watch Bybit trading battle Dec 10, submit codeword + UID; 10 winners get 250 USDT each.",
+   "date": "2026-12-10"
   }
  },
  "likes": [
@@ -1522,7 +1529,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.060881
+  "2026-12": 0.064
  },
  "stats": {
   "2026-11-26": {
@@ -1624,10 +1631,10 @@
    "tweets": 0
   },
   "2026-12-10": {
-   "alerts": 0,
-   "scanned": 192,
-   "runs": 13,
-   "ai": 0.004199,
+   "alerts": 1,
+   "scanned": 257,
+   "runs": 14,
+   "ai": 0.007318,
    "tweets": 0
   }
  },
