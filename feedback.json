@@ -3117,27 +3117,6 @@
  "watched": [],
  "unwatched": [],
  "near_misses": {
-  "tg_Bybit_Announcements/10246": {
-   "date": "2026-12-06",
-   "summary": "Complete tasks, earn points for share of 100k USDT pool; unclear exact payout per user.",
-   "reason": "Pool-based reward with no guaranteed per-user payout; exact eligibility unclear and points farming mechanics resemble disliked alerts.",
-   "project": "bybit",
-   "tier": "cash",
-   "amount": "$100,000.00",
-   "post": {
-    "id": "tg_Bybit_Announcements/10246",
-    "title": "The first weekly pool of our 8th anniversary campaign is open! 🎉",
-    "body": "The first weekly pool of our 8th anniversary campaign is open! 🎉\n\nComplete eligible tasks and reach 8 points to qualify for a share of up to 100,000 USDT.\n\nTrade through Bybit AI to complete this week’s featured task and earn bonus points.\n\n#NewFinancialPlatform #Bybit",
-    "url": "https://t.me/Bybit_Announcements/10246",
-    "permalink": null,
-    "author": "Bybit_Announcements",
-    "source": "telegram",
-    "lang": null,
-    "links": null
-   },
-   "in_digest": true,
-   "rescued": false
-  },
   "tg_Bybit_Announcements/10269": {
    "date": "2026-12-09",
    "summary": "🪙 PIECES OF 8: SHARE YOUR BYBIT STORY - DAY 8 (FINAL DAY)",
