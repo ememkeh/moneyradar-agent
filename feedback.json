@@ -1639,8 +1639,8 @@
   },
   "2026-12-11": {
    "alerts": 0,
-   "scanned": 440,
-   "runs": 28,
+   "scanned": 500,
+   "runs": 29,
    "ai": 0.008506,
    "tweets": 0
   }
@@ -3182,7 +3182,7 @@
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-12-10",
+ "digest_sent": "2026-12-11",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
