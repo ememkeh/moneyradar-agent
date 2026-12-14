@@ -3151,29 +3151,7 @@
  },
  "watched": [],
  "unwatched": [],
- "near_misses": {
-  "tg_Bybit_Announcements/10272": {
-   "date": "2026-12-10",
-   "summary": "A new week. More 8th anniversary rewards. 🧡",
-   "reason": "Vague prize pool offer; no named reward per user, unclear steps, and resembles disliked pool-based airdrop format.",
-   "project": "",
-   "tier": "cash",
-   "amount": "$150,000.00",
-   "post": {
-    "id": "tg_Bybit_Announcements/10272",
-    "title": "A new week. More 8th anniversary rewards. 🧡",
-    "body": "A new week. More 8th anniversary rewards. 🧡\n\nUp to 150,000 USDT in this week’s Pieces of 8 pool, plus bonus points for completing the featured TradFi Perpetuals task.\n\n#NewFinancialPlatform #Bybit",
-    "url": "https://t.me/Bybit_Announcements/10272",
-    "permalink": null,
-    "author": "Bybit_Announcements",
-    "source": "telegram",
-    "lang": null,
-    "links": null
-   },
-   "in_digest": true,
-   "rescued": false
-  }
- },
+ "near_misses": {},
  "rescue_queue": [],
  "digest_sent": "2026-12-13",
  "digest_now": false,
