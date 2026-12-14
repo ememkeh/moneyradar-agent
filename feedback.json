@@ -1660,8 +1660,8 @@
   },
   "2026-12-14": {
    "alerts": 0,
-   "scanned": 254,
-   "runs": 29,
+   "scanned": 292,
+   "runs": 30,
    "ai": 0.00221,
    "tweets": 0
   }
@@ -3160,7 +3160,7 @@
  "unwatched": [],
  "near_misses": {},
  "rescue_queue": [],
- "digest_sent": "2026-12-13",
+ "digest_sent": "2026-12-14",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
