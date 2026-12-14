@@ -38,6 +38,11 @@ X_LOOKBACK_DAYS = 3
 X_MAX_PAGES = getattr(config, "X_MAX_PAGES", 3)
 
 
+# How the last scan_x() call went — main.py uses this to notice when X is down
+# (e.g. TwitterAPI.io credits ran out) instead of silently scanning nothing.
+X_STATUS = {"requests": 0, "errors": 0, "last_error": ""}
+
+
 def _query_sets():
     """Use the multi-language sets from config.py; fall back to English-only."""
     sets = getattr(config, "X_SEARCH_QUERY_SETS", None)
@@ -71,6 +76,7 @@ def scan_x(since_timestamp=None, watched=None, keywords=True, accounts_since=Non
         print("[x_scanner] Set TWITTERAPI_IO_KEY as a GitHub Actions secret to activate X scanning.")
         return []
 
+    X_STATUS.update(requests=0, errors=0, last_error="")
     pages_cap = int(max_pages or X_MAX_PAGES)
     headers = {"X-API-Key": api_key}
     all_posts = []
@@ -112,15 +118,24 @@ def scan_x(since_timestamp=None, watched=None, keywords=True, accounts_since=Non
                     "queryType": "Latest",
                     "cursor": cursor,
                 }
+                X_STATUS["requests"] += 1
                 try:
                     resp = requests.get(TWITTERAPI_IO_URL, headers=headers, params=params, timeout=20)
-                    resp.raise_for_status()
+                    if resp.status_code >= 400:
+                        X_STATUS["errors"] += 1
+                        X_STATUS["last_error"] = f"HTTP {resp.status_code}: {resp.text[:160]}"
+                        print(f"[x_scanner] Failed to search '{query[:50]}': {X_STATUS['last_error']}")
+                        break
                     data = resp.json()
                 except requests.RequestException as e:
-                    print(f"[x_scanner] Failed to search '{query}': {e}")
+                    X_STATUS["errors"] += 1
+                    X_STATUS["last_error"] = str(e)[:160]
+                    print(f"[x_scanner] Failed to search '{query[:50]}': {e}")
                     break
                 except ValueError as e:
-                    print(f"[x_scanner] Bad JSON for '{query}': {e}")
+                    X_STATUS["errors"] += 1
+                    X_STATUS["last_error"] = f"bad reply: {e}"
+                    print(f"[x_scanner] Bad JSON for '{query[:50]}': {e}")
                     break
 
                 for tweet in data.get("tweets", []) or []:
