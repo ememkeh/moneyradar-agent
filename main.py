@@ -263,15 +263,16 @@ def run_scan():
     full_every = getattr(config, "FULL_SWEEP_EVERY_MINUTES", 120) * 60
     # 10-min slack so GitHub's cron delays don't push a sweep back a whole slot
     full_sweep = last_full is None or now_ts - last_full >= full_every - 600
-    if fb.get("force_catchup"):
-        # /catchup: full sweep of the last 24h, whatever the bookmarks say
-        print("🔁 /catchup requested — full sweep of the last 24 hours")
-        last_full = last_any = now_ts - 86400 - 1200
+    forced = bool(fb.get("force_catchup"))
+    if forced:
+        # /catchup: full sweep of the last 6h, whatever the bookmarks say
+        print("🔁 /catchup requested — full sweep of the last 6 hours")
+        last_full = last_any = now_ts - 6 * 3600 + 1200
         full_sweep = True
         fb["force_catchup"] = False
-    since_full = max(last_full - 1200, now_ts - 86400) if last_full else (
-        max(last_any - 1200, now_ts - 86400) if last_any else None)
-    since_any = max(last_any - 600, now_ts - 86400) if last_any else since_full
+    since_full = max(last_full - 1200, now_ts - 8 * 3600) if last_full else (
+        max(last_any - 1200, now_ts - 8 * 3600) if last_any else None)
+    since_any = max(last_any - 600, now_ts - 8 * 3600) if last_any else since_full
     print("🔎 FULL SWEEP (keywords + accounts + Telegram)" if full_sweep else "⚡ FAST LANE (watched + official accounts only)")
 
     # Morning catch-up: a long gap (e.g. after quiet hours) gets more result
@@ -280,6 +281,8 @@ def run_scan():
     pages = None
     if full_sweep and gap_hours >= 4:
         pages = min(10, getattr(config, "X_MAX_PAGES", 3) * int(gap_hours // 2 + 1))
+        if forced:
+            pages = getattr(config, "X_MAX_PAGES", 3)   # /catchup: normal page limit, keeps cost low
         msg = (("☀️ morning catch-up" if _local_now().hour < 10 else "🔄 catch-up")
                + f" — scanning the last ~{gap_hours:.0f}h of posts")
         print(msg)
@@ -503,7 +506,7 @@ def run_scan():
                 "⚠️ MoneyRadar can't search X right now — every X search failed.\n\n"
                 f"Reason: {xs['last_error'][:200]}\n\n"
                 "Most likely your TwitterAPI.io credits ran out. Top up at "
-                "twitterapi.io/dashboard. The bot catches up on the last 24 hours "
+                "twitterapi.io/dashboard. The bot catches up on the last few hours "
                 "automatically once it works again. (Telegram channels are still scanned.)"
             )
             seen_ids.add(warn_key)

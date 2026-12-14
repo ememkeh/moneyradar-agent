@@ -245,11 +245,11 @@ COMMANDS = [
     ("watch", "watch an X account directly, e.g. /watch @name"),
     ("unwatch", "stop watching an account, e.g. /unwatch @name"),
     ("nearmiss", "send the near-miss digest at the next run"),
-    ("catchup", "rescan the last 24 hours at the next run"),
+    ("catchup", "rescan the last 6 hours at the next run"),
     ("undo", "undo your last button tap or command"),
     ("help", "show all commands"),
 ]
-COMMANDS_VERSION = 5
+COMMANDS_VERSION = 6
 
 
 def _remember(data, entry):
@@ -425,7 +425,7 @@ def _run_command(data, text):
         return f"{n} near-miss(es) waiting — sending the near-miss digest now."
     if cmd == "catchup":
         data["force_catchup"] = True
-        return ("CATCH-UP: rescanning the last 24 hours now. Repeats you were already "
+        return ("CATCH-UP: rescanning the last 6 hours now. Repeats you were already "
                 "sent are skipped automatically.")
     if cmd == "undo":
         return "Undo: " + _undo(data)
