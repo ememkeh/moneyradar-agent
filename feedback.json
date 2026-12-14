@@ -1,5 +1,5 @@
 {
- "offset": 100371443,
+ "offset": 100371455,
  "alerts": {
   "x_2126041814427931130": {
    "author": "ashfisarkar",
@@ -1490,6 +1490,118 @@
    "project": "bybit",
    "summary": "Watch Bybit trading battle Dec 10, submit codeword + UID; 10 winners get 250 USDT each.",
    "date": "2026-12-10"
+  },
+  "x_2132512678673605049": {
+   "author": "CryptoHypeX00",
+   "source": "x",
+   "project": "binance",
+   "summary": "60% cashback up to 5 USDC on first Binance Card transaction + 5 USDC bonus; apply, transact, claim until Jan 9.",
+   "date": "2026-12-14"
+  },
+  "x_2132529782298698187": {
+   "author": "FlexCandle",
+   "source": "x",
+   "project": "btcc",
+   "summary": "Get $50 bonus + 10% reward on first 500 USDT+ deposit; sign up, deposit, trade.",
+   "date": "2026-12-14"
+  },
+  "x_2132499064906534970": {
+   "author": "Luckyjudy666",
+   "source": "x",
+   "project": "opensignal",
+   "summary": "Register wallet on BSC, claim 5,000 OSGN per address (first 200k); need 0.001 BNB + gas.",
+   "date": "2026-12-14"
+  },
+  "x_2132506802768269528": {
+   "author": "Defi_Baron14",
+   "source": "x",
+   "project": "binance",
+   "summary": "Sign up, verify KYC, deposit $30+, trade $50+ for up to 12 USDC; first 10k users, Dec 1–31.",
+   "date": "2026-12-14"
+  },
+  "x_2132566300530532842": {
+   "author": "MEXC",
+   "source": "x",
+   "project": "unknown",
+   "summary": "Refer friends to complete deposit & futures tasks; earn up to 220 USDT per referral.",
+   "date": "2026-12-14"
+  },
+  "x_2132531983888593310": {
+   "author": "motta27k",
+   "source": "x",
+   "project": "orvethis",
+   "summary": "$5 welcome bonus + $1 per referral; predict crypto/sports, withdraw instantly.",
+   "date": "2026-12-14"
+  },
+  "x_2132579231310004276": {
+   "author": "MdOvi_s",
+   "source": "x",
+   "project": "looty",
+   "summary": "Connect Solana wallet, claim username, bind X account, complete tasks; share $200K $KEY pool.",
+   "date": "2026-12-14"
+  },
+  "x_2132578167319638478": {
+   "author": "Umar83308",
+   "source": "x",
+   "project": "ogapay",
+   "summary": "[Nigeria] Verify NIN and complete first job task on OgaPay, earn ₦1,000 bonus + job payment in Naira/USDC.",
+   "date": "2026-12-14"
+  },
+  "x_2132509671067930648": {
+   "author": "kucoincom",
+   "source": "x",
+   "project": "bybit",
+   "summary": "Complete 300 USDT Copy Trading Futures volume daily for 10 USDT reward (1 USDT withdrawable).",
+   "date": "2026-12-14"
+  },
+  "x_2132516651291861423": {
+   "author": "heymhk",
+   "source": "x",
+   "project": "cashmere",
+   "summary": "Complete qualifying actions (Barn Raising, Goat Street, testnet); check points now; claim Phase 1 on TGE.",
+   "date": "2026-12-14"
+  },
+  "x_2132497750558495116": {
+   "author": "ItsHiddenAlpha",
+   "source": "x",
+   "project": "kinidentity",
+   "summary": "Sign up free, get 2 $KYN welcome bonus; Google signup, claim if eligible.",
+   "date": "2026-12-14"
+  },
+  "x_2132529971675508935": {
+   "author": "SYED_AA1",
+   "source": "x",
+   "project": "kinidentity",
+   "summary": "Earn 2 KYN signup + 0.2 daily + 1 per ref + 0.4 per task; sign up, check in, complete tasks.",
+   "date": "2026-12-14"
+  },
+  "x_2132573059831959941": {
+   "author": "xbtnero",
+   "source": "x",
+   "project": "xcleardex",
+   "summary": "Sign up via referral link, receive 100 USDT trading bonus for forex/gold/index perps.",
+   "date": "2026-12-14"
+  },
+  "x_2132524083984363861": {
+   "author": "cryptowahab786",
+   "source": "x",
+   "project": "bko",
+   "summary": "Earn 40 BKO for simple tasks; sign up, complete tasks, withdraw (min 100 BKO).",
+   "date": "2026-12-14"
+  },
+  "x_2132557627028808111": {
+   "author": "HamzaQures66401",
+   "source": "x",
+   "project": "kinnetwork",
+   "summary": "Get 2 free KYN on signup; Google login, reserve username, complete daily tasks.",
+   "date": "2026-12-14"
+  },
+  "x_2132497852484251851": {
+   "author": "Akash2k41",
+   "source": "x",
+   "project": "buko",
+   "summary": "Live $BUKO airdrop claim; Twitter & Telegram tasks; withdraw & sell live now.",
+   "date": "2026-12-14"
   }
  },
  "likes": [
@@ -1529,7 +1641,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.085409
+  "2026-12": 0.182134
  },
  "stats": {
   "2026-11-26": {
@@ -1659,11 +1771,11 @@
    "tweets": 0
   },
   "2026-12-14": {
-   "alerts": 0,
-   "scanned": 295,
-   "runs": 34,
-   "ai": 0.00221,
-   "tweets": 3
+   "alerts": 16,
+   "scanned": 502,
+   "runs": 35,
+   "ai": 0.098935,
+   "tweets": 172
   }
  },
  "history": [
@@ -2155,15 +2267,51 @@
   "startale.com": {
    "created": "2005-05-06",
    "checked": "2026-11-30"
+  },
+  "web.app": {
+   "created": "2019-01-08",
+   "checked": "2026-12-14"
+  },
+  "mykin.id": {
+   "created": "2026-10-24",
+   "checked": "2026-12-14"
+  },
+  "kinidentity.com": {
+   "created": "2026-10-24",
+   "checked": "2026-12-14"
+  },
+  "xcleardex.com": {
+   "created": "2026-12-06",
+   "checked": "2026-12-14"
+  },
+  "looty.fi": {
+   "created": "2023-11-16",
+   "checked": "2026-12-14"
+  },
+  "bitkuo.com": {
+   "created": "2026-11-11",
+   "checked": "2026-12-14"
+  },
+  "gumroad.com": {
+   "created": "2009-07-31",
+   "checked": "2026-12-14"
+  },
+  "ogapay.app": {
+   "created": "2026-06-15",
+   "checked": "2026-12-14"
+  },
+  "neocities.org": {
+   "created": "2013-05-24",
+   "checked": "2026-12-14"
   }
  },
- "commands_version": 4,
+ "commands_version": 6,
  "author_hits": {
   "kucoincom": {
    "up": 0,
    "down": 0,
-   "alerts": 3,
-   "last": "2026-11-30"
+   "alerts": 4,
+   "last": "2026-12-14"
   },
   "zoomexofficial": {
    "up": 0,
@@ -2576,8 +2724,8 @@
   "heymhk": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-28"
+   "alerts": 2,
+   "last": "2026-12-14"
   },
   "okktawhid": {
    "up": 0,
@@ -3154,19 +3302,600 @@
    "down": 0,
    "alerts": 1,
    "last": "2026-11-30"
+  },
+  "cryptohypex00": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-14"
+  },
+  "flexcandle": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-14"
+  },
+  "luckyjudy666": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-14"
+  },
+  "defi_baron14": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-14"
+  },
+  "mexc": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-14"
+  },
+  "motta27k": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-14"
+  },
+  "mdovi_s": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-14"
+  },
+  "umar83308": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-14"
+  },
+  "itshiddenalpha": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-14"
+  },
+  "syed_aa1": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-14"
+  },
+  "xbtnero": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-14"
+  },
+  "cryptowahab786": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-14"
+  },
+  "hamzaqures66401": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-14"
+  },
+  "akash2k41": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-14"
   }
  },
  "watched": [],
  "unwatched": [],
- "near_misses": {},
+ "near_misses": {
+  "x_2132536467289526508": {
+   "date": "2026-12-14",
+   "summary": "🚀 ONE REAL PERSON. ONE IDENTITY. ONE WEB3\n REWARD ECOSYSTEM! 🔥\n\nWhat if your digital identity could ",
+   "reason": "Speculative points farming with no instant conversion; mining $KYN with unclear value and future airdrop potential only.",
+   "project": "kinid",
+   "tier": "cash",
+   "amount": "$1,500,000,000.00",
+   "post": {
+    "id": "x_2132536467289526508",
+    "title": "🚀 ONE REAL PERSON. ONE IDENTITY. ONE WEB3\n REWARD ECOSYSTEM! 🔥\n\nWhat if your digital identity could ",
+    "body": "🚀 ONE REAL PERSON. ONE IDENTITY. ONE WEB3\n REWARD ECOSYSTEM! 🔥\n\nWhat if your digital identity could become more than just an account?\n\nMeet Kin ID — building a people-powered network focused on real human identities and community participation.\n\nHere's what you can explore with $KYN. 👇\n\n⛏️ Mine $KYN every 6 hours\n\n👥 Invite friends to increase your mining speed\n\n🎁 Get a 2 $KYN welcome bonus\n\n💎 1.5 billion $KYN fixed total supply\n\n🌍 70% allocated to mining and community rewards\n\nYour early step starts with securing your own username and joining the waitlist.\n\nBe real. Build your network. Earn $KYN! 🚀\n\n👇 Join Kin ID:\nhttps://t.co/b8KFaf1u0O\n\n#KinID #KYN #CryptoMining",
+    "url": "https://x.com/3dosNetworkk/status/2132536467289526508",
+    "permalink": "https://x.com/3dosNetworkk/status/2132536467289526508",
+    "author": "3dosNetworkk",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://mykin.id/@Adkhan"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132547883178377329": {
+   "date": "2026-12-14",
+   "summary": "🪂 **FREE AIRDROP OPPORTUNITY: Kin Identity**\n\nAnother free opportunity worth keeping an eye on. 👀\n\n@",
+   "reason": "Speculative airdrop with no concrete live tasks; mining until Aug 2027, airdrop planned Sept 2027—future-dated, not current.",
+   "project": "kinid",
+   "tier": "cash",
+   "amount": "$1,500,000,000.00",
+   "post": {
+    "id": "x_2132547883178377329",
+    "title": "🪂 **FREE AIRDROP OPPORTUNITY: Kin Identity**\n\nAnother free opportunity worth keeping an eye on. 👀\n\n@",
+    "body": "🪂 **FREE AIRDROP OPPORTUNITY: Kin Identity**\n\nAnother free opportunity worth keeping an eye on. 👀\n\n@KinIdentity  is building a human identity layer for the internet, with its own planned Layer 1 blockchain.\n\nHere's what you need to know:\n\n• 1.5B $KYN total supply\n• 70% allocated to the community\n• Free to get started\n• 2 $KYN welcome bonus\n\n**How to get started 👇**\n\n1. Visit my link: https://t.co/yUuQLnquup\n2. Join the waitlist\n3. Claim your 2 $KYN welcome bonus\n4. Wait for the iOS & Android app\n\n**A few things to know:**\n\n→ Mining phase runs until August 2027\n→ Airdrop planned for verified humans around September 2027\n→ $KYN is planned to be the native coin of its own L1\n\nNo investment required to get started.\n\nAlways DYOR, but free opportunities like this might be worth a few minutes.\n\nKnow someone who likes free airdrops? Tag them below 👇\n\n#Airdrop #Crypto\n\nGood luck! 🤝",
+    "url": "https://x.com/Gerics8/status/2132547883178377329",
+    "permalink": "https://x.com/Gerics8/status/2132547883178377329",
+    "author": "Gerics8",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://mykin.id/@Gerics"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132521560422641707": {
+   "date": "2026-12-14",
+   "summary": "🪂 Early opportunity from @KinIdentity\n\nClaim 2 $KYN as a welcome bonus.\n\n1. Visit: https://t.co/yezC",
+   "reason": "Speculative points airdrop; 2 $KYN welcome bonus with daily check-ins, but no clear conversion to cash or stated future value.",
+   "project": "kinid",
+   "tier": "cash",
+   "amount": "$2.00",
+   "post": {
+    "id": "x_2132521560422641707",
+    "title": "🪂 Early opportunity from @KinIdentity\n\nClaim 2 $KYN as a welcome bonus.\n\n1. Visit: https://t.co/yezC",
+    "body": "🪂 Early opportunity from @KinIdentity\n\nClaim 2 $KYN as a welcome bonus.\n\n1. Visit: https://t.co/yezCeRnTvZ\n2. Search your username\n3. Connect X or email\n4. Complete registration\n5. Do daily check-ins\n\nJoin early and secure your bonus 🤑\n#crypto #Airdrop #kyn https://t.co/04s3jAlu0b",
+    "url": "https://x.com/hitmanbgm/status/2132521560422641707",
+    "permalink": "https://x.com/hitmanbgm/status/2132521560422641707",
+    "author": "hitmanbgm",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://mykin.id/@sony"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132492735634399542": {
+   "date": "2026-12-14",
+   "summary": "Earn extra cash completing simple tasks\n✅ $0.50 sign-up bonus\n✅ Earn up to $0.30+ per simple task\n✅ ",
+   "reason": "No named project; vague task descriptions and unclear payout mechanism.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$5.00",
+   "post": {
+    "id": "x_2132492735634399542",
+    "title": "Earn extra cash completing simple tasks\n✅ $0.50 sign-up bonus\n✅ Earn up to $0.30+ per simple task\n✅ ",
+    "body": "Earn extra cash completing simple tasks\n✅ $0.50 sign-up bonus\n✅ Earn up to $0.30+ per simple task\n✅ $1 per valid referral\n✅ Min. payout: $5 (Crypto, PayPal, Payoneer, Amazon)\nStart payloot 💵\n👇 \n\nhttps://t.co/FHldPoV9Nw",
+    "url": "https://x.com/_Ros1ta/status/2132492735634399542",
+    "permalink": "https://x.com/_Ros1ta/status/2132492735634399542",
+    "author": "_Ros1ta",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://payloot.online/?ref=KUYGGIBZ"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132516723609960560": {
+   "date": "2026-12-14",
+   "summary": "$300 No-Deposit Bonus!\n\nin KCEX exchange - DYOR\n\nAfter creating your account, go to the reward_cente",
+   "reason": "Vague reward structure ('may increase chances'); no clear bonus amount or payout terms stated.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$300.00",
+   "post": {
+    "id": "x_2132516723609960560",
+    "title": "$300 No-Deposit Bonus!\n\nin KCEX exchange - DYOR\n\nAfter creating your account, go to the reward_cente",
+    "body": "$300 No-Deposit Bonus!\n\nin KCEX exchange - DYOR\n\nAfter creating your account, go to the reward_center complete the tasks\n\nLink : https://t.co/oSvffQoT9V\n\n Making a small trade may increase your chances of receiving the bonus! https://t.co/WKheJnLHoF",
+    "url": "https://x.com/CryptoStatsLive/status/2132516723609960560",
+    "permalink": "https://x.com/CryptoStatsLive/status/2132516723609960560",
+    "author": "CryptoStatsLive",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.kcex.com/register?inviteCode=12588"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132571624817745945": {
+   "date": "2026-12-14",
+   "summary": "🚀 Elyon Quest is live — your seat on the $ELN airdrop is waiting.\n\n80,000,000 $ELN set aside for rea",
+   "reason": "Speculative points farming with no instant conversion or payout guarantee; leaderboard-based distribution, not guaranteed per-user reward.",
+   "project": "elyon",
+   "tier": "airdrop",
+   "amount": "$80,000,000.00",
+   "post": {
+    "id": "x_2132571624817745945",
+    "title": "🚀 Elyon Quest is live — your seat on the $ELN airdrop is waiting.\n\n80,000,000 $ELN set aside for rea",
+    "body": "🚀 Elyon Quest is live — your seat on the $ELN airdrop is waiting.\n\n80,000,000 $ELN set aside for real participants.\nConnect wallet → complete testnet tasks → climb the leaderboard. \nOne person. One wallet. \n\nTGE is right around the corner.\n\n@Elyon_Network #ElyonAirdrop",
+    "url": "https://x.com/abdulcrypto78/status/2132571624817745945",
+    "permalink": "https://x.com/abdulcrypto78/status/2132571624817745945",
+    "author": "abdulcrypto78",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132565802251407545": {
+   "date": "2026-12-14",
+   "summary": "Labs Project 🇰🇷🇸🇬\nAI Project | Building on opBNB\n\nhttps://t.co/Q9vR1Jq57w…\n\n• Total Supply: 2B\n• Com",
+   "reason": "Vague credits system with no stated conversion rate; TGE is Q1 2027 (future, not live); unclear if credits are redeemable now.",
+   "project": "labs",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132565802251407545",
+    "title": "Labs Project 🇰🇷🇸🇬\nAI Project | Building on opBNB\n\nhttps://t.co/Q9vR1Jq57w…\n\n• Total Supply: 2B\n• Com",
+    "body": "Labs Project 🇰🇷🇸🇬\nAI Project | Building on opBNB\n\nhttps://t.co/Q9vR1Jq57w…\n\n• Total Supply: 2B\n• Community Airdrop: 300M\n• 100% claimable at TGE \n• TGE: Q1 2027\n\nRef Code : SL-66S58B\n\nGet 1,000 credits to start\n\n✅ Daily Check-in\n✅ Complete Tasks",
+    "url": "https://x.com/abdulbasid565/status/2132565802251407545",
+    "permalink": "https://x.com/abdulbasid565/status/2132565802251407545",
+    "author": "abdulbasid565",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://thor.savethelife.io/auth/signup?re"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132504173187129829": {
+   "date": "2026-12-14",
+   "summary": "BingX Christmas Wish Season is here! Share the $10 million prize pool!\n\nGrab your free rewards first",
+   "reason": "Prize pool ($10M) shared among many winners, not a per-user guaranteed reward; mystery boxes and lucky draws are raffle-based, not cash.",
+   "project": "bingx",
+   "tier": "cash",
+   "amount": "$10,000,000.00",
+   "post": {
+    "id": "x_2132504173187129829",
+    "title": "BingX Christmas Wish Season is here! Share the $10 million prize pool!\n\nGrab your free rewards first",
+    "body": "BingX Christmas Wish Season is here! Share the $10 million prize pool!\n\nGrab your free rewards first\n🎁 Register for free to get an airdrop + limited edition Christmas avatar frame\n\n🌟 Collect stars to light up the Christmas tree, plus a chance to get 2,027 USDT in Trial Fund\n\n🎲 Complete tasks to open Christmas mystery boxes. Every draw wins\n\n🗓 2026-12-02 10:00–2027-01-05 23:59 (UTC+8)\n\n#BingX #ChristmasWishSeason #Airdrop",
+    "url": "https://x.com/CryptoRollexx/status/2132504173187129829",
+    "permalink": "https://x.com/CryptoRollexx/status/2132504173187129829",
+    "author": "CryptoRollexx",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132492924747452896": {
+   "date": "2026-12-14",
+   "summary": "Free $1–$10 $BKO Airdrop Live 🪂\n\n👉 Join: [https://t.co/7XwcKylwUl\n• Sign up with Google &amp; comple",
+   "reason": "Vague reward range ($1–$10) with no clear task steps or eligibility criteria stated.",
+   "project": "bko",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2132492924747452896",
+    "title": "Free $1–$10 $BKO Airdrop Live 🪂\n\n👉 Join: [https://t.co/7XwcKylwUl\n• Sign up with Google &amp; comple",
+    "body": "Free $1–$10 $BKO Airdrop Live 🪂\n\n👉 Join: [https://t.co/7XwcKylwUl\n• Sign up with Google &amp; complete tasks\n• Min withdrawal: 100 $BKO\n\nCA: `0xeA0281e5AF9E6D7Ef5DeEF09D3e9a8A6992fe9DF`\n\nWithdrawn yet? Drop proof 👇\n Follow @talha_muzamil  \n#BKO #Airdrop #BSC https://t.co/qSiklYR5Vv",
+    "url": "https://x.com/talha_muzamil/status/2132492924747452896",
+    "permalink": "https://x.com/talha_muzamil/status/2132492924747452896",
+    "author": "talha_muzamil",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://bitkuo.com/auth?ref=E6ADA1D4"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132536201177382964": {
+   "date": "2026-12-14",
+   "summary": "Earn $BKOXP points via tasks; TGE January 1st; conversion rate and claim process unclear.",
+   "reason": "Speculative points farming with no instant conversion; exact reward unclear and contingent on future TGE.",
+   "project": "bitkuo",
+   "tier": "airdrop",
+   "amount": "$30,000,000.00",
+   "post": {
+    "id": "x_2132536201177382964",
+    "title": "🚀 JOIN BITKUO AIRDROP HERE 👇\n\n🔗 https://t.co/p4b8JuRWIW\n\nJust discovered BITKUO and decided to give ",
+    "body": "🚀 JOIN BITKUO AIRDROP HERE 👇\n\n🔗 https://t.co/p4b8JuRWIW\n\nJust discovered BITKUO and decided to give it a try. 👀\n\nSeason 1 Airdrop is live with a limited 30M $BKO reward pool!\n\nYou can earn $BKOXP points by completing tasks and inviting friends.\n\nTGE is announced for January 1st at 2 PM UTC.\n\nLet's see what BITKUO has in store for us! 👀\n\nWho's joining?\n\n#BITKUO #BKO #Airdrop",
+    "url": "https://x.com/bugraysm/status/2132536201177382964",
+    "permalink": "https://x.com/bugraysm/status/2132536201177382964",
+    "author": "bugraysm",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://bitkuo.com/auth?ref=07FD47EB"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132529337400492242": {
+   "date": "2026-12-14",
+   "summary": "$CSM airdrop confirmed; eligibility checker expected this week; no live claim yet.",
+   "reason": "Eligibility checker only expected this week; no concrete live steps or claim process available now.",
+   "project": "cashmerelabs",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132529337400492242",
+    "title": "The wait is almost over for @CashmereLabs  users!\n\nThe $CSM airdrop is officially confirmed, with th",
+    "body": "The wait is almost over for @CashmereLabs  users!\n\nThe $CSM airdrop is officially confirmed, with the eligibility checker expected this week.\n\nIf you have been contributing to the ecosystem, now is the time to watch for updates.Curious to see how many early users make the list! https://t.co/rSVEWbBY5i",
+    "url": "https://x.com/monika672731/status/2132529337400492242",
+    "permalink": "https://x.com/monika672731/status/2132529337400492242",
+    "author": "monika672731",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132524865492336966": {
+   "date": "2026-12-14",
+   "summary": "Free $BKO airdrop, 30M pool, TGE January 1st; no concrete steps or conversion rate.",
+   "reason": "Speculative points farming with TGE in future; no concrete steps or current conversion stated.",
+   "project": "bitkuo",
+   "tier": "airdrop",
+   "amount": "$30,000,000.00",
+   "post": {
+    "id": "x_2132524865492336966",
+    "title": "Never invest money it's free airdrop\nLimited supply and TGE in January 2027\n$BKO Airdrop is live! Li",
+    "body": "Never invest money it's free airdrop\nLimited supply and TGE in January 2027\n$BKO Airdrop is live! Limited 30M $BKO rewards pool. TGE: January 1st, 2PM UTC. Join: https://t.co/amanKGv8T3 #BITKUO #BKO https://t.co/vsVYAms7Zs",
+    "url": "https://x.com/The_X_Artist/status/2132524865492336966",
+    "permalink": "https://x.com/The_X_Artist/status/2132524865492336966",
+    "author": "The_X_Artist",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://bitkuo.com/auth?ref=2F6218DA"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132511813065699427": {
+   "date": "2026-12-14",
+   "summary": "$BKO airdrop live, 30M pool, TGE January 1st; steps not specified.",
+   "reason": "No concrete steps described; pool size alone does not indicate per-user reward eligibility.",
+   "project": "bitkuo",
+   "tier": "airdrop",
+   "amount": "$30,000,000.00",
+   "post": {
+    "id": "x_2132511813065699427",
+    "title": "$BKO Airdrop is live!\n\nLimited 30M $BKO rewards pool.\nTGE: January 1st, 2PM UTC\n\nJoin: https://t.co/",
+    "body": "$BKO Airdrop is live!\n\nLimited 30M $BKO rewards pool.\nTGE: January 1st, 2PM UTC\n\nJoin: https://t.co/P3CYerX3hY\n\n#BITKUO #BKO",
+    "url": "https://x.com/z18929514881/status/2132511813065699427",
+    "permalink": "https://x.com/z18929514881/status/2132511813065699427",
+    "author": "z18929514881",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://bitkuo.com/auth?ref=EFC5DC89"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132508518108602480": {
+   "date": "2026-12-14",
+   "summary": "$BKO airdrop live, 30M pool, TGE January 1st; no steps given.",
+   "reason": "No concrete steps or eligibility criteria described; vague hype.",
+   "project": "bitkuo",
+   "tier": "airdrop",
+   "amount": "$30,000,000.00",
+   "post": {
+    "id": "x_2132508518108602480",
+    "title": "Letsss gooo\nThe BITKUO $BKO Airdrop is live! Explore the 30M $BKO rewards pool. TGE: January 1st, 2P",
+    "body": "Letsss gooo\nThe BITKUO $BKO Airdrop is live! Explore the 30M $BKO rewards pool. TGE: January 1st, 2PM UTC. https://t.co/L0RrV3CqYX #BKO",
+    "url": "https://x.com/zerrzer13/status/2132508518108602480",
+    "permalink": "https://x.com/zerrzer13/status/2132508518108602480",
+    "author": "zerrzer13",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://bitkuo.com/auth?ref=A9147618"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132507400875720932": {
+   "date": "2026-12-14",
+   "summary": "$BKO airdrop live, 30M pool, TGE January 1st; no steps given.",
+   "reason": "No concrete steps or eligibility criteria; vague engagement bait.",
+   "project": "bitkuo",
+   "tier": "airdrop",
+   "amount": "$30,000,000.00",
+   "post": {
+    "id": "x_2132507400875720932",
+    "title": "Conversation to those joined early \n\nThe BITKUO $BKO Airdrop is live! Explore the 30M $BKO rewards p",
+    "body": "Conversation to those joined early \n\nThe BITKUO $BKO Airdrop is live! Explore the 30M $BKO rewards pool. TGE: January 1st, 2PM UTC. https://t.co/U4VzKjjWDv #BKO https://t.co/gFfguhjsUn",
+    "url": "https://x.com/Crypto4gift_/status/2132507400875720932",
+    "permalink": "https://x.com/Crypto4gift_/status/2132507400875720932",
+    "author": "Crypto4gift_",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://bitkuo.com/auth?ref=11BD9A0E"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132502835418079306": {
+   "date": "2026-12-14",
+   "summary": "$BKO airdrop live, 30M pool, TGE January 1st; no steps given.",
+   "reason": "No concrete steps or eligibility criteria described; misleading 'free money' clickbait.",
+   "project": "bitkuo",
+   "tier": "airdrop",
+   "amount": "$30,000,000.00",
+   "post": {
+    "id": "x_2132502835418079306",
+    "title": "Want some Free Money... here you go\n\n$BKO Airdrop is live! Limited 30M $BKO rewards pool. TGE: Janua",
+    "body": "Want some Free Money... here you go\n\n$BKO Airdrop is live! Limited 30M $BKO rewards pool. TGE: January 1st, 2PM UTC. Join: https://t.co/CJeRJTYvjg #BITKUO #BKO",
+    "url": "https://x.com/boottl3/status/2132502835418079306",
+    "permalink": "https://x.com/boottl3/status/2132502835418079306",
+    "author": "boottl3",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://bitkuo.com/auth?ref=B6CF971B"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132501750385086772": {
+   "date": "2026-12-14",
+   "summary": "I hope it work ... Best of luck to all\nThe BITKUO $BKO Airdrop is live! Explore the 30M $BKO rewards",
+   "reason": "No concrete steps or tasks mentioned; vague announcement of pool with no eligibility details.",
+   "project": "bitkuo",
+   "tier": "airdrop",
+   "amount": "$30,000,000.00",
+   "post": {
+    "id": "x_2132501750385086772",
+    "title": "I hope it work ... Best of luck to all\nThe BITKUO $BKO Airdrop is live! Explore the 30M $BKO rewards",
+    "body": "I hope it work ... Best of luck to all\nThe BITKUO $BKO Airdrop is live! Explore the 30M $BKO rewards pool. TGE: January 1st, 2PM UTC. https://t.co/TY0WxkI97s #BKO",
+    "url": "https://x.com/shirinaakt2qrx/status/2132501750385086772",
+    "permalink": "https://x.com/shirinaakt2qrx/status/2132501750385086772",
+    "author": "shirinaakt2qrx",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://bitkuo.com/auth?ref=3B6E3147"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132497441157165421": {
+   "date": "2026-12-14",
+   "summary": "$BKO Airdrop is live!\n\nLimited 30M $BKO rewards pool. TGE: January 1st, 2PM UTC. \n\nJoin: https://t.c",
+   "reason": "No concrete steps or tasks mentioned; vague announcement of pool with no eligibility details.",
+   "project": "bitkuo",
+   "tier": "airdrop",
+   "amount": "$30,000,000.00",
+   "post": {
+    "id": "x_2132497441157165421",
+    "title": "$BKO Airdrop is live!\n\nLimited 30M $BKO rewards pool. TGE: January 1st, 2PM UTC. \n\nJoin: https://t.c",
+    "body": "$BKO Airdrop is live!\n\nLimited 30M $BKO rewards pool. TGE: January 1st, 2PM UTC. \n\nJoin: https://t.co/R47Pj4X4dt #BITKUO #BKO https://t.co/C8jcyPXSGS",
+    "url": "https://x.com/Gonezzzsss/status/2132497441157165421",
+    "permalink": "https://x.com/Gonezzzsss/status/2132497441157165421",
+    "author": "Gonezzzsss",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://bitkuo.com/auth?ref=58EDDA10"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132501593480442190": {
+   "date": "2026-12-14",
+   "summary": "@CashmereLabs\n\nFriends \n$CSM Airdrop is confirmed, and the eligibility checker is expected to arrive",
+   "reason": "Eligibility checker 'expected to arrive this week' — not live yet, no concrete steps available now.",
+   "project": "cashmerelabs",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132501593480442190",
+    "title": "@CashmereLabs\n\nFriends \n$CSM Airdrop is confirmed, and the eligibility checker is expected to arrive",
+    "body": "@CashmereLabs\n\nFriends \n$CSM Airdrop is confirmed, and the eligibility checker is expected to arrive this week.",
+    "url": "https://x.com/DjMohite81/status/2132501593480442190",
+    "permalink": "https://x.com/DjMohite81/status/2132501593480442190",
+    "author": "DjMohite81",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132515135856246959": {
+   "date": "2026-12-14",
+   "summary": "Binance Exchange — Shukran 2026 Spin Campaign LIVE! ✔️\n\n 2$ - $500 Reward\n\n🔗 Link: https://t.co/vGDd",
+   "reason": "Spin/raffle campaign with variable $2–$500 rewards; prize pool, not guaranteed per-user payout.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$500.00",
+   "post": {
+    "id": "x_2132515135856246959",
+    "title": "Binance Exchange — Shukran 2026 Spin Campaign LIVE! ✔️\n\n 2$ - $500 Reward\n\n🔗 Link: https://t.co/vGDd",
+    "body": "Binance Exchange — Shukran 2026 Spin Campaign LIVE! ✔️\n\n 2$ - $500 Reward\n\n🔗 Link: https://t.co/vGDdztYGQO\n\n➡️ Trade at least $20 – Get 1 Spin\n➡️ First trade of at least $25 – Get 1 Spin\n➡️ Trade at least $100 – Get 1 Spin\n➡️ Subscribe at least $50 in Binance Earn – Get 1 Spin https://t.co/FYDlRq8nit",
+    "url": "https://x.com/CryptoLover778/status/2132515135856246959",
+    "permalink": "https://x.com/CryptoLover778/status/2132515135856246959",
+    "author": "CryptoLover778",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.binance.com/activity/chance/shukran-2026?ref=LXQ2QVCD"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132501254291263685": {
+   "date": "2026-12-14",
+   "summary": "Asentum L1 激励测试网上线🪂\n免费交互，现在进场还属于早期！\n完成测试网任务积攒XP，持续保持活跃，捕捉潜在空投机会。\n活动刚启动没多久，窗口期还在，别等后面扎堆再参与。\n有空就来做任务攒积",
+   "reason": "Speculative XP farming with no stated reward amount, conversion rate, or distribution date; 'potential airdrop' language.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$3.00",
+   "post": {
+    "id": "x_2132501254291263685",
+    "title": "Asentum L1 激励测试网上线🪂\n免费交互，现在进场还属于早期！\n完成测试网任务积攒XP，持续保持活跃，捕捉潜在空投机会。\n活动刚启动没多久，窗口期还在，别等后面扎堆再参与。\n有空就来做任务攒积",
+    "body": "Asentum L1 激励测试网上线🪂\n免费交互，现在进场还属于早期！\n完成测试网任务积攒XP，持续保持活跃，捕捉潜在空投机会。\n活动刚启动没多久，窗口期还在，别等后面扎堆再参与。\n有空就来做任务攒积分！\n\n传送门：https://t.co/l3U27GiV8E\n\n@Asentum \n \n#Asentum #Testnet #Airdrop",
+    "url": "https://x.com/yumeng9963/status/2132501254291263685",
+    "permalink": "https://x.com/yumeng9963/status/2132501254291263685",
+    "author": "yumeng9963",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://airdrop.asentum.com/?r=B7TL6VL3"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132524401979707698": {
+   "date": "2026-12-14",
+   "summary": "据Menhir披露，12月13日开的测试网走哈希签名，共识里没有椭圆曲线。\n\n用SLH-DSA-SHA2-192s签名，一笔支付16421字节，比Taproot重27倍。从第1块就能跟比特币合并挖矿。",
+   "reason": "Technical testnet announcement with vague 'faucet' mention; no concrete steps, reward amount, or live claim mechanism stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132524401979707698",
+    "title": "据Menhir披露，12月13日开的测试网走哈希签名，共识里没有椭圆曲线。\n\n用SLH-DSA-SHA2-192s签名，一笔支付16421字节，比Taproot重27倍。从第1块就能跟比特币合并挖矿。",
+    "body": "据Menhir披露，12月13日开的测试网走哈希签名，共识里没有椭圆曲线。\n\n用SLH-DSA-SHA2-192s签名，一笔支付16421字节，比Taproot重27倍。从第1块就能跟比特币合并挖矿。\n\n无预挖无ICO无空投，官方只求人来攻击它。盯faucet。\n#MNH https://t.co/TIqXeY45b6",
+    "url": "https://x.com/cloudi66/status/2132524401979707698",
+    "permalink": "https://x.com/cloudi66/status/2132524401979707698",
+    "author": "cloudi66",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  }
+ },
  "rescue_queue": [],
  "digest_sent": "2026-12-14",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
    "status": "unclear",
-   "evidence": "Excerpts discuss KYC verification and eligibility requirements but don't specify Nigeria's status or restrictions. (kucoin.com)",
-   "checked": "2026-11-30"
+   "evidence": "Excerpts show KYC verification process and Indian users guide, but no explicit mention of Nigeria support or restrictions. (kucoin.com)",
+   "checked": "2026-12-14"
   },
   "zoomex.com": {
    "status": "unclear",
@@ -3221,7 +3950,7 @@
   "binance.com": {
    "status": "unclear",
    "evidence": "couldn't read binance.com's terms — check manually",
-   "checked": "2026-11-29"
+   "checked": "2026-12-14"
   },
   "mec.me": {
    "status": "unclear",
@@ -3581,7 +4310,7 @@
   "cashmere.exchange": {
    "status": "unclear",
    "evidence": "couldn't read cashmere.exchange's terms — check manually",
-   "checked": "2026-11-30"
+   "checked": "2026-12-14"
   },
   "grey.co": {
    "status": "yes",
@@ -3607,6 +4336,47 @@
    "status": "unclear",
    "evidence": "couldn't read flopscan.io's terms — check manually",
    "checked": "2026-11-30"
+  },
+  "gumroad.com": {
+   "status": "unclear",
+   "evidence": "couldn't read gumroad.com's terms — check manually",
+   "checked": "2026-12-14"
+  },
+  "neocities.org": {
+   "status": "unclear",
+   "evidence": "All excerpts appear to be encoded/encrypted text with no readable information about geographic restrictions or Nigeria support. (neocities.org)",
+   "checked": "2026-12-14"
+  },
+  "mexc.com": {
+   "status": "unclear",
+   "evidence": "Excerpts contain UI strings and generic language about country restrictions, but no explicit country list or Nigeria mention found. (mexc.com)",
+   "checked": "2026-12-14"
+  },
+  "web.app": {
+   "status": "unclear",
+   "evidence": "couldn't read web.app's terms — check manually",
+   "checked": "2026-12-14"
+  },
+  "looty.fi": {
+   "status": "unclear",
+   "evidence": "couldn't read looty.fi's terms — check manually",
+   "checked": "2026-12-14"
+  },
+  "mykin.id": {
+   "status": "unclear",
+   "evidence": "couldn't read mykin.id's terms — check manually",
+   "checked": "2026-12-14"
+  },
+  "xcleardex.com": {
+   "status": "unclear",
+   "evidence": "couldn't read xcleardex.com's terms — check manually",
+   "checked": "2026-12-14"
+  },
+  "bitkuo.com": {
+   "status": "unclear",
+   "evidence": "Platform reserves right to restrict access based on geographical restrictions and applicable legal obligations, but no specific country list (bitkuo.com)",
+   "checked": "2026-12-14"
   }
- }
+ },
+ "force_catchup": false
 }
