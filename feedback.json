@@ -1966,6 +1966,41 @@
    "project": "okx",
    "summary": "Refer friends to OKX, earn up to 864 USDT per referral.",
    "date": "2026-12-15"
+  },
+  "x_2132891571142209916": {
+   "author": "binancefansSOS",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance referral: use code BNB199 at signup, up to 20% trading fee rebate + bonus up to 19,800 USDT (conditions apply).",
+   "date": "2026-12-15"
+  },
+  "x_2132899369389322267": {
+   "author": "kellyjinx6123",
+   "source": "x",
+   "project": "blofin",
+   "summary": "BloFin deposit bonus up to $3,000, trading bonus up to $5,999, cashback up to $1,000; Dec 15–27.",
+   "date": "2026-12-15"
+  },
+  "x_2132906755692871933": {
+   "author": "BigVybzB",
+   "source": "x",
+   "project": "predpool",
+   "summary": "Vote on predictions on predpool, earn points convertible to money, withdraw to bank or crypto.",
+   "date": "2026-12-15"
+  },
+  "x_2132894137233891596": {
+   "author": "The_ChatMan",
+   "source": "x",
+   "project": "cashapp",
+   "summary": "Refer via code NK24G7P; get $10 + $10 bonus ($20 total) after linking card and sending $5.",
+   "date": "2026-12-15"
+  },
+  "x_2132902247965007988": {
+   "author": "Hana60260333",
+   "source": "x",
+   "project": "conso",
+   "summary": "Sign up for Conso airdrop before 2-day deadline; download app, enter code CONSO-IK8QM, connect Twitter/Discord.",
+   "date": "2026-12-15"
   }
  },
  "likes": [
@@ -2005,7 +2040,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.547949
+  "2026-12": 0.577417
  },
  "stats": {
   "2026-11-26": {
@@ -2142,11 +2177,11 @@
    "tweets": 172
   },
   "2026-12-15": {
-   "alerts": 52,
-   "scanned": 1013,
-   "runs": 29,
-   "ai": 0.365815,
-   "tweets": 718
+   "alerts": 57,
+   "scanned": 1173,
+   "runs": 30,
+   "ai": 0.395283,
+   "tweets": 834
   }
  },
  "history": [
@@ -2765,6 +2800,14 @@
   },
   "thena.fi": {
    "created": "2022-09-16",
+   "checked": "2026-12-15"
+  },
+  "predpool.com": {
+   "created": "2025-11-11",
+   "checked": "2026-12-15"
+  },
+  "bsmkweb.cc": {
+   "created": "2025-10-21",
    "checked": "2026-12-15"
   }
  },
@@ -4103,6 +4146,36 @@
    "last": "2026-12-15"
   },
   "cryptopk5": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "binancefanssos": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "kellyjinx6123": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "bigvybzb": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "the_chatman": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "hana60260333": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -5954,7 +6027,7 @@
      "https://www.alphax.com/partner/Ajoyroy111"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2132833716393148902": {
@@ -5977,7 +6050,7 @@
      "https://airdrop.genlayer.com"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2132838462256746677": {
@@ -5998,7 +6071,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2132862517252886904": {
@@ -6022,7 +6095,7 @@
      "https://hub.moviton.com/loyalty?referral_code=WT9HJIY2"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2132877545561612343": {
@@ -6043,7 +6116,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2132871669144600668": {
@@ -6064,7 +6137,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2132858393358663923": {
@@ -6085,7 +6158,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2132864897734103099": {
@@ -6106,7 +6179,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2132855939330109688": {
@@ -6129,12 +6202,147 @@
      "https://jupiter.go.link/57O8R"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
+   "rescued": false
+  },
+  "x_2132913031919329790": {
+   "date": "2026-12-15",
+   "summary": "Join Cancore, complete tasks, earn Genesis Points, claim at future TGE; 5% referral on friends' points.",
+   "reason": "Speculative points farming with no instant conversion or stated reward per user; rewards claimed only at future TGE.",
+   "project": "cancore",
+   "tier": "cash",
+   "amount": "$50,000,000.00",
+   "post": {
+    "id": "x_2132913031919329790",
+    "title": "🚀 Cancore Genesis Season 1 is LIVE! $CNRX Community Rewards\n\nCancore is rewarding its community thro",
+    "body": "🚀 Cancore Genesis Season 1 is LIVE! $CNRX Community Rewards\n\nCancore is rewarding its community through Genesis Points, with an initial pool of 50,000,000 $CNRX (5% of total supply).\n\nHere’s how to participate:\n\n🔹 Step 1: Join using my referral link:\nhttps://t.co/NMBxCDA38C\n\n🔹 Step 2: Connect your wallet.\n\n🔹 Step 3: Check your existing Genesis Points.\n\n🔹 Step 4: Complete available X social tasks and community activities.\n\n🔹 Step 5: Earn points through eligible Cancore activities:\n• Swaps and P2P trades\n• Cross-chain transactions\n• AI-powered trades\n• Eligible liquidity positions\n• Weekly activity streaks\n\n🔹 Step 6: Join the official Discord and earn community-role bonuses.\n\n🎁 Referral Rewards:\nInvite friends and receive 5% of the Genesis Points they earn. Their points are not reduced.\n\n📅 Weekly points drops are distributed based on activity. Rewards are intended to be claimed at TGE.\n\nLet’s build together and earn Genesis Points!\n\n🔗 Join here:\nhttps://t.co/NMBxCDA38C\n\n#Cancore #CNRX #Crypto #Airdrop #Web3",
+    "url": "https://x.com/naviali386/status/2132913031919329790",
+    "permalink": "https://x.com/naviali386/status/2132913031919329790",
+    "author": "naviali386",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://genesis.cancore.io/?ref=CG39EF748D",
+     "https://genesis.cancore.io/?ref=CG39EF748D"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false
+  },
+  "x_2132913329915969939": {
+   "date": "2026-12-15",
+   "summary": "Complete tasks in Sweepbird, earn XP, climb leaderboard for 'exclusive airdrop rewards'; no stated amount or distribution date.",
+   "reason": "Speculative points/XP farming tied to leaderboard position with no stated payout or conversion rate; vague airdrop potential.",
+   "project": "sweepbird",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132913329915969939",
+    "title": "Play Sweepbird, complete tasks, earn XP, climb the leaderboard, and increase your final solana:Bnw9H",
+    "body": "Play Sweepbird, complete tasks, earn XP, climb the leaderboard, and increase your final solana:Bnw9HxyfUwUsJ6qtTrLme954SWBi4WEvZVe5CL83pump allocation through exclusive airdrop rewardssss letsss goooo",
+    "url": "https://x.com/CharlotteK4T4/status/2132913329915969939",
+    "permalink": "https://x.com/CharlotteK4T4/status/2132913329915969939",
+    "author": "CharlotteK4T4",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": true,
+   "rescued": false
+  },
+  "x_2132912904630682013": {
+   "date": "2026-12-15",
+   "summary": "$200k reward pool from Looty airdrop; connect wallet, claim username, link X and Telegram.",
+   "reason": "Pool-based airdrop with no concrete live steps, no named token, and vague instructions ('load it to connect wallet').",
+   "project": "lootyfi",
+   "tier": "airdrop",
+   "amount": "$200,000.00",
+   "post": {
+    "id": "x_2132912904630682013",
+    "title": "$200,000 Reward Pool ~ @looty_fi Airdrop 💰\n\n🔗 Copy the link to your wallet: https://t.co/P8QEW5rfng ",
+    "body": "$200,000 Reward Pool ~ @looty_fi Airdrop 💰\n\n🔗 Copy the link to your wallet: https://t.co/P8QEW5rfng \n\n- Paste the link on your wallet (metamask, phantom, solflare or backpack) and load it to connect wallet \n- Claim username\n- Connect X and Telegram account\n\nLike and repost ❤️ https://t.co/AKTHkJhUa4",
+    "url": "https://x.com/Chi_Don7/status/2132912904630682013",
+    "permalink": "https://x.com/Chi_Don7/status/2132912904630682013",
+    "author": "Chi_Don7",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://looty.fi/ref/chidon"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false
+  },
+  "x_2132893841174978974": {
+   "date": "2026-12-15",
+   "summary": "Complete DarkHorse Genesis tasks, earn Horseshoes, unlock Knight status for 'future airdrop opportunities'; no stated rewards.",
+   "reason": "Speculative points farming (Horseshoes) with no stated payout; rewards tied to undefined future airdrop possibilities.",
+   "project": "darkhorse",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132893841174978974",
+    "title": "🐎 Exploring DarkHorse Genesis!\n\nEvent link ▶️  https://t.co/jBHxlTxw2q\n\nComplete tasks, earn Horsesh",
+    "body": "🐎 Exploring DarkHorse Genesis!\n\nEvent link ▶️  https://t.co/jBHxlTxw2q\n\nComplete tasks, earn Horseshoes, and unlock Knight status with opportunities for future airdrops and rewards. 🎉⚡\n\nEarly journey, exciting possibilities! 🔥\n\n#DarkHorse #Genesis #Airdrop https://t.co/rQxLBnqHWW",
+    "url": "https://x.com/moonsiam455/status/2132893841174978974",
+    "permalink": "https://x.com/moonsiam455/status/2132893841174978974",
+    "author": "moonsiam455",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://genesis.dhorse.fun/apply?r=Z6Z8E2"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false
+  },
+  "x_2132887350644814028": {
+   "date": "2026-12-15",
+   "summary": "Download Conso app, idle-mine ZAP, earn bonus points via social tasks; final rewards unknown, conversion details not announced.",
+   "reason": "Speculative points farming (bonus points, ZAP mining) with no stated payout or conversion; airdrop reward details unannounced.",
+   "project": "conso",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132887350644814028",
+    "title": "💎@Conso_xyz Mobile Mining App Is LIVE!\n\nCONSO has officially launched its Mobile app for phone-based",
+    "body": "💎@Conso_xyz Mobile Mining App Is LIVE!\n\nCONSO has officially launched its Mobile app for phone-based idle mining, allowing users to start mining ZAP directly from their mobile device.\n\nUsers can earn bonus points through social activities while the mining session runs automatically for 24 hours.\n\n👉 How to Join (FREE):\n1️⃣ Download the app: https://t.co/dgGyoL02hx\n2️⃣ Start mining ZAP\n3️⃣ Each bot gives +25% mining speed\n4️⃣ Mining runs for 24 hours\n5️⃣ Complete tasks like following accounts, joining groups, and posting to earn bonus points\n\n💡 Android is available now, while iOS is coming later. Airdrop conversion details have not been announced yet, so final rewards remain unknown.\n\n🔔 DYOR & take responsibility before joining!",
+    "url": "https://x.com/Milania_Cult/status/2132887350644814028",
+    "permalink": "https://x.com/Milania_Cult/status/2132887350644814028",
+    "author": "Milania_Cult",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://conso.xyz/app"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false
+  },
+  "x_2132896495720333775": {
+   "date": "2026-12-15",
+   "summary": "A successful online payment is satisfying, but getting a little cashback afterwards makes the experi",
+   "reason": "Personal product review/cashback experience post; not a campaign with stated reward terms or active enrollment steps.",
+   "project": "",
+   "tier": "cash",
+   "amount": "₦9,900",
+   "post": {
+    "id": "x_2132896495720333775",
+    "title": "A successful online payment is satisfying, but getting a little cashback afterwards makes the experi",
+    "body": "A successful online payment is satisfying, but getting a little cashback afterwards makes the experience even more worthwhile. That was part of my recent experience when I used my MiniPay virtual Visa card to pay for my X subscription.\n\nI wanted to try the card for an international online payment, so I funded my MiniPay wallet and proceeded with the subscription. The payment was authorised successfully, and the transaction appeared in my card activity. The process was quick and simple, without unnecessary delays or repeated attempts.\n\nHere is how the transaction went:\n\n- Subscription payment: $7.09\n- Amount charged: ₦9,900\n- Exchange rate: $1 = ₦1,396\n- Cashback received: $0.14\n\nThe payment receipt showed $7.09 charged to GROK XAI, with the naira equivalent recorded as ₦9,900. What caught my attention was the $0.14 cashback I received in connection with the transaction.\n\nIt may not be a huge amount, but it is still a welcome benefit. I was already making the subscription payment, so receiving cashback made the transaction feel more rewarding.\n\nAnother thing I appreciated was the ability to check my transaction history and view the payment details directly in the MiniPay app.\n\nFrom my experience, the payment went through smoothly, and I did not notice any additional charge beyond the amount reflected in the transaction details.\n\nFor me, the main takeaway is convenience. I could use a digital Visa card to pay for an international subscription, confirm the transaction quickly and receive cashback afterwards.\n\nMiniPay gave me a positive first-hand experience, and I look forward to using the card for other eligible online transactions.\n\n#MiniPay #MiniPayCard #DigitalPayments @minipay @MiniPayNews",
+    "url": "https://x.com/BensonExon/status/2132896495720333775",
+    "permalink": "https://x.com/BensonExon/status/2132896495720333775",
+    "author": "BensonExon",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": true,
    "rescued": false
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-12-14",
+ "digest_sent": "2026-12-15",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
@@ -6245,7 +6453,7 @@
   "blofin.com": {
    "status": "unclear",
    "evidence": "couldn't read blofin.com's terms — check manually",
-   "checked": "2026-11-30"
+   "checked": "2026-12-15"
   },
   "dhorse.fun": {
    "status": "unclear",
@@ -6720,6 +6928,16 @@
   "okx.ac": {
    "status": "unclear",
    "evidence": "couldn't read okx.ac's terms — check manually",
+   "checked": "2026-12-15"
+  },
+  "binancezh.fan": {
+   "status": "unclear",
+   "evidence": "couldn't read binancezh.fan's terms — check manually",
+   "checked": "2026-12-15"
+  },
+  "predpool.com": {
+   "status": "unclear",
+   "evidence": "couldn't read predpool.com's terms — check manually",
    "checked": "2026-12-15"
   }
  },
