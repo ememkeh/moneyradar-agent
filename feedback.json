@@ -1693,6 +1693,41 @@
    "project": "binance",
    "summary": "New user: complete up to 5 P2P trading missions, earn cashback vouchers worth up to 99 USDT.",
    "date": "2026-12-15"
+  },
+  "x_2132732457552122162": {
+   "author": "GateFutures",
+   "source": "x",
+   "project": "gate",
+   "summary": "Gate Square: post to earn 0.1–10 USDT red packet + up to 50 USDT cumulative creation rewards.",
+   "date": "2026-12-15"
+  },
+  "x_2132705332904255849": {
+   "author": "holdpnut",
+   "source": "x",
+   "project": "pnut",
+   "summary": "Migrate to Robinhood Chain by Dec 16, 12 PM ET; first 1% of on-chain migrators get 1:1 PNUT airdrop.",
+   "date": "2026-12-15"
+  },
+  "x_2132720869738692978": {
+   "author": "CryptoPilot3226",
+   "source": "x",
+   "project": "gmgn",
+   "summary": "Register via link, receive 10–20 USDT contract credit (no deposit); trade and withdraw profits; daily/signup bonuses.",
+   "date": "2026-12-15"
+  },
+  "x_2132715390253842771": {
+   "author": "oussou_eric",
+   "source": "x",
+   "project": "memebitcoin",
+   "summary": "Connect X, complete tasks, submit EVM address, mint SBT daily; earn MemeBitcoin airdrop.",
+   "date": "2026-12-15"
+  },
+  "x_2132732395514458589": {
+   "author": "HuobiGlobal",
+   "source": "x",
+   "project": "htx",
+   "summary": "HTX: refer a friend, earn up to 300 USDT per referral; cumulative max 3,000 USDT.",
+   "date": "2026-12-15"
   }
  },
  "likes": [
@@ -1732,7 +1767,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.299193
+  "2026-12": 0.326968
  },
  "stats": {
   "2026-11-26": {
@@ -1869,11 +1904,11 @@
    "tweets": 172
   },
   "2026-12-15": {
-   "alerts": 13,
-   "scanned": 238,
-   "runs": 5,
-   "ai": 0.117059,
-   "tweets": 198
+   "alerts": 18,
+   "scanned": 337,
+   "runs": 6,
+   "ai": 0.144834,
+   "tweets": 256
   }
  },
  "history": [
@@ -2466,8 +2501,8 @@
   "gatefutures": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-27"
+   "alerts": 2,
+   "last": "2026-12-15"
   },
   "singo_io": {
    "up": 0,
@@ -2484,8 +2519,8 @@
   "oussou_eric": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-27"
+   "alerts": 2,
+   "last": "2026-12-15"
   },
   "gate_launch": {
    "up": 0,
@@ -2796,8 +2831,8 @@
   "huobiglobal": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-28"
+   "alerts": 2,
+   "last": "2026-12-15"
   },
   "yanyan_nsy": {
    "up": 0,
@@ -3586,6 +3621,18 @@
    "last": "2026-12-15"
   },
   "binance": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "holdpnut": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "cryptopilot3226": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -4680,6 +4727,98 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2132727817754574869": {
+   "date": "2026-12-15",
+   "summary": "Have you started mining ZAP with CONSO yet? 👀\n\n@conso_xyz , a Sui ecosystem project, has launched it",
+   "reason": "Airdrop conversion details and final rewards unknown; speculative points farming with no confirmed token payout.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132727817754574869",
+    "title": "Have you started mining ZAP with CONSO yet? 👀\n\n@conso_xyz , a Sui ecosystem project, has launched it",
+    "body": "Have you started mining ZAP with CONSO yet? 👀\n\n@conso_xyz , a Sui ecosystem project, has launched its Android app for phone-based idle mining.\n\nHow it works:\n• Download the app and start mining ZAP.\n• One bot gives you +25% mining speed.\n• Mining runs for 24 hours.\n• Complete tasks like following accounts, joining groups and posting to earn bonus points.\n\n📱 Android available. iOS coming later.\n\nOfficial Launch: Dec 18 Time (05:00 UTC).\n\nAirdrop conversion details haven't been announced yet, so the final rewards remain unknown.\n\n🔗 Mining app: https://t.co/9wsh3NF4ue\n\n0-cost farming opportunity. Worth trying if you're interested!\n\nUse a separate farming account and DYOR.",
+    "url": "https://x.com/heymhk/status/2132727817754574869",
+    "permalink": "https://x.com/heymhk/status/2132727817754574869",
+    "author": "heymhk",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://conso.xyz/app"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132715240379072701": {
+   "date": "2026-12-15",
+   "summary": "33.3M $CSM airdrop for testnet/mainnet/points farmers; eligibility checker expected this week, distribution at TGE.",
+   "reason": "Eligibility checker and distribution not yet live; speculative points farming with no instant conversion.",
+   "project": "cashmerelabs",
+   "tier": "airdrop",
+   "amount": "$33,300,000.00",
+   "post": {
+    "id": "x_2132715240379072701",
+    "title": "🚨 Cashmere Labs → 33.3M $CSM Airdrop Confirmed!\n\nGood news for those who have been farming @Cashmere",
+    "body": "🚨 Cashmere Labs → 33.3M $CSM Airdrop Confirmed!\n\nGood news for those who have been farming @CashmereLabs since its early days.\n\nThe project has allocated 5% of its total token supply to reward eligible testnet, mainnet and points participants.\n\n→ Airdrop Pool: 33.3M $CSM\n→ Community Allocation: 5%\n→ Eligibility Checker: Expected this week\n→ First Distribution: TGE Day\n\nWhat should you do now?\n\n🔗 Visit Here: https://t.co/TvKEhGB9L0\n\n• Review your Cashmere dashboard.\n• Check your accumulated points and previous activity.\n• Keep your eligible NFTs unlisted, subject to the eligibility rules.\n• Check your allocation once the checker goes live.\n\nIndividual allocations and the official TGE date are yet to be revealed.\n\nAfter months of farming, Cashmere users are finally getting closer to their rewards.\n\nHopefully, genuine early users won't be disappointed this time.\n\nWho's waiting for the $CSM airdrop? 👀",
+    "url": "https://x.com/Airdropinsider_/status/2132715240379072701",
+    "permalink": "https://x.com/Airdropinsider_/status/2132715240379072701",
+    "author": "Airdropinsider_",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://app.cashmere.exchange/dashboard"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132719642313367929": {
+   "date": "2026-12-15",
+   "summary": "Mine ZAPs via app + tasks; Ignition on Dec 18, 1 PM ET; conversion method to airdrop not disclosed.",
+   "reason": "Speculative points farming with no stated conversion rate; conversion mechanism to airdrop unknown.",
+   "project": "conso",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132719642313367929",
+    "title": "0撸 CONSO 这个手机挂机挖矿可以冲！\n\n不是算力那种：App 里开一次挖 24 小时攒 ZAPs，再做关注/进群/发帖任务加分。\n\n官方定了 12/18 北京时间 13:00 网络 Igniti",
+    "body": "0撸 CONSO 这个手机挂机挖矿可以冲！\n\n不是算力那种：App 里开一次挖 24 小时攒 ZAPs，再做关注/进群/发帖任务加分。\n\n官方定了 12/18 北京时间 13:00 网络 Ignition。积分怎么换空投官方还没说，先挂着不花钱。\n\n挖矿传送；https://t.co/WM65D1zhMT\n\n页面上的 BOT 加速先别碰，撸毛号玩就行。 https://t.co/AkNL9V80zS",
+    "url": "https://x.com/VIP8888883/status/2132719642313367929",
+    "permalink": "https://x.com/VIP8888883/status/2132719642313367929",
+    "author": "VIP8888883",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://conso.xyz/app"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132721698877432198": {
+   "date": "2026-12-15",
+   "summary": "OKX VIP: invite code 2QCM3N for up to 400 USDT trading rewards + 40% USDG staking yield.",
+   "reason": "Reward is tied to trading volume and staking yield, not a guaranteed signup or deposit bonus; unclear if any cash portion is guaranteed or r",
+   "project": "okx",
+   "tier": "cash",
+   "amount": "$400.00",
+   "post": {
+    "id": "x_2132721698877432198",
+    "title": "欧易VIP使用邀请码 2QCM3N 或点击链接，开启 VIP 体验，可解锁高达 400 USDT 交易奖励及 USDG 最高 40% 年化收益。\nhttps://t.co/Dt9bRFn610",
+    "body": "欧易VIP使用邀请码 2QCM3N 或点击链接，开启 VIP 体验，可解锁高达 400 USDT 交易奖励及 USDG 最高 40% 年化收益。\nhttps://t.co/Dt9bRFn610",
+    "url": "https://x.com/54953406hh/status/2132721698877432198",
+    "permalink": "https://x.com/54953406hh/status/2132721698877432198",
+    "author": "54953406hh",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://oyidl.co/ul/jGAqfVI"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -4704,7 +4843,7 @@
   "gate.com": {
    "status": "unclear",
    "evidence": "couldn't read gate.com's terms — check manually",
-   "checked": "2026-11-29"
+   "checked": "2026-12-15"
   },
   "singo.fans": {
    "status": "unclear",
@@ -4714,7 +4853,7 @@
   "memebitcoin.org": {
    "status": "unclear",
    "evidence": "couldn't read memebitcoin.org's terms — check manually",
-   "checked": "2026-11-29"
+   "checked": "2026-12-15"
   },
   "flop.network": {
    "status": "unclear",
@@ -4864,7 +5003,7 @@
   "htx.com": {
    "status": "unclear",
    "evidence": "couldn't read htx.com's terms — check manually",
-   "checked": "2026-11-28"
+   "checked": "2026-12-15"
   },
   "conso.xyz": {
    "status": "unclear",
@@ -4994,7 +5133,7 @@
   "gmgn.ai": {
    "status": "unclear",
    "evidence": "couldn't read gmgn.ai's terms — check manually",
-   "checked": "2026-11-29"
+   "checked": "2026-12-15"
   },
   "4dlabs.space": {
    "status": "unclear",
