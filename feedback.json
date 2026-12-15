@@ -1882,6 +1882,48 @@
    "project": "bitgetwallet",
    "summary": "Pick a spend category, earn 10% cashback on up to $200 (max $20), ends Jan 5.",
    "date": "2026-12-15"
+  },
+  "x_2132840386867658827": {
+   "author": "GateUS_Official",
+   "source": "x",
+   "project": "gateus",
+   "summary": "[US eligible] Gate US: complete KYC (5 USDT) + deposit 25 USD+ (15 USDT) + trade 25 USDT+ (15 USDT) = up to 35 USDT total.",
+   "date": "2026-12-15"
+  },
+  "x_2132837036352536738": {
+   "author": "Ucan_Coin",
+   "source": "x",
+   "project": "fameex",
+   "summary": "FameEX: 88 USDT trading bonus instantly upon registration, no minimum volume.",
+   "date": "2026-12-15"
+  },
+  "x_2132836142554792293": {
+   "author": "cryptodaddy75",
+   "source": "x",
+   "project": "weex",
+   "summary": "WEEX: 30 USDT rewards + 10% deposit bonus (up to 500 USDT) for new users.",
+   "date": "2026-12-15"
+  },
+  "x_2132841161278853410": {
+   "author": "yxl44",
+   "source": "x",
+   "project": "conso",
+   "summary": "Earn ZAPS points via Conso app/Chrome plugin: register, bind accounts, do tasks; future airdrop potential.",
+   "date": "2026-12-15"
+  },
+  "x_2132850516250206385": {
+   "author": "AirdropHunt720",
+   "source": "x",
+   "project": "conso",
+   "summary": "Conso: free airdrop, download app, enter code CONSO-VAOJB, earn NFT/token rewards.",
+   "date": "2026-12-15"
+  },
+  "x_2132824793334579393": {
+   "author": "JonSnowfev",
+   "source": "x",
+   "project": "conso",
+   "summary": "Conso: sign up with code CONSO-U37XL, connect X/Discord/Telegram, complete tasks for airdrop.",
+   "date": "2026-12-15"
   }
  },
  "likes": [
@@ -1921,7 +1963,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.455953
+  "2026-12": 0.512777
  },
  "stats": {
   "2026-11-26": {
@@ -2058,11 +2100,11 @@
    "tweets": 172
   },
   "2026-12-15": {
-   "alerts": 40,
-   "scanned": 762,
-   "runs": 21,
-   "ai": 0.273819,
-   "tweets": 554
+   "alerts": 46,
+   "scanned": 885,
+   "runs": 22,
+   "ai": 0.330643,
+   "tweets": 634
   }
  },
  "history": [
@@ -2666,6 +2708,14 @@
   "loafmarkets.com": {
    "created": "2025-05-27",
    "checked": "2026-12-15"
+  },
+  "fameex.com": {
+   "created": "2018-11-02",
+   "checked": "2026-12-15"
+  },
+  "genlayer.foundation": {
+   "created": "2024-11-25",
+   "checked": "2026-12-15"
   }
  },
  "commands_version": 6,
@@ -3267,8 +3317,8 @@
   "gateus_official": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-29"
+   "alerts": 2,
+   "last": "2026-12-15"
   },
   "zmo_intl": {
    "up": 0,
@@ -3937,6 +3987,36 @@
    "last": "2026-12-15"
   },
   "aetherrob1": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "ucan_coin": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "cryptodaddy75": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "yxl44": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "airdrophunt720": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "jonsnowfev": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -5609,6 +5689,231 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2132830910282338570": {
+   "date": "2026-12-15",
+   "summary": "One small detail on @MMIX_io Points Hub caught my attention 👀\n\nThe journey is shown in 3 simple step",
+   "reason": "Speculative: mentions points-to-airdrop path with no concrete reward amount or live date.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132830910282338570",
+    "title": "One small detail on @MMIX_io Points Hub caught my attention 👀\n\nThe journey is shown in 3 simple step",
+    "body": "One small detail on @MMIX_io Points Hub caught my attention 👀\n\nThe journey is shown in 3 simple steps:\nComplete Tasks &gt; Earn Points &gt; Become eligible for MMIX Airdrop &amp; NFTs\n\nClear UX makes the next action easy to understand.",
+    "url": "https://x.com/diko27198861/status/2132830910282338570",
+    "permalink": "https://x.com/diko27198861/status/2132830910282338570",
+    "author": "diko27198861",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132843942445973779": {
+   "date": "2026-12-15",
+   "summary": "Hey everyone! 🚀 Just a friendly reminder that the Remittix token ($RTX) claim is live! Don’t miss ou",
+   "reason": "Vague announcement of a live claim with no details on eligibility steps, reward structure, or how to verify allocation.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132843942445973779",
+    "title": "Hey everyone! 🚀 Just a friendly reminder that the Remittix token ($RTX) claim is live! Don’t miss ou",
+    "body": "Hey everyone! 🚀 Just a friendly reminder that the Remittix token ($RTX) claim is live! Don’t miss out on snagging that purchase bonus before it’s too late! ⏳ If your wallet is compromised, hit us up in DMs ASAP, and we’ll help you out! 🛡️💪 Let’s go! 💰✨",
+    "url": "https://x.com/CHS__VIKINGS/status/2132843942445973779",
+    "permalink": "https://x.com/CHS__VIKINGS/status/2132843942445973779",
+    "author": "CHS__VIKINGS",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132835660214223115": {
+   "date": "2026-12-15",
+   "summary": "🏋️‍♂️ $TENEO Checker LIVE → Eligible or No Snapshot?\n\n@teneo_protocol eligibility checker is finally",
+   "reason": "Eligibility checker announcement only; no details on reward amount, distribution date, or how to become eligible.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132835660214223115",
+    "title": "🏋️‍♂️ $TENEO Checker LIVE → Eligible or No Snapshot?\n\n@teneo_protocol eligibility checker is finally",
+    "body": "🏋️‍♂️ $TENEO Checker LIVE → Eligible or No Snapshot?\n\n@teneo_protocol eligibility checker is finally live, and results are not the same for everyone.\n\nhttps://t.co/bVDcJUNS6M https://t.co/wzpLBFr5zq",
+    "url": "https://x.com/bitghandian51/status/2132835660214223115",
+    "permalink": "https://x.com/bitghandian51/status/2132835660214223115",
+    "author": "bitghandian51",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://hub.teneo.pro/signup?ref=2RVAA3UN"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132832125959221275": {
+   "date": "2026-12-15",
+   "summary": "Eligibility checker for @TheTiredFun is out \n\nDid you get in?\n\nhttps://t.co/jJFFmhUVL4",
+   "reason": "Eligibility checker announcement only; no reward details or steps to qualify.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132832125959221275",
+    "title": "Eligibility checker for @TheTiredFun is out \n\nDid you get in?\n\nhttps://t.co/jJFFmhUVL4",
+    "body": "Eligibility checker for @TheTiredFun is out \n\nDid you get in?\n\nhttps://t.co/jJFFmhUVL4",
+    "url": "https://x.com/the_xraven/status/2132832125959221275",
+    "permalink": "https://x.com/the_xraven/status/2132832125959221275",
+    "author": "the_xraven",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://opensea.io/collection/thetiredfun?os_ref=whadafuq"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132827980363874317": {
+   "date": "2026-12-15",
+   "summary": "⏳ Last 24 hours.\n\nHold an NFT from one of our partner collections? Your GTD spot in Twin Town is wai",
+   "reason": "Vague offer with no named project, reward amount, or concrete steps; expired 24-hour window makes it unclear if live.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132827980363874317",
+    "title": "⏳ Last 24 hours.\n\nHold an NFT from one of our partner collections? Your GTD spot in Twin Town is wai",
+    "body": "⏳ Last 24 hours.\n\nHold an NFT from one of our partner collections? Your GTD spot in Twin Town is waiting.\n\nAfter 24 hours, partner claims close for good.\n\nClaim now 👇\nhttps://t.co/VwZMIMKp2r\n\nNot a partner holder? The whitelist is still open.\n\nApply here 👇\nhttps://t.co/HvAOgWYZkl",
+    "url": "https://x.com/TwinTownRH/status/2132827980363874317",
+    "permalink": "https://x.com/TwinTownRH/status/2132827980363874317",
+    "author": "TwinTownRH",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://og.twintown.world",
+     "http://whitelist.twintown.world"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132826945092047196": {
+   "date": "2026-12-15",
+   "summary": "up to 400 $USDT in futures bonuses for new KCEX users 🎁\n\nthe bonus goes into your KCEX account and c",
+   "reason": "Requires deposit + futures volume; bonus is margin-locked, not withdrawable cash.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$2,000.00",
+   "post": {
+    "id": "x_2132826945092047196",
+    "title": "up to 400 $USDT in futures bonuses for new KCEX users 🎁\n\nthe bonus goes into your KCEX account and c",
+    "body": "up to 400 $USDT in futures bonuses for new KCEX users 🎁\n\nthe bonus goes into your KCEX account and can be used as margin to open your own futures trades. you choose the position size and how much leverage to use, up to 125x\n\nnet deposit + futures volume = futures bonus\n\n100 USDT + 50k = 50 USDT · 8 spots\n300 USDT + 100k = 90 USDT · 4 spots\n500 USDT + 400k = 120 USDT · 3 spots\n1000 USDT + 2m = 200 USDT · 2 spots\n2000 USDT + 10m = 400 USDT · 1 spot\n\nhow to join\n\nsign up on KCEX with my link and reach both the net deposit and futures volume targets for your tier during the campaign. no KYC required\n\n📅 dec 15 at 00:00 to dec 22 at 23:59 (UTC+8)\n\n18 spots and 1,920 USDT in total. first come, first served. one bonus per user, credited after the campaign ends\n\nthere's only one 400 USDT spot. if you're aiming for that one, i wouldn't leave it till the last day 👇\n\nhttps://t.co/Uc3s73yViX",
+    "url": "https://x.com/MorkHood/status/2132826945092047196",
+    "permalink": "https://x.com/MorkHood/status/2132826945092047196",
+    "author": "MorkHood",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.kcex.com/register?inviteCode=RVTR1R"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132847721132470307": {
+   "date": "2026-12-15",
+   "summary": "Old Bitget Users → Check Your Wallet 🤑 \n\nGet $12 USDT (simple task)\n\nA new campaign is live on @Bitg",
+   "reason": "Requires 200 USDT deposit for 24 hours to unlock 12 USDT reward—user's capital is tied up.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$200.00",
+   "post": {
+    "id": "x_2132847721132470307",
+    "title": "Old Bitget Users → Check Your Wallet 🤑 \n\nGet $12 USDT (simple task)\n\nA new campaign is live on @Bitg",
+    "body": "Old Bitget Users → Check Your Wallet 🤑 \n\nGet $12 USDT (simple task)\n\nA new campaign is live on @Bitget, and there's a chance to grab 12 USDT by completing a simple deposit task.\n\nHere's what you need to do:\n\n1. Open your Bitget Exchange account.\n2. Go to Rewards → Campaigns.\n3. Find Bitget Winter Bonanza: First Trade to 1M.\n4. Register for the campaign.\n5. Deposit at least 200 USDT.\n6. Maintain the required deposit for 24 consecutive hours.\n\n👉 https://t.co/0D1n8Hs3bU\n\nOnce your task is verified, you can withdraw your 200 USDT, and the 12 USDT reward will be credited.\n\n⚠️ Check the campaign terms and withdrawal fees before participating.\n\nWho's going for the 12 USDT? 👇",
+    "url": "https://x.com/Coco_Airdrop/status/2132847721132470307",
+    "permalink": "https://x.com/Coco_Airdrop/status/2132847721132470307",
+    "author": "Coco_Airdrop",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://tinyurl.com/yef3k22c"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132845725285486781": {
+   "date": "2026-12-15",
+   "summary": "𝖬𝗈𝗌𝗍 𝗍𝗋𝖺𝖽𝖾𝗋𝗌 𝗅𝗈𝗌𝖾 𝗍𝗈 𝖿𝖾𝖾𝗌 𝖻𝖾𝖿𝗈𝗋𝖾 𝗍𝗁𝖾𝗒 𝗅𝗈𝗌𝖾 𝗍𝗈 𝗍𝗁𝖾 𝗆𝖺𝗋𝗄𝖾𝗍.\n\n@AlphaX_DEX is Crypto and TradFi from ONE",
+   "reason": "Vague welcome pool, cashback, and vouchers with no clear stated per-user reward; resembles marketing hype.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$22,000.00",
+   "post": {
+    "id": "x_2132845725285486781",
+    "title": "𝖬𝗈𝗌𝗍 𝗍𝗋𝖺𝖽𝖾𝗋𝗌 𝗅𝗈𝗌𝖾 𝗍𝗈 𝖿𝖾𝖾𝗌 𝖻𝖾𝖿𝗈𝗋𝖾 𝗍𝗁𝖾𝗒 𝗅𝗈𝗌𝖾 𝗍𝗈 𝗍𝗁𝖾 𝗆𝖺𝗋𝗄𝖾𝗍.\n\n@AlphaX_DEX is Crypto and TradFi from ONE",
+    "body": "𝖬𝗈𝗌𝗍 𝗍𝗋𝖺𝖽𝖾𝗋𝗌 𝗅𝗈𝗌𝖾 𝗍𝗈 𝖿𝖾𝖾𝗌 𝖻𝖾𝖿𝗈𝗋𝖾 𝗍𝗁𝖾𝗒 𝗅𝗈𝗌𝖾 𝗍𝗈 𝗍𝗁𝖾 𝗆𝖺𝗋𝗄𝖾𝗍.\n\n@AlphaX_DEX is Crypto and TradFi from ONE USDT account :\n\n➥ 0-FEE trading ➔ Crypto & TradFi\n\n➥ 15,000+ $USDT welcome pool ➔ up to $400 in position vouchers\n\n➥ 105% deposit cashback ➔  up to $22,000\n\n➥ Up to 5% APY ➔  idle funds limit orders & margin earn automatically\n\n➥ Up to 1000x ➔ $GOLD $SILVER $OIL & US stocks next to $BTC\n\n➥ Copy trading ➔  follow pros or lead & earn up to 32.5% profit share\n\n➥ Risk shield ➔ $100 first-trade protection + $100 weekly loss cover\n\n➥ KYC-free ➔  connect & trade\n\n◾Ref Code: Ajoyroy111\n◾Sign up ➜ https://t.co/0xsbyiToTl\n\nTrade more. Pay zero. Earn more.\n\nLeverage = high risk\n\n NFA . DYOR",
+    "url": "https://x.com/ajoyroy111/status/2132845725285486781",
+    "permalink": "https://x.com/ajoyroy111/status/2132845725285486781",
+    "author": "ajoyroy111",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.alphax.com/partner/Ajoyroy111"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132833716393148902": {
+   "date": "2026-12-15",
+   "summary": "GenLayer airdrop claim open, but no eligibility steps given.",
+   "reason": "Airdrop claim link provided but post is personal commentary (poster ineligible); no concrete steps stated.",
+   "project": "genlayer",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132833716393148902",
+    "title": "告诉大家一个悲伤的故事😢\n\n@GenLayer 空投可以领取了\n\n但是我不符合资格\n\n领取：https://t.co/roFE4JAyap https://t.co/7n949PmWGi",
+    "body": "告诉大家一个悲伤的故事😢\n\n@GenLayer 空投可以领取了\n\n但是我不符合资格\n\n领取：https://t.co/roFE4JAyap https://t.co/7n949PmWGi",
+    "url": "https://x.com/mybitstar/status/2132833716393148902",
+    "permalink": "https://x.com/mybitstar/status/2132833716393148902",
+    "author": "mybitstar",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://airdrop.genlayer.com"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132838462256746677": {
+   "date": "2026-12-15",
+   "summary": "12月15日活动总结\n\nbybit八周年活动明天晚上结束，感兴趣的记得做做\n昨天今天三个交易所一起出c2c活动🤣\n\n🎁新活动✨\n\n【#Gate】\n1、C2C活动，报名给一次免费抽奖（目前可能没了，想试",
+   "reason": "Mixed activity summary: most are trading leaderboards/contests (prize pools, not guaranteed per-user cash), lotteries, or low-value tasks; n",
+   "project": "",
+   "tier": "cash",
+   "amount": "$5,000.00",
+   "post": {
+    "id": "x_2132838462256746677",
+    "title": "12月15日活动总结\n\nbybit八周年活动明天晚上结束，感兴趣的记得做做\n昨天今天三个交易所一起出c2c活动🤣\n\n🎁新活动✨\n\n【#Gate】\n1、C2C活动，报名给一次免费抽奖（目前可能没了，想试",
+    "body": "12月15日活动总结\n\nbybit八周年活动明天晚上结束，感兴趣的记得做做\n昨天今天三个交易所一起出c2c活动🤣\n\n🎁新活动✨\n\n【#Gate】\n1、C2C活动，报名给一次免费抽奖（目前可能没了，想试试的可以看我今天中午的帖子）\n2、Gate广场新人创作挑战：首帖领红包，持续创作赢50 USDT（没发过广场内容的新用户，有写作能力可以去看看）\n3、Gate社交成长值抽奖狂欢第二十八期：赢5,000 USDT、JPL音箱等（零撸抽奖，奖励不行，不嫌麻烦的可以做做免费任务）\n4、首邀开门红：邀请1位好友得40 DOGE（前2,000名，没邀请过的可参与）\n5、芝麻活动今天挺多的，但剩下大多是交易活动，不推荐了\n\n【#Bitget】\n非高返基本反撸，bg今天的活动只做通知，基本不推荐\n1、CFD王者冠军赛第26期：75,000 USDT奖池\n2、交易俱乐部争霸赛（热币专场）：45,000 USDT奖池，交易ZEC、NEAR、DOGE现货\n3、Bitget冬季盛典：首笔交易冲刺百万，最高100 USDT\n4、链上交易赛141期（BSC专场）：50,000 USDT奖池\n\n【#OKX】\n1、AAVE链上赚币活动延长（理财活动，可无视）\n\n🎁正在进行的零撸/低磨损活动🎁\n\n【Bybit】\n1、八周年活动第二周：0.5u磨损，预计奖励5u左右（第一期奖励发了，第二期明天晚上结束！）\n\n【OKX】\n1、预言家零撸预测活动（第二周已结束，关注第三期）\n\n【Gate】\n1、2026年度账单分享抽奖（12月8日前注册、账单有数据的用户，看完分享即可参与，零撸）\n2、 闪兑幸运抽（闪兑打卡新一期还没开始，可以先暂停了）\n\n【Bitget】\n1、AI体验双重礼零撸活动：累计使用7次日报和选股器，奖励5u抵扣券和5u英伟达真\n金\n2、c2c年终狂欢节（只推荐c2c老手参与，奖励丰厚）\n\n【Binance】\n1、每日一词（常驻零撸答题活动）\n2、钱包RWA理财第一周平分（活动持续至明年1月）\n\n查询正进行活动直接app公告搜索关键词\n查询攻略可找我主页或站内搜索关键词\n\n仅分析分享，非投资建议",
+    "url": "https://x.com/kulalalaila/status/2132838462256746677",
+    "permalink": "https://x.com/kulalalaila/status/2132838462256746677",
+    "author": "kulalalaila",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -6173,6 +6478,16 @@
   "genlayer.com": {
    "status": "unclear",
    "evidence": "couldn't read genlayer.com's terms — check manually",
+   "checked": "2026-12-15"
+  },
+  "fameex.com": {
+   "status": "no",
+   "evidence": "Restricted areas include: United States, Canada, Hong Kong, Bolivia, United Kingdom, Malaysia, Singapore, Bahamas, Netherlands, Donetsk, Lug (fameex.com)",
+   "checked": "2026-12-15"
+  },
+  "weex.com": {
+   "status": "unclear",
+   "evidence": "Excerpts show event rules and reward mechanics but contain no information about which countries are supported or restricted. (weex.com)",
    "checked": "2026-12-15"
   }
  },
