@@ -1854,6 +1854,34 @@
    "project": "bitget",
    "summary": "Bitget: new user via referral link gets 60% fee rebate + 1-month VIP + raffle entry per 100 USDT C2C deposit.",
    "date": "2026-12-15"
+  },
+  "x_2132811522607096036": {
+   "author": "du2123hs74",
+   "source": "x",
+   "project": "gatecard",
+   "summary": "Sign up Gate Card, verify ID, complete consumption task with referral code VAMVXVLWAA, earn 2 USDT reward voucher.",
+   "date": "2026-12-15"
+  },
+  "x_2132808641564803213": {
+   "author": "yujuhao",
+   "source": "x",
+   "project": "loafmarkets",
+   "summary": "Loaf Markets Alpha testnet: invite users, rank top 10, receive 50–250 USD capital for private mainnet trading competition.",
+   "date": "2026-12-15"
+  },
+  "x_2132818917009871223": {
+   "author": "Airdrop_Farming",
+   "source": "x",
+   "project": "genlayer",
+   "summary": "GenLayer airdrop claim live; connect wallet, check allocation, claim $GEN tokens with vesting over 4 months.",
+   "date": "2026-12-15"
+  },
+  "x_2132799999662596350": {
+   "author": "Aetherrob1",
+   "source": "x",
+   "project": "bitgetwallet",
+   "summary": "Pick a spend category, earn 10% cashback on up to $200 (max $20), ends Jan 5.",
+   "date": "2026-12-15"
   }
  },
  "likes": [
@@ -1893,7 +1921,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.417229
+  "2026-12": 0.455953
  },
  "stats": {
   "2026-11-26": {
@@ -2030,11 +2058,11 @@
    "tweets": 172
   },
   "2026-12-15": {
-   "alerts": 36,
-   "scanned": 632,
-   "runs": 17,
-   "ai": 0.235095,
-   "tweets": 467
+   "alerts": 40,
+   "scanned": 745,
+   "runs": 18,
+   "ai": 0.273819,
+   "tweets": 537
   }
  },
  "history": [
@@ -2622,6 +2650,22 @@
   "ave-android.com": {
    "created": "2026-09-15",
    "checked": "2026-12-15"
+  },
+  "genlayer.com": {
+   "created": "2022-08-03",
+   "checked": "2026-12-15"
+  },
+  "bwb.global": {
+   "created": null,
+   "checked": "2026-12-15"
+  },
+  "bxjddjt.com": {
+   "created": "2024-08-29",
+   "checked": "2026-12-15"
+  },
+  "loafmarkets.com": {
+   "created": "2025-05-27",
+   "checked": "2026-12-15"
   }
  },
  "commands_version": 6,
@@ -2971,8 +3015,8 @@
   "yujuhao": {
    "up": 0,
    "down": 1,
-   "alerts": 3,
-   "last": "2026-11-30"
+   "alerts": 4,
+   "last": "2026-12-15"
   },
   "huobiglobal": {
    "up": 0,
@@ -3529,8 +3573,8 @@
   "airdrop_farming": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-30"
+   "alerts": 2,
+   "last": "2026-12-15"
   },
   "yzq6868": {
    "up": 0,
@@ -3881,6 +3925,18 @@
    "last": "2026-12-15"
   },
   "p600kk": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "du2123hs74": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "aetherrob1": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -5415,6 +5471,144 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2132810096686293049": {
+   "date": "2026-12-15",
+   "summary": "🚀 Join Crytex AI - Crypto Airdrop 2027\n\n- $40 Welcome Bonus\n- 2,500 CTX Bonus\n- Earn even more CTX w",
+   "reason": "Vague offer with no clear reward amount, no live link verification, and unclear if $40 + 2,500 CTX are guaranteed or conditional.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$40.00",
+   "post": {
+    "id": "x_2132810096686293049",
+    "title": "🚀 Join Crytex AI - Crypto Airdrop 2027\n\n- $40 Welcome Bonus\n- 2,500 CTX Bonus\n- Earn even more CTX w",
+    "body": "🚀 Join Crytex AI - Crypto Airdrop 2027\n\n- $40 Welcome Bonus\n- 2,500 CTX Bonus\n- Earn even more CTX with simple tasks\n- Explore the Crytex AI ecosystem\n\nJoin now and start earning 👇\nhttps://t.co/1PjvAy0l32",
+    "url": "https://x.com/TrampJohn75836/status/2132810096686293049",
+    "permalink": "https://x.com/TrampJohn75836/status/2132810096686293049",
+    "author": "TrampJohn75836",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://crytex.io/r/PPYQDA3"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132817952533823648": {
+   "date": "2026-12-15",
+   "summary": "🤯 $TENEO Checker LIVE → Eligible or No Snapshot?\n\n@teneo_protocol eligibility checker is finally liv",
+   "reason": "Eligibility checker post only; no active claim or task, just reviewing results; not a campaign with concrete steps to participate.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132817952533823648",
+    "title": "🤯 $TENEO Checker LIVE → Eligible or No Snapshot?\n\n@teneo_protocol eligibility checker is finally liv",
+    "body": "🤯 $TENEO Checker LIVE → Eligible or No Snapshot?\n\n@teneo_protocol eligibility checker is finally live, and results are not the same for everyone.\n\n⇨ Eligible: Scout OG Patch\n⇨ Points: 222,650 Teneo Points shown\n⇨ Fragments: 252.50 Fragments\n⇨ Warning: Some accounts show No Epoch 1 Snapshot\n\n→ Check Yours Now:\n\n» Open the official Teneo eligibility checker\n» Connect the wallet you farmed with\n» Check your Scout OG Patch status\n» Screenshot your result\n\n$TENEO is coming to Kraken Launch, so this checker matters. One account eligible, another no snapshot, your result may be different.\n\nAre you Eligible, or No Epoch 1 Snapshot?\n\n#Teneo #TENEO #Airdrop",
+    "url": "https://x.com/income360pro/status/2132817952533823648",
+    "permalink": "https://x.com/income360pro/status/2132817952533823648",
+    "author": "income360pro",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132799933719724472": {
+   "date": "2026-12-15",
+   "summary": "33.3M CSM (5%) airdrop for early users & points holders; claim at TGE, eligibility checker coming.",
+   "reason": "Airdrop announcement with no live claim or eligibility check; eligibility checker expected this week, claim at TGE.",
+   "project": "cashmere",
+   "tier": "airdrop",
+   "amount": "$33,300,000.00",
+   "post": {
+    "id": "x_2132799933719724472",
+    "title": "Cashmere farmers, we finally got some news 👀\n\n• 33.3M $CSM (5% of total supply) for the airdrop\n• El",
+    "body": "Cashmere farmers, we finally got some news 👀\n\n• 33.3M $CSM (5% of total supply) for the airdrop\n• Eligibility checker expected this week\n• Phase 1 claim on TGE\n• Early users, points holders, Goat Street & OG NFT holders eligible\n\nListed NFTs = not eligible.\n\nhttps://t.co/87TLOlVU2Z",
+    "url": "https://x.com/awpSOL5/status/2132799933719724472",
+    "permalink": "https://x.com/awpSOL5/status/2132799933719724472",
+    "author": "awpSOL5",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://docs.cashmere.exchange/mountain/airdrop"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132799036403122683": {
+   "date": "2026-12-15",
+   "summary": "Testnet with daily 50k K2USD tokens & quest hub points (500 per token launch); no conversion rate stated.",
+   "reason": "Personal farming update about Kenomics testnet; no official campaign, reward details unclear, speculative points with no payout rate.",
+   "project": "kenomicai",
+   "tier": "cash",
+   "amount": "$2.00",
+   "post": {
+    "id": "x_2132799036403122683",
+    "title": "Worked with the @KenomicAI\ntestnet today, and it turned out to be\nmuch easier than I thought it woul",
+    "body": "Worked with the @KenomicAI\ntestnet today, and it turned out to be\nmuch easier than I thought it would be.\n\nSo I installed the app and started to\ndiscuss tokenomics with their AI agent.\nI gave the agent an initial idea of the\nproject, and the agent helped me go\nthrough all steps of it without doing\nany kind of previous set-up.\n\nWhat I liked was that there is no need\nto pay anything in real currency. You\nget free ETH to spend as gas and also\nyou get 50,000 K2USD tokens every day\nthat you can use to conduct experiments.\n\nAlso, there is something called the Quest\nHub where you get rewards points if you\nlaunch a token (500 points per token)\nand do your first trade on that token\n(50 points per token). Those points are\nautomatically credited to you, so there\nis no need to claim them.\n\nI have 150 points earned so far and I\nhave a lot of things left to try.\nThose who are interested in tokenomics\nbut don't want to risk their money,\nthis is one of the easiest ways to\nbegin with.",
+    "url": "https://x.com/Hey_karl/status/2132799036403122683",
+    "permalink": "https://x.com/Hey_karl/status/2132799036403122683",
+    "author": "Hey_karl",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132813721353543842": {
+   "date": "2026-12-15",
+   "summary": "GEN token TGE on Bitget/Gate/Kraken; prior 0-cost points farming, airdrop check available but allocation unclear.",
+   "reason": "GenLayer TGE announcement with airdrop claim link, but no live steps or reward amount; user states no eligibility despite tasks.",
+   "project": "genlayer",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132813721353543842",
+    "title": "这行情居然还有项目敢TGE，勇气可嘉。\n\n@GenLayer 今晚低调上线Bitget、Gate、Kraken、KUCoin等交易所，有点冷启动的意思，难道在憋大的？\n\n这项目之前可以0撸积分，撸过的",
+    "body": "这行情居然还有项目敢TGE，勇气可嘉。\n\n@GenLayer 今晚低调上线Bitget、Gate、Kraken、KUCoin等交易所，有点冷启动的意思，难道在憋大的？\n\n这项目之前可以0撸积分，撸过的点此查询 $GEN 空投：https://t.co/jJt8h02YOw\n\n我就随手做了几个任务，居然没资格，难道分多才有？ https://t.co/MVweRDVJ3j",
+    "url": "https://x.com/wenxue600/status/2132813721353543842",
+    "permalink": "https://x.com/wenxue600/status/2132813721353543842",
+    "author": "wenxue600",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://airdrop.genlayer.com/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132815200382251103": {
+   "date": "2026-12-15",
+   "summary": "币安 Binance＋欧易 OKX 注册实用指南：交易、返佣、美股和海外支付一次了解\n一个账户背后，其实有很多不同的使用场景。\n👑 币安注册：https://t.co/RlGDJDmEOg\n🌟 币安备",
+   "reason": "Referral guide with fee discount (ongoing benefit) but no specific signup or referral bonus amount stated; primarily promotional content.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$36,500.00",
+   "post": {
+    "id": "x_2132815200382251103",
+    "title": "币安 Binance＋欧易 OKX 注册实用指南：交易、返佣、美股和海外支付一次了解\n一个账户背后，其实有很多不同的使用场景。\n👑 币安注册：https://t.co/RlGDJDmEOg\n🌟 币安备",
+    "body": "币安 Binance＋欧易 OKX 注册实用指南：交易、返佣、美股和海外支付一次了解\n一个账户背后，其实有很多不同的使用场景。\n👑 币安注册：https://t.co/RlGDJDmEOg\n🌟 币安备用：https://t.co/JwBCxJUYDK\n🔶 欧易OKX注册：https://t.co/T6GCZqdbu7\n🟡 欧易OKX备用：https://t.co/vaAUkFSt3s\n⚡ 邀请码：D8866\n💰 20%手续费优惠｜自动返佣（注册时核对对应权益及备用域名归属）\n最近不少朋友向我咨询币安和欧易的各种功能，有人想了解加密货币交易，有人主要关注美股，还有人只是想研究稳定币、U卡以及海外支付。\n把大家经常关心的问题整理一下，方便新朋友快速了解。\n🟨 问题一：为什么很多人同时关注币安和欧易？\n因为不同平台有不同的产品特点和使用体验。\n币安 Binance 拥有丰富的数字资产交易产品、较大的市场规模，以及包括Binance Pay在内的支付服务。\n\n欧易 OKX 在现货、衍生品、Web3钱包以及稳定币消费生态等方面，也拥有较为完整的产品体系。\n\n两家平台都是全球头部交易平台，交易深度、流动性、系统稳定性、安全建设及风控能力，都是值得关注的内容。\n\n相比之下，一些缺乏长期运营基础的小平台曾经出现过资金紧张、无法提现、停止运营等问题。\n\n选择平台需要综合考虑，而不是哪家活动奖励高就去哪家。\n\n⚡ 问题二：邀请码和自动返佣有什么价值？\n\n假设某位用户每天产生500U交易手续费，按照20%计算：\n\n每天可以节省100U；\n每周可以节省700U；\n每年可以节省36,500U。\n\n即使不是每天交易，按照自己的交易频率计算，也能了解手续费优惠带来的长期价值。\n\n这是一组假设数据，并不是收益承诺。真正重要的是，不要忽略自己原本已经需要支付的交易费用。\n\n邀请码 D8866 用于建立对应的邀请关系，符合返佣条件的交易费用可以按照相关机制进行自动返佣。\n\n🍎 问题三：苹果手机怎么下载？注册需要准备什么？\n\n注册时可以选择邮箱或者手机号码，使用自己能够长期管理的QQ邮箱也可以。\n打开注册页面，填写邀请码、完成验证码验证、设置密码，根据真实身份、居住地区和平台服务范围选择注册国家或地区，再使用受支持的身份证、护照等证件进行实名认证及人脸识别。\n苹果手机用户要留意日本、韩国、新加坡、中国台湾等地区Apple ID的应用供应差异。\n\n美区https://t.co/VlN3nNf4P8和国际版Binance属于不同的应用。VPN节点的变化可能影响网络访问，但并不意味着可以绕过产品地区限制。\n\n安卓手机同样需要注意App安装包来源。\n\n登录之后，建议先熟悉账户功能，并开启Passkey通行密钥、谷歌验证器、防钓鱼码等安全设置。\n\n🌏 问题四：币安欧易真的有美股和港股相关产品吗？\n\n币安推出了美股、港股相关交易服务以及bStocks股票代币。欧易则提供美股及部分港股的股票永续合约。\n\n部分股票相关交易支持USDT等数字资产，方便符合条件的用户在不同资产之间进行管理。\n\n不过股票代币、传统股票和股票永续合约的交易规则、法律权益及风险不同。尤其是带杠杆的股票合约，需要了解保证金、资金费率和强平机制。\n\n💎 问题五：买稳定币除了交易，还能做什么？\n\n这也是近年来数字资产应用变化比较明显的地方。\n\n有海外消费需求的朋友，可以了解支持稳定币充值或消费的U卡产品，例如用于ChatGPT、Claude、Gemini订阅、海外软件会员、跨境电商、日常购物和旅游消费。\n\n欧易OKX Card等服务，正在拓展稳定币与现实消费之间的连接。\n\n币安的Binance Pay则提供包括旅游二维码支付在内的服务。日本部分PayPay商户、越南部分VietQR商户已经支持相关支付方式。\n\n柬埔寨等地区也存在不同的本地支付网络，需要区分当地扫码消费、稳定币兑换及跨境支付服务。\n\n涉及Wise、iFAST、Neverless、海外银行、U卡等跨境金融工具时，应先了解各家机构接受哪些资金来源和转账方式，不要通过不透明的中介账户周转资金。\n\n🌻 问题六：注册之后遇到问题，还能不能找到我？\n\n当然可以。\n\n我进入币圈已经12年，从事手续费返佣服务五年，长期关注币安和欧易的产品变化。\n\n这些年积累了一些长期客户，其中有大户、高频交易者，也有从完全不懂注册开始接触这个行业的普通用户。\n\n五年前认识的部分老客户，如今仍然保持联系。\n\n我更愿意把大家当成长期交流的朋友，而不是一次注册产生的数字。注册、下载、认证、账户安全、返佣查询以及平台基础操作，都可以互相交流。\n\n🔔 私信、留言、站内信、Telegram电报随时欢迎。长期在线，持续提供服务，注册前有人解答，注册后遇到问题也可以继续找我。",
+    "url": "https://x.com/kenzienkaytlyn1/status/2132815200382251103",
+    "permalink": "https://x.com/kenzienkaytlyn1/status/2132815200382251103",
+    "author": "kenzienkaytlyn1",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.binance.com/zh-CN/join?ref=D8866",
+     "https://www.bsmkweb.net/join?ref=D8866",
+     "https://www.okx.com/join/D8866",
+     "https://www.mitxcqvwnhj.com/join/D8866",
+     "http://Binance.US"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -5964,6 +6158,21 @@
   "bitget.store": {
    "status": "unclear",
    "evidence": "couldn't read bitget.store's terms — check manually",
+   "checked": "2026-12-15"
+  },
+  "bxjddjt.com": {
+   "status": "unclear",
+   "evidence": "Gate Card available to 'non-restricted countries or regions' but Nigeria not explicitly named as supported or restricted. (bxjddjt.com)",
+   "checked": "2026-12-15"
+  },
+  "loafmarkets.com": {
+   "status": "unclear",
+   "evidence": "couldn't read loafmarkets.com's terms — check manually",
+   "checked": "2026-12-15"
+  },
+  "genlayer.com": {
+   "status": "unclear",
+   "evidence": "couldn't read genlayer.com's terms — check manually",
    "checked": "2026-12-15"
   }
  },
