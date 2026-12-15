@@ -1725,7 +1725,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.293985
+  "2026-12": 0.296224
  },
  "stats": {
   "2026-11-26": {
@@ -1863,10 +1863,10 @@
   },
   "2026-12-15": {
    "alerts": 12,
-   "scanned": 233,
-   "runs": 1,
-   "ai": 0.111851,
-   "tweets": 193
+   "scanned": 234,
+   "runs": 2,
+   "ai": 0.11409,
+   "tweets": 194
   }
  },
  "history": [
@@ -4635,6 +4635,29 @@
     "body": "🔊 CAN YOU HANDLE THE HEAT?\n\nThe speakers are shaking, the crowd is roaring, and CyberRock is showing no signs of slowing down.\n\nNeither should you!\n\nThere’s still a chance to score a 100 USDT Airdrop.\n\nJust sign up and complete a Futures trade of more than 200 USDT to qualify.\n\n🎁 200 winners. 20,000 USDT.\n\nTurn up the volume and make your move!\n\n👉 Keep the Energy Going!\nhttps://t.co/lIixVzk8K1\n#KuCoin #CyberRock",
     "url": "https://x.com/kucoincom/status/2132653115920744678",
     "permalink": "https://x.com/kucoincom/status/2132653115920744678",
+    "author": "kucoincom",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.kucoin.com/campaigns/CyberRock?utm_source=CyberRock&utm_medium=Social&utm_campaign=CyberRock"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132709739205480554": {
+   "date": "2026-12-15",
+   "summary": "Sign up, trade 200+ USDT futures to enter 200-winner draw for 100 USDT share.",
+   "reason": "Prize pool with limited winners (200 of many applicants); not guaranteed per-user reward.",
+   "project": "cyberrock",
+   "tier": "airdrop",
+   "amount": "$20,000.00",
+   "post": {
+    "id": "x_2132709739205480554",
+    "title": "🔊 CAN YOU HANDLE THE HEAT?\n\nThe speakers are shaking, the crowd is roaring, and CyberRock is showing",
+    "body": "🔊 CAN YOU HANDLE THE HEAT?\n\nThe speakers are shaking, the crowd is roaring, and CyberRock is showing no signs of slowing down.\n\nNeither should you!\n\nThere’s still a chance to score a 100 USDT Airdrop.\n\nJust sign up and complete a Futures trade of more than 200 USDT to qualify.\n\n🎁 200 winners. 20,000 USDT.\n\n👉 Keep the Energy Going!\n\nhttps://t.co/lIixVzkGzz\n#KuCoin #CyberRock",
+    "url": "https://x.com/kucoincom/status/2132709739205480554",
+    "permalink": "https://x.com/kucoincom/status/2132709739205480554",
     "author": "kucoincom",
     "source": "x",
     "lang": null,
