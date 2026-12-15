@@ -1686,6 +1686,13 @@
    "project": "proofofgrind",
    "summary": "$GRIND airdrop live; check eligibility now.",
    "date": "2026-12-15"
+  },
+  "x_2132724167929679990": {
+   "author": "binance",
+   "source": "x",
+   "project": "binance",
+   "summary": "New user: complete up to 5 P2P trading missions, earn cashback vouchers worth up to 99 USDT.",
+   "date": "2026-12-15"
   }
  },
  "likes": [
@@ -1725,7 +1732,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.296224
+  "2026-12": 0.299193
  },
  "stats": {
   "2026-11-26": {
@@ -1862,11 +1869,11 @@
    "tweets": 172
   },
   "2026-12-15": {
-   "alerts": 12,
-   "scanned": 236,
-   "runs": 4,
-   "ai": 0.11409,
-   "tweets": 196
+   "alerts": 13,
+   "scanned": 238,
+   "runs": 5,
+   "ai": 0.117059,
+   "tweets": 198
   }
  },
  "history": [
@@ -3573,6 +3580,12 @@
    "last": "2026-12-15"
   },
   "meondotfun": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "binance": {
    "up": 0,
    "down": 0,
    "alerts": 1,
