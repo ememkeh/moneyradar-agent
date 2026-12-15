@@ -1770,6 +1770,90 @@
    "project": "mona",
    "summary": "$MONA Phase 2 airdrop live; 100M tokens shared by points; check wallet and join.",
    "date": "2026-12-15"
+  },
+  "x_2132792864333504829": {
+   "author": "kucoincom",
+   "source": "x",
+   "project": "kucoin",
+   "summary": "Sign up KuCoin, trade >200 USDT, claim 100 USDT bonus.",
+   "date": "2026-12-15"
+  },
+  "x_2132792770742091785": {
+   "author": "ApeXBonusHub",
+   "source": "x",
+   "project": "apex",
+   "summary": "Up to 100 USDT: follow & register (50 USDT), or add deposit & 2 trades (100 USDT); 10 spots daily.",
+   "date": "2026-12-15"
+  },
+  "x_2132793051017777471": {
+   "author": "Bitana_official",
+   "source": "x",
+   "project": "bitana",
+   "summary": "Refer, share, rate Bitana app; earn points redeemable instantly to naira.",
+   "date": "2026-12-15"
+  },
+  "x_2132773114056745267": {
+   "author": "CoinTrailHub",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance C2C: buy 10–3000 USDT, complete trades, earn 1–99 USDT cashback; until Jan 14, 2027.",
+   "date": "2026-12-15"
+  },
+  "x_2132765497254932505": {
+   "author": "BruceIrabaruta",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance Mystery Box giveaway: unlock rewards up to $5; limited, first come first served.",
+   "date": "2026-12-15"
+  },
+  "x_2132776757795467628": {
+   "author": "RZSaimun",
+   "source": "x",
+   "project": "4dlabs",
+   "summary": "4Dlabs $4D airdrop live: connect X, complete tasks, daily check-in.",
+   "date": "2026-12-15"
+  },
+  "x_2132769225337180538": {
+   "author": "9e6hUeBpkwxYYaT",
+   "source": "x",
+   "project": "cashmerelabs",
+   "summary": "Cashmere Labs $CSM airdrop: 33.3M tokens, eligibility checker live this week, manual claim at TGE.",
+   "date": "2026-12-15"
+  },
+  "x_2132784229868089349": {
+   "author": "TheCardRadar",
+   "source": "x",
+   "project": "cardsoon",
+   "summary": "2500 Naira signup bonus to Cardsoon account; register with code CSCRX1.",
+   "date": "2026-12-15"
+  },
+  "x_2132766873636700494": {
+   "author": "FTIPS11",
+   "source": "x",
+   "project": "agentic404",
+   "summary": "Genesis whitelist: provide .ai Agent ID, verify on X, complete tasks; guaranteed or first-come free NFT mints.",
+   "date": "2026-12-15"
+  },
+  "x_2132769338390462603": {
+   "author": "skcrypto24",
+   "source": "x",
+   "project": "conso",
+   "summary": "Conso mining airdrop: download, create account, submit code CONSO-WJ4E8, complete tasks.",
+   "date": "2026-12-15"
+  },
+  "x_2132791083457532212": {
+   "author": "yjy040604",
+   "source": "x",
+   "project": "ibox",
+   "summary": "iBox airdrop Dec 15–25: sign in and retweet IP poster to claim 2 airdrops; one per ID.",
+   "date": "2026-12-15"
+  },
+  "x_2132764900455850132": {
+   "author": "p600kk",
+   "source": "x",
+   "project": "bitget",
+   "summary": "Bitget: new user via referral link gets 60% fee rebate + 1-month VIP + raffle entry per 100 USDT C2C deposit.",
+   "date": "2026-12-15"
   }
  },
  "likes": [
@@ -1809,7 +1893,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.37864
+  "2026-12": 0.417229
  },
  "stats": {
   "2026-11-26": {
@@ -1946,11 +2030,11 @@
    "tweets": 172
   },
   "2026-12-15": {
-   "alerts": 24,
-   "scanned": 498,
-   "runs": 13,
-   "ai": 0.196506,
-   "tweets": 375
+   "alerts": 36,
+   "scanned": 622,
+   "runs": 14,
+   "ai": 0.235095,
+   "tweets": 457
   }
  },
  "history": [
@@ -2545,8 +2629,8 @@
   "kucoincom": {
    "up": 0,
    "down": 0,
-   "alerts": 4,
-   "last": "2026-12-14"
+   "alerts": 5,
+   "last": "2026-12-15"
   },
   "zoomexofficial": {
    "up": 0,
@@ -3731,6 +3815,72 @@
    "last": "2026-12-15"
   },
   "lioni1001": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "apexbonushub": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "bitana_official": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "cointrailhub": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "bruceirabaruta": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "rzsaimun": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "9e6huebpkwxyyat": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "thecardradar": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "ftips11": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "skcrypto24": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "yjy040604": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "p600kk": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -5129,6 +5279,142 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2132785128544075824": {
+   "date": "2026-12-15",
+   "summary": "🎉 TapPulse Payout Proof — Congratulations, Daman! 🎉\nEk aur verified TapPulse withdrawal successfully",
+   "reason": "Personal farming update/proof of payout, not a live campaign with stated steps for new users.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$5.10",
+   "post": {
+    "id": "x_2132785128544075824",
+    "title": "🎉 TapPulse Payout Proof — Congratulations, Daman! 🎉\nEk aur verified TapPulse withdrawal successfully",
+    "body": "🎉 TapPulse Payout Proof — Congratulations, Daman! 🎉\nEk aur verified TapPulse withdrawal successfully complete ho gaya hai! Consistency aur daily activity se real rewards mil rahe hain.\n * Member: Daman (TP2IUWSO)\n * Payout Amount: $5.10 USDT total (5.05 USDT sent, 0.05 USDT network fee on BNB Smart Chain / BSC)\n * Highlights: 20-day streak | 477,153 lifetime earned | Android app installed\n * BscScan Proof: [https://t.co/p4cQOeQZzn](https://t.co/p4cQOeQZzn)\nAap bhi apna streak shuru karein, friends ko invite karein, aur TapPulse ke saath earn karein! 🚀🔥\n🤖 Bot: @TapPulseOfficial_bot\n🌐 Website: https://t.co/2Rwx3tMm3y\n#Airdrop #TapPulse #BNBChain #usdt #refer and earn #Gaming #crpto",
+    "url": "https://x.com/TapPulseoffical/status/2132785128544075824",
+    "permalink": "https://x.com/TapPulseoffical/status/2132785128544075824",
+    "author": "TapPulseoffical",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://bscscan.com/tx/0x947005366e9c48aab3a312963db453e1266abe94dcc7634301c23da83f68a7fc",
+     "https://bscscan.com/tx/0x947005366e9c48aab3a312963db453e1266abe94dcc7634301c23da83f68a7fc",
+     "http://tappulseairdrop.com"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132782382658765174": {
+   "date": "2026-12-15",
+   "summary": "Memebitcoin (MBTC) is Airdrop is live, Join memebitcoin (MBTC) today with my referral code: zk4zprg8",
+   "reason": "No specific reward stated; vague referral post with no steps or eligibility details provided.",
+   "project": "",
+   "tier": "cash",
+   "amount": "1096361BTC",
+   "post": {
+    "id": "x_2132782382658765174",
+    "title": "Memebitcoin (MBTC) is Airdrop is live, Join memebitcoin (MBTC) today with my referral code: zk4zprg8",
+    "body": "Memebitcoin (MBTC) is Airdrop is live, Join memebitcoin (MBTC) today with my referral code: zk4zprg8 @1096361BTC Airdrop still going strong and solid, Don't forget to join the MBTC family using my referral code above. #mbtc #MemeBitcoin #memebitcoin #MBTC https://t.co/HMV1E4EWt8",
+    "url": "https://x.com/biggest_hater3/status/2132782382658765174",
+    "permalink": "https://x.com/biggest_hater3/status/2132782382658765174",
+    "author": "biggest_hater3",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132790521307214329": {
+   "date": "2026-12-15",
+   "summary": "Zayro testnet: earn points from trades/social tasks; spin wheel or await potential airdrop.",
+   "reason": "Testnet points farming with optional raffle or unconfirmed future airdrop; speculative, no live conversion.",
+   "project": "zayro",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132790521307214329",
+    "title": "🧪 Zayro  @zayrotrade  测试网开启\n\n可以使用测试币完成社交任务赚取积分\n\n进入测试网\n\n链接：https://t.co/WC9vfnKZaL\n\n右上角连接钱包\n\n完成交易、社交类",
+    "body": "🧪 Zayro  @zayrotrade  测试网开启\n\n可以使用测试币完成社交任务赚取积分\n\n进入测试网\n\n链接：https://t.co/WC9vfnKZaL\n\n右上角连接钱包\n\n完成交易、社交类任务赚取积分\n\n积分二选一：转盘抽奖，或者留存积分等待潜在空投\n\n重点提醒：全部任务只用测试币操作，千万不要充值真实资金！ https://t.co/md5X8aQi6z",
+    "url": "https://x.com/yujuhao/status/2132790521307214329",
+    "permalink": "https://x.com/yujuhao/status/2132790521307214329",
+    "author": "yujuhao",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://zayro.trade/?ref=5c49916d"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132773716287537282": {
+   "date": "2026-12-15",
+   "summary": "&gt; 加入 GAEA 以来，每天做任务、训练智能体，看着它一步步长大。别人追热点，它在认真给 AI 做情感层。空投 App 已上线，25 日全网空投、28 日上所，坚持终于要开花了。🌍\n&gt;\n",
+   "reason": "Vague hype (airdrop app launched, distribution on Nov 25) with no concrete steps, eligibility criteria, or how to participate; personal farm",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$200,000.00",
+   "post": {
+    "id": "x_2132773716287537282",
+    "title": "&gt; 加入 GAEA 以来，每天做任务、训练智能体，看着它一步步长大。别人追热点，它在认真给 AI 做情感层。空投 App 已上线，25 日全网空投、28 日上所，坚持终于要开花了。🌍\n&gt;\n",
+    "body": "&gt; 加入 GAEA 以来，每天做任务、训练智能体，看着它一步步长大。别人追热点，它在认真给 AI 做情感层。空投 App 已上线，25 日全网空投、28 日上所，坚持终于要开花了。🌍\n&gt;\n&gt; 我正在参加 $200,000 GAEA Giveaway，愿大地母亲的祝福降临每一个没离开的人。🏛️✨\n&gt;\n&gt; @GAEA_Core #GAEA #Airdrop",
+    "url": "https://x.com/daweii_123/status/2132773716287537282",
+    "permalink": "https://x.com/daweii_123/status/2132773716287537282",
+    "author": "daweii_123",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132773660423549373": {
+   "date": "2026-12-15",
+   "summary": "Bybit 8th anniversary: tasks earn points to share 80M USDT pool + 20M raffle; unclear individual payout.",
+   "reason": "Prize pool / leaderboard raffle (100M USDT total split across users by task/luck) without stated per-user reward; no concrete earn amount.",
+   "project": "bybit",
+   "tier": "cash",
+   "amount": "$1,000,000.00",
+   "post": {
+    "id": "x_2132773660423549373",
+    "title": "其实我还挺喜欢交易所搞周年庆的，除了给老用户发点福利，也能借这个机会看看平台这一年又做了哪些新东西。\n\nBybit 今年迎来了八周年，活动名字叫 Pieces of 8，最高100万 USDT 的总奖",
+    "body": "其实我还挺喜欢交易所搞周年庆的，除了给老用户发点福利，也能借这个机会看看平台这一年又做了哪些新东西。\n\nBybit 今年迎来了八周年，活动名字叫 Pieces of 8，最高100万 USDT 的总奖池，覆盖交易、投资、理财、支付等多个产品场景。\n\n相比单纯拼交易量的比赛，这次活动的参与方式更加丰富。用户可以通过完成不同任务获取积分或者抽奖机会，每周积满8积分，就能参与瓜分当周已解锁的奖池。\n\n五大周奖池合计最高80万U，幸运抽奖奖励最高20万U。符合条件的用户还可以选择三款免费的周年纪念虚拟卡面之一。\n\n对普通用户来说，可以优先看看自己平时就会使用的产品有哪些对应任务，顺手参与一下。\n\n八年时间放在币圈真的不短，希望 Bybit 接下来继续保持创新，多做一些用户真正用得上的产品。\n\n祝 @Bybit_ZH 八周年快乐，越来越好！🥳\n\n@linabybit\n\n报名地址：https://t.co/5C4CVgjclf\n\n#PiecesOf8",
+    "url": "https://x.com/VIPTOP76/status/2132773660423549373",
+    "permalink": "https://x.com/VIPTOP76/status/2132773660423549373",
+    "author": "VIPTOP76",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.bybit.com/zh-MY/bybit-anniversary-pieces-of-8"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132773042023788547": {
+   "date": "2026-12-15",
+   "summary": "Bybit 8th anniversary: earn 8 points weekly to share 80M USDT pool + 20M raffle; exact payout unclear.",
+   "reason": "Prize pool / leaderboard raffle (100M USDT split across participants) without stated per-user reward; KOL commentary rather than campaign an",
+   "project": "bybit",
+   "tier": "cash",
+   "amount": "$1,000,000.00",
+   "post": {
+    "id": "x_2132773042023788547",
+    "title": "在币圈待久了，真的会对交易所的周年庆有一些不一样的感触。毕竟这个行业变化太快了，很多曾经风光无限的平台和项目，现在连名字都很少有人提起。\n\nBybit 今年也迎来了自己的八周年，从最初的合约交易，到如",
+    "body": "在币圈待久了，真的会对交易所的周年庆有一些不一样的感触。毕竟这个行业变化太快了，很多曾经风光无限的平台和项目，现在连名字都很少有人提起。\n\nBybit 今年也迎来了自己的八周年，从最初的合约交易，到如今的现货、理财、支付以及 AI 产品，业务版图确实扩大了不少。\n\n这次八周年活动准备了最高100万 USDT 的奖励，我比较喜欢它这种把活动拆成五周的玩法，用户可以根据自己的时间和交易习惯参与。\n\n每周积满8积分就能获得当周已解锁奖池的瓜分资格，五周奖池合计最高80万U，另外还有最高20万U的幸运抽奖奖励。\n\n不想专门做交易任务的朋友，也可以看看 ByX 周年祝福活动，发布公开祝福并带上指定话题，就能获得一次抽奖机会。\n\n活动持续到明年1月6日，跨年期间还有几轮新的周奖池可以关注。\n\n希望 Bybit 接下来的八年继续把产品做好，也多给社区用户安排一些实实在在的福利。\n\n祝 @Bybit_ZH 八周年快乐！@Alex_Bybit 🎂@Bybiteddie\n\n活动链接：https://t.co/KHSv0ifBOs\n\n#PiecesOf8",
+    "url": "https://x.com/sugardad076/status/2132773042023788547",
+    "permalink": "https://x.com/sugardad076/status/2132773042023788547",
+    "author": "sugardad076",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.bybit.com/zh-MY/bybit-anniversary-pieces-of-8"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -5298,7 +5584,7 @@
   "bsmkweb.net": {
    "status": "unclear",
    "evidence": "couldn't read bsmkweb.net's terms — check manually",
-   "checked": "2026-11-28"
+   "checked": "2026-12-15"
   },
   "gateport.business": {
    "status": "unclear",
@@ -5448,7 +5734,7 @@
   "4dlabs.space": {
    "status": "unclear",
    "evidence": "couldn't read 4dlabs.space's terms — check manually",
-   "checked": "2026-11-29"
+   "checked": "2026-12-15"
   },
   "weex.tech": {
    "status": "unclear",
@@ -5673,6 +5959,11 @@
   "monacat.io": {
    "status": "unclear",
    "evidence": "couldn't read monacat.io's terms — check manually",
+   "checked": "2026-12-15"
+  },
+  "bitget.store": {
+   "status": "unclear",
+   "evidence": "couldn't read bitget.store's terms — check manually",
    "checked": "2026-12-15"
   }
  },
