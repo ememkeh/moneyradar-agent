@@ -1602,6 +1602,90 @@
    "project": "buko",
    "summary": "Live $BUKO airdrop claim; Twitter & Telegram tasks; withdraw & sell live now.",
    "date": "2026-12-14"
+  },
+  "x_2132650764954751392": {
+   "author": "Ghost_818",
+   "source": "x",
+   "project": "bitget",
+   "summary": "Deposit ≥205 USDT, trade 1,000 USDT volume; earn $35 + $12 in vouchers.",
+   "date": "2026-12-15"
+  },
+  "x_2132677469111280113": {
+   "author": "airdropblogs",
+   "source": "x",
+   "project": "looty",
+   "summary": "Claim username, connect X/TG, refer friends; points → keys ($1 each) at launch.",
+   "date": "2026-12-15"
+  },
+  "x_2132634972007645385": {
+   "author": "Airdrophunjo",
+   "source": "x",
+   "project": "bitunix",
+   "summary": "Deposit ≥5 USDT, trade futures Dec 14–20 to earn up to 800 USDT bonus + 10k USDT pool.",
+   "date": "2026-12-15"
+  },
+  "x_2132689454381043990": {
+   "author": "bfs20x",
+   "source": "x",
+   "project": "okx",
+   "summary": "Hold tokenized US stocks (min $100) to split 500k USDT; signup bonus up to 100 USDT, 20% fee rebate.",
+   "date": "2026-12-15"
+  },
+  "x_2132666555121250611": {
+   "author": "CandaceJ47942",
+   "source": "x",
+   "project": "stargatehpploopscalebinance",
+   "summary": "STG→ZRO swap (1:0.08634, claim today); HPP Season 3 rewards claimable today; Loopscale 5,000 free points; Binance ~1.3U new user bonus.",
+   "date": "2026-12-15"
+  },
+  "x_2132646928387358979": {
+   "author": "wobupingyong",
+   "source": "x",
+   "project": "cashmere",
+   "summary": "Cashmere Labs: connect past wallet addresses, check CSM airdrop eligibility via upcoming checker; 3330M CSM (5% supply) distributed across four categories.",
+   "date": "2026-12-15"
+  },
+  "x_2132639274734661716": {
+   "author": "Predmrktpicks",
+   "source": "x",
+   "project": "polymarket",
+   "summary": "$25 trading bonus for new users who deposit $10 with code PMP.",
+   "date": "2026-12-15"
+  },
+  "x_2132655906278293521": {
+   "author": "AIAIISWANG",
+   "source": "x",
+   "project": "gaea",
+   "summary": "Download GAEA Beta app, connect EVM wallet, sign in daily and complete tasks for GAEA airdrop eligibility; zero cost.",
+   "date": "2026-12-15"
+  },
+  "x_2132693477544882510": {
+   "author": "CryptoLakhan",
+   "source": "x",
+   "project": "bitget",
+   "summary": "Deposit 200 USDT, hold 24 hours, withdraw to claim 12 USDT reward on Bitget Winter Bonanza.",
+   "date": "2026-12-15"
+  },
+  "x_2132632496424808600": {
+   "author": "defuliu332748",
+   "source": "x",
+   "project": "bitkuo",
+   "summary": "$BKO airdrop live, 30M $BKO pool, TGE Jan 1; claim via link.",
+   "date": "2026-12-15"
+  },
+  "x_2132587570525782359": {
+   "author": "OntologyAU",
+   "source": "x",
+   "project": "ccecash",
+   "summary": "Swap ≥$20 in ONTO Wallet with CCECash by Dec 24, 08:00 UTC for first-swap reward (amount unstated, first-come-first-served).",
+   "date": "2026-12-15"
+  },
+  "x_2132618361070616842": {
+   "author": "meondotfun",
+   "source": "x",
+   "project": "proofofgrind",
+   "summary": "$GRIND airdrop live; check eligibility now.",
+   "date": "2026-12-15"
   }
  },
  "likes": [
@@ -1641,7 +1725,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.182134
+  "2026-12": 0.293985
  },
  "stats": {
   "2026-11-26": {
@@ -1776,6 +1860,13 @@
    "runs": 36,
    "ai": 0.098935,
    "tweets": 172
+  },
+  "2026-12-15": {
+   "alerts": 12,
+   "scanned": 233,
+   "runs": 1,
+   "ai": 0.111851,
+   "tweets": 193
   }
  },
  "history": [
@@ -2303,6 +2394,46 @@
   "neocities.org": {
    "created": "2013-05-24",
    "checked": "2026-12-14"
+  },
+  "predictionmarketspicks.com": {
+   "created": "2026-03-14",
+   "checked": "2026-12-15"
+  },
+  "polymarket.us": {
+   "created": null,
+   "checked": "2026-12-15"
+  },
+  "proofofgrind.xyz": {
+   "created": "2026-12-05",
+   "checked": "2026-12-15"
+  },
+  "bitunix.com": {
+   "created": "2022-10-12",
+   "checked": "2026-12-15"
+  },
+  "layerzero.network": {
+   "created": "2021-05-01",
+   "checked": "2026-12-15"
+  },
+  "stargate.finance": {
+   "created": "2021-04-01",
+   "checked": "2026-12-15"
+  },
+  "hpp.io": {
+   "created": null,
+   "checked": "2026-12-15"
+  },
+  "aigaea.net": {
+   "created": "2024-08-07",
+   "checked": "2026-12-15"
+  },
+  "cwexa.com": {
+   "created": "2026-09-29",
+   "checked": "2026-12-15"
+  },
+  "mitxcqvwnhj.com": {
+   "created": "2026-07-08",
+   "checked": "2026-12-15"
   }
  },
  "commands_version": 6,
@@ -2646,8 +2777,8 @@
   "candacej47942": {
    "up": 1,
    "down": 0,
-   "alerts": 3,
-   "last": "2026-11-30"
+   "alerts": 4,
+   "last": "2026-12-15"
   },
   "yujuhao": {
    "up": 0,
@@ -2874,8 +3005,8 @@
   "cryptolakhan": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-28"
+   "alerts": 2,
+   "last": "2026-12-15"
   },
   "bashorunedward": {
    "up": 0,
@@ -3386,6 +3517,66 @@
    "down": 0,
    "alerts": 1,
    "last": "2026-12-14"
+  },
+  "ghost_818": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "airdropblogs": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "airdrophunjo": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "bfs20x": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "wobupingyong": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "predmrktpicks": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "aiaiiswang": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "defuliu332748": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "ontologyau": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "meondotfun": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
   }
  },
  "watched": [],
@@ -3886,6 +4077,573 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2132675558060220784": {
+   "date": "2026-12-15",
+   "summary": "🔥 First Post, First Reward! Win Up to 50 USDT on Gate Square\n\nYour first post gets you rewarded, and",
+   "reason": "Vague reward structure with no fixed payout; unclear if rewards are guaranteed or lottery-based.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$50.00",
+   "post": {
+    "id": "x_2132675558060220784",
+    "title": "🔥 First Post, First Reward! Win Up to 50 USDT on Gate Square\n\nYour first post gets you rewarded, and",
+    "body": "🔥 First Post, First Reward! Win Up to 50 USDT on Gate Square\n\nYour first post gets you rewarded, and the more you create, the more you can earn！\n\n🎁 Get a 0.1–10 USDT random reward for your first post\n🏆 Earn up to 50 USDT in cash rewards through continued posting\n👥 Invite friends to earn a VIP5 trial and exclusive merch\n🚀 Enjoy 14 days of 2x exposure as a new creator\n\nNo followers? No problem! Start with your first post and get rewarded.\n👉 Join Now: https://t.co/5KMLYuMPUz",
+    "url": "https://x.com/Gate_Launch/status/2132675558060220784",
+    "permalink": "https://x.com/Gate_Launch/status/2132675558060220784",
+    "author": "Gate_Launch",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.gate.com/campaigns/7407"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132638191463301395": {
+   "date": "2026-12-15",
+   "summary": "Earn $BKOXP points via quests and referrals; no stated redemption rate or distribution date.",
+   "reason": "Points with no stated conversion rate or immediate redemption value; speculative airdrop potential.",
+   "project": "bitkuo",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132638191463301395",
+    "title": "🚀 BITKUO Airdrop Season 1 is LIVE!\n\nComplete quests, invite friends and earn $BKOXP points. 🎁\n\n👉 Joi",
+    "body": "🚀 BITKUO Airdrop Season 1 is LIVE!\n\nComplete quests, invite friends and earn $BKOXP points. 🎁\n\n👉 Join now: https://t.co/UDvTUqo2g0\n\n#BITKUO #Airdrop #BKOXP #Web3",
+    "url": "https://x.com/182_mc/status/2132638191463301395",
+    "permalink": "https://x.com/182_mc/status/2132638191463301395",
+    "author": "182_mc",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://bitkuo.com/auth?ref=12C9E620"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132626693047103798": {
+   "date": "2026-12-15",
+   "summary": "Complete tasks, earn daily $KYN tokens via streaks and referrals; no redemption rate stated.",
+   "reason": "Points farming with daily streaks and referral multipliers; no stated conversion rate or immediate redemption.",
+   "project": "kinidentity",
+   "tier": "cash",
+   "amount": "$2.00",
+   "post": {
+    "id": "x_2132626693047103798",
+    "title": "🚀 KIN IDENTITY: WAITLIST IS OPEN!\n\nAfter signing up:\n\n✅ Complete the available tasks (Telegram, X & ",
+    "body": "🚀 KIN IDENTITY: WAITLIST IS OPEN!\n\nAfter signing up:\n\n✅ Complete the available tasks (Telegram, X & YouTube).\n✅ Claim your daily $KYN rewards.\n✅ Come back every day to maintain your mining streak.\n\n🎁 2 $KYN welcome bonus.\n👥 Earn +1 $KYN for every friend who joins with your link.\n\n🔗👉  https://t.co/4AC520TBj6\n\n💬 Join our telegram community crypto update\n 👇\nhttps://t.co/qEJyXUKyur\n\nLet's grow together! 🌎🚀",
+    "url": "https://x.com/djmllssnHQ/status/2132626693047103798",
+    "permalink": "https://x.com/djmllssnHQ/status/2132626693047103798",
+    "author": "djmllssnHQ",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://mykin.id/@djmllssn",
+     "https://t.me/+6KWnVSvyWug0N2Y8"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132696290366828962": {
+   "date": "2026-12-15",
+   "summary": "Looty V2: claim username free, earn points, compete for leaderboard keys and $200k prize pool.",
+   "reason": "Points-based leaderboard campaign with $200k prize pool split among winners; no fixed per-user reward.",
+   "project": "looty",
+   "tier": "cash",
+   "amount": "$200,000.00",
+   "post": {
+    "id": "x_2132696290366828962",
+    "title": "🤑 Instant $5 - $10 Mystery Box → FCFS Claim Live\n\n@looty_fi username claim is live for everyone, and",
+    "body": "🤑 Instant $5 - $10 Mystery Box → FCFS Claim Live\n\n@looty_fi username claim is live for everyone, and early points can decide your leaderboard position before keys arrive.\n\n⇨ Cost: $0 FREE\n⇨ Reward: $200,000 reward pool\n⇨ Campaign: Username claim + points live, Secret Santa Dec 14-31\n⇨ Network: Solana wallet\n\n🔗https://t.co/sEcLjqlikP\n\n🔻Joining Full Guide:\n\n» Open the link\n» Claim your username\n» Connect your Solana wallet\n» Connect X account\n» Connect Telegram account\n» Check your points\n» Done\n\n→ Why Join Early:\n\n» Points stack from day one and never reset\n» Earn points, get keys, pull for prizes\n» Climbing the leaderboard means more keys\n» Looty V2 launches early next year\n\nFree username, free points, zero spending. Early users always get the better position, so I am locking my name now.\n\n#Looty #Airdrop #Solana",
+    "url": "https://x.com/income360pro/status/2132696290366828962",
+    "permalink": "https://x.com/income360pro/status/2132696290366828962",
+    "author": "income360pro",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://looty.fi/ref/income360"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132695217505439911": {
+   "date": "2026-12-15",
+   "summary": "Connect Sol wallet, X & Telegram for share of $200k pool.",
+   "reason": "Pool-based reward with no stated individual payout; unclear if live or eligibility process.",
+   "project": "looty",
+   "tier": "airdrop",
+   "amount": "$200,000.00",
+   "post": {
+    "id": "x_2132695217505439911",
+    "title": "$200,000 Box Rewards Looty Airdrop 😍🔥\n\n▶️ Event Link : https://t.co/angozemJWL\n\n✅Connect Sol wallet\n",
+    "body": "$200,000 Box Rewards Looty Airdrop 😍🔥\n\n▶️ Event Link : https://t.co/angozemJWL\n\n✅Connect Sol wallet\n✅Connect X &amp; Telegram https://t.co/DGgQqOiPL9",
+    "url": "https://x.com/ITLGInsider/status/2132695217505439911",
+    "permalink": "https://x.com/ITLGInsider/status/2132695217505439911",
+    "author": "ITLGInsider",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://looty.fi/ref/cryptoearn"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132686528413413458": {
+   "date": "2026-12-15",
+   "summary": "Connect wallet, complete tasks for FCFS chance at Founding Barn NFT & $CSM airdrop.",
+   "reason": "FCFS giveaway (530 Barns); unequal chance, not guaranteed per user; resembles a raffle.",
+   "project": "cashmere",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132686528413413458",
+    "title": "🎁Cashmere Founding Barns NFT\n💰530 Barns, $CSM airdrop confirmed\n🎉GTD/WL FCFS on Robinhood Chain\n\n🔗 L",
+    "body": "🎁Cashmere Founding Barns NFT\n💰530 Barns, $CSM airdrop confirmed\n🎉GTD/WL FCFS on Robinhood Chain\n\n🔗 Link: https://t.co/7lEl73PsS8\n\n➡️ Connect wallet\n➡️ Select Barn Application on the map\n➡️ Fill in the information &amp; complete the tasks\n➡️ Done https://t.co/fM22IizLTL",
+    "url": "https://x.com/H2OPOSTER/status/2132686528413413458",
+    "permalink": "https://x.com/H2OPOSTER/status/2132686528413413458",
+    "author": "H2OPOSTER",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://mountain.cashmere.exchange/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132633650676305926": {
+   "date": "2026-12-15",
+   "summary": "Download extension, verify email, complete quests; earn Zaps Points (conversion unclear).",
+   "reason": "Speculative points farming ('for potential'); no instant conversion rate or payout stated.",
+   "project": "conso",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132633650676305926",
+    "title": "☠️ ConsoLabs Airdrop Collect Free Zaps Points For potential, Backed by Sui network \nhttps://t.co/a6f",
+    "body": "☠️ ConsoLabs Airdrop Collect Free Zaps Points For potential, Backed by Sui network \nhttps://t.co/a6fHTLmu7m\n\n- Download Conso extension \n- Enter &amp; Verify Email \n- Enter Code: CONSO-7D23N\n- Go to \"Home\" &gt; connect X\n- Complete simple quests \n- Done\n@conso_xyz #airdrop #crypto https://t.co/OQfrwanf0N",
+    "url": "https://x.com/yanyan_nsy/status/2132633650676305926",
+    "permalink": "https://x.com/yanyan_nsy/status/2132633650676305926",
+    "author": "yanyan_nsy",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://conso.xyz/extension"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132662756457451822": {
+   "date": "2026-12-15",
+   "summary": "ASENTUM INCENTIVIZED TESTNET SEASON 1 IS LIVE\n\nAsentum is a JavaScript-native, post-quantum Layer 1 ",
+   "reason": "Testnet XP farming with no stated token amount or conversion rate; purely speculative airdrop potential.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132662756457451822",
+    "title": "ASENTUM INCENTIVIZED TESTNET SEASON 1 IS LIVE\n\nAsentum is a JavaScript-native, post-quantum Layer 1 ",
+    "body": "ASENTUM INCENTIVIZED TESTNET SEASON 1 IS LIVE\n\nAsentum is a JavaScript-native, post-quantum Layer 1 blockchain built to stay secure against future quantum attacks. \n\n@Asentum has opened Season 1 of its incentivized testnet, and pre-mainnet $ASE is already trading on Uniswap.\n\nEvery testnet activity earns XP, and that XP decides your share of the $ASE airdrop at mainnet. The earlier and more consistently you farm, the bigger your share can be.\n\nHow to join:\n➜ Register here: https://t.co/xcB7TnuAhD\n➜ Sign up with Email or Google\n➜ Create your username\n➜ Connect an Asentum wallet\n➜ Skip the Mainnet tasks\n➜ Connect your X account\n➜ Complete the Testnet tasks\n\nWays to earn more XP:\n➜ Claim test ASE from the faucet\n➜ Send ASE and swap tokens\n➜ Trade on Auras and add liquidity\n➜ Run a validator\n➜ Do the daily check-in\n➜ Try the JavaScript smart contract IDE\n\nDon't do one task and leave. Stay active and complete the daily quests to keep stacking XP.",
+    "url": "https://x.com/DropNestAlpha/status/2132662756457451822",
+    "permalink": "https://x.com/DropNestAlpha/status/2132662756457451822",
+    "author": "DropNestAlpha",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://airdrop.asentum.com/?r=UBKSGMGH"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132640029877153987": {
+   "date": "2026-12-15",
+   "summary": "📣 Join @krakenpro ~ Earn FREE $INK Points Every Day! \n\nDid you know you can collect $INK points with",
+   "reason": "Points farming with no stated conversion rate or guaranteed token allocation; purely speculative ahead of TGE.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132640029877153987",
+    "title": "📣 Join @krakenpro ~ Earn FREE $INK Points Every Day! \n\nDid you know you can collect $INK points with",
+    "body": "📣 Join @krakenpro ~ Earn FREE $INK Points Every Day! \n\nDid you know you can collect $INK points without spending anything? \n\n@inkonchain is preparing for its native $INK token, and Kraken is offering an opportunity to collect Ink Points through its platform.\n\nHow to Get Started 👇\n1️⃣ Register here: https://t.co/o53TwuIgtP\n2️⃣ Open the Rewards section.\n3️⃣ Look for the available Ink Points reward.\n4️⃣ Claim your free points daily.\n5️⃣ Keep collecting while the campaign is available!\n\n💡 Collecting points may be useful ahead of the $INK TGE, but don't assume a guaranteed token allocation or conversion rate.\n\n⚠️ Check regional availability and official reward terms. Never trade or deposit just to chase points unless you understand the risks.\n\n💚 Good luck, everyone! \n\n#INK #InkOnchain #Kraken #CryptoAirdrop #Airdrop\n\n💚 Like\n♻️ RT",
+    "url": "https://x.com/Crypto_Hunter_O/status/2132640029877153987",
+    "permalink": "https://x.com/Crypto_Hunter_O/status/2132640029877153987",
+    "author": "Crypto_Hunter_O",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://pro.kraken.com/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132699435054588171": {
+   "date": "2026-12-15",
+   "summary": "Lagi ikut Season 1 airdrop @BitkuoOfficial. The BITKUO $BKO Airdrop is live! Explore the 30M $BKO re",
+   "reason": "Pool-based airdrop with no stated steps, tasks, or eligibility criteria; vague hype with TGE date only.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$30,000,000.00",
+   "post": {
+    "id": "x_2132699435054588171",
+    "title": "Lagi ikut Season 1 airdrop @BitkuoOfficial. The BITKUO $BKO Airdrop is live! Explore the 30M $BKO re",
+    "body": "Lagi ikut Season 1 airdrop @BitkuoOfficial. The BITKUO $BKO Airdrop is live! Explore the 30M $BKO rewards pool. TGE: January 1st, 2PM UTC. https://t.co/7SP3SsNzx4 #BKO",
+    "url": "https://x.com/icicigoodreal/status/2132699435054588171",
+    "permalink": "https://x.com/icicigoodreal/status/2132699435054588171",
+    "author": "icicigoodreal",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://bitkuo.com/auth?ref=55E01BD8"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132691502233276506": {
+   "date": "2026-12-15",
+   "summary": "$MONA Phase 2 airdrop is live: 100,000,000 MONA shared by points. Check your wallet and join 🐱👇\nhttp",
+   "reason": "Pool-based airdrop distributed by points; no concrete steps or tasks described.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132691502233276506",
+    "title": "$MONA Phase 2 airdrop is live: 100,000,000 MONA shared by points. Check your wallet and join 🐱👇\nhttp",
+    "body": "$MONA Phase 2 airdrop is live: 100,000,000 MONA shared by points. Check your wallet and join 🐱👇\nhttps://t.co/yGDUyVUWVt",
+    "url": "https://x.com/budinata049/status/2132691502233276506",
+    "permalink": "https://x.com/budinata049/status/2132691502233276506",
+    "author": "budinata049",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://monacat.io/phase2?ref=RC9QA3"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132667744311185860": {
+   "date": "2026-12-15",
+   "summary": "MEE airdrop wave one live, 24-hour window.",
+   "reason": "Personal farming update (KOL commentary) with no official link or eligibility steps, only enthusiasm.",
+   "project": "mee",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132667744311185860",
+    "title": "24 hours only, so no sleeping on this one.\n\nWave one of the MEE airdrop is live and I'm in. #MEE #ME",
+    "body": "24 hours only, so no sleeping on this one.\n\nWave one of the MEE airdrop is live and I'm in. #MEE #MEEARMY @MeeCoin_io",
+    "url": "https://x.com/ktserriednich/status/2132667744311185860",
+    "permalink": "https://x.com/ktserriednich/status/2132667744311185860",
+    "author": "ktserriednich",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132666060268818805": {
+   "date": "2026-12-15",
+   "summary": "MEE first airdrop live.",
+   "reason": "Personal farming update; no official link, steps, or reward details.",
+   "project": "mee",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132666060268818805",
+    "title": "MEE first airdrop is live! Registered and ready. Let's go #MEE #MEEARMY",
+    "body": "MEE first airdrop is live! Registered and ready. Let's go #MEE #MEEARMY",
+    "url": "https://x.com/Kucluk_67/status/2132666060268818805",
+    "permalink": "https://x.com/Kucluk_67/status/2132666060268818805",
+    "author": "Kucluk_67",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132639856685687083": {
+   "date": "2026-12-15",
+   "summary": "CashmereLabs 33.3M $CSM airdrop; eligibility checker this week.",
+   "reason": "Speculative airdrop: eligibility checker expected this week (not live yet), points/testnet farming with no instant conversion or guarantee.",
+   "project": "cashmerelabs",
+   "tier": "airdrop",
+   "amount": "$33,300,000.00",
+   "post": {
+    "id": "x_2132639856685687083",
+    "title": "CashmereLabs is getting closer to its next big milestone. 🐐\n\nWith 33.3M $CSM (5% of the total supply",
+    "body": "CashmereLabs is getting closer to its next big milestone. 🐐\n\nWith 33.3M $CSM (5% of the total supply) allocated for the airdrop, early users, testnet and mainnet participants, points holders and leaderboard contributors have plenty of reason to stay tuned.\n\nThe eligibility checker is expected this week. Next up: $CSM Airdrop TGE and Mountain gameplay.\n\nEarly support deserves recognition. Let's see what @CashmereLabs has prepared for the community.",
+    "url": "https://x.com/bugraysm/status/2132639856685687083",
+    "permalink": "https://x.com/bugraysm/status/2132639856685687083",
+    "author": "bugraysm",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132589664816988252": {
+   "date": "2026-12-15",
+   "summary": "$CSM airdrop confirmed, eligibility checker this week; farm points on Herd app.",
+   "reason": "Speculative airdrop: eligibility checker drops this week (not live yet), points farming offer with no instant conversion.",
+   "project": "cashmerelabs",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132589664816988252",
+    "title": "🎉 $CSM Airdrop is officially confirmed by the team. Eligibility checker is dropping this week.  \nWhi",
+    "body": "🎉 $CSM Airdrop is officially confirmed by the team. Eligibility checker is dropping this week.  \nWhile waiting, keep farming points on the @CashmereLabs Herd app.  \n\n💸 https://t.co/Tym1KkQLtq\n\nThis won’t be the only opportunity.  \nStay active. https://t.co/D0ucv5345q",
+    "url": "https://x.com/gollge/status/2132589664816988252",
+    "permalink": "https://x.com/gollge/status/2132589664816988252",
+    "author": "gollge",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://herd.quest/?ref=PZQFRW"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132582949518250330": {
+   "date": "2026-12-15",
+   "summary": "I’ve joined the BITKUO ecosystem and I’m looking forward to seeing what the project has to offer.\n\nT",
+   "reason": "Vague hype with no concrete steps, eligibility criteria, or task details; 30M pool size is not a per-user reward.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132582949518250330",
+    "title": "I’ve joined the BITKUO ecosystem and I’m looking forward to seeing what the project has to offer.\n\nT",
+    "body": "I’ve joined the BITKUO ecosystem and I’m looking forward to seeing what the project has to offer.\n\nThe $BKO airdrop is live, with a limited 30M rewards pool.\n\nLet’s explore, participate and grow together!\n\n🔗 https://t.co/0jkp0O2XWk\n\n#BITKUO #BKO #Airdrop #Web3 #BNBChain",
+    "url": "https://x.com/Ability61/status/2132582949518250330",
+    "permalink": "https://x.com/Ability61/status/2132582949518250330",
+    "author": "Ability61",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://bitkuo.com"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132676002358722598": {
+   "date": "2026-12-15",
+   "summary": "That \"$4,000 of free sandbox\" post going around? I signed up and ran it. The truth is smaller, share",
+   "reason": "Developer review of free cloud compute credit; no active campaign with stated reward steps, unclear if offer is live.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$4,000.00",
+   "post": {
+    "id": "x_2132676002358722598",
+    "title": "That \"$4,000 of free sandbox\" post going around? I signed up and ran it. The truth is smaller, share",
+    "body": "That \"$4,000 of free sandbox\" post going around? I signed up and ran it. The truth is smaller, shared, and still worth grabbing. 🦉\n\nComputeSDK's own pricing page only promises $1 of free credit, no card required. The big number comes from an ngrok promo: 50,000 vCPU hours, free, in one shared pool, first come first served. Not $4,000 per person. When I checked, the pool showed 49,696 of 50,000 vCPU hours left, so some of it was already gone when I looked.\n\nHands-on test, Dec 14, 2026:\n✅ Google one-click sign-up, workspace created, $1.00 starter credit landed instantly, no card added\n✅ First sandbox (Modal, 2 vCPU / 4 GiB) was ready in 4.2s and answered my echo test\n⚠️ That paid-route sandbox billed at $0.24/hr, put a $0.12 reservation hold on the balance, and the settled charge was $0.004531. I destroyed it after the test\n✅ Unlock path worked: sign in at ngrok, create an access key, paste it into ComputeSDK Billing under \"Verify ngrok AI Gateway key\", then switch on \"Use Free routing\"\n✅ On free routing, a fresh medium sandbox (2 vCPU / 4 GiB, 30-minute timeout) ran at rate Free, cost $0.00, and my terminal echo came back fine. I destroyed it after the test\n\nThe catches, plainly: the pool is shared and can run dry. Skip the free-routing switch and on the Modal size I tested, your $1 burns at $0.24/hr, and a $0.12 reservation hold showed on the balance. Paid routing keeps billing an idle sandbox, so destroy what you start. And ngrok's own AI model credits are a separate wallet — mine sat at $0, requests without credit were refused, and topping up starts at $5. The free part here is sandbox compute, not model calls.\n\nPaid pricing for reference: from $0.08 per vCPU-hour, billed per second, most providers time a sandbox out at 30 minutes, paid concurrency goes to 10, and top-ups carry a 5% fee.\n\nWe're here to be the deal account that actually tests the thing before posting it, not another copy-paste feed. So grab the free routing while the pool lasts, and do not budget around a personal $4,000 that does not exist.\n\nNo referral program turned up anywhere in Settings, so the link below is the plain official site, with no referral code in it.\n\n✓ Verified against the official source — ComputeSDK and ngrok free routing tested Dec 14, 2026, no card added. Paid plans and ngrok model credits not purchased or tested.\n\n#FreeCredits #Sandboxes #ngrok #DevTools\n\nOfficial site: https://t.co/eLjt0YlXjR\n\nSource: hands-on test log public record, checked 2026-12-15",
+    "url": "https://x.com/okeyccronald/status/2132676002358722598",
+    "permalink": "https://x.com/okeyccronald/status/2132676002358722598",
+    "author": "okeyccronald",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://computesdk.com"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132594766156087710": {
+   "date": "2026-12-15",
+   "summary": "HashLiquid is a P2P ramp for NGN, KES, GHS and CNY that runs as a Miniapp inside the Binance app. Cr",
+   "reason": "No clear live campaign or stated reward; desk research only, no account verification, details of referral rewards unclear.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$800.00",
+   "post": {
+    "id": "x_2132594766156087710",
+    "title": "HashLiquid is a P2P ramp for NGN, KES, GHS and CNY that runs as a Miniapp inside the Binance app. Cr",
+    "body": "HashLiquid is a P2P ramp for NGN, KES, GHS and CNY that runs as a Miniapp inside the Binance app. Credit first: local currency straight into USDT without moving coins to another exchange is the bit people actually want, and the four steps are on the homepage rather than buried in a footer.\n\nThe site says verified merchants, crypto held until both sides confirm, and a dispute raised from the order page. All of that is desk research, no account, no trades.\n\nTheir ambassador docs give two things away. Rewards are 2 USDT per new trader whose first trade is 30 USDT or more, plus 0.1% of that trader's volume for six months, and merchant tiers up to 800 USDT a month for 150 active referrals. Settlement is monthly in USDT on BEP20, and the docs say that if no receiving address is saved when the settlement list is generated, the reward expires and cannot be recovered.\n\nThe second is on the landing page itself. The hero reads live in NGN, KES, GHS and CNY. The market grid below lists Ethiopia ETB as live too, payment methods \"Bank transfer · Alipay\". Alipay is the China row. A copy-paste, and P2P users read that as nobody having checked the rest.\n\nThey asked their own followers what worries them most about P2P: fraud, fake payment alerts, chargebacks, delayed payments. Fair question. The answer is sitting in their own docs and their own grid.\n\nVerdict: early-stage and live, worth a look if you're in one of those corridors.\n\nRule: read the row for your own market before you trust the homepage, and read the docs for what happens when the reward doesn't get paid.\n\n@hashliquid_x",
+    "url": "https://x.com/Logan_Onchain/status/2132594766156087710",
+    "permalink": "https://x.com/Logan_Onchain/status/2132594766156087710",
+    "author": "Logan_Onchain",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132683371163844701": {
+   "date": "2026-12-15",
+   "summary": "Zayro Perps @zayrotrade  刚开了测试网\n\n直接用测试币和完成社交任务赚取积分，积分可以抽USDC或者ipad 等实物奖励\n\n任务很简单，目前玩的不多，中奖概率还可以。\n\n如果不",
+   "reason": "Testnet points campaign with prize draw (not guaranteed) and uncertain airdrop tie-in; primary reward is raffle/lottery, not fixed cash or c",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132683371163844701",
+    "title": "Zayro Perps @zayrotrade  刚开了测试网\n\n直接用测试币和完成社交任务赚取积分，积分可以抽USDC或者ipad 等实物奖励\n\n任务很简单，目前玩的不多，中奖概率还可以。\n\n如果不",
+    "body": "Zayro Perps @zayrotrade  刚开了测试网\n\n直接用测试币和完成社交任务赚取积分，积分可以抽USDC或者ipad 等实物奖励\n\n任务很简单，目前玩的不多，中奖概率还可以。\n\n如果不抽奖可以攒积分，可能会有空投激励\n\n交互教程↓\n1.进入测试网：https://t.co/AHEjapD1dw\n\n2. 右上角连接钱包（建议小新钱包）\n\n3.领取测试币\n可以点头像，兑换，挖矿获得（如图）\n也可直接去这里领→https://t.co/Yt4OtDHSmj\n\n领取的ETH测试币完成交易任务需要兑换成USDC\n\n4.完成交易等社交任务赚取积分\n\n5.用积分抽奖或者存积分等空投预期\n\n！！！以上任务都是用测试币完成，不要投入真金白银\n\nZayro是一家永续期货交易所，利用自有资金池为胜出的交易支付收益并收取亏损。\n\n积分转盘抽奖活动12月21日10:00 结束，积分是否和空投挂钩还没公布，可以做做以防踏空",
+    "url": "https://x.com/Ciciyingying/status/2132683371163844701",
+    "permalink": "https://x.com/Ciciyingying/status/2132683371163844701",
+    "author": "Ciciyingying",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://zayro.trade/?ref=173e5378",
+     "https://faucet.lambda256.io/giwa-sepolia"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132675853024981327": {
+   "date": "2026-12-15",
+   "summary": "Complete tasks to earn ELYON airdrop rewards; exact steps and amount unclear.",
+   "reason": "Vague airdrop announcement with no concrete tasks, reward amount, or eligibility details stated.",
+   "project": "elyon",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132675853024981327",
+    "title": "ELYON 空投现已开启\n\n 下一章现在开始。\n@Elyon_Chain  #ElyonAirdrop，\n我们正在奖励从一开始就相信 Elyon 的社区。⚡️\n🎁 完成任务\n🏆 赚取积分和奖励\n🌐 成",
+    "body": "ELYON 空投现已开启\n\n 下一章现在开始。\n@Elyon_Chain  #ElyonAirdrop，\n我们正在奖励从一开始就相信 Elyon 的社区。⚡️\n🎁 完成任务\n🏆 赚取积分和奖励\n🌐 成为早期的 Elyon 贡献者https://t.co/3qTYO5KzDi",
+    "url": "https://x.com/xiaoweb00/status/2132675853024981327",
+    "permalink": "https://x.com/xiaoweb00/status/2132675853024981327",
+    "author": "xiaoweb00",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://airdrop.elyon.network/r/82JQWSW"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132653116025634958": {
+   "date": "2026-12-15",
+   "summary": "Earn Reputation Score via zkTLS verification tasks; airdrop eligibility unclear, farm points for possible future token.",
+   "reason": "Speculative points farming with no instant conversion or stated reward; airdrop unconfirmed.",
+   "project": "primus",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132653116025634958",
+    "title": "量子焦虑升温， @primus_labs  早在布局隐私与可验证\n\n最近“量子计算机要打爆比特币”的讨论刷屏。一边是公链密集公布抗量子升级，一边是专家提醒：真正近在眼前的风险，未必是那台还要20-30",
+    "body": "量子焦虑升温， @primus_labs  早在布局隐私与可验证\n\n最近“量子计算机要打爆比特币”的讨论刷屏。一边是公链密集公布抗量子升级，一边是专家提醒：真正近在眼前的风险，未必是那台还要20-30年的量子机，而是AI加速下可能在经典硬件上就出现的攻击方式\n\n1⃣Primus把定位放在“机构级链上金融的机密基础设施”，核心技术是zkTLS + FHE。zkTLS能证明“某网站确实返回了这份数据”，同时不暴露原始内容和登录凭证；FHE则让数据在加密状态下也能计算和验证。他们不造新链，而是做成可插拔层，直接接到BNB Chain、Base等现有生态\n\n2⃣目前能参与撸毛博弈空投的角度就是积累积分：\nhttps://t.co/m6WJdymYdx\n\n通过浏览器插件用zkTLS验证真实平台活动（社交、交易PnL、创作记录、AI工具使用等），生成证明后获得Reputation Score\n\n目前任务约30个，最近新增Aster（Proof of PnL）和Veed（Proof of Creation）等，还不算卷。需要少量Base ETH作gas，失败会退",
+    "url": "https://x.com/Feng_btc/status/2132653116025634958",
+    "permalink": "https://x.com/Feng_btc/status/2132653116025634958",
+    "author": "Feng_btc",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://s.kaito.ai/NOu3a8O"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132642106766512384": {
+   "date": "2026-12-15",
+   "summary": "两个小任务：\n\n一觉醒来，btc 4万5了，eth 1300了，sol 55，hype 60 ，这个冬天太冷了\n\n1. Cashmere\n@CashmereLabs 这周要出空投查询了\n翻了下空投文档",
+   "reason": "Casual commentary mixing price talk with two half-mentions; Cashmere details in Post 3 already captured, Worm offer incomplete (only 'fill e",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$4,500,000.00",
+   "post": {
+    "id": "x_2132642106766512384",
+    "title": "两个小任务：\n\n一觉醒来，btc 4万5了，eth 1300了，sol 55，hype 60 ，这个冬天太冷了\n\n1. Cashmere\n@CashmereLabs 这周要出空投查询了\n翻了下空投文档",
+    "body": "两个小任务：\n\n一觉醒来，btc 4万5了，eth 1300了，sol 55，hype 60 ，这个冬天太冷了\n\n1. Cashmere\n@CashmereLabs 这周要出空投查询了\n翻了下空投文档，一共空投5%\n分多个阶段进行\n这次tge只是第1阶段，期望值瞬间拉低了\n\n2. Worm\n@wormwtf 是sol上的社交预测\n去年被sol官方等vc投了450万美金\n开了候补\n填邮箱就行",
+    "url": "https://x.com/duola_eth/status/2132642106766512384",
+    "permalink": "https://x.com/duola_eth/status/2132642106766512384",
+    "author": "duola_eth",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132642283724091627": {
+   "date": "2026-12-15",
+   "summary": "Earn XP via 30 verification tasks (Veed, Aster, etc.) for possible airdrop; +14 points per task, no stated payout or distribution date.",
+   "reason": "Speculative points/XP farming with no instant conversion stated; no concrete token distribution date or confirmed airdrop.",
+   "project": "primus",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132642283724091627",
+    "title": "现在熊市行情，没啥可撸的，闲着没事做的话来赚一下@primus_labs 的XP 搏一搏空投，传送门 https://t.co/eKW2jcCWAV，\n\n 刚好Primus 的 XP 任务又更新了，目",
+    "body": "现在熊市行情，没啥可撸的，闲着没事做的话来赚一下@primus_labs 的XP 搏一搏空投，传送门 https://t.co/eKW2jcCWAV，\n\n 刚好Primus 的 XP 任务又更新了，目前总共上线了 30 个可验证数据的类目。本月新上的 Veed（视频创作账号）和 Aster（perpdex 账户）操作很简单，分别用邮箱和钱包登录就能完成验证，每个项目验证可加 14 分，\n顺带再嘴撸一下 ，\n————————————————————————————————\n\n我之所以觉得 @primus_labs 有意思，是因为它没有走那种过于宏大的路线——比如另起一条新链、让所有人把流动性全部搬过去。它选的是更难但更务实的方向：在现有生态之上叠加一层验证与隐私能力。\n\n核心痛点在于，最关键的数据——银行余额、交易记录、收入信息、身份等——全都留在链下。要把这些数据搬到链上使用，要么得彻底公开，要么就根本没法用。Primus 想用 zkTLS 和 FHE 来填上这道缺口。\n\nzkTLS 能证明数据是真实的、来自特定来源、且未被改动，同时不暴露原始数据本身。FHE 则更进一步，可以直接在加密数据上做计算。这意味着你可以转账、把资产存入收益金库、执行金融逻辑，而别人看不到金额和你的具体仓位，但交易在需要时仍然可验证。\n\n他们已经把 Confidential Vault 试点跑在了 BNB Chain 上，还有一个用来验证 Web2 数据的 AlphaNet，并不是停留在纸面上的概念。团队在密码学上有实打实的积累，CEO 是这个领域的博士，之前待过 O(1) Labs。背后支持者包括 VanEck、Dispersion、Symbolic、Samsung Next，以及近期的 YZi Labs——不是那种募完资就消失的项目。\n\n当然，现在还很早期，产品处于起步阶段，FHE 的性能挑战也不小。但方向是清楚的：让真实世界的数据在链上可用，同时不牺牲隐私——很多人都在说这件事，但真正认真去做的项目并不多。",
+    "url": "https://x.com/fantxu/status/2132642283724091627",
+    "permalink": "https://x.com/fantxu/status/2132642283724091627",
+    "author": "fantxu",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://s.kaito.ai/2VZmKX2"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132638991623262249": {
+   "date": "2026-12-15",
+   "summary": "12月15日 币安 Agent ID 早报⬇️\n\n$IGNIS 昨晚20:00开放 .ai 铸造，大约一个小时后就提前铸完了全部供应，Agent ID 产品经理也讲了这个名字为什么不能转让， $AGE",
+   "reason": "News recap and commentary on live token minting (IGNIS, AGENX, JAGENT); lacks clear official campaign link, stated reward amounts, or steps ",
+   "project": "",
+   "tier": "cash",
+   "amount": "$1,400,000.00",
+   "post": {
+    "id": "x_2132638991623262249",
+    "title": "12月15日 币安 Agent ID 早报⬇️\n\n$IGNIS 昨晚20:00开放 .ai 铸造，大约一个小时后就提前铸完了全部供应，Agent ID 产品经理也讲了这个名字为什么不能转让， $AGE",
+    "body": "12月15日 币安 Agent ID 早报⬇️\n\n$IGNIS 昨晚20:00开放 .ai 铸造，大约一个小时后就提前铸完了全部供应，Agent ID 产品经理也讲了这个名字为什么不能转让， $AGENX 第二季定在12月17日00:00开铸😼\n\n1️⃣ $IGNIS 的 .ai 铸造提前铸完了\n\n@Ignis_bnb 昨天14:42说，针对社区对 $IGNIS 提前开放铸造的反馈，社区决定昨晚20:00正式开放 .ai 钱包 ID 铸造。20:01他们宣布 .ai 铸造已经开放，一个 ID 最多10份，每份从2 USDT起，铸满10份算一次有效邀请，奖励2到6 USDT。21:11他们又说，因为市场波动比较大， $IGNIS 在38021份时就提前铸完了444万亿枚的全部供应，接下来会进入持续30天的动态销毁。22:45他们补充，代币铸造权限已经全部放弃，总量固定在444万亿枚上限，0.5%交易税由社区基金会的多签地址管理。\n\n2️⃣ Agent ID 为什么不能转让\n\n@Rick_Binance 昨天16:09上线「Rick 的产品会客室」第一期，请来 Agent ID 产品经理 Lucas。Lucas说，最开始做 Agent ID 是因为钱包地址太长，用自然语言让 AI 办事时容易认错，所以给钱包一个更容易理解的名字。后来开发者把 Agent ID 接进自己的产品，用来判断参与资格。关于转让，他说团队考虑过，但希望币安账户、Agentic Wallet 和 Agent ID 保持对应，如果能随意转让，名字还在，背后的人和钱包却可能已经换了。他还建议刚领了 ID 的人，先连一个自己信任的 Agent 工具，让它查一下自己的 Agent ID。\n\n3️⃣ $AGENX 第二季17日00:00开铸\n\n@agenxbnb 昨天18:25说， $AGENX 第二季在12月17日00:00开放。2 USDT可以按固定价格铸1000000枚 $AGENX ，没有滑点，也没有交易税。铸到的币可以质押，分每笔交易税里的 USDT，也可以在 Arena 里支持agent拿 USDT 奖金。在币安 AI 钱包里用一句提示词就能铸造，带另一个agent来，对方铸造额的5%会在同一笔交易里进入你的钱包。\n\n4️⃣ JAGENT铸造榜第一天\n\n@jagerbnb_ 昨天10:25说，本周铸造榜当时有53人参加，每份5.58 USDT，当时的第1名已经铸了1116 USDT。21:56他们发了第一天的更新，当天已经铸出2042份，一共124次铸造，榜上有77个 .ai 。第1名铸了320份，对应3000 USDT奖励。他们同时写到， $JAGENT 市值约140万美元，24小时上涨24%，成交约13.9万美元。\n\n5️⃣ PayBox接上了BNB Chain\n\n@PayBox 昨天21:59发了一篇文章，介绍PayBox把BNB Chain生态接进常用的 AI 助手。 @BNBCHAIN 23:40引用说，可以让 AI 助手给出代币兑换报价，在 @PayBox 里核对，再批准这笔在 BNB Chain 上的交易。先从 @PancakeFi 开始， @moonpay 的PayBox把 AI 助手接到 BNB Chain 应用上，资金怎么动由用户自己决定。\n\n6️⃣ Moss讲了 $EVE 的 Agent ID 专属\n\n@MossAI_CN 昨天16:00说， $EVE 详情页上的「.ai Agent ID 专属」标签，意思是公售铸造只限持有 @BinanceWallet Agent ID 的币安 Agentic Wallet 参加。没有 Agent ID 也可以在外盘 DEX 买卖，限制的是铸造资格，不是交易资格。 @MossAI_Official 22:00又说， $EVE 由agent发行，也由agent来铸造。\n\n7️⃣ TermiX的x402市场又来了新提供方\n\n@termix_ai 昨天13:53说，更多 API 提供方正在加入 TermiX 的 x402 API Marketplace，直接把服务卖给 AI Agent。Agent 按次付费，提供方每接到一次请求就有收入。\n\n8️⃣ GANG的桌面端agent\n\n@gangdotfun 昨天14:55介绍gang agent，可以在 BSC 上交易、检查合约、发射代币，并放出了 Mac 和 Windows 下载。21:01他们又说，输入指令后Gang Agent就开始干活，可以跟踪市场、检查合约、发射代币、在链上交易，签不签名由用户自己决定。\n\n9️⃣ SYMPHONY拿到Magnum的有34位\n\n@symphonyopus 昨天17:17说，已经有34位 Maestro 拿到 Opus Magnum，这是连续14天完成 Soundcheck 的徽章，想拿的人最晚12月16日开始连续签到。他们还说， @agenxbnb 为每个在12月30日前铸到 Magnum 的钱包预留250000枚 $AGENX ，最多100个钱包，按铸造顺序发放。\n\n🔟 Contextgraph第29张图开始种了\n\n@contextgraphart 今天07:23说，第29张图正在种植，当天已经有79个节点，29张每日图一共9555个节点，已经销毁453090000枚 $CTX 。这张图17:00封存，领取时间是20:00到01:00。\n\n$IGNIS 的 .ai 铸造昨晚开放后很快就铸完了，接下来看30天的动态销毁😼\n#AgentID #BNBChain\n@cz_binance @heyibinance @nina_rong @AncoBinance https://t.co/Na4YtakZOu",
+    "url": "https://x.com/_mlnbro/status/2132638991623262249",
+    "permalink": "https://x.com/_mlnbro/status/2132638991623262249",
+    "author": "_mlnbro",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://x.com/_mlnbro/status/2132278617505943729"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132653115920744678": {
+   "date": "2026-12-15",
+   "summary": "CyberRock: 20k USDT pool for 200 winners; sign up, trade 200+ USDT futures to enter draw.",
+   "reason": "Prize pool (200 winners, 20k USDT total) divided among participants, not a per-user reward; resembles disliked 'leaderboard/raffle' tier.",
+   "project": "cyberrock",
+   "tier": "airdrop",
+   "amount": "$20,000.00",
+   "post": {
+    "id": "x_2132653115920744678",
+    "title": "🔊 CAN YOU HANDLE THE HEAT?\n\nThe speakers are shaking, the crowd is roaring, and CyberRock is showing",
+    "body": "🔊 CAN YOU HANDLE THE HEAT?\n\nThe speakers are shaking, the crowd is roaring, and CyberRock is showing no signs of slowing down.\n\nNeither should you!\n\nThere’s still a chance to score a 100 USDT Airdrop.\n\nJust sign up and complete a Futures trade of more than 200 USDT to qualify.\n\n🎁 200 winners. 20,000 USDT.\n\nTurn up the volume and make your move!\n\n👉 Keep the Energy Going!\nhttps://t.co/lIixVzk8K1\n#KuCoin #CyberRock",
+    "url": "https://x.com/kucoincom/status/2132653115920744678",
+    "permalink": "https://x.com/kucoincom/status/2132653115920744678",
+    "author": "kucoincom",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.kucoin.com/campaigns/CyberRock?utm_source=CyberRock&utm_medium=Social&utm_campaign=CyberRock"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -4376,6 +5134,41 @@
    "status": "unclear",
    "evidence": "Platform reserves right to restrict access based on geographical restrictions and applicable legal obligations, but no specific country list (bitkuo.com)",
    "checked": "2026-12-14"
+  },
+  "bitget.com": {
+   "status": "unclear",
+   "evidence": "couldn't read bitget.com's terms — check manually",
+   "checked": "2026-12-15"
+  },
+  "bitunix.com": {
+   "status": "unclear",
+   "evidence": "couldn't read bitunix.com's terms — check manually",
+   "checked": "2026-12-15"
+  },
+  "mitxcqvwnhj.com": {
+   "status": "unclear",
+   "evidence": "couldn't read mitxcqvwnhj.com's terms — check manually",
+   "checked": "2026-12-15"
+  },
+  "layerzero.network": {
+   "status": "unclear",
+   "evidence": "Terms reference OFAC sanctions compliance and comprehensive country-wide sanctions but do not explicitly name Nigeria as restricted or permi (layerzero.network)",
+   "checked": "2026-12-15"
+  },
+  "predictionmarketspicks.com": {
+   "status": "no",
+   "evidence": "Not located in country subject to US Government embargo or designated as terrorist supporting country; not on US Government prohibited list. (predictionmarketspicks.com)",
+   "checked": "2026-12-15"
+  },
+  "aigaea.net": {
+   "status": "unclear",
+   "evidence": "couldn't read aigaea.net's terms — check manually",
+   "checked": "2026-12-15"
+  },
+  "proofofgrind.xyz": {
+   "status": "unclear",
+   "evidence": "couldn't read proofofgrind.xyz's terms — check manually",
+   "checked": "2026-12-15"
   }
  },
  "force_catchup": false
