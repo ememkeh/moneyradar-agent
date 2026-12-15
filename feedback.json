@@ -2001,6 +2001,20 @@
    "project": "conso",
    "summary": "Sign up for Conso airdrop before 2-day deadline; download app, enter code CONSO-IK8QM, connect Twitter/Discord.",
    "date": "2026-12-15"
+  },
+  "x_2132940405326873077": {
+   "author": "sarbadeen",
+   "source": "x",
+   "project": "gen",
+   "summary": "Check $GEN airdrop allocation (650 GEN eligible), claim 198 GEN now, stake remainder.",
+   "date": "2026-12-15"
+  },
+  "x_2132936605237481849": {
+   "author": "ji_shao4138",
+   "source": "x",
+   "project": "okx",
+   "summary": "[Global] Register via link with code HH0422, complete KYC, do tasks for 650 USDT new-user bonus.",
+   "date": "2026-12-15"
   }
  },
  "likes": [
@@ -2040,7 +2054,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.577417
+  "2026-12": 0.588522
  },
  "stats": {
   "2026-11-26": {
@@ -2177,11 +2191,11 @@
    "tweets": 172
   },
   "2026-12-15": {
-   "alerts": 57,
-   "scanned": 1176,
-   "runs": 33,
-   "ai": 0.395283,
-   "tweets": 837
+   "alerts": 59,
+   "scanned": 1316,
+   "runs": 34,
+   "ai": 0.406388,
+   "tweets": 932
   }
  },
  "history": [
@@ -3182,8 +3196,8 @@
   "ji_shao4138": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-28"
+   "alerts": 2,
+   "last": "2026-12-15"
   },
   "ldld888888": {
    "up": 0,
@@ -4176,6 +4190,12 @@
    "last": "2026-12-15"
   },
   "hana60260333": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-15"
+  },
+  "sarbadeen": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -6338,6 +6358,51 @@
     "links": []
    },
    "in_digest": true,
+   "rescued": false
+  },
+  "x_2132935970961907736": {
+   "date": "2026-12-15",
+   "summary": "🚨 TWO FREE AIRDROP OPPORTUNITIES — 51 MILLION TOKENS IN COMBINED REWARD POOLS!\n\nCanCore Genesis and ",
+   "reason": "Both campaigns are speculative points-farming with no instant conversion; rewards depend on point proportion at future TGE, not guaranteed a",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$7,200,000.00",
+   "post": {
+    "id": "x_2132935970961907736",
+    "title": "🚨 TWO FREE AIRDROP OPPORTUNITIES — 51 MILLION TOKENS IN COMBINED REWARD POOLS!\n\nCanCore Genesis and ",
+    "body": "🚨 TWO FREE AIRDROP OPPORTUNITIES — 51 MILLION TOKENS IN COMBINED REWARD POOLS!\n\nCanCore Genesis and vAPI Network have opened their community reward campaigns. Here's how to get involved! 👇\n\n🔥 **1. CANCORE GENESIS — $CNRX**\n\n💰 Reported Funding: $7.2M\n🎁 Community Allocation: 50M CNRX (5% of supply)\n📅 Weekly Reward Drops: December 18\n\n🔗 https://t.co/dOvIolbcZK\n\n→ Connect your wallet.\n→ Connect X and Discord.\n→ Complete available quests.\n→ Check your retroactive points.\n→ Participate in on-chain activities.\n\nPrevious on-chain activity dating back to April 7 also counts towards retroactive points!\n\nYour accumulated points determine your share of the Genesis reward pool, with claims expected at TGE.\n\n⚡ **2. VAPI NETWORK — base:0x1ea8deb921aa6015f4938010c848140b98108dd2**\n\n🎁 Reward Pool: 1 Million VAPI\n🤖 Access to 150+ AI models\n💸 FREE to register\n\n🔗 https://t.co/jn1RURUP5F\n\n→ Register using your email.\n→ Complete your profile.\n→ Connect Discord, Telegram and X.\n→ Complete available tasks.\n→ Explore the platform and accumulate points.\n\nUsers will reportedly be able to stake their airdrop tokens to access computing power and run AI agents.\n\n💎 **WHY I'M WATCHING BOTH**\n\nBoth campaigns have announced dedicated token reward pools rather than simply offering speculative points.\n\n👇 Are you farming both projects? How many points have you collected?\n\n#Airdrop #Web3",
+    "url": "https://x.com/DevonMMurray/status/2132935970961907736",
+    "permalink": "https://x.com/DevonMMurray/status/2132935970961907736",
+    "author": "DevonMMurray",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://genesis.cancore.io/?ref=CG982DFE02",
+     "http://api.vapinetwork.ai/earn?ref=wizard"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132936418540376312": {
+   "date": "2026-12-15",
+   "summary": "ICE is offering a $3,000 Christmas bonus for migrants to go back home. \n\nWith this current exchange ",
+   "reason": "Vague reference to an ICE app bonus for migrants; no concrete steps, reward amount unclear, appears to be personal commentary rather than ca",
+   "project": "",
+   "tier": "cash",
+   "amount": "$3,000.00",
+   "post": {
+    "id": "x_2132936418540376312",
+    "title": "ICE is offering a $3,000 Christmas bonus for migrants to go back home. \n\nWith this current exchange ",
+    "body": "ICE is offering a $3,000 Christmas bonus for migrants to go back home. \n\nWith this current exchange rate, once some people calculate that money in Naira, they will be at the airport before the app even loads. https://t.co/L033U1lc74",
+    "url": "https://x.com/daucmcmoy/status/2132936418540376312",
+    "permalink": "https://x.com/daucmcmoy/status/2132936418540376312",
+    "author": "daucmcmoy",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
    "rescued": false
   }
  },
