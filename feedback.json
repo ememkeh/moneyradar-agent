@@ -2015,6 +2015,97 @@
    "project": "okx",
    "summary": "[Global] Register via link with code HH0422, complete KYC, do tasks for 650 USDT new-user bonus.",
    "date": "2026-12-15"
+  },
+  "x_2133055480348197038": {
+   "author": "liquidatedsoul0",
+   "source": "x",
+   "project": "txflow",
+   "summary": "Trade perpetuals and earn up to $100 in fee credits; first come, first served, Dec 15–20.",
+   "date": "2026-12-16"
+  },
+  "x_2132952481944473653": {
+   "author": "underratedlucid",
+   "source": "x",
+   "project": "zulti",
+   "summary": "Zulti: $10 free signup bonus, withdraw to Solana wallet after $37 minimum earned.",
+   "date": "2026-12-16"
+  },
+  "x_2133015753054138740": {
+   "author": "aom5ok",
+   "source": "x",
+   "project": "looty",
+   "summary": "Looty: instant $5–$10 mystery box, connect Solana/X/Telegram, claim username first.",
+   "date": "2026-12-16"
+  },
+  "x_2133020559172673926": {
+   "author": "Mark87390491",
+   "source": "x",
+   "project": "jumper",
+   "summary": "Jumper $JUMP claim live (choose Blue/Red by 12.18 13:00 UTC); GenLayer $GEN 20% claimable now. Official claim pages open.",
+   "date": "2026-12-16"
+  },
+  "x_2132997909063090421": {
+   "author": "yanyan_nsy",
+   "source": "x",
+   "project": "conso",
+   "summary": "Conso: free Zaps points airdrop, download extension, verify email, connect X, complete quests.",
+   "date": "2026-12-16"
+  },
+  "x_2133059145305850321": {
+   "author": "Nayeemx8",
+   "source": "x",
+   "project": "raxfinance",
+   "summary": "Rax Finance: complete tasks, earn Boxes, collect Hardware Fragments for RAX NFT.",
+   "date": "2026-12-16"
+  },
+  "x_2133012237283656107": {
+   "author": "ether133550",
+   "source": "x",
+   "project": "rgbhorse",
+   "summary": "RGBHorse Bitcoin RWA airdrop; daily check-in (20 tokens) + 24h mining claim; TGE in ~10 days.",
+   "date": "2026-12-16"
+  },
+  "x_2133057819834507603": {
+   "author": "Aimaaaa09",
+   "source": "x",
+   "project": "okx",
+   "summary": "OKX referral: earn up to 864 USDT inviting friends. Money App: $2 reward after $5 purchase, up to 10% cashback.",
+   "date": "2026-12-16"
+  },
+  "x_2133062064172138571": {
+   "author": "Duruthegreat",
+   "source": "x",
+   "project": "snapixai",
+   "summary": "Snapix AI: 45M token airdrop, connect X & Solana wallet, complete quests.",
+   "date": "2026-12-16"
+  },
+  "x_2133045919813877904": {
+   "author": "kalaiarasan2002",
+   "source": "x",
+   "project": "mmix",
+   "summary": "MMIX: connect wallet & Twitter, complete social tasks and daily check-ins.",
+   "date": "2026-12-16"
+  },
+  "x_2133036148167413874": {
+   "author": "C2_12d",
+   "source": "x",
+   "project": "sllabs",
+   "summary": "SL Labs: earn 1,000 credits to start, daily check-in & tasks, 300M community airdrop.",
+   "date": "2026-12-16"
+  },
+  "x_2133031413775773924": {
+   "author": "META_STARx",
+   "source": "x",
+   "project": "tonfish",
+   "summary": "Redeem daily golden codes + claim bonus gift for cash rewards via point missions.",
+   "date": "2026-12-16"
+  },
+  "x_2132989024587698288": {
+   "author": "yuanxs1341",
+   "source": "x",
+   "project": "kin",
+   "summary": "Kin daily check-in airdrop; bind X account, complete daily sign-in and social tasks; no auth needed.",
+   "date": "2026-12-16"
   }
  },
  "likes": [
@@ -2054,7 +2145,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.588522
+  "2026-12": 0.692279
  },
  "stats": {
   "2026-11-26": {
@@ -2196,6 +2287,13 @@
    "runs": 35,
    "ai": 0.406388,
    "tweets": 934
+  },
+  "2026-12-16": {
+   "alerts": 13,
+   "scanned": 201,
+   "runs": 1,
+   "ai": 0.103757,
+   "tweets": 151
   }
  },
  "history": [
@@ -2823,6 +2921,22 @@
   "bsmkweb.cc": {
    "created": "2025-10-21",
    "checked": "2026-12-15"
+  },
+  "snapixai.io": {
+   "created": null,
+   "checked": "2026-12-16"
+  },
+  "rax.finance": {
+   "created": "2025-10-24",
+   "checked": "2026-12-16"
+  },
+  "savethelife.io": {
+   "created": null,
+   "checked": "2026-12-16"
+  },
+  "jumper.xyz": {
+   "created": "2021-06-09",
+   "checked": "2026-12-16"
   }
  },
  "commands_version": 6,
@@ -3004,8 +3118,8 @@
   "meta_starx": {
    "up": 0,
    "down": 0,
-   "alerts": 3,
-   "last": "2026-11-30"
+   "alerts": 4,
+   "last": "2026-12-16"
   },
   "iwk331": {
    "up": 0,
@@ -3184,14 +3298,14 @@
   "yanyan_nsy": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-28"
+   "alerts": 2,
+   "last": "2026-12-16"
   },
   "mark87390491": {
    "up": 0,
    "down": 0,
-   "alerts": 2,
-   "last": "2026-11-30"
+   "alerts": 3,
+   "last": "2026-12-16"
   },
   "ji_shao4138": {
    "up": 0,
@@ -4200,6 +4314,66 @@
    "down": 0,
    "alerts": 1,
    "last": "2026-12-15"
+  },
+  "liquidatedsoul0": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "underratedlucid": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "aom5ok": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "nayeemx8": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "ether133550": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "aimaaaa09": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "duruthegreat": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "kalaiarasan2002": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "c2_12d": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "yuanxs1341": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
   }
  },
  "watched": [],
@@ -6404,6 +6578,466 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2133054511371391471": {
+   "date": "2026-12-16",
+   "summary": "Kin Identity: mine $KYN, claim 2 token welcome bonus, complete daily tasks; TGE Sept 2027.",
+   "reason": "Speculative points farming with no instant conversion; airdrop planned for September 2027, not live now.",
+   "project": "kinidentity",
+   "tier": "cash",
+   "amount": "$1,500,000,000.00",
+   "post": {
+    "id": "x_2133054511371391471",
+    "title": "@KinIdentity ($KYN) – The Human Layer of the Internet\n\nAs AI bots and fake accounts continue to grow",
+    "body": "@KinIdentity ($KYN) – The Human Layer of the Internet\n\nAs AI bots and fake accounts continue to grow, Kin Identity aims to make the internet more human through its Proof of Human technology. It is building a privacy-focused digital identity ecosystem where real people can verify their uniqueness and earn community rewards.\n How to Join:\n\n1. Join using my referral link:\n   https://t.co/SwnWzV8VMx\n\n2. Register and reserve your username.\n\n3. Claim your 2 KYN welcome bonus.\n\n4. Complete daily check-ins and social tasks.\n\n5. Invite friends and boost your mining rewards.\n\n Airdrop: Planned TGE and airdrop: September 30, 2027.\n\n•Tokenomics – 1.5B $KYN\n• 70% Community Rewards\n• 22.5% Liquidity\n• 5% Reserve\n• 2.5% Team\n\nAn interesting early-stage project to watch as the demand for human verification grows join while it's early soon there app is coming so play store and apple store \n\n#KinIdentity #KYN #Airdrop #Web3",
+    "url": "https://x.com/khanusman26541/status/2133054511371391471",
+    "permalink": "https://x.com/khanusman26541/status/2133054511371391471",
+    "author": "khanusman26541",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://mykin.id/@BossS"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132953179713143220": {
+   "date": "2026-12-16",
+   "summary": "Kin Identity: 2 $KYN welcome bonus, +1 $KYN per referral, daily mining tasks.",
+   "reason": "Speculative points farming with no instant token conversion; daily streaks and mining with future TGE, not live reward.",
+   "project": "kinidentity",
+   "tier": "cash",
+   "amount": "$2.00",
+   "post": {
+    "id": "x_2132953179713143220",
+    "title": "🚀 KIN IDENTITY: WAITLIST IS OPEN!\n\nAfter signing up:\n\n✅ Complete the available tasks (Telegram, X & ",
+    "body": "🚀 KIN IDENTITY: WAITLIST IS OPEN!\n\nAfter signing up:\n\n✅ Complete the available tasks (Telegram, X & YouTube).\n✅ Claim your daily $KYN rewards.\n✅ Come back every day to maintain your mining streak.\n\n🎁 2 $KYN welcome bonus.\n👥 Earn +1 $KYN for every friend who joins with your link.\n\n🔗👉  https://t.co/Lp6cgOQW4c \n\n💬 Join our telegram community crypto update\n 👇\nhttps://t.co/AcXmCLRTM0\n\nLet's grow together! 🌎🚀",
+    "url": "https://x.com/Pi_UpdatesDaily/status/2132953179713143220",
+    "permalink": "https://x.com/Pi_UpdatesDaily/status/2132953179713143220",
+    "author": "Pi_UpdatesDaily",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://mykin.id/@clefcodex",
+     "https://t.me/AirdropAlphaCall"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133039960278348266": {
+   "date": "2026-12-16",
+   "summary": "Tapbit: 10,000 USDT contract trading bonus pool for participants with 10,000+ USDT volume.",
+   "reason": "Prize pool from trading leaderboard/volume milestone; not a stated per-user reward, qualifies as raffle/competition.",
+   "project": "tapbit",
+   "tier": "cash",
+   "amount": "$10,000.00",
+   "post": {
+    "id": "x_2133039960278348266",
+    "title": "A 10,000 $USDT Contract Trading Bonus pool sits beyond the podium on Tapbit Contract Trading. Eligib",
+    "body": "A 10,000 $USDT Contract Trading Bonus pool sits beyond the podium on Tapbit Contract Trading. Eligible participants need campaign trading volume above 10,000 $USDT; full qualification details on the page.\n\n👇🏻👇🏻👇🏻\nhttps://t.co/PnnGywpx6O",
+    "url": "https://x.com/BlockHorizwh/status/2133039960278348266",
+    "permalink": "https://x.com/BlockHorizwh/status/2133039960278348266",
+    "author": "BlockHorizwh",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://go.btcdev.me/c/trade-to-win-alienware/117"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133062684916805697": {
+   "date": "2026-12-16",
+   "summary": "MMIX RWA airdrop: connect wallet, Twitter, Discord; complete tasks and daily attendance for token/NFT rewards.",
+   "reason": "Vague reward ('reward point $MMIX token & NFTs'); no concrete token amount or distribution mechanism stated, only '3 days left boost point'.",
+   "project": "mmix",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133062684916805697",
+    "title": "MMIX Airdrop Layer 1 Real-World Assets - RWA @MMIX_io \n💲Reward poitn $MMIX token & NFTs\n\n✅Link👉 http",
+    "body": "MMIX Airdrop Layer 1 Real-World Assets - RWA @MMIX_io \n💲Reward poitn $MMIX token & NFTs\n\n✅Link👉 https://t.co/KuwPEZEptC…\n\n➖Connect Metamask wallet\n\n➖Connect Twitter and Discord\n\n➖Complete all tasks 📍( 3 days left to finish boost point )\n\n➖Daily attendance\n\n✅MMIX please register to apply WL",
+    "url": "https://x.com/Hugo12052001/status/2133062684916805697",
+    "permalink": "https://x.com/Hugo12052001/status/2133062684916805697",
+    "author": "Hugo12052001",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://hub.mmix.io/points?referra"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133061823129600236": {
+   "date": "2026-12-16",
+   "summary": "KOR Protocol airdrop, open portal and connect wallet to claim.",
+   "reason": "No concrete steps or eligibility criteria stated; vague claim process.",
+   "project": "korprotocol",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133061823129600236",
+    "title": "🚀 KOR Protocol rolls out $KOR reward wave\n\nThis drop fuels early adopters, echoing MATIC’s fast, low",
+    "body": "🚀 KOR Protocol rolls out $KOR reward wave\n\nThis drop fuels early adopters, echoing MATIC’s fast, low‑fee scaling.\n\nReward Path:\n🔗 Open portal\n🦊 Connect wallet\n⏳ Claim $KOR\n\n🔗 https://t.co/SQVQ1Cffw0\n\n#EVM #GameFi #Airdrop https://t.co/W2Diqim8pl",
+    "url": "https://x.com/fluxneterc20/status/2133061823129600236",
+    "permalink": "https://x.com/fluxneterc20/status/2133061823129600236",
+    "author": "fluxneterc20",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://tr.ee/kor"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132994353496780831": {
+   "date": "2026-12-16",
+   "summary": "Cashmeire Labs: 10 free HERD mint spots, connect wallet/X/Discord, winners get one spot each.",
+   "reason": "Raffle/lottery format: 10 GTD spots to winners only, not guaranteed per user.",
+   "project": "cashmere",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132994353496780831",
+    "title": "10 HERD Free Mint GTD spots up for grabs on Robinhood.  \nConnect wallet, X and Discord, complete the",
+    "body": "10 HERD Free Mint GTD spots up for grabs on Robinhood.  \nConnect wallet, X and Discord, complete the tasks and earn free points.  \n\n🔗 https://t.co/AxrDWdQEUJ \n\nWinners get one guaranteed spot each.  \n@CashmereLabs $CSM #Airdrop #Crypto",
+    "url": "https://x.com/0xGoatSquad/status/2132994353496780831",
+    "permalink": "https://x.com/0xGoatSquad/status/2132994353496780831",
+    "author": "0xGoatSquad",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://herd.quest/?ref=NUHNYA"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132955061521355139": {
+   "date": "2026-12-16",
+   "summary": "Looty Airdrop\n$200,000 Reward Pool\nRegister Here :\nhttps://t.co/4hH1cmIoN3\nClaim username &amp; Conn",
+   "reason": "Pool-based reward split by points/keys accumulated; no guaranteed per-user amount.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$200,000.00",
+   "post": {
+    "id": "x_2132955061521355139",
+    "title": "Looty Airdrop\n$200,000 Reward Pool\nRegister Here :\nhttps://t.co/4hH1cmIoN3\nClaim username &amp; Conn",
+    "body": "Looty Airdrop\n$200,000 Reward Pool\nRegister Here :\nhttps://t.co/4hH1cmIoN3\nClaim username &amp; Connect Sol wallet\nConnect X and Telegram accounts \nCheck your points\nDone.\nThe project looks promising but rewards may be dependent on how many Points ~ Keys you ultimately accumulate.",
+    "url": "https://x.com/Eyrie_EJ/status/2132955061521355139",
+    "permalink": "https://x.com/Eyrie_EJ/status/2132955061521355139",
+    "author": "Eyrie_EJ",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://looty.fi/ref/eyrie"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133041933698187390": {
+   "date": "2026-12-16",
+   "summary": "If you're active on @Cancore , don't ignore the Genesis campaign\n\nThe $CNRX airdrop is confirmed, wi",
+   "reason": "Genesis Points airdrop with no announced conversion rate to CNRX; speculative point farming.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133041933698187390",
+    "title": "If you're active on @Cancore , don't ignore the Genesis campaign\n\nThe $CNRX airdrop is confirmed, wi",
+    "body": "If you're active on @Cancore , don't ignore the Genesis campaign\n\nThe $CNRX airdrop is confirmed, with 5% of the total token supply reserved for Genesis participants\n\nThe starting reward pool is 50M CNRX, and it may grow as the community expands\n\nHere's what you should know:\n\n• Trading activity since April 7 has already been recorded\n\n• Settled P2P trades, pool swaps, liquidity activity, and cross-chain transfers can help build your activity\n\n• Genesis Points are distributed weekly based on community participation. Some weekly themes may give extra importance to specific activities\n\n• Keep participating until the snapshot. After that, an eligibility checker will be available, and eligible users can claim at TGE\n\nOne important detail: The conversion rate between Genesis Points and CNRX hasn't been announced yet. We'll have to wait for the claim portal\n\nWant to get started?\n\n🔗https://t.co/vCzZC8Xj17\n• Referral Code: CGB0C4196E\n\nConnect your wallet, link your X and Discord accounts, finish the available tasks, and stay active\n\nThe campaign is still running, so there's time to build your activity🪂",
+    "url": "https://x.com/shadatofficial1/status/2133041933698187390",
+    "permalink": "https://x.com/shadatofficial1/status/2133041933698187390",
+    "author": "shadatofficial1",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://genesis.cancore.io/?ref=CGB0C4196E"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133034608795017269": {
+   "date": "2026-12-16",
+   "summary": "🔥 The CFD Gold Airdrop is live for a limited time, with rewards worth 610,000 USDx!  \n\n🎁 Trade to un",
+   "reason": "Requires trading activity to unlock tiered rewards; trading-dependent, not a guaranteed per-user amount.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133034608795017269",
+    "title": "🔥 The CFD Gold Airdrop is live for a limited time, with rewards worth 610,000 USDx!  \n\n🎁 Trade to un",
+    "body": "🔥 The CFD Gold Airdrop is live for a limited time, with rewards worth 610,000 USDx!  \n\n🎁 Trade to unlock up to 0.112 XAUT in tiers. Rewards are credited automatically.  \n📈 Check in on 5 days for rewards worth up to 1,200 USDx.  \n🏆 Stack both rewards for a total worth up to 1,611 USDx per user.  \n\n👉 Join now: https://t.co/mFIQQWrTbg",
+    "url": "https://x.com/Gate_Launch/status/2133034608795017269",
+    "permalink": "https://x.com/Gate_Launch/status/2133034608795017269",
+    "author": "Gate_Launch",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://gate.onelink.me/7pdk/9af9eae050496582"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132969118319964541": {
+   "date": "2026-12-16",
+   "summary": "20% PILL SUPPLY AIRDROP IS LIVE\n\nCheck your active $SOL wallets\n\n💊 https://t.co/B0lXZtN0p2\n\nTAKE\nTHE",
+   "reason": "Vague link with no steps, eligibility criteria, or reward details; insufficient information.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2132969118319964541",
+    "title": "20% PILL SUPPLY AIRDROP IS LIVE\n\nCheck your active $SOL wallets\n\n💊 https://t.co/B0lXZtN0p2\n\nTAKE\nTHE",
+    "body": "20% PILL SUPPLY AIRDROP IS LIVE\n\nCheck your active $SOL wallets\n\n💊 https://t.co/B0lXZtN0p2\n\nTAKE\nTHE PILL.\n\n#SolanaAirdrop #Solana #Airdrop https://t.co/sFVyNNcqt3",
+    "url": "https://x.com/ElysiumPilled/status/2132969118319964541",
+    "permalink": "https://x.com/ElysiumPilled/status/2132969118319964541",
+    "author": "ElysiumPilled",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://elysiumpilled.xyz"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133063326326472736": {
+   "date": "2026-12-16",
+   "summary": "【#Gate】\n芝麻的疯狂星期三彻底改革了，\n每周免费抽奖机会真的没了\n没了免费抽奖后\n活动刚开的交易抽奖就大概率中奖，别去晚了\n\n都是交易任务：\n\n1、每日闪兑100u，能拿1次机会\n\n2、现货交易",
+   "reason": "Prize pool / raffle draw (blind boxes) with unclear individual reward; not a fixed cash or airdrop.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2133063326326472736",
+    "title": "【#Gate】\n芝麻的疯狂星期三彻底改革了，\n每周免费抽奖机会真的没了\n没了免费抽奖后\n活动刚开的交易抽奖就大概率中奖，别去晚了\n\n都是交易任务：\n\n1、每日闪兑100u，能拿1次机会\n\n2、现货交易",
+    "body": "【#Gate】\n芝麻的疯狂星期三彻底改革了，\n每周免费抽奖机会真的没了\n没了免费抽奖后\n活动刚开的交易抽奖就大概率中奖，别去晚了\n\n都是交易任务：\n\n1、每日闪兑100u，能拿1次机会\n\n2、现货交易量500给1次机会\n\n3、合约交易量2000给1次机会\n\n（都有磨损，其它档位的交易量就不推荐了）\n\n如果你平时就在Gate做交易，可以顺手参与拿盲盒。\n\n今天14点活动开始时，交易任务给的抽奖机会大概率中奖，去晚了就只有0.1的盲盒保底，记得定好闹钟\n\n仅分享，非投资建议\n#撸毛",
+    "url": "https://x.com/kulalalaila/status/2133063326326472736",
+    "permalink": "https://x.com/kulalalaila/status/2133063326326472736",
+    "author": "kulalalaila",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133053503988011176": {
+   "date": "2026-12-16",
+   "summary": "项目： @variational_io  \n\n✅盘前差不多，一积分 25U\n\n✅ Omni API 正式上线主网 \n\n✅ 积分排名前 100 地址已进入白名单 \n\n✅ 后续会扩容白名单，很快对全部用户",
+   "reason": "Points conversion mentioned (1 point ≈ 25U) but no clarity on live distribution, claim mechanism, or eligibility steps.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$25.00",
+   "post": {
+    "id": "x_2133053503988011176",
+    "title": "项目： @variational_io  \n\n✅盘前差不多，一积分 25U\n\n✅ Omni API 正式上线主网 \n\n✅ 积分排名前 100 地址已进入白名单 \n\n✅ 后续会扩容白名单，很快对全部用户",
+    "body": "项目： @variational_io  \n\n✅盘前差不多，一积分 25U\n\n✅ Omni API 正式上线主网 \n\n✅ 积分排名前 100 地址已进入白名单 \n\n✅ 后续会扩容白名单，很快对全部用户开放 API https://t.co/TZwPP71Vlm",
+    "url": "https://x.com/yujuhao/status/2133053503988011176",
+    "permalink": "https://x.com/yujuhao/status/2133053503988011176",
+    "author": "yujuhao",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133029793864270328": {
+   "date": "2026-12-16",
+   "summary": "空投情报 · 第 18 期\n\n一边是每天白拿 100 XP，一边是 2,323 个钱包把约 20.6 万美元的 RE 忘在领取箱里——今天没有首推，能做的只有免费答题和翻老钱包自查，为 50U 体验券",
+   "reason": "Speculative points farming with no instant conversion or stated reward; XP-to-token exchange ratio and date undefined.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$2,000.00",
+   "post": {
+    "id": "x_2133029793864270328",
+    "title": "空投情报 · 第 18 期\n\n一边是每天白拿 100 XP，一边是 2,323 个钱包把约 20.6 万美元的 RE 忘在领取箱里——今天没有首推，能做的只有免费答题和翻老钱包自查，为 50U 体验券",
+    "body": "空投情报 · 第 18 期\n\n一边是每天白拿 100 XP，一边是 2,323 个钱包把约 20.6 万美元的 RE 忘在领取箱里——今天没有首推，能做的只有免费答题和翻老钱包自查，为 50U 体验券新开合约的先停手。结论先说清：Dow 只做免费答题、别存钱；Re 只有老参与者有份，新人别为积分存钱；Gate 合约补贴只适合本来就交易合约的人；看到 Base 领取站直接关掉，官方根本没发币。下面逐条给依据。\n\n1. Dow 免费答题每天 100 XP：只答题，别往金库里存钱\n背景：Dow Protocol 做的是电商卖家应收账款融资，把跨境电商平台还没结算的销售款提前垫给商家，属于 PayFi RWA。2026 年 8 月 7 日它宣布完成 1,050 万美元种子轮，MH Ventures 与 Mapleblock Capital 领投，Animoca Brands、Arcane Group、HashKey Chain 等参投。这里有个必须知道的争议：更早一轮 900 万美元种子轮曾把 OKX Ventures 写成领投，OKX Ventures 随后公开否认投过 Dow 并警告品牌冒用——融资名单要打折看，这也是只做免费部分的原因。代币还没发，XP 兑换什么、按什么比例换，官方都没公布。\n规则：积分页的 BNB Quest 每天开放 2 个项目答题，每题组 5 道题、答对 3 道得 50 XP，一天上限 100 XP；答完要读完项目简介才解锁领取。次数每天北京时间 08:00 重置，答错也占一次、该项目冷却 24 小时。现在有 19 张项目卡，不答错的话约 10 天答完、共 950 XP。答题不存钱、不需要存款；但它的金库存款是另一回事，风险披露明确把中国大陆等地区列为禁止订阅，别碰。\n结论：适合所有人顺手做免费答题，用独立钱包连；不适合为 XP 去存钱进金库，兑换口径一天没公布、期望一天算不出来。只认官方积分页，域名对不上的所谓 Dow 奖励站不要连钱包。\n入口：https://t.co/Fw6o9Su4i8\n\n2. Re 后天开领、老钱包还有 2,323 个没领：老参与者查，新人别存钱追\n背景：Re 是链上再保险协议，Resilience Foundation 运营，持牌再保险实体是开曼的 Cover Re，两者是分开的实体。创始人 Karn Saroya，2022 年 9 月融过 1,400 万美元种子轮，Tribe Capital、Framework Ventures 等参投；2026 年 6 月 Coinbase Ventures 又做了战略投资，金额未披露。代币 RE 已在流通，积分分季结算。\n规则：Season 2 积分季已于 12 月 10 日结束，领取窗口 12 月 18 日北京时间 08:00 开、到 2027 年 2 月 11 日 07:59 关，只认官方领取页，必要时要过 KYC；注意领了不等于到账，首笔发放要到 2027 年 6 月 18 日。更值得查的是 Season 1：2025 年 8 月到 2026 年 5 月期间持有过 reUSD 或 reUSDe 的钱包可能有份，12 月 15 日公开名单比对显示 4,074 个钱包有分、还有 2,323 个没领，未领总量约 130 万 RE、按当日价格约 20.6 万美元，其中 166 个钱包能领 1,000 RE 以上，但也有 1,201 个不足 1 RE。Season 1 领取到 2027 年 7 月 1 日，官方两个页面写的截止时刻差一小时，按 6 月 30 日是最后一天处理。领取有地区限制，美国、中国等地区不在范围内。\n结论：2025 年下半年碰过 reUSD/reUSDe 的，把老钱包地址逐个拿去公开名单比对，查到再连钱包领，查本身免费；没参与过的新人不要为了 Season 3 现在存钱进去，12 月 15 日它的快速退出流动性是空的，积分再多也换不回退出通道。只认官方域名，私信和广告里的 RE 领取链接一律不点。\n领取页：https://t.co/bI0PElsH21\n名单页：https://t.co/dUjJMkwFz0\n\n3. Gate 合约补贴 50–100U：本来就交易合约的顺手拿，新人别为券开杠杆\nGate 官方活动：到 12 月 20 日北京时间 16:00 截止，总池 500 万 USDT。活动期内新注册、或第一次交易合约的用户，合约交易量超过 1,000 USDT 得 50 USDT；12 月 1 日至 4 日在任一交易所合约量超过 100 USDT、且活动期内在 Gate 合约量超过 2,000 USDT 的得 100 USDT。都要先在活动页报名并完成身份认证，先到先得。\n实话：奖励发的是持仓体验券、不是现金，活动结束后 14 个工作日内才到账。1,000 USDT 合约量用低倍杠杆刷出来不难，但合约的亏损风险是真金白银——本来就在 Gate 交易合约的人报名顺手拿；从没碰过合约的新人，不要为了 50U 体验券去开第一单杠杆。\n活动公告：https://t.co/mJbxE5YtL3\n没账号的入口：https://t.co/H8BMPFjJyq\n\n4. Base 领取站全是假的：官方没发币，看到就关\n背景：Base 是 Coinbase 孵化的以太坊 L2。官方在 2025 年 9 月只说过开始探索网络代币、没有确定计划；到今天为止，没有官方代币、没有空投公告、没有快照规则、没有领取页。\n结论：任何让你连钱包领 $BASE 的网站、查资格的页面、私信发的领取链接，都是假的，连钱包都不要连。真有官方消息只会先出现在 Base 官方渠道，在那之前不用为它做任何带成本的动作。\n\n5. 本周节点：12 月 18 日三件事，12 月 20 日两个截止\nRe Season 2：12 月 18 日北京时间 08:00 开领，老参与者按上面第 2 条查，窗口到 2027 年 2 月 11 日 07:59，不用抢第一天。\nJumper solana:Aybt5BWuW6kMNt7Jk1UmSgLzpEKev5pEnh82TA5rpump：蓝丸/红丸选择窗到 12 月 18 日 21:00（北京时间），资格限 12 月 1 日快照 Loyalty Pass 17 级以上，逾期默认红丸；只认官方 checker，防假领取站。\n入口：https://t.co/YUbtJygjFc\nMy Age solana:5s5GwwaLh8Xq6s3SQYPDyhLH8eL6AN6zkiLQx8zepump：分发与 TON 上市窗口 12 月 18 日，无确切时刻，以官方最终公告为准；白名单早已关闭，新用户拿不到本轮资格。\nTeneo：Kraken 公售 12 月 18 日 22:00（北京时间）结束，这是付费买币、和社区奖励完全分开，不买不影响空投资格；免费路线 Beacon 累计跑满 72 小时不变。\nMossAI Early Access Week：零成本社交任务抽奖，12 月 20 日 20:00（北京时间）截止、12 月 21 日公布结果，此前已详细介绍，今天只提醒截止。\n\n你更愿意每天花几分钟答题攒 100 XP，还是先翻老钱包查有没有忘领的 RE？A 答题，B 翻钱包。\n\n一句话总结：Dow 只做免费答题、别存钱；Re 老参与者查未领、新人别追；Gate 补贴只适合本来就交易合约的人；Base 领取站全是假的；12 月 18 日三个节点有份的提前准备。",
+    "url": "https://x.com/CandaceJ47942/status/2133029793864270328",
+    "permalink": "https://x.com/CandaceJ47942/status/2133029793864270328",
+    "author": "CandaceJ47942",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://app.dowprotocol.com/points",
+     "https://app.re.xyz/claims",
+     "https://app.re.xyz/points",
+     "https://www.gate.com/article/103160",
+     "https://www.gateport.business/share/vlesulokvg",
+     "https://checker.jumper.xyz/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133018909095948470": {
+   "date": "2026-12-16",
+   "summary": "每日一个Web3潜力项目推荐（2026.12.16）        \n点个关注！每日更新哦😄\n\nQMS Network @QMSNetwork \n\n简要描述：面向后量子时代的EVM兼容Layer-1，",
+   "reason": "Speculative early-stage project review; no token announced, no concrete airdrop rules, no live distribution or claim date stated.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$2,500,000.00",
+   "post": {
+    "id": "x_2133018909095948470",
+    "title": "每日一个Web3潜力项目推荐（2026.12.16）        \n点个关注！每日更新哦😄\n\nQMS Network @QMSNetwork \n\n简要描述：面向后量子时代的EVM兼容Layer-1，",
+    "body": "每日一个Web3潜力项目推荐（2026.12.16）        \n点个关注！每日更新哦😄\n\nQMS Network @QMSNetwork \n\n简要描述：面向后量子时代的EVM兼容Layer-1，采用Proof-of-Useful-Work与混合后量子终局性，解决量子威胁下的区块链安全问题。\n\n当前热度原因：2026年12月获DWF Labs 250万美元投资（其领投pre-seed）；Testnet 2已上线（高交易量与地址数），Discord Quanta积分系统活跃（月度前20名有奖励）。目标2027年初主网。\n\n参与方式：免费领取测试代币，在QWAP DEX进行swap/流动性操作；加入官方Discord完成任务积累Quanta。无真实资金需求。官网：https://t.co/MDteqEYRz7。\n\n风险评估：极早期，无代币或空投正式宣布；测试资产无价值；技术新颖但主网与分配尚远。DWF背书有一定分量。\n#空投 #潜力项目 #Web3‌‌",
+    "url": "https://x.com/devin1278/status/2133018909095948470",
+    "permalink": "https://x.com/devin1278/status/2133018909095948470",
+    "author": "devin1278",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://qms.finance"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133011543352582324": {
+   "date": "2026-12-16",
+   "summary": "Ink 撸毛攻略（截至 12/16）\n\nInk 是 Kraken 团队打造的以太坊 L2，基于 OP Stack，主网 2024 年 12 月上线，Gas 用 ETH。\n\n代币：$INK 已于 202",
+   "reason": "Speculative points farming with no token live, no TGE date, no exchange rate stated; $INK not yet launched.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133011543352582324",
+    "title": "Ink 撸毛攻略（截至 12/16）\n\nInk 是 Kraken 团队打造的以太坊 L2，基于 OP Stack，主网 2024 年 12 月上线，Gas 用 ETH。\n\n代币：$INK 已于 202",
+    "body": "Ink 撸毛攻略（截至 12/16）\n\nInk 是 Kraken 团队打造的以太坊 L2，基于 OP Stack，主网 2024 年 12 月上线，Gas 用 ETH。\n\n代币：$INK 已于 2025 年 6 月由 Ink Foundation 宣布，总量上限 10 亿，并表示会通过空投分发；但至今没有上线，TGE 日期、快照和积分兑换比例都未公布。\n\n积分现状：\n1️⃣ Kraken Pro 的 Ink Points：仍在进行，交易、持有、质押等可累积。基金会 2026 年 4 月称三个平台各有独立 $INK 分配池，积分会计入 TGE；但 Kraken 注明积分不可兑换、无现金价值。\n2️⃣ Tydro（Aave 驱动借贷）的 TydroInkPoints：仍在按周发放，存入或借出可累积。\n3️⃣ Nado 积分：已于 11/13 结束，不再累积。\n\n参与路径：\n• Kraken 用户可直接提币到 Ink，或用官方文档列出的桥（Across、Superbridge 等）\n• 钱包留少量 ETH 付 Gas，在 Tydro 存入/借出\n• 用过 Kraken Pro 的可留意每周 Ink Points\n\n风险：借贷有清算和合约风险；官方称会做女巫筛查；任何“INK 领取/查询”链接都可能是骗局，官方信息以 @inkfndhq 为准。\n\n社区预期（非官方）：Polymarket 12/16 显示 $INK 在 2026 年底前上线概率约 4%，2027 年底前约 72%。不构成空投保证。\n\n#Ink #Kraken #INK #Tydro #撸毛",
+    "url": "https://x.com/XingDrift/status/2133011543352582324",
+    "permalink": "https://x.com/XingDrift/status/2133011543352582324",
+    "author": "XingDrift",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133058766979338522": {
+   "date": "2026-12-16",
+   "summary": "Arcus TGE July 2027, 25% airdrop; S0 points hidden, 250k/week—no payout rate stated; selling activation codes.",
+   "reason": "Speculative points farming (S0 积分 hidden, 25万 weekly) with no stated reward conversion or instant redemption; selling activation codes.",
+   "project": "arcus",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133058766979338522",
+    "title": "Arcus 2027年7月1号之前TGE\n 25%空投     TGE全解锁         有点效仿LIT空投比例 \n目前阶段S0 10.1结束后 S0积分一直是个谜  还是隐藏的\n 现在每周25万",
+    "body": "Arcus 2027年7月1号之前TGE\n 25%空投     TGE全解锁         有点效仿LIT空投比例 \n目前阶段S0 10.1结束后 S0积分一直是个谜  还是隐藏的\n 现在每周25万分，跟LIT一个模式    \n如果VAR结束后要撸DEX   目前就看Arcus会不会是大毛？\n\n如果要布局的我有20个激活码\n比如对冲，套利的可以布局  \n下文我之前也例举了些Arcus有利因素和不确定因素 \n布局的时候自己控制风险，\n还是老话，硬刷的不建议做  硬刷的不建议做\n需要的私信\nhttps://t.co/wWw4oRSoF6",
+    "url": "https://x.com/xiaoyon52351223/status/2133058766979338522",
+    "permalink": "https://x.com/xiaoyon52351223/status/2133058766979338522",
+    "author": "xiaoyon52351223",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://x.com/xiaoyon52351223/status/2118942884497879466"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133057826834756012": {
+   "date": "2026-12-16",
+   "summary": "Arcus TGE July 2027, 25% airdrop; S0 points hidden, 250k/week—no payout rate; selling activation codes.",
+   "reason": "Speculative points farming (S0 积分 hidden, 25万 weekly) with no stated reward conversion; selling activation codes.",
+   "project": "arcus",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133057826834756012",
+    "title": "Arcus 2027年7月1号之前TGE\n25%空投     TGE全解锁         有点效仿LIT空投比例\n目前阶段S0 10.1结束后 S0积分一直是个谜  还是隐藏的\n现在每周25万分，跟",
+    "body": "Arcus 2027年7月1号之前TGE\n25%空投     TGE全解锁         有点效仿LIT空投比例\n目前阶段S0 10.1结束后 S0积分一直是个谜  还是隐藏的\n现在每周25万分，跟LIT一个模式   \n如果VAR结束后要撸DEX  \n目前就看Arcus会不会是大毛？\n如果要布局的我有20个激活码，比如对冲，套利的可以布局\n\n下文我之前也例举了些Arcus有利因素，和不确定因素\n布局的时候自己控制风险，还是老话，硬刷的建议 \n硬刷的不建议做，需要的私信\n\nhttps://t.co/wWw4oRSWuE",
+    "url": "https://x.com/xiaoyon52351223/status/2133057826834756012",
+    "permalink": "https://x.com/xiaoyon52351223/status/2133057826834756012",
+    "author": "xiaoyon52351223",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://x.com/xiaoyon52351223/status/2118942884497879466"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132996632228540609": {
+   "date": "2026-12-16",
+   "summary": "Sign up, trade $200+, enter draw for share of 20k USDT (200 winners).",
+   "reason": "Prize pool / lucky draw with no guaranteed per-user reward; deposit/trading requirement suggests pay-to-earn.",
+   "project": "kucoin",
+   "tier": "cash",
+   "amount": "$20,000.00",
+   "post": {
+    "id": "x_2132996632228540609",
+    "title": "🚠  HALFWAY UP. KEEP CLIMBING!\n\nKuKu is heading higher, and your Winter Bootcamp mission is still on.",
+    "body": "🚠  HALFWAY UP. KEEP CLIMBING!\n\nKuKu is heading higher, and your Winter Bootcamp mission is still on. Make sure you’ve completed both entry requirements!\n\nCheck your mission status:\n📍  Sign up and reach $200+ in trading volume\n🎁  20,000 USDT in total rewards\n\n🎁  Chance to win 100 USDT\n🏆  200 winners | 20,000 USDT total rewards\n\n👉  CONTINUE THE CLIMB\nhttps://t.co/PO4IxhFS9J\n#KuCoin #WinteTraderBootCamp",
+    "url": "https://x.com/kucoincom/status/2132996632228540609",
+    "permalink": "https://x.com/kucoincom/status/2132996632228540609",
+    "author": "kucoincom",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.kucoin.com/campaigns/Winter_Trader_Bootcamp?utm_source=Winter_Trader_Bootcamp&utm_medium=Social&utm_campaign=Winter_Trader_Bootcamp"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132989181894766758": {
+   "date": "2026-12-16",
+   "summary": "Sign up and trade on KuCoin to enter draw from $20k USDT pool.",
+   "reason": "Prize pool draw; no stated guaranteed reward per user, only pool size.",
+   "project": "kucoin",
+   "tier": "cash",
+   "amount": "$20,000.00",
+   "post": {
+    "id": "x_2132989181894766758",
+    "title": "Ticket printed. Reward unlocked. 🎟️\nSign up on #KuCoin, complete a trade to claim your reward from t",
+    "body": "Ticket printed. Reward unlocked. 🎟️\nSign up on #KuCoin, complete a trade to claim your reward from the $20,000 USDT prize pool.\nGrab your ticket before departure. 🟢\n🔗 Board the express: https://t.co/Q08FKS8U9x\n#KuKusWinterExpress https://t.co/sSKMa6a6nH",
+    "url": "https://x.com/kucoincom/status/2132989181894766758",
+    "permalink": "https://x.com/kucoincom/status/2132989181894766758",
+    "author": "kucoincom",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.kucoin.com/campaigns/KuKu_Winter?utm_source=KuKu_Winter&utm_medium=Social&utm_campaign=KuKu_Winter"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2132974043024286202": {
+   "date": "2026-12-16",
+   "summary": "Sign up, trade, enter draw to win 100 USDT (last 2 days).",
+   "reason": "Lucky draw offer; no guaranteed per-user reward, only a 100 USDT prize for some winners.",
+   "project": "kucoin",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2132974043024286202",
+    "title": "FINAL JUMP COUNTDOWN! ⏳\nLast 2 days to sign up, trade, and win 100 USDT!\n👉 Board before the doors cl",
+    "body": "FINAL JUMP COUNTDOWN! ⏳\nLast 2 days to sign up, trade, and win 100 USDT!\n👉 Board before the doors close: https://t.co/IxhjGy2lH8\n\n#KuCoin https://t.co/kpGGuv2HjL",
+    "url": "https://x.com/kucoincom/status/2132974043024286202",
+    "permalink": "https://x.com/kucoincom/status/2132974043024286202",
+    "author": "kucoincom",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.kucoin.com/campaigns/You_Are_the_Future?utm_source=You_are_the_Future&utm_medium=Social&utm_campaign=You_are_the_Future"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -6523,7 +7157,7 @@
   "dhorse.fun": {
    "status": "unclear",
    "evidence": "couldn't read dhorse.fun's terms — check manually",
-   "checked": "2026-11-27"
+   "checked": "2026-12-16"
   },
   "doppler.finance": {
    "status": "unclear",
@@ -6593,7 +7227,7 @@
   "conso.xyz": {
    "status": "unclear",
    "evidence": "couldn't read conso.xyz's terms — check manually",
-   "checked": "2026-11-28"
+   "checked": "2026-12-16"
   },
   "tapzuhrqpas.com": {
    "status": "unclear",
@@ -6823,7 +7457,7 @@
   "zulti.com": {
    "status": "yes",
    "evidence": "We are global and free to play from anywhere. (zulti.com)",
-   "checked": "2026-11-30"
+   "checked": "2026-12-16"
   },
   "cashmere.exchange": {
    "status": "unclear",
@@ -6848,7 +7482,7 @@
   "txflow.com": {
    "status": "unclear",
    "evidence": "couldn't read txflow.com's terms — check manually",
-   "checked": "2026-11-30"
+   "checked": "2026-12-16"
   },
   "flopscan.io": {
    "status": "unclear",
@@ -6878,12 +7512,12 @@
   "looty.fi": {
    "status": "unclear",
    "evidence": "couldn't read looty.fi's terms — check manually",
-   "checked": "2026-12-14"
+   "checked": "2026-12-16"
   },
   "mykin.id": {
    "status": "unclear",
    "evidence": "couldn't read mykin.id's terms — check manually",
-   "checked": "2026-12-14"
+   "checked": "2026-12-16"
   },
   "xcleardex.com": {
    "status": "unclear",
@@ -7004,6 +7638,31 @@
    "status": "unclear",
    "evidence": "couldn't read predpool.com's terms — check manually",
    "checked": "2026-12-15"
+  },
+  "jumper.xyz": {
+   "status": "unclear",
+   "evidence": "couldn't read jumper.xyz's terms — check manually",
+   "checked": "2026-12-16"
+  },
+  "rax.finance": {
+   "status": "unclear",
+   "evidence": "couldn't read rax.finance's terms — check manually",
+   "checked": "2026-12-16"
+  },
+  "snapixai.io": {
+   "status": "unclear",
+   "evidence": "couldn't read snapixai.io's terms — check manually",
+   "checked": "2026-12-16"
+  },
+  "mmix.io": {
+   "status": "unclear",
+   "evidence": "couldn't read mmix.io's terms — check manually",
+   "checked": "2026-12-16"
+  },
+  "savethelife.io": {
+   "status": "unclear",
+   "evidence": "couldn't read savethelife.io's terms — check manually",
+   "checked": "2026-12-16"
   }
  },
  "force_catchup": false
