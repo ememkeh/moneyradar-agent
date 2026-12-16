@@ -2106,6 +2106,55 @@
    "project": "kin",
    "summary": "Kin daily check-in airdrop; bind X account, complete daily sign-in and social tasks; no auth needed.",
    "date": "2026-12-16"
+  },
+  "x_2133093879792710117": {
+   "author": "CryptoPanda_gl",
+   "source": "x",
+   "project": "weex",
+   "summary": "Deposit 100–1,500 USDT + trade ≥1,000 USDT to earn 10–100 USDT bonus, Dec 15–31.",
+   "date": "2026-12-16"
+  },
+  "x_2133081507904504298": {
+   "author": "mjhuo888",
+   "source": "x",
+   "project": "gaea",
+   "summary": "GAEA airdrop query live for testnet users; connect wallet in app to check amount, claim within 72h before Dec 25 TGE.",
+   "date": "2026-12-16"
+  },
+  "x_2133077050986770871": {
+   "author": "tarohtnih5",
+   "source": "x",
+   "project": "ondoperps",
+   "summary": "Connect wallet, claim Ondo Perps Season 1 rewards (USDC or $OPAIPon) by Dec 28, 13:30 UTC.",
+   "date": "2026-12-16"
+  },
+  "x_2133092135985451480": {
+   "author": "Mrsleek1",
+   "source": "x",
+   "project": "gaea",
+   "summary": "Complete daily tasks before Dec 28 TGE to claim $KOR airdrop; download app and enter code.",
+   "date": "2026-12-16"
+  },
+  "x_2133085276885143975": {
+   "author": "yuanpin29599",
+   "source": "x",
+   "project": "rocx",
+   "summary": "RocX testnet PoA campaign: submit links, evaluate others daily, refer friends; points toward genesis airdrop; until Jan 8.",
+   "date": "2026-12-16"
+  },
+  "x_2133083968128110642": {
+   "author": "default_crypto",
+   "source": "x",
+   "project": "kinidentity",
+   "summary": "Sign up free, earn 2 $KYN welcome bonus, 1 $KYN per referral, 1 $KYN per X post share.",
+   "date": "2026-12-16"
+  },
+  "x_2133077190350934431": {
+   "author": "cryptoamanclub",
+   "source": "x",
+   "project": "coinbase",
+   "summary": "[India] Complete Coinbase perps onboarding, deposit 2,500 USDC, trade, hit volume—earn 5–155 USDC total.",
+   "date": "2026-12-16"
   }
  },
  "likes": [
@@ -2145,7 +2194,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.692279
+  "2026-12": 0.740727
  },
  "stats": {
   "2026-11-26": {
@@ -2289,11 +2338,11 @@
    "tweets": 934
   },
   "2026-12-16": {
-   "alerts": 13,
-   "scanned": 207,
-   "runs": 4,
-   "ai": 0.103757,
-   "tweets": 157
+   "alerts": 20,
+   "scanned": 337,
+   "runs": 5,
+   "ai": 0.152205,
+   "tweets": 237
   }
  },
  "history": [
@@ -2936,6 +2985,18 @@
   },
   "jumper.xyz": {
    "created": "2021-06-09",
+   "checked": "2026-12-16"
+  },
+  "ondo.foundation": {
+   "created": "2023-12-04",
+   "checked": "2026-12-16"
+  },
+  "four.meme": {
+   "created": "2024-06-12",
+   "checked": "2026-12-16"
+  },
+  "rocx-testnet.com": {
+   "created": null,
    "checked": "2026-12-16"
   }
  },
@@ -4370,6 +4431,48 @@
    "last": "2026-12-16"
   },
   "yuanxs1341": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "cryptopanda_gl": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "mjhuo888": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "tarohtnih5": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "mrsleek1": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "yuanpin29599": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "default_crypto": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "cryptoamanclub": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -7038,6 +7141,213 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2133094485248614665": {
+   "date": "2026-12-16",
+   "summary": "ORBIT. — the wheel is already spinning and you’re still sitting?\n\nhttps://t.co/MtYDdjIBKn\n\nJust spun",
+   "reason": "KOL personal farming update claiming real withdrawals but no official project details, steps, or live campaign confirmation.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "10 SOL",
+   "post": {
+    "id": "x_2133094485248614665",
+    "title": "ORBIT. — the wheel is already spinning and you’re still sitting?\n\nhttps://t.co/MtYDdjIBKn\n\nJust spun",
+    "body": "ORBIT. — the wheel is already spinning and you’re still sitting?\n\nhttps://t.co/MtYDdjIBKn\n\nJust spun on their site and hit 10 SOL.\nNot “good luck”, not a points farm that might turn into dust.\nReal 10 SOL on the screen.\n\nThis isn’t another endless testnet grind.\nIt’s a straight fortune wheel — you spin, you see exactly how much SOL you got, then connect wallet and claim.\n\nI’ve been spinning a few times already.\nHits range from 0.5 to 10 SOL.\nThe juicy slices are 5 and 10 SOL.\n\nIf you’re the type who hunts quick, clean airdrops instead of sitting in testnets for months — this is your format.\n\nWhile others wait for “TGE soon”, you can already spin and take.\n\nLink: https://t.co/MtYDdjIBKn\nConnect wallet → spin → claim.\n\nDon’t sleep. These wheels usually don’t last long.\n\n#Orbit #SOL #Solana #Airdrop #SpinToWin #CryptoAirdrop #FreeSOL #Web3 #AirdropHunter #SolanaAirdrop #CryptoGiveaway #WheelOfFortune #DeFi #Crypto",
+    "url": "https://x.com/StrongCattklb/status/2133094485248614665",
+    "permalink": "https://x.com/StrongCattklb/status/2133094485248614665",
+    "author": "StrongCattklb",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://sol.solbay.cc",
+     "http://sol.solbay.cc"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133093027740819633": {
+   "date": "2026-12-16",
+   "summary": "🚀 KOR Protocol Unveils $KOR Rewards  \nRewarding early creators and decentralizing KOR, now scaling p",
+   "reason": "No concrete steps or task details; only mentions opening portal and connecting wallet without eligibility or amount.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133093027740819633",
+    "title": "🚀 KOR Protocol Unveils $KOR Rewards  \nRewarding early creators and decentralizing KOR, now scaling p",
+    "body": "🚀 KOR Protocol Unveils $KOR Rewards  \nRewarding early creators and decentralizing KOR, now scaling past $MATIC’s DeFi engine.  \nReward Flow:  \n🔗 Open portal now  \n🦊 Connect wallet &amp; verify  \n📥 Claim $KOR tokens  \n🌐 https://t.co/3x5ArcpVNc  \n#AI #L2 #Airdrop https://t.co/nj7mktPe4W",
+    "url": "https://x.com/Julieannlic/status/2133093027740819633",
+    "permalink": "https://x.com/Julieannlic/status/2133093027740819633",
+    "author": "Julieannlic",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://tr.ee/kor"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133084617989333421": {
+   "date": "2026-12-16",
+   "summary": "👀 Have you Done?  Your $5-$20 Mistrybox!! \n\nLooty Whitelist gives the chance for all users to claim ",
+   "reason": "Points farming with future conversion; states points swap to keys in future (no instant redemption), not currently withdrawable.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$200,000.00",
+   "post": {
+    "id": "x_2133084617989333421",
+    "title": "👀 Have you Done?  Your $5-$20 Mistrybox!! \n\nLooty Whitelist gives the chance for all users to claim ",
+    "body": "👀 Have you Done?  Your $5-$20 Mistrybox!! \n\nLooty Whitelist gives the chance for all users to claim this mistrybox \n\n→ $200K Reward pool will distribute to users\n→ 1 KEY = $1 😍\n\n👇 Claim Your Whitelist spot \n\n🔗 https://t.co/oqBDuVPpf0\n\n- Choose your username \n- Connect your solana wallet\n- Connect X & Telegram\n- Complete Tasks\n- Earn points \n\n( Note ): Points will be able to swap into Key in the nearest future.  This key will be withdrawable into Stable coin eg:- $USDT , $USDC etc.\n\n♥️ Follow me for more gem @zishancf \n\n#crypto #whitelist #airdrop",
+    "url": "https://x.com/zishancf/status/2133084617989333421",
+    "permalink": "https://x.com/zishancf/status/2133084617989333421",
+    "author": "zishancf",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://looty.fi/ref/zishancf"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133066341557170610": {
+   "date": "2026-12-16",
+   "summary": "Trade on Cancore, earn Genesis Points weekly, convert to $CNRX at undisclosed rate post-snapshot/TGE.",
+   "reason": "Speculative points farming with no stated conversion rate; conversion only at future TGE, snapshot date unclear.",
+   "project": "cancore",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133066341557170610",
+    "title": "Cancore Genesis Campaign: $CNRX Airdrop Confirmed\n\nIf you're active on @Cancore , the Genesis campai",
+    "body": "Cancore Genesis Campaign: $CNRX Airdrop Confirmed\n\nIf you're active on @Cancore , the Genesis campaign deserves your attention.\n\nCancore has confirmed that 5% of the total $CNRX supply is allocated to Genesis participants, with an initial reward pool of 50M CNRX that could expand as the community grows.\n\nHere's how to build your activity:\n\nTrading activity since April 7 is already being tracked.\nSettled P2P trades, pool swaps, liquidity and cross-chain transfers can contribute.\nGenesis Points are distributed weekly based on participation.\nSome weekly themes may prioritize specific activities.\n\nKeep participating until the snapshot. An eligibility checker will be available afterward, with eligible users able to claim at TGE.\n\nThe final Genesis Points-to-$CNRX conversion rate is still undisclosed.\n\nGet started here:\nhttps://t.co/Uz3pXAivhD\nConnect your wallet, link your X and Discord accounts, complete the available tasks and stay consistently active.\n\nThe campaign is still live. Make your activity count before the snapshot.",
+    "url": "https://x.com/NayonAhmmed786/status/2133066341557170610",
+    "permalink": "https://x.com/NayonAhmmed786/status/2133066341557170610",
+    "author": "NayonAhmmed786",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://genesis.cancore.io/?ref=CG2F8BC684"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133095029707284587": {
+   "date": "2026-12-16",
+   "summary": "Base官方关注的部署在 Base 上的杠杆协议2FactorFinance @2FactorFinance 第一季任务\n\nhttps://t.co/JYrhO7uFsV\n\n零撸项目，感兴趣的可以参与",
+   "reason": "Vague reward with no stated token amount or distribution details; leaderboard prize pool, not per-user reward.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "1 BTC",
+   "post": {
+    "id": "x_2133095029707284587",
+    "title": "Base官方关注的部署在 Base 上的杠杆协议2FactorFinance @2FactorFinance 第一季任务\n\nhttps://t.co/JYrhO7uFsV\n\n零撸项目，感兴趣的可以参与",
+    "body": "Base官方关注的部署在 Base 上的杠杆协议2FactorFinance @2FactorFinance 第一季任务\n\nhttps://t.co/JYrhO7uFsV\n\n零撸项目，感兴趣的可以参与一下，第 1 赛季前 10 名瓜分 1 BTC。虽说撸毛下行，但保不准什么时候出来一个大毛空投 https://t.co/G7VHpLfMAf",
+    "url": "https://x.com/WY_mask/status/2133095029707284587",
+    "permalink": "https://x.com/WY_mask/status/2133095029707284587",
+    "author": "WY_mask",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://points.2factor.finance/r/4f2tlrp2"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133092470556889393": {
+   "date": "2026-12-16",
+   "summary": "$币安火种已上线，持币一万参与分红BNCB，持币五万即可参与每日签到领取空投。0xd81d459381d2dcc3208462ebb5313745f2c57777  https://t.co/0cK1",
+   "reason": "Unclear if BNCB is a real project or token; no stated reward amount or mechanism; contract address alone is not sufficient documentation.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$1.00",
+   "post": {
+    "id": "x_2133092470556889393",
+    "title": "$币安火种已上线，持币一万参与分红BNCB，持币五万即可参与每日签到领取空投。0xd81d459381d2dcc3208462ebb5313745f2c57777  https://t.co/0cK1",
+    "body": "$币安火种已上线，持币一万参与分红BNCB，持币五万即可参与每日签到领取空投。0xd81d459381d2dcc3208462ebb5313745f2c57777  https://t.co/0cK1liKmC1 https://t.co/lvXXZfIT39",
+    "url": "https://x.com/lxtx520/status/2133092470556889393",
+    "permalink": "https://x.com/lxtx520/status/2133092470556889393",
+    "author": "lxtx520",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.binanceflame.art/invite/41549e9191547f6a04f33468ac4bf52f/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133083307453886971": {
+   "date": "2026-12-16",
+   "summary": "今日Web3空投精选，这条值得蹲\n\n🔥 Variational @variational_io｜金V官方机构认证｜7.9万粉丝\n\n💰 融资与投资方：B 轮 1.1 亿美元，Bain Capital C",
+   "reason": "No stated token amount per user; registration window is future-dated (2026–2027); airdrop amount and exchange rate unknown; speculative poin",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133083307453886971",
+    "title": "今日Web3空投精选，这条值得蹲\n\n🔥 Variational @variational_io｜金V官方机构认证｜7.9万粉丝\n\n💰 融资与投资方：B 轮 1.1 亿美元，Bain Capital C",
+    "body": "今日Web3空投精选，这条值得蹲\n\n🔥 Variational @variational_io｜金V官方机构认证｜7.9万粉丝\n\n💰 融资与投资方：B 轮 1.1 亿美元，Bain Capital Crypto 领投，估值 15 亿美元；A 轮 5000 万美元由 Dragonfly 领投\n\n📌 项目是干什么的：\nVariational 是部署在 Arbitrum 上的链上衍生品协议，通过 RFQ 询价加内置做市引擎提供无订单簿的点对点交易、清算与结算。旗下 Omni 应用覆盖 600 多个市场，包括加密货币、股票、大宗商品与指数，主打零交易手续费，官网显示累计交易量超过 5000 亿美元、未平仓合约超过 10 亿美元。协议通过隔离的托管合约结算，单个对手方的强平不会波及他人保证金。\n\n⚡ 最新看点：\n官方 X 在 12 月 1 日上线 VAR 空投计划条款与注册流程，开放窗口从 2026 年 12 月 1 日到 2027 年 2 月 27 日 00:00 UTC，VAR 分两批发放：在 TGE 前完成注册并签署条款的地址可在 TGE 时领取，之后完成注册签署的地址进入后续批次发放，逾期未完成的将失去分配额度。官方尚未公布 TGE 日期、代币经济学与首次截止日期，VAR 目前尚无公开交易对。12 月 15 日官方另宣布 Omni API 主网上线，积分排名前 100 的地址已加入首批白名单，其余用户将逐步开放。\n\n🛠️ 保姆级操作步骤：\n打开 https://t.co/NJq7XIRUQ6 连接钱包注册账户，确认你的 Omni 积分与 VAR 空投资格\n在 Omni 应用内找到 VAR Airdrop Program 条款与注册入口，完成注册流程并签署条款，必须在 2027 年 2 月 27 日 00:00 UTC 前完成\n关注官方 X @variational_io 公布的首次截止日期与 TGE 时间，在首次截止前完成签署可在 TGE 时领币，晚于截止则进入后续批次\n后续可通过交易或邀请积累每周 Omni 积分，官方每周发放 15 万分，积分与 VAR 的换算比例尚未公布\n\n🔗 官网入口：https://t.co/vWXo6LViHC\n\n💵 成本：交易本身零手续费，但开仓与链上结算仍需自付 Gas 及可能的资金费率；只注册不交易则无成本\n\n⚠️ 结尾提醒：链上交互要注意风险，自行调研 DYOR，请用分仓钱包并认准官方蓝V/金V链接！\n\n#Web3空投 #撸毛教程",
+    "url": "https://x.com/AIAIISWANG/status/2133083307453886971",
+    "permalink": "https://x.com/AIAIISWANG/status/2133083307453886971",
+    "author": "AIAIISWANG",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://omni.variational.io",
+     "https://omni.variational.io"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133085810585166147": {
+   "date": "2026-12-16",
+   "summary": "Pi Network hackathon; 200k USDT + Pi rewards for developers; no individual user reward stated.",
+   "reason": "Hackathon with prize pool; not a user reward per participant, unclear tasks and eligibility, no live signup link.",
+   "project": "pinetwork",
+   "tier": "cash",
+   "amount": "$200,000.00",
+   "post": {
+    "id": "x_2133085810585166147",
+    "title": "🚀你的 𝗣𝗜 𝗡𝗘𝗫𝗧 黑客松来了！🔥\n\n💜 用 AI 构建。为 Pi 生态系统赋能！💜\n\n🌍 Pi Network 邀请全球开发者、创新者、初创企业和创作者参加 𝗣𝗜 𝗡𝗘𝗫𝗧 黑客松！\n\n🏆 总奖",
+    "body": "🚀你的 𝗣𝗜 𝗡𝗘𝗫𝗧 黑客松来了！🔥\n\n💜 用 AI 构建。为 Pi 生态系统赋能！💜\n\n🌍 Pi Network 邀请全球开发者、创新者、初创企业和创作者参加 𝗣𝗜 𝗡𝗘𝗫𝗧 黑客松！\n\n🏆 总奖金池：200,000 USDT！\n\n🔥 有哪些奖项？💰 50,000 USDT 评委选择奖\n🌟 150,000 USDT 社区互动奖\n🚀 最高 2,000 万 Pi 奖励",
+    "url": "https://x.com/hemlinte2027/status/2133085810585166147",
+    "permalink": "https://x.com/hemlinte2027/status/2133085810585166147",
+    "author": "hemlinte2027",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133078133985394917": {
+   "date": "2026-12-16",
+   "summary": "Cancore Genesis: earn points via trading & referral; conversion rate unknown, opens at TGE only.",
+   "reason": "Points with no stated conversion rate; claims TGE unlock future conversion, not redeemable now.",
+   "project": "cancore",
+   "tier": "points",
+   "amount": "",
+   "post": {
+    "id": "x_2133078133985394917",
+    "title": "币圈很多人嘴上说没钱了，账户里却还放着不少USDT，等着BTC插针抄底。\n\n在等待的同时，可以看看 @cancore Genesis。\n\n活动刚刚上线，首周奖励还没有发放，现在加入的人都属于第一批参与",
+    "body": "币圈很多人嘴上说没钱了，账户里却还放着不少USDT，等着BTC插针抄底。\n\n在等待的同时，可以看看 @cancore Genesis。\n\n活动刚刚上线，首周奖励还没有发放，现在加入的人都属于第一批参与者。\n\n积分获取方式：\n- 链上交互：代币兑换、跨链交易、AI Agent执行的交易，以及持有超过72小时的LP流动性仓位。\n- Genesis Voice：完成X、Discord和Telegram上的社区任务。\n- 邀请好友：获得好友积分的5%，好友越早加入，累计积分的时间越长，你获得的奖励也越多。\n每周五发放奖励，首次发放时间为12月18日。\n\n首期积分统计截止时间为12月17日23:59 UTC，即北京时间12月18日上午7:59。\n\n目前尚未开放领取，将在TGE时开放，请务必使用官方链接。\n\n已经能够赚钱的团队，才有能力与用户分享收益。\nhttps://t.co/PuVAEycrBC",
+    "url": "https://x.com/Jimduizhang1/status/2133078133985394917",
+    "permalink": "https://x.com/Jimduizhang1/status/2133078133985394917",
+    "author": "Jimduizhang1",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://genesis.cancore.io/?ref=CG255FB959"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -7662,6 +7972,16 @@
   "savethelife.io": {
    "status": "unclear",
    "evidence": "couldn't read savethelife.io's terms — check manually",
+   "checked": "2026-12-16"
+  },
+  "ondo.foundation": {
+   "status": "unclear",
+   "evidence": "Site restricts 'US persons or persons in Restricted Jurisdictions' but doesn't specify whether Nigeria is included in that definition. (ondo.foundation)",
+   "checked": "2026-12-16"
+  },
+  "rocx-testnet.com": {
+   "status": "unclear",
+   "evidence": "No geographic restrictions or supported countries list provided in excerpts. (rocx-testnet.com)",
    "checked": "2026-12-16"
   }
  },
