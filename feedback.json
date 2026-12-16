@@ -2373,6 +2373,34 @@
    "project": "conso",
    "summary": "Mine free Zaps daily, complete missions, connect socials; network ignites Dec 18 for ZAP rewards.",
    "date": "2026-12-16"
+  },
+  "x_2133290152193867811": {
+   "author": "DLungdiak",
+   "source": "x",
+   "project": "blofin",
+   "summary": "$600 free position + 20% deposit bonus up to $500 USDT; sign up, trade. First 100 users.",
+   "date": "2026-12-16"
+  },
+  "x_2133306090188365863": {
+   "author": "imfsy95231264",
+   "source": "x",
+   "project": "santa",
+   "summary": "SANTA holder airdrop eligibility checker live; verify wallet to claim.",
+   "date": "2026-12-16"
+  },
+  "x_2133305925935009846": {
+   "author": "AnnelieseS3534",
+   "source": "x",
+   "project": "bb",
+   "summary": "$BB holder airdrop eligibility checker live; verify wallet to claim.",
+   "date": "2026-12-16"
+  },
+  "x_2133277577523634556": {
+   "author": "income360pro",
+   "source": "x",
+   "project": "surgence",
+   "summary": "Winterdrop live: connect X, register, complete door tasks for hidden prize entries.",
+   "date": "2026-12-16"
   }
  },
  "likes": [
@@ -2417,7 +2445,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.980168
+  "2026-12": 0.993709
  },
  "stats": {
   "2026-11-26": {
@@ -2561,11 +2589,11 @@
    "tweets": 934
   },
   "2026-12-16": {
-   "alerts": 51,
-   "scanned": 1145,
-   "runs": 33,
-   "ai": 0.391646,
-   "tweets": 737
+   "alerts": 55,
+   "scanned": 1237,
+   "runs": 34,
+   "ai": 0.405187,
+   "tweets": 778
   }
  },
  "history": [
@@ -3273,6 +3301,14 @@
   "biancecoin.com": {
    "created": "2017-12-22",
    "checked": "2026-12-16"
+  },
+  "surgence.io": {
+   "created": null,
+   "checked": "2026-12-16"
+  },
+  "netlify.app": {
+   "created": "2018-05-08",
+   "checked": "2026-12-16"
   }
  },
  "commands_version": 6,
@@ -3682,8 +3718,8 @@
   "income360pro": {
    "up": 0,
    "down": 0,
-   "alerts": 2,
-   "last": "2026-11-30"
+   "alerts": 3,
+   "last": "2026-12-16"
   },
   "mrptechofficial": {
    "up": 0,
@@ -4898,6 +4934,24 @@
    "last": "2026-12-16"
   },
   "diako901": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "dlungdiak": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "imfsy95231264": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "annelieses3534": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -8816,6 +8870,117 @@
    },
    "in_digest": true,
    "rescued": false
+  },
+  "x_2133277840070304011": {
+   "date": "2026-12-16",
+   "summary": "🎅 Christmas profits came early on Bitbase! 🎄\n\n$POWER Short 🔥\n💰 PNL: +29.52 USDT\n📈 ROI: +25.14%\n\nTrad",
+   "reason": "Personal trading result with vague bonus terms (deposit bonus, loss cover); resembles pay-to-earn.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$29.52",
+   "post": {
+    "id": "x_2133277840070304011",
+    "title": "🎅 Christmas profits came early on Bitbase! 🎄\n\n$POWER Short 🔥\n💰 PNL: +29.52 USDT\n📈 ROI: +25.14%\n\nTrad",
+    "body": "🎅 Christmas profits came early on Bitbase! 🎄\n\n$POWER Short 🔥\n💰 PNL: +29.52 USDT\n📈 ROI: +25.14%\n\nTrade smart, stay consistent!\n\n🎅Get 20% Deposit Bonus  100% Loss Cover by Bonus Only For new users 🎄\n\n🎁 Referral Code: 55BJGO\nhttps://t.co/o3zlD02YyC\n#Bitbase #CryptoTrading https://t.co/lR7lkXNzmQ",
+    "url": "https://x.com/CryptoPratik/status/2133277840070304011",
+    "permalink": "https://x.com/CryptoPratik/status/2133277840070304011",
+    "author": "CryptoPratik",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.bitbase.com/accounts/invite/55BJGO"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133284841298755614": {
+   "date": "2026-12-16",
+   "summary": "🚨 Airdrop Alert\n\n27% Total GRIND Supply Airdrop is LIVE 🟢\n\nCheck your $ETH wallet:\n\nhttps://t.co/4fz",
+   "reason": "Vague announcement with no concrete tasks or distribution details; insufficient info.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133284841298755614",
+    "title": "🚨 Airdrop Alert\n\n27% Total GRIND Supply Airdrop is LIVE 🟢\n\nCheck your $ETH wallet:\n\nhttps://t.co/4fz",
+    "body": "🚨 Airdrop Alert\n\n27% Total GRIND Supply Airdrop is LIVE 🟢\n\nCheck your $ETH wallet:\n\nhttps://t.co/4fz91x2qKj",
+    "url": "https://x.com/Proof_Of_Grind/status/2133284841298755614",
+    "permalink": "https://x.com/Proof_Of_Grind/status/2133284841298755614",
+    "author": "Proof_Of_Grind",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://grind.proofofgrind.xyz"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133279423675736545": {
+   "date": "2026-12-16",
+   "summary": "🚨 Solana Community Alert\n\n🟢 Elysium Season 1 Airdrop is LIVE\n\nCheck your wallet\n📎 https://t.co/bFhYD",
+   "reason": "Vague announcement ('check your wallet') with no concrete tasks or claim process stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133279423675736545",
+    "title": "🚨 Solana Community Alert\n\n🟢 Elysium Season 1 Airdrop is LIVE\n\nCheck your wallet\n📎 https://t.co/bFhYD",
+    "body": "🚨 Solana Community Alert\n\n🟢 Elysium Season 1 Airdrop is LIVE\n\nCheck your wallet\n📎 https://t.co/bFhYDgNhOd\n\n20% of the total supply has been airdropped to the active $SOL community.\n\nBig updates are coming.\n\n#SolanaAirdrop https://t.co/kRJYzNdIgO",
+    "url": "https://x.com/ElysiumPilled/status/2133279423675736545",
+    "permalink": "https://x.com/ElysiumPilled/status/2133279423675736545",
+    "author": "ElysiumPilled",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://elysiumpilled.xyz/?=checker"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133278191569539492": {
+   "date": "2026-12-16",
+   "summary": "Hear ye, hear ye. After many years @CashmereLabs TGE is finally gonna happen on the 26th of December",
+   "reason": "Airdrop eligibility checker releases Dec 17, but no concrete steps or tasks to qualify; TGE is future news, not a live opportunity.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133278191569539492",
+    "title": "Hear ye, hear ye. After many years @CashmereLabs TGE is finally gonna happen on the 26th of December",
+    "body": "Hear ye, hear ye. After many years @CashmereLabs TGE is finally gonna happen on the 26th of December. $CSM Airdrop eligibility checker will be released 17th december. You heard it here first. Congratulations 🎉👏 to all eligible community. Long live the Goats.",
+    "url": "https://x.com/Kryptobi1/status/2133278191569539492",
+    "permalink": "https://x.com/Kryptobi1/status/2133278191569539492",
+    "author": "Kryptobi1",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133297858430247404": {
+   "date": "2026-12-16",
+   "summary": "Second Chance: delivered ✅\n\nOur first promo buyer @hptdrrr lost their $500 Hatchling account, and we",
+   "reason": "Free account replacement for existing buyers is not a stated cash reward; RT/like engagement bait without guaranteed payout.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$500.00",
+   "post": {
+    "id": "x_2133297858430247404",
+    "title": "Second Chance: delivered ✅\n\nOur first promo buyer @hptdrrr lost their $500 Hatchling account, and we",
+    "body": "Second Chance: delivered ✅\n\nOur first promo buyer @hptdrrr lost their $500 Hatchling account, and we just opened them a brand new $500 account for free. Same wallet, ready to trade.\n\n9 of 10 Second Chance spots left, until Dec 23 00:00 UTC.\n\nLose it? Get another one on us 🦅\n\n🎁 RT + Like this post to be considered for 1x FREE $500 account.",
+    "url": "https://x.com/EaglyFi/status/2133297858430247404",
+    "permalink": "https://x.com/EaglyFi/status/2133297858430247404",
+    "author": "EaglyFi",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -9510,6 +9675,16 @@
   "url.hk": {
    "status": "unclear",
    "evidence": "Only Mainland China restriction mentioned; Nigeria status not addressed in excerpts provided. (url.hk)",
+   "checked": "2026-12-16"
+  },
+  "netlify.app": {
+   "status": "unclear",
+   "evidence": "couldn't read netlify.app's terms — check manually",
+   "checked": "2026-12-16"
+  },
+  "surgence.io": {
+   "status": "unclear",
+   "evidence": "Terms are incomplete draft; eligibility and restricted countries section not yet written. (surgence.io)",
    "checked": "2026-12-16"
   }
  },
