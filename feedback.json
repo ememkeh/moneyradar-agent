@@ -2183,6 +2183,62 @@
    "project": "bitunix",
    "summary": "Deposit 100–2,000 USDT (hold 3–9 days) or trade 100K–10M USDT volume; earn 10–600 USDT bonus.",
    "date": "2026-12-16"
+  },
+  "x_2133136096548499514": {
+   "author": "0xdominus",
+   "source": "x",
+   "project": "propspace",
+   "summary": "Propspace: $5–$10 match on first trade; sign up, trade $25 to earn $5.",
+   "date": "2026-12-16"
+  },
+  "x_2133155242212835486": {
+   "author": "OverAirDrop",
+   "source": "x",
+   "project": "gate",
+   "summary": "New users: 50 USDT voucher (first 500); daily 10 USDT airdrop + 60k GT pool; deposit & trade to qualify.",
+   "date": "2026-12-16"
+  },
+  "x_2133149603730239772": {
+   "author": "ZeenEther",
+   "source": "x",
+   "project": "nillion",
+   "summary": "Create & seal Christmas card, share on X, submit link & wallet for $NIL airdrop draw; free, ends Jan 5.",
+   "date": "2026-12-16"
+  },
+  "x_2133147624731759070": {
+   "author": "AEON_Community",
+   "source": "x",
+   "project": "aeonaigateway",
+   "summary": "Refer friends, earn $5 per signup + 3% commission on deposits, withdrawable in USDT.",
+   "date": "2026-12-16"
+  },
+  "x_2133134776412557347": {
+   "author": "Ciciyingying",
+   "source": "x",
+   "project": "lab",
+   "summary": "$LAB period 5 unlock live now; claim your airdrop allocation.",
+   "date": "2026-12-16"
+  },
+  "x_2133154688430178794": {
+   "author": "RGB_Pioneers",
+   "source": "x",
+   "project": "satlings",
+   "summary": "Free $SATLINGS claims live now (7,303–73,030 tokens per wallet, no deposit/gas fees); open until Jan 15.",
+   "date": "2026-12-16"
+  },
+  "x_2133153427266134288": {
+   "author": "ashish258042",
+   "source": "x",
+   "project": "startale",
+   "summary": "University club organizes party, pays with Startale Card, posts on X; up to $100 USDSC reimbursement for best post.",
+   "date": "2026-12-16"
+  },
+  "x_2133147793485091033": {
+   "author": "Starlex1234",
+   "source": "x",
+   "project": "sunx",
+   "summary": "Deposit 100 USDT (1 USDT reward), trade 10k USDT (2 USDT), or 500k USDT (30 USDT); limited winners, runs until mid-January.",
+   "date": "2026-12-16"
   }
  },
  "likes": [
@@ -2222,7 +2278,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.780368
+  "2026-12": 0.828108
  },
  "stats": {
   "2026-11-26": {
@@ -2366,11 +2422,11 @@
    "tweets": 934
   },
   "2026-12-16": {
-   "alerts": 24,
-   "scanned": 464,
-   "runs": 12,
-   "ai": 0.191846,
-   "tweets": 313
+   "alerts": 32,
+   "scanned": 600,
+   "runs": 13,
+   "ai": 0.239586,
+   "tweets": 397
   }
  },
  "history": [
@@ -3030,6 +3086,26 @@
   "trapix.com": {
    "created": null,
    "checked": "2026-12-16"
+  },
+  "aeon.xyz": {
+   "created": null,
+   "checked": "2026-12-16"
+  },
+  "nillion.com": {
+   "created": "2004-07-06",
+   "checked": "2026-12-16"
+  },
+  "blogspot.com": {
+   "created": "2000-07-31",
+   "checked": "2026-12-16"
+  },
+  "propspace.fun": {
+   "created": "2026-06-02",
+   "checked": "2026-12-16"
+  },
+  "tokenops.xyz": {
+   "created": null,
+   "checked": "2026-12-16"
   }
  },
  "commands_version": 6,
@@ -3151,8 +3227,8 @@
   "ciciyingying": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-27"
+   "alerts": 2,
+   "last": "2026-12-16"
   },
   "paksongslyrics": {
    "up": 0,
@@ -4517,6 +4593,48 @@
    "last": "2026-12-16"
   },
   "sadiqbytes": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "0xdominus": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "overairdrop": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "zeenether": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "aeon_community": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "rgb_pioneers": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "ashish258042": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "starlex1234": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -7670,6 +7788,159 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2133130871385575861": {
+   "date": "2026-12-16",
+   "summary": "$40 + 2,500 CTX welcome bonus; steps unclear.",
+   "reason": "No clear steps stated; $40 and 2,500 CTX rewards lack specifics on how to claim or eligibility.",
+   "project": "crytexai",
+   "tier": "cash",
+   "amount": "$89.00",
+   "post": {
+    "id": "x_2133130871385575861",
+    "title": "K\n🚀 Join Crytex AI - Crypto Airdrop 2027\n\n- $40 Welcome Bonus\n- 2,500 CTX Bonus\n- Earn even more CTX",
+    "body": "K\n🚀 Join Crytex AI - Crypto Airdrop 2027\n\n- $40 Welcome Bonus\n- 2,500 CTX Bonus\n- Earn even more CTX with simple tasks\n- Explore the Crytex AI ecosystem\n\nJoin now and start earning 👇\nhttps://t.co/1WauG89U7A\n\n#Crytex #CTX #Airdrop #Crypto",
+    "url": "https://x.com/kung252326/status/2133130871385575861",
+    "permalink": "https://x.com/kung252326/status/2133130871385575861",
+    "author": "kung252326",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://crytex.io/r/3BPH3X5"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133130694918648203": {
+   "date": "2026-12-16",
+   "summary": "$40 + 2,500 CTX welcome bonus; steps unclear.",
+   "reason": "Identical to POST 2; vague reward claim with no clear eligibility or task steps.",
+   "project": "crytexai",
+   "tier": "cash",
+   "amount": "$89.00",
+   "post": {
+    "id": "x_2133130694918648203",
+    "title": "Good\n🚀 Join Crytex AI - Crypto Airdrop 2027\n\n- $40 Welcome Bonus\n- 2,500 CTX Bonus\n- Earn even more ",
+    "body": "Good\n🚀 Join Crytex AI - Crypto Airdrop 2027\n\n- $40 Welcome Bonus\n- 2,500 CTX Bonus\n- Earn even more CTX with simple tasks\n- Explore the Crytex AI ecosystem\n\nJoin now and start earning 👇\nhttps://t.co/1WauG89U7A\n\n#Crytex #CTX #Airdrop #Crypto",
+    "url": "https://x.com/kung252326/status/2133130694918648203",
+    "permalink": "https://x.com/kung252326/status/2133130694918648203",
+    "author": "kung252326",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://crytex.io/r/3BPH3X5"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133146442143314010": {
+   "date": "2026-12-16",
+   "summary": "When a university club organizes an end-of-semester party, nobody is thinking about blockchain infra",
+   "reason": "Personal commentary/review of a campaign rather than the official campaign announcement; no direct link or eligibility details provided.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2133146442143314010",
+    "title": "When a university club organizes an end-of-semester party, nobody is thinking about blockchain infra",
+    "body": "When a university club organizes an end-of-semester party, nobody is thinking about blockchain infrastructure. They're thinking about the venue, food, budget, and bringing everyone together.\n\nThat's what caught my attention about the latest \"Party on Us\" campaign from @StartaleApp.\n\nBy allowing university clubs to compete for up to $100 in USDSC reimbursement after paying with Startale Card, Startale is introducing onchain finance into an environment that has little to do with crypto culture.\n\nWhat's particularly interesting to me is the social aspect. A single cardholder can introduce an entire group of students to a new payment experience without asking everyone to download a wallet or understand how stablecoins work.\n\nI'd be interested to see how many participants continue using Startale Card after the campaign ends. That would be a meaningful indicator of whether the product has earned a place in their everyday financial lives.\n\nAfter all, attracting users through incentives is one thing. Giving them a reason to stay is something else entirely.\n@StartaleGroup \n@0xRamz",
+    "url": "https://x.com/ShahinGh11/status/2133146442143314010",
+    "permalink": "https://x.com/ShahinGh11/status/2133146442143314010",
+    "author": "ShahinGh11",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133154084009984487": {
+   "date": "2026-12-16",
+   "summary": "TxFLOW: 30,000 points via trading ROI race + weekly allocation; no stated conversion rate.",
+   "reason": "TxFLOW points farming: speculative points with no instant conversion to cash/token; leaderboard-based allocation and community speculation o",
+   "project": "txflow",
+   "tier": "cash",
+   "amount": "$150,000,000.00",
+   "post": {
+    "id": "x_2133154084009984487",
+    "title": "还在找下一个值得刷的 Perp DEX？TxFLOW 这次直接拿出 30,000 Points，我觉得又是一次不错的早期机会\n\n👉 https://t.co/EP7o81yTOz\n\n@TxFlow_L",
+    "body": "还在找下一个值得刷的 Perp DEX？TxFLOW 这次直接拿出 30,000 Points，我觉得又是一次不错的早期机会\n\n👉 https://t.co/EP7o81yTOz\n\n@TxFlow_L1 新一轮 Multiplier Rush ROI Race 已经开始，活动持续到 12 月 20 日\n\n这次不只是交易冲榜，普通玩家也有机会拿到额外积分\n\n先看看目前的数据\n\n全场累计 Taker 成交量约 $57.29M，已经解锁 2,000 Points\n\n达到 $150M 解锁 6,000 Points，最高可解锁 28,000 Points 交易奖池\n\n比赛按交易 ROI 排名，而且交易天数越多，排名倍数越高\n\n交易 2 天有 1.1x，3 天有 1.2x，5 天有 1.4x，最多 7 天可达到 1.6x\n\n更有意思的是，这次还有额外 5 Points 可以薅\n\n加入活动，在 X 分享活动、关注官方账号，再完成至少一笔真实交易，就能领取额外 5 Points\n\n不用为了这 5 分专门去刷几十万成交量\n\n而且别忘了，TxFLOW 的 Season 1 每周还在分配 125 万 Points\n\n最新第 9 轮只有 3,427 个账户拿到积分，这个竞争规模真的挺有意思\n\n社区已经有人按照 $1 / Point 估算未来 TGE 的积分价值，虽然还不是官方定价，但我觉得值得提前布局\n\n现在研究 TxFLOW，不只是冲这次 30,000 Points 奖池\n\n正常交易刷每周积分，参加 ROI 比赛拿额外奖励，顺手再薅 5 Points\n\nTxFLOW 有自己的 L1 和链上订单簿，项目还在持续扩展交易生态，2027 年的潜在 TGE 也是我一直关注的方向\n\nVAR 的刷分已经很卷了，我更愿意把注意力放到 TxFLOW 这种还没被大量玩家挤满的项目上\n\n新用户走我的链接还有 5% 手续费折扣\n\n等所有人都开始找下一个 Perp DEX 空投的时候，我希望自己已经提前攒好一批 Points",
+    "url": "https://x.com/fomonazlim/status/2133154084009984487",
+    "permalink": "https://x.com/fomonazlim/status/2133154084009984487",
+    "author": "fomonazlim",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://app.txflow.com/r/TXNAZLIM"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133128977980297493": {
+   "date": "2026-12-16",
+   "summary": "人麻了，币安钱包的最新一期 10U 战神任务，自从买入 $Fight 和 ethereum:0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223 后简直是稳稳的幸福，每",
+   "reason": "Personal farming commentary; no current campaign details or stated reward structure.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2133128977980297493",
+    "title": "人麻了，币安钱包的最新一期 10U 战神任务，自从买入 $Fight 和 ethereum:0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223 后简直是稳稳的幸福，每",
+    "body": "人麻了，币安钱包的最新一期 10U 战神任务，自从买入 $Fight 和 ethereum:0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223 后简直是稳稳的幸福，每天早上 8 点准时收菜就行了，结果今天才发现昨天交易量不够100U ，错失昨日打卡。\n\n在撸毛寒冬的今天，不亚于错失了一座金矿🥲只能惩罚自己晚上沙县大酒店的时候少加一个鸡腿了",
+    "url": "https://x.com/NNNNNNOBITA/status/2133128977980297493",
+    "permalink": "https://x.com/NNNNNNOBITA/status/2133128977980297493",
+    "author": "NNNNNNOBITA",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133126658521780290": {
+   "date": "2026-12-16",
+   "summary": "目前已囤0.9152BNB\n$SOL  $ALLO  现货交易赛开始了\n18点开始，记得先去点参与\nSOL/USDC\nALLO/USDT\n二选一别刷错了\n\n相当于拿手续费换BNB\n1000名以后安交易",
+   "reason": "Personal trading commentary on a spot trading contest; no clear reward structure or steps for new users.",
+   "project": "",
+   "tier": "cash",
+   "amount": "0.9152BNB",
+   "post": {
+    "id": "x_2133126658521780290",
+    "title": "目前已囤0.9152BNB\n$SOL  $ALLO  现货交易赛开始了\n18点开始，记得先去点参与\nSOL/USDC\nALLO/USDT\n二选一别刷错了\n\n相当于拿手续费换BNB\n1000名以后安交易",
+    "body": "目前已囤0.9152BNB\n$SOL  $ALLO  现货交易赛开始了\n18点开始，记得先去点参与\nSOL/USDC\nALLO/USDT\n二选一别刷错了\n\n相当于拿手续费换BNB\n1000名以后安交易量平分奖池\n现货500交易量\n251一买一卖也就0.5U左右的手续费\n\n最近的2个低保\n单号奖励0.31U\n被反撸了\n我只是刷习惯了\n相当于拿手续费换BNB\n\n1000的交易量\n手续费大概1*0.75=0.75U\n减去返佣的话\n就是0.75*0.6=0.45U\n\n混个低保就行了\n交易赛排名有风险\n容易被反撸，参与需慎重\n记得打开BNB手续费折扣\n可以打7.5折\n拿到奖励还是继续换成BNB，慢慢屯",
+    "url": "https://x.com/happyhaha0302/status/2133126658521780290",
+    "permalink": "https://x.com/happyhaha0302/status/2133126658521780290",
+    "author": "happyhaha0302",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133155871094128762": {
+   "date": "2026-12-16",
+   "summary": "VAR 积分季据说这周收尾，熊市里 perp DEX 还是撸毛主战场\n把我这两天在看的 4 个整理一下\n\n1. Variational（VAR）\n有人已经在盘前开多，赌这周积分结束后出消息\n官方 12",
+   "reason": "Speculative points farming update; no live airdrop with concrete steps, only '積分 potential' and unconfirmed TGE dates.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$8.00",
+   "post": {
+    "id": "x_2133155871094128762",
+    "title": "VAR 积分季据说这周收尾，熊市里 perp DEX 还是撸毛主战场\n把我这两天在看的 4 个整理一下\n\n1. Variational（VAR）\n有人已经在盘前开多，赌这周积分结束后出消息\n官方 12",
+    "body": "VAR 积分季据说这周收尾，熊市里 perp DEX 还是撸毛主战场\n把我这两天在看的 4 个整理一下\n\n1. Variational（VAR）\n有人已经在盘前开多，赌这周积分结束后出消息\n官方 12/15 开始主网灰度 Omni API，积分前 100 的地址先进白名单\n风险：TGE 时间官方没说；有人算过一个积分成本约 8 美元\n\n2. Arcus（dYdX 系）\ndYdX 406 号提案在谈分配，目前的说法是 25% 给 Arcus 积分用户、15% 给 DYDX 持有者\n传 2027 年 7 月前 TGE\n风险：都只是\"目前的想法\"，还没定，而且要等半年\n\n3. 42 积分\n在币安钱包交易@42space的市场，现在能拿到更多积分\nToken Race 每周分 15% 的积分池\n风险：积分不是钱，不过场外已经非常火热了，随时变现\n\n4. GAEA\n测试网空投已经能在 App 里查数量，参与过的去看一眼\n风险：查到数量 ≠ 能卖多少钱\n\n你们 VAR 撸了多少分？下一家打算撸谁？熊市一起抱团取暖啊",
+    "url": "https://x.com/bydaoTina/status/2133155871094128762",
+    "permalink": "https://x.com/bydaoTina/status/2133155871094128762",
+    "author": "bydaoTina",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -8309,6 +8580,31 @@
   "trapix.com": {
    "status": "unclear",
    "evidence": "couldn't read trapix.com's terms — check manually",
+   "checked": "2026-12-16"
+  },
+  "propspace.fun": {
+   "status": "unclear",
+   "evidence": "couldn't read propspace.fun's terms — check manually",
+   "checked": "2026-12-16"
+  },
+  "blogspot.com": {
+   "status": "unclear",
+   "evidence": "Excerpts discuss event rewards and terms but contain no information about Nigeria eligibility or geographic restrictions. (blogspot.com)",
+   "checked": "2026-12-16"
+  },
+  "nillion.com": {
+   "status": "unclear",
+   "evidence": "couldn't read nillion.com's terms — check manually",
+   "checked": "2026-12-16"
+  },
+  "aeon.xyz": {
+   "status": "unclear",
+   "evidence": "couldn't read aeon.xyz's terms — check manually",
+   "checked": "2026-12-16"
+  },
+  "tokenops.xyz": {
+   "status": "unclear",
+   "evidence": "couldn't read tokenops.xyz's terms — check manually",
    "checked": "2026-12-16"
   }
  },
