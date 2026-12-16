@@ -2330,6 +2330,27 @@
    "project": "pikpak",
    "summary": "PikPak Telegram channel: 0.5 USDT per referral (1-day hold), redeem at 4 USDT for cash or membership.",
    "date": "2026-12-16"
+  },
+  "x_2133228965879783699": {
+   "author": "OKXmoney",
+   "source": "x",
+   "project": "okxmoney",
+   "summary": "OKX Money: up to 1.5 USDT for new users; sign up via link.",
+   "date": "2026-12-16"
+  },
+  "x_2133225089227432203": {
+   "author": "Wutiao001",
+   "source": "x",
+   "project": "weex",
+   "summary": "WEEX: new users deposit ≥100 USDT + trade TRX = 10 USDT, plus 5 USDT quick-buy bonus, up to 50 USDT TRX trading loss rebate.",
+   "date": "2026-12-16"
+  },
+  "x_2133225717441651168": {
+   "author": "MaxiBkh",
+   "source": "x",
+   "project": "ducatprotocol",
+   "summary": "Ducat Protocol $DUCAT airdrop live; connect wallet, pass quiz, complete missions.",
+   "date": "2026-12-16"
   }
  },
  "likes": [
@@ -2369,7 +2390,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.924068
+  "2026-12": 0.956462
  },
  "stats": {
   "2026-11-26": {
@@ -2513,11 +2534,11 @@
    "tweets": 934
   },
   "2026-12-16": {
-   "alerts": 45,
-   "scanned": 904,
-   "runs": 25,
-   "ai": 0.335546,
-   "tweets": 598
+   "alerts": 48,
+   "scanned": 1021,
+   "runs": 26,
+   "ai": 0.36794,
+   "tweets": 664
   }
  },
  "history": [
@@ -3212,6 +3233,14 @@
   },
   "cancore.io": {
    "created": null,
+   "checked": "2026-12-16"
+  },
+  "weex.ac": {
+   "created": null,
+   "checked": "2026-12-16"
+  },
+  "biancecoin.com": {
+   "created": "2017-12-22",
    "checked": "2026-12-16"
   }
  },
@@ -4802,6 +4831,24 @@
    "last": "2026-12-16"
   },
   "iamdegenlabs": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "okxmoney": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "wutiao001": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "maxibkh": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -8488,6 +8535,122 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2133236240581636371": {
+   "date": "2026-12-16",
+   "summary": "Potential Free Airdrop: @selfxyz 🪂\n\nIf you're looking for a free airdrop opportunity that you can ex",
+   "reason": "Speculative points farming with no instant conversion or confirmed airdrop; exact payout unknown.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$9,000,000.00",
+   "post": {
+    "id": "x_2133236240581636371",
+    "title": "Potential Free Airdrop: @selfxyz 🪂\n\nIf you're looking for a free airdrop opportunity that you can ex",
+    "body": "Potential Free Airdrop: @selfxyz 🪂\n\nIf you're looking for a free airdrop opportunity that you can explore directly from your mobile check out @selfxyz\n\nSelf Protocol is a privacy-focused Web3 identity platform that uses zero-knowledge proofs to verify your identity without exposing your full personal data.\n\nWhy I'm keeping an eye on Self:\n\n🔹 Raised $9M in November 2025\n🔹 Backed by Sandeep Nailwal, Greenfield Capital and others\n🔹 Free points program\n🔹 No investment required for basic tasks\n\nHow to get started👇\n\n1. Download the Self app using my referral link:\n\nhttps://t.co/XaErTTEWiy\n\n2. Tap on \"Earn Points\"\n3. Complete your identity verification\n4. Finish the registration\n5. Open \"Explore Rewards\"\n6. Complete available tasks, such as enabling notifications and backing up your account.\n\nYou can also explore partner apps and invite friends to earn additional points.\n\n📌 Points are credited every Sunday at 12 PM UTC.\n\nThere's no officially confirmed airdrop yet but the points program makes it an interesting project to explore.\n\nAlways understand what personal information you're sharing before completing identity verification.\n\nBookmark this post and explore it when you're free.\n\nLet's see where Self takes us. 👀",
+    "url": "https://x.com/Swarup54502259/status/2133236240581636371",
+    "permalink": "https://x.com/Swarup54502259/status/2133236240581636371",
+    "author": "Swarup54502259",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://referral.self.xyz/referral/0xd2cBdaAd22623c60d0Bc1be4F0e65051676d94aC"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133225686085046706": {
+   "date": "2026-12-16",
+   "summary": "🚀 FREE AIRDROP ALERT!\n\n@MMIX_io is offering a free points campaign.\n\nHow to participate:\n🔗 Visit: ht",
+   "reason": "Points campaign with no TGE date, token conversion rate, or confirmed airdrop.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133225686085046706",
+    "title": "🚀 FREE AIRDROP ALERT!\n\n@MMIX_io is offering a free points campaign.\n\nHow to participate:\n🔗 Visit: ht",
+    "body": "🚀 FREE AIRDROP ALERT!\n\n@MMIX_io is offering a free points campaign.\n\nHow to participate:\n🔗 Visit: https://t.co/vTQ9Zw38nA\n✅ Connect X, Discord and Telegram.\n✅ Complete available tasks.\n✅ Check in daily and earn points.\n\nNo TGE date or token conversion announced yet https://t.co/Xj70ahTCxm",
+    "url": "https://x.com/waturuochaAnth1/status/2133225686085046706",
+    "permalink": "https://x.com/waturuochaAnth1/status/2133225686085046706",
+    "author": "waturuochaAnth1",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://hub.mmix.io"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133227833111749030": {
+   "date": "2026-12-16",
+   "summary": "Make your first Dual Investment on #BigONE and claim rewards while supplies last! ⏳\n\n✨ 2,000 USDT pr",
+   "reason": "Prize pool, not per-user reward; first-come-first-served with no guaranteed amount.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$2,000.00",
+   "post": {
+    "id": "x_2133227833111749030",
+    "title": "Make your first Dual Investment on #BigONE and claim rewards while supplies last! ⏳\n\n✨ 2,000 USDT pr",
+    "body": "Make your first Dual Investment on #BigONE and claim rewards while supplies last! ⏳\n\n✨ 2,000 USDT prize pool (first come, first served) \n✨ 2,000+ USDT cumulative deposits unlock a 20% off loan interest voucher\n\n15-day limited-time offer—jump in before it’s gone! 👇\n\nMore details: https://t.co/tpXN1DESHB\n\n#BigONE #Crypto #DualInvestment",
+    "url": "https://x.com/BigONEexchange/status/2133227833111749030",
+    "permalink": "https://x.com/BigONEexchange/status/2133227833111749030",
+    "author": "BigONEexchange",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://support.big.one/hc/en-us/articles/65416002357529"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133216043564675317": {
+   "date": "2026-12-16",
+   "summary": "🔥 7-Day Perp Trading Streak Challenge!\nTrade daily on Gate Perp DEX and share 5,000 USDT in trial fu",
+   "reason": "Prize pool shared among 525 spots; no guaranteed per-user reward amount.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$5,000.00",
+   "post": {
+    "id": "x_2133216043564675317",
+    "title": "🔥 7-Day Perp Trading Streak Challenge!\nTrade daily on Gate Perp DEX and share 5,000 USDT in trial fu",
+    "body": "🔥 7-Day Perp Trading Streak Challenge!\nTrade daily on Gate Perp DEX and share 5,000 USDT in trial funds!\n\n✅ Daily trading volume ≥ 5,000 USDT\n🎁 Unlock rewards with 3, 5, or 7 consecutive trading days\n🏆 525 reward spots — first come, first served!\n\n📅 Dec 16–23, 2026 (UTC)\nKeep your streak alive! 🚀\n\n🔗 Join Now: https://t.co/HaXMenUGqp \n📖 More details: https://t.co/yN2hIfrhGn",
+    "url": "https://x.com/GateDEX/status/2133216043564675317",
+    "permalink": "https://x.com/GateDEX/status/2133216043564675317",
+    "author": "GateDEX",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.gatedex.com/activity/detail?id=771&network=EVM",
+     "https://www.gate.com/announcements/article/103346"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133228089509294452": {
+   "date": "2026-12-16",
+   "summary": "2026 年全网 U 卡横评，哪张最夯？\n\n整理了中文区讨论度比较高的 10 张 U 卡，一张图看懂各家的返现和核心权益，建议收藏。\n\n1️⃣ Bitget Wallet：日常返现 2%～3%，支持支",
+   "reason": "Review/comparison of crypto cards; mentions cashback rates but no specific live offer or signup reward stated.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$2,500.00",
+   "post": {
+    "id": "x_2133228089509294452",
+    "title": "2026 年全网 U 卡横评，哪张最夯？\n\n整理了中文区讨论度比较高的 10 张 U 卡，一张图看懂各家的返现和核心权益，建议收藏。\n\n1️⃣ Bitget Wallet：日常返现 2%～3%，支持支",
+    "body": "2026 年全网 U 卡横评，哪张最夯？\n\n整理了中文区讨论度比较高的 10 张 U 卡，一张图看懂各家的返现和核心权益，建议收藏。\n\n1️⃣ Bitget Wallet：日常返现 2%～3%，支持支付宝、微信，圣诞期间最高返现 13%。\n2️⃣ Infini：指定 AI 消费返 30%，部分 API 充值也能返。\n3️⃣ Gate AI Card：T1 起每月首笔指定 AI 订阅返 50%，最高 10 USDT 现金券。\n4️⃣ Bybit Card：基础返现 2%，直接从账户余额扣款。\n5️⃣ Ethena Pay：每月前 $2,500 返 4%，奖励 AVAX。\n6️⃣ Solid：每月前 $500 返 3%，超出部分返 1%。\n7️⃣ ether fi Cash：Core 档每月前 $2,000 返 3%，奖励 ETHFI。\n8️⃣ Jupiter：日常返现 2%，每月最高返 $100。\n9️⃣ Plasma One：新用户 Standard 档每月前 $500 返 1%。\n🔟 MEXC Global：11 月 18 日已停服，注意避坑。\n\nBGW 圣诞期间最高返现 13%，通过我的邀请链接开卡，符合条件还可额外领取最高 20U 的开卡奖励。\n\n需要协助准备 POA 地址证明的朋友，可以私信我。\n\n开卡链接（含邀请返佣）👇\nhttps://t.co/uvIy060dRu",
+    "url": "https://x.com/jinxingBTC/status/2133228089509294452",
+    "permalink": "https://x.com/jinxingBTC/status/2133228089509294452",
+    "author": "jinxingBTC",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://web3.bitget.com/zh/invite_login?inviteCode=7Gz8DtHi&utm_source=newInviteRebate&type=card&channel=Copylink"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -8812,7 +8975,7 @@
   "weex.tech": {
    "status": "unclear",
    "evidence": "couldn't read weex.tech's terms — check manually",
-   "checked": "2026-11-29"
+   "checked": "2026-12-16"
   },
   "ethena.fi": {
    "status": "unclear",
