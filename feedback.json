@@ -2352,6 +2352,27 @@
    "project": "ducatprotocol",
    "summary": "Ducat Protocol $DUCAT airdrop live; connect wallet, pass quiz, complete missions.",
    "date": "2026-12-16"
+  },
+  "x_2133269227708825912": {
+   "author": "jamboochuuu999",
+   "source": "x",
+   "project": "pharos",
+   "summary": "Complete Pharos year-end survey by Dec 28; 40 users randomly win 20–100 $PROS, 10 get exclusive merch.",
+   "date": "2026-12-16"
+  },
+  "x_2133260654752727457": {
+   "author": "jewelebl",
+   "source": "x",
+   "project": "redotpay",
+   "summary": "New users get $5 free to spend on RedotPay crypto card.",
+   "date": "2026-12-16"
+  },
+  "x_2133263986455916704": {
+   "author": "diako901",
+   "source": "x",
+   "project": "conso",
+   "summary": "Mine free Zaps daily, complete missions, connect socials; network ignites Dec 18 for ZAP rewards.",
+   "date": "2026-12-16"
   }
  },
  "likes": [
@@ -2396,7 +2417,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.956462
+  "2026-12": 0.980168
  },
  "stats": {
   "2026-11-26": {
@@ -2540,11 +2561,11 @@
    "tweets": 934
   },
   "2026-12-16": {
-   "alerts": 48,
-   "scanned": 1026,
-   "runs": 29,
-   "ai": 0.36794,
-   "tweets": 669
+   "alerts": 51,
+   "scanned": 1139,
+   "runs": 30,
+   "ai": 0.391646,
+   "tweets": 731
   }
  },
  "history": [
@@ -4859,6 +4880,24 @@
    "last": "2026-12-16"
   },
   "maxibkh": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "jamboochuuu999": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "jewelebl": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "diako901": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -8455,7 +8494,7 @@
      "https://reroll.gg/?r=rem"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133198335657783510": {
@@ -8478,7 +8517,7 @@
      "https://reroll.gg/?r=olivelinex"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133188887124066398": {
@@ -8501,7 +8540,7 @@
      "https://reroll.gg/?r=senemonchain"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133198834688020484": {
@@ -8522,7 +8561,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133200293256888775": {
@@ -8543,7 +8582,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133236240581636371": {
@@ -8566,7 +8605,7 @@
      "https://referral.self.xyz/referral/0xd2cBdaAd22623c60d0Bc1be4F0e65051676d94aC"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133225686085046706": {
@@ -8589,7 +8628,7 @@
      "https://hub.mmix.io"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133227833111749030": {
@@ -8612,7 +8651,7 @@
      "https://support.big.one/hc/en-us/articles/65416002357529"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133216043564675317": {
@@ -8636,7 +8675,7 @@
      "https://www.gate.com/announcements/article/103346"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133228089509294452": {
@@ -8659,12 +8698,128 @@
      "https://web3.bitget.com/zh/invite_login?inviteCode=7Gz8DtHi&utm_source=newInviteRebate&type=card&channel=Copylink"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
+   "rescued": false
+  },
+  "x_2133268420489793844": {
+   "date": "2026-12-16",
+   "summary": "Deposit ≥5 USDT, trade ≥5 USDT, claim mystery box up to 1,000 USDC.",
+   "reason": "Requires deposit of at least 5 USDT; mystery boxes with range means no user gets a stated amount.",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$1,000.00",
+   "post": {
+    "id": "x_2133268420489793844",
+    "title": "Free Merch Box + $1 To $1000 Mystery Gift 🤯💸\n\n@binance Referral Quest is here, invite friends, level",
+    "body": "Free Merch Box + $1 To $1000 Mystery Gift 🤯💸\n\n@binance Referral Quest is here, invite friends, level up and unlock Mystery Boxes.\n\n⇨ Cost: $0 FREE\n⇨ Reward: Up To 1,000 USDC\n⇨ New User: Mystery Box Up To 25 USDC\n⇨ Campaign: December 16 to January 6, 23:59 UTC\n\n🔗https://t.co/NOK6zbVL9z\n\n🔻Joining Full Guide:\n\n» Open the link above and sign up\n» Complete KYC verification\n» Download Binance App and login\n» Deposit at least 5 USDT via P2P\n» Trade at least 5 USDT on Spot or Convert\n» Claim your Mystery Box\n» Done\n\n→ Reward Tiers:\n\n» Tier 1: Mystery Box 1-25 USDC\n» Tier 3: Mystery Box 3-100 USDC\n» Tier 5: Mystery Box 5-250 USDC\n» Tier 10: Mystery Box 10-1,000 USDC\n\nNew users, free Mystery Box chance. Are you joining Binance with my link? 👇\n\n#Binance #USDC #CryptoRewards",
+    "url": "https://x.com/income360pro/status/2133268420489793844",
+    "permalink": "https://x.com/income360pro/status/2133268420489793844",
+    "author": "income360pro",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.binance.com/referral/tier-reward/referral-quest-2026/claim?ref=GRO_100048823_517B9"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false
+  },
+  "x_2133254634936684761": {
+   "date": "2026-12-16",
+   "summary": "Complete tasks, claim points and keys (1 key = $1 value), conversion not yet announced.",
+   "reason": "Points conversion rate not announced; speculative farming with no instant conversion or stated payout.",
+   "project": "looty",
+   "tier": "cash",
+   "amount": "$1.00",
+   "post": {
+    "id": "x_2133254634936684761",
+    "title": "1 Key = $1 → Looty Points Claim Is Live 🤯\n\n@looty_fi campaign is still active, complete tasks and cl",
+    "body": "1 Key = $1 → Looty Points Claim Is Live 🤯\n\n@looty_fi campaign is still active, complete tasks and climb the leaderboard.\n\n⇨ Cost: $0 FREE\n⇨ Reward: Points and Keys\n⇨ Value: 1 Key = $1\n⇨ Status: Campaign Active\n\n🔗https://t.co/sEcLjqlikP\n\n🔻Joining Full Guide:\n\n» Open the link above\n» Claim your points\n» Complete new tasks\n» Climb higher on the leaderboard\n» Done\n\nPoints conversion is not announced yet. Are you farming Looty keys? 👇\n\n#Looty #Airdrop #Web3",
+    "url": "https://x.com/income360pro/status/2133254634936684761",
+    "permalink": "https://x.com/income360pro/status/2133254634936684761",
+    "author": "income360pro",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://looty.fi/ref/income360"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false
+  },
+  "x_2133260805646999761": {
+   "date": "2026-12-16",
+   "summary": "Install Conso app, create account, bind invite code CONSO-BS196; earn ZAPs convertible to token (rate unclear).",
+   "reason": "Vague reward: 'Earn ZAPs then Convert Token' lacks specifics on conversion rate, amount, or timeline.",
+   "project": "conso",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133260805646999761",
+    "title": "🪂 @conso_xyz Airdrop is Live!\n🎉 Reward: Earn ZAPs then Convert Token \n\n 🔗 App Link: https://t.co/4hE",
+    "body": "🪂 @conso_xyz Airdrop is Live!\n🎉 Reward: Earn ZAPs then Convert Token \n\n 🔗 App Link: https://t.co/4hEbqeRkFf\n\n🎉 Invite Code: CONSO-BS196\n\n🔹 Install Conso App\n🔹 Create Account with Google/Email \n🔹 Bind Invite Code\n🔹 Create Password \n🔹 Done\n\n✅  Don’t Miss Any Update! https://t.co/m59NlKZ0zO",
+    "url": "https://x.com/EarningAlert24/status/2133260805646999761",
+    "permalink": "https://x.com/EarningAlert24/status/2133260805646999761",
+    "author": "EarningAlert24",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://play.google.com/store/apps/details?id=conso.xyz"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false
+  },
+  "x_2133246097749418147": {
+   "date": "2026-12-16",
+   "summary": "32,250 $PEP airdrop for frogs who join today (6h window); no steps or eligibility stated.",
+   "reason": "No specific task steps, unclear eligibility; 'join today's' is vague and campaign appears time-limited (6h left).",
+   "project": "pep",
+   "tier": "airdrop",
+   "amount": "$32,250.00",
+   "post": {
+    "id": "x_2133246097749418147",
+    "title": "Reminder:\n\nAirdrop is live: 32250 $pep for all frens who will join today's. \n\n6h left and 206 frogs ",
+    "body": "Reminder:\n\nAirdrop is live: 32250 $pep for all frens who will join today's. \n\n6h left and 206 frogs is in. Join here:👇\n\nhttps://t.co/DIAZHk3bnr https://t.co/IYsrsrkQGv",
+    "url": "https://x.com/PepecoinHub/status/2133246097749418147",
+    "permalink": "https://x.com/PepecoinHub/status/2133246097749418147",
+    "author": "PepecoinHub",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://pepecoinhub.com/pepmas"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false
+  },
+  "x_2133247116218933303": {
+   "date": "2026-12-16",
+   "summary": "Overview of Offerwall platforms like Freecash where users complete game tasks for rewards; no specific campaign stated.",
+   "reason": "Educational explainer about Offerwall business model and task platforms (Freecash mentioned); no specific live offer or steps.",
+   "project": "freecash",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133247116218933303",
+    "title": "经常听人说注册工作室、拉新工作室，你们知道上游是怎么玩的吗？\n\n海外有个行业叫Offerwall（任务积分墙）。\n\n游戏公司花钱买用户，任务平台接单，再把部分佣金分给做任务的人。\n\nFreecash就",
+    "body": "经常听人说注册工作室、拉新工作室，你们知道上游是怎么玩的吗？\n\n海外有个行业叫Offerwall（任务积分墙）。\n\n游戏公司花钱买用户，任务平台接单，再把部分佣金分给做任务的人。\n\nFreecash就是干这个的。\n\n还有人不做任务，专门搭建任务平台，接广告联盟的API，赚中间的佣金差价。\n\n几个网站，感兴趣的宝子自己扒：\n\nhttps://t.co/y5svgupYq7\nhttps://t.co/biulC1hVEX\n\n撸毛的人在赚钱，发羊毛的人也在赚钱。",
+    "url": "https://x.com/ottogooo/status/2133247116218933303",
+    "permalink": "https://x.com/ottogooo/status/2133247116218933303",
+    "author": "ottogooo",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://Freecash.com",
+     "http://Offerwall.gg"
+    ]
+   },
+   "in_digest": true,
    "rescued": false
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-12-15",
+ "digest_sent": "2026-12-16",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
@@ -9345,6 +9500,16 @@
   "cancore.io": {
    "status": "unclear",
    "evidence": "couldn't read cancore.io's terms — check manually",
+   "checked": "2026-12-16"
+  },
+  "forms.gle": {
+   "status": "unclear",
+   "evidence": "couldn't read forms.gle's terms — check manually",
+   "checked": "2026-12-16"
+  },
+  "url.hk": {
+   "status": "unclear",
+   "evidence": "Only Mainland China restriction mentioned; Nigeria status not addressed in excerpts provided. (url.hk)",
    "checked": "2026-12-16"
   }
  },
