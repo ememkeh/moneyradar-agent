@@ -1,5 +1,5 @@
 {
- "offset": 100371456,
+ "offset": 100371457,
  "alerts": {
   "x_2126041814427931130": {
    "author": "ashfisarkar",
@@ -1741,7 +1741,8 @@
    "source": "x",
    "project": "alphax",
    "summary": "Deposit and earn position vouchers + up to $400 signup bonuses; instant rewards.",
-   "date": "2026-12-15"
+   "date": "2026-12-15",
+   "voted": "down"
   },
   "x_2132749425227239623": {
    "author": "charles48011843",
@@ -2379,13 +2380,18 @@
   {
    "summary": "Complete testnet tasks on Acepyr prediction market; 15% of token supply distributed to participants; sign up, claim, unlock badges daily.",
    "date": "2026-11-29"
+  },
+  {
+   "summary": "Deposit and earn position vouchers + up to $400 signup bonuses; instant rewards.",
+   "date": "2026-12-16"
   }
  ],
  "bad_authors": {
   "gzj12345678": 1,
   "salamcryptobro": 1,
   "airdropdesk_1": 1,
-  "yujuhao": 1
+  "yujuhao": 1,
+  "mrpraetorian": 1
  },
  "muted": [],
  "spend": {
@@ -2536,7 +2542,7 @@
   "2026-12-16": {
    "alerts": 48,
    "scanned": 1022,
-   "runs": 27,
+   "runs": 28,
    "ai": 0.36794,
    "tweets": 665
   }
@@ -2563,6 +2569,10 @@
   },
   {
    "kind": "like"
+  },
+  {
+   "kind": "dislike",
+   "author": "mrpraetorian"
   }
  ],
  "paused": false,
@@ -4412,7 +4422,7 @@
   },
   "mrpraetorian": {
    "up": 0,
-   "down": 0,
+   "down": 1,
    "alerts": 1,
    "last": "2026-12-15"
   },
