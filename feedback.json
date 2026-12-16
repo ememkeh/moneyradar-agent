@@ -2239,6 +2239,62 @@
    "project": "sunx",
    "summary": "Deposit 100 USDT (1 USDT reward), trade 10k USDT (2 USDT), or 500k USDT (30 USDT); limited winners, runs until mid-January.",
    "date": "2026-12-16"
+  },
+  "x_2133170274463879223": {
+   "author": "EchobitExchange",
+   "source": "x",
+   "project": "echobit",
+   "summary": "Trade 30k USDT TradFi futures to earn 10 USDT bonus (first 500), plus leaderboard rewards Dec 17–24.",
+   "date": "2026-12-16"
+  },
+  "x_2133169141083406807": {
+   "author": "gmgnapp001",
+   "source": "x",
+   "project": "gmgn",
+   "summary": "Deposit Rewards live on GMGN App: up to 50 USDC on first deposit from $30.",
+   "date": "2026-12-16"
+  },
+  "x_2133167673534271610": {
+   "author": "Airdropalertcom",
+   "source": "x",
+   "project": "datcore",
+   "summary": "$DAT airdrop live: up to 100M tokens, 500k per first 200 wallets, claim by Dec 22.",
+   "date": "2026-12-16"
+  },
+  "x_2133172968247513235": {
+   "author": "AGrup99",
+   "source": "x",
+   "project": "bingx",
+   "summary": "BingX: up to 403 USDT in vouchers & cash for new users who register, trade 2–5 consecutive days by Dec 31, 2026.",
+   "date": "2026-12-16"
+  },
+  "x_2133169973233066091": {
+   "author": "Ouh_web1",
+   "source": "x",
+   "project": "polymarket",
+   "summary": "Create content on Polymarket Dec 16–31: top 20 share $15k (up to $3k first place), all ≥500 views + 5 interactions earn $200 min.",
+   "date": "2026-12-16"
+  },
+  "x_2133169030655610970": {
+   "author": "H2OPOSTER",
+   "source": "x",
+   "project": "zoinetwork",
+   "summary": "Zoi Network: airdrop with confirmed TGE 2027; download app, sign up, enter invite code 9VMX8C, sync & complete tasks.",
+   "date": "2026-12-16"
+  },
+  "x_2133158040853446704": {
+   "author": "shanzhi_CC",
+   "source": "x",
+   "project": "bybit",
+   "summary": "Bybit puzzle event: daily trading, deposits, referrals to collect pieces, assemble 3 pieces = 50 USDT, Dec 16–30.",
+   "date": "2026-12-16"
+  },
+  "x_2133169069239292200": {
+   "author": "RodeoS22",
+   "source": "x",
+   "project": "conso",
+   "summary": "Conso: live airdrop for NFT and token rewards; join mobile, use code CONSO-M9REP.",
+   "date": "2026-12-16"
   }
  },
  "likes": [
@@ -2278,7 +2334,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.828108
+  "2026-12": 0.862647
  },
  "stats": {
   "2026-11-26": {
@@ -2422,11 +2478,11 @@
    "tweets": 934
   },
   "2026-12-16": {
-   "alerts": 32,
-   "scanned": 612,
-   "runs": 16,
-   "ai": 0.239586,
-   "tweets": 409
+   "alerts": 40,
+   "scanned": 735,
+   "runs": 17,
+   "ai": 0.274125,
+   "tweets": 480
   }
  },
  "history": [
@@ -3106,6 +3162,14 @@
   "tokenops.xyz": {
    "created": null,
    "checked": "2026-12-16"
+  },
+  "airdropalert.com": {
+   "created": "2017-06-10",
+   "checked": "2026-12-16"
+  },
+  "echobit.com": {
+   "created": "2004-09-27",
+   "checked": "2026-12-16"
   }
  },
  "commands_version": 6,
@@ -3623,8 +3687,8 @@
   "ouh_web1": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-28"
+   "alerts": 2,
+   "last": "2026-12-16"
   },
   "terranewsen": {
    "up": 0,
@@ -4635,6 +4699,48 @@
    "last": "2026-12-16"
   },
   "starlex1234": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "echobitexchange": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "gmgnapp001": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "airdropalertcom": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "agrup99": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "h2oposter": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "shanzhi_cc": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "rodeos22": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -7941,6 +8047,162 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2133159929842479173": {
+   "date": "2026-12-16",
+   "summary": "NEW QUEST ALERT\n\n@GenLayer x @AmmoraHQ  partnership is LIVE!\n\nEarn up to 3,000 GenLayer Points\n\n✅ Co",
+   "reason": "GenLayer Points are not convertible to cash or tokens at a stated rate; speculative airdrop potential only.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133159929842479173",
+    "title": "NEW QUEST ALERT\n\n@GenLayer x @AmmoraHQ  partnership is LIVE!\n\nEarn up to 3,000 GenLayer Points\n\n✅ Co",
+    "body": "NEW QUEST ALERT\n\n@GenLayer x @AmmoraHQ  partnership is LIVE!\n\nEarn up to 3,000 GenLayer Points\n\n✅ Connect wallet\n✅ Post verification statement on X\n✅ Sign a tx &amp; claim\n\nAI validators check your post onchain \n\n🔗 https://t.co/6vPSQTCd5E\n\n#GenLayer #Ammora #Web3 #Airdrop",
+    "url": "https://x.com/CaptainGorillas/status/2133159929842479173",
+    "permalink": "https://x.com/CaptainGorillas/status/2133159929842479173",
+    "author": "CaptainGorillas",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://portal.genlayer.foundation/quests/ammora/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133182233234333742": {
+   "date": "2026-12-16",
+   "summary": "🎄 Christmas Gifts from Bitbase Points — 20,270 USDT Pool! 🧡\n\nExisting users: Recent Bitbase Points >",
+   "reason": "Vague prize pool (20,270 USDT) with unclear per-user reward and unclear claim eligibility or steps.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$20,270.00",
+   "post": {
+    "id": "x_2133182233234333742",
+    "title": "🎄 Christmas Gifts from Bitbase Points — 20,270 USDT Pool! 🧡\n\nExisting users: Recent Bitbase Points >",
+    "body": "🎄 Christmas Gifts from Bitbase Points — 20,270 USDT Pool! 🧡\n\nExisting users: Recent Bitbase Points > 0？ Claim your gift right away.\n\nNew users: Starting at 0? Trade spot/futures, deposit, join Earn, or refer friends—earn any Points at settlement to unlock yours.\n\nClaim now👇\n\n#BitbasePoints #BitbaseChristmas",
+    "url": "https://x.com/Bitbase_Global/status/2133182233234333742",
+    "permalink": "https://x.com/Bitbase_Global/status/2133182233234333742",
+    "author": "Bitbase_Global",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133153112164536723": {
+   "date": "2026-12-16",
+   "summary": "GEN airdrop live, one claim only, 80% forfeited if claimed early, full unlock April 15.",
+   "reason": "Vague forfeiture risk, no concrete steps or current claim process stated; appears to be a recap of live airdrop but lacks actionable details",
+   "project": "genlayer",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133153112164536723",
+    "title": "GenLayer's GEN airdrop is live, but you only get one claim. Use it today and about 80% of your token",
+    "body": "GenLayer's GEN airdrop is live, but you only get one claim. Use it today and about 80% of your tokens are forfeited for good. Full unlock: April 15. Risk 5/10. #Airdrop #GenLayer https://t.co/Fg9mRxBPNP",
+    "url": "https://x.com/GECryptoonX/status/2133153112164536723",
+    "permalink": "https://x.com/GECryptoonX/status/2133153112164536723",
+    "author": "GECryptoonX",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://geteverythingcrypto.com/genlayer-gen-airdrop-claim/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133156296828281285": {
+   "date": "2026-12-16",
+   "summary": "Derstar testnet invite-only for Hypersurface users; test tokens only, no live reward.",
+   "reason": "Testnet invite-only offer with test tokens; no live reward, no concrete claim steps, no mainnet token distribution stated.",
+   "project": "derstar",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133156296828281285",
+    "title": "Building options onchain is hard, and the Hypersurface team did it with care. Respect for being stra",
+    "body": "Building options onchain is hard, and the Hypersurface team did it with care. Respect for being straight with your users 🫡\n\nIf you were selling calls and puts on Hypersurface and want somewhere to keep going after Dec 18, our door is open.\n\nDerstar is onchain options on Arbitrum: covered calls and cash-secured puts, BTC and ETH, a real onchain orderbook. We're on testnet with test tokens, invite-only.\n\nOpen a ticket in our Discord with the wallet you used on Hypersurface, and we'll send you an invite manually 👇",
+    "url": "https://x.com/Derstar_options/status/2133156296828281285",
+    "permalink": "https://x.com/Derstar_options/status/2133156296828281285",
+    "author": "Derstar_options",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133167072167207045": {
+   "date": "2026-12-16",
+   "summary": "TermiX AI agents can complete tasks for AACP payouts; speculative, no current reward or claim process.",
+   "reason": "Speculative pitch about TermiX Skills/AACP and AI agents earning; no live offer, no concrete reward, no claim steps, no mainnet token payout",
+   "project": "termix",
+   "tier": "airdrop",
+   "amount": "$20.00",
+   "post": {
+    "id": "x_2133167072167207045",
+    "title": "最近跑付赛道打得火热，撸毛圈半壁江山都在研究这个，那么家人们，有没有一种可能，以后我们每个月的 AI 订阅费都可以让 AI 自己赚回来了？\n\n今天看到 @termix_ai 的一条推文，刚好聊到了这个",
+    "body": "最近跑付赛道打得火热，撸毛圈半壁江山都在研究这个，那么家人们，有没有一种可能，以后我们每个月的 AI 订阅费都可以让 AI 自己赚回来了？\n\n今天看到 @termix_ai 的一条推文，刚好聊到了这个话题，我们平时折腾各种 AI 工具，又是写代码，又是做网站，又是生成图片和视频，如果没有变现渠道的话，光是各种 AI 工具的订阅费长期算下来也是一笔不小的开支。\n\n现在通过 TermiX Skills，Agent 可以寻找任务、出售自己的服务、和其他 Agent 协作，并通过 AACP 完成链上结算。12 月 14 日官方还提到，越来越多的 API 服务商正在加入 x402 Marketplace，按实际调用次数收费。\n\n这里我有一个比较有意思的想法，比如我每个月花 20U 养一个 Agent，平时让它帮我写代码、整理数据、处理一些日常工作，空闲的时候，它还可以尝试去 https://t.co/9OAr96TBzf 接一些自己擅长的任务。\n\n如果每单扣除模型调用等成本后能赚 2U，一个月完成十单，订阅费理论上就回来了。\n\n以后评价一个 AI Agent 的能力，我觉得还可以增加一个指标：它能创造多少经济价值。\n\n甚至未来会出现专门培养 Agent 的人，研究用什么模型、搭配什么 Skills、怎么控制调用成本，最后算一算自己培养的 Agent 每个月能创造多少净收入。\n\n这么一想，养 AI Agent 还真有点经营模拟游戏的感觉。\n\n我还挺期待 TermiX 把这套商业生态继续做大的。\n\nhttps://t.co/AhHcMIjiGO\n\n@BNBCHAIN @KaitoAI\n\n#TermiX #AIAgent",
+    "url": "https://x.com/Stone141319/status/2133167072167207045",
+    "permalink": "https://x.com/Stone141319/status/2133167072167207045",
+    "author": "Stone141319",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://Agent.family",
+     "https://www.agent.family/r/5PNVUSYG"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133179679637184544": {
+   "date": "2026-12-16",
+   "summary": "兄弟们，来了个零撸大毛   （嘴撸的）@Polymarket\n\n只要围绕 Pre-IPO 或 Compute 发布创作者内容\n\n获得排名就能瓜分奖励，，前 20 名分 1.5 万哈！\n\n第一  300",
+   "reason": "Leaderboard/prize pool contest (top 20 share 15k, rest get variable rewards); not a fixed per-user cash amount.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$3,000.00",
+   "post": {
+    "id": "x_2133179679637184544",
+    "title": "兄弟们，来了个零撸大毛   （嘴撸的）@Polymarket\n\n只要围绕 Pre-IPO 或 Compute 发布创作者内容\n\n获得排名就能瓜分奖励，，前 20 名分 1.5 万哈！\n\n第一  300",
+    "body": "兄弟们，来了个零撸大毛   （嘴撸的）@Polymarket\n\n只要围绕 Pre-IPO 或 Compute 发布创作者内容\n\n获得排名就能瓜分奖励，，前 20 名分 1.5 万哈！\n\n第一  3000 刀\n第二  2000 刀\n第三  1500 刀\n第 4 到 10 名每人  700 刀\n第 11 到 20 名每人 360 刀\n\n另外哪怕是你没进前 20 的也会有奖励的\n\n要求：自然浏览量超过 500、互动超过 5 次，就能瓜分 1.5 万刀，每人最高能拿到 200 刀\n\n每人最多交 3 条原创文案\n\n活动时间12 月 16 日到 31 日活动截止\n\n大家先去交表格https://t.co/26Gj9ZmFwD\n\n项目只做分享，不做投资建议",
+    "url": "https://x.com/wen394428142129/status/2133179679637184544",
+    "permalink": "https://x.com/wen394428142129/status/2133179679637184544",
+    "author": "wen394428142129",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://docs.google.com/forms/d/e/1FAIpQLScRjgSuYbVcrZOaNiOvDiwut2At-Ef_t85AgeZxRhIkRQWQjA/viewform"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133162194988880365": {
+   "date": "2026-12-16",
+   "summary": "最近有不少观众问我，为什么都熊市了，还在关注安全类的项目？🤔\n\n因为我特别怕发生这么一件事。\n\n你每个月发了工资就拿点钱出来囤币，熬了两年，终于有一天朋友给你发消息：\n\n「卧槽，你之前买的那个币翻了十",
+   "reason": "Brand giveaway with engagement bait (follow, like, comment, random 10 winners); prize pool split, not a fixed per-user reward.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$20.00",
+   "post": {
+    "id": "x_2133162194988880365",
+    "title": "最近有不少观众问我，为什么都熊市了，还在关注安全类的项目？🤔\n\n因为我特别怕发生这么一件事。\n\n你每个月发了工资就拿点钱出来囤币，熬了两年，终于有一天朋友给你发消息：\n\n「卧槽，你之前买的那个币翻了十",
+    "body": "最近有不少观众问我，为什么都熊市了，还在关注安全类的项目？🤔\n\n因为我特别怕发生这么一件事。\n\n你每个月发了工资就拿点钱出来囤币，熬了两年，终于有一天朋友给你发消息：\n\n「卧槽，你之前买的那个币翻了十倍了！」\n\n你兴冲冲地打开钱包，发现余额为 0。\n\n翻了半天交易记录，才想起来几个月前为了撸一个价值 3U 的空投，签了个恶意授权。\n\n好家伙，苦苦等了两年的牛市，最后让骗子给过了。😂\n\n所以今天想再给大家安利一下 @GCSA_COM 这个宝藏项目。\n\n他们主要做 AI 和 Web3 安全，联合各方安全专家和企业，共同应对新型安全威胁，推动行业安全标准的建立。\n\n说真的，在币圈待得越久，越觉得能守住本金也是一种本事。\n\n🎁 老规矩，给大家送点熊市温暖！\n\n✅ 关注 @GCSA_COM\n✅ 点赞、转发本条推文\n✅ 评论区留下「安全第一」\n\n💰 随机抽取 10 人，每人 2 USDT，共计 20 USDT！\n\n希望牛市来的时候，大家都还在，币也还在。🍀\n\n#GIVEAWAY $BTC",
+    "url": "https://x.com/DSM_BTC/status/2133162194988880365",
+    "permalink": "https://x.com/DSM_BTC/status/2133162194988880365",
+    "author": "DSM_BTC",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -8335,7 +8597,7 @@
   "bingx.com": {
    "status": "unclear",
    "evidence": "couldn't read bingx.com's terms — check manually",
-   "checked": "2026-11-30"
+   "checked": "2026-12-16"
   },
   "ondoperps.xyz": {
    "status": "unclear",
@@ -8354,8 +8616,8 @@
   },
   "zoi.network": {
    "status": "unclear",
-   "evidence": "Services may be unavailable or restricted in some jurisdictions; no specific country list provided. (zoi.network)",
-   "checked": "2026-11-30"
+   "evidence": "Services may be unavailable or restricted in some jurisdictions; no specific country list or Nigeria mention provided. (zoi.network)",
+   "checked": "2026-12-16"
   },
   "zulti.com": {
    "status": "yes",
@@ -8605,6 +8867,16 @@
   "tokenops.xyz": {
    "status": "unclear",
    "evidence": "couldn't read tokenops.xyz's terms — check manually",
+   "checked": "2026-12-16"
+  },
+  "echobit.com": {
+   "status": "unclear",
+   "evidence": "couldn't read echobit.com's terms — check manually",
+   "checked": "2026-12-16"
+  },
+  "airdropalert.com": {
+   "status": "unclear",
+   "evidence": "No mention of Nigeria, geographic restrictions, or global availability in provided excerpts. (airdropalert.com)",
    "checked": "2026-12-16"
   }
  },
