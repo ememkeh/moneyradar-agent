@@ -2162,6 +2162,27 @@
    "project": "kucoindpay",
    "summary": "Refer friends to KuCoin Pay; earn 2–14 USDT per tier (1–8 referrals), pool of 6,999 USDT.",
    "date": "2026-12-16"
+  },
+  "x_2133118152905207958": {
+   "author": "TrapixExchange",
+   "source": "x",
+   "project": "trapix",
+   "summary": "Sign up, follow on X, verify; get $25 USDT welcome bonus (first 1,000 users).",
+   "date": "2026-12-16"
+  },
+  "x_2133117636812931285": {
+   "author": "TT_BTCs",
+   "source": "x",
+   "project": "alphaxdex",
+   "summary": "Sign up, enable 2FA, deposit, hold, trade; earn up to 100 USDT in Futures bonuses (non-cash, subject to terms).",
+   "date": "2026-12-16"
+  },
+  "x_2133117060691488986": {
+   "author": "SadiqBytes",
+   "source": "x",
+   "project": "bitunix",
+   "summary": "Deposit 100–2,000 USDT (hold 3–9 days) or trade 100K–10M USDT volume; earn 10–600 USDT bonus.",
+   "date": "2026-12-16"
   }
  },
  "likes": [
@@ -2201,7 +2222,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.745221
+  "2026-12": 0.780368
  },
  "stats": {
   "2026-11-26": {
@@ -2345,11 +2366,11 @@
    "tweets": 934
   },
   "2026-12-16": {
-   "alerts": 21,
-   "scanned": 343,
-   "runs": 8,
-   "ai": 0.156699,
-   "tweets": 243
+   "alerts": 24,
+   "scanned": 460,
+   "runs": 9,
+   "ai": 0.191846,
+   "tweets": 309
   }
  },
  "history": [
@@ -3005,6 +3026,10 @@
   "rocx-testnet.com": {
    "created": null,
    "checked": "2026-12-16"
+  },
+  "trapix.com": {
+   "created": null,
+   "checked": "2026-12-16"
   }
  },
  "commands_version": 6,
@@ -3042,8 +3067,8 @@
   "trapixexchange": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-27"
+   "alerts": 2,
+   "last": "2026-12-16"
   },
   "oussou_eric": {
    "up": 0,
@@ -4480,6 +4505,18 @@
    "last": "2026-12-16"
   },
   "cryptoamanclub": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "tt_btcs": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-16"
+  },
+  "sadiqbytes": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -7355,6 +7392,284 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2133120940326228118": {
+   "date": "2026-12-16",
+   "summary": "Many People Asked About Exchanges Here Are Our Recommended Exchanges \n\n@BINGXOFFICIAL \n\nAnd we have ",
+   "reason": "Prize pool / raffle draw with no guaranteed per-user reward; eligibility unclear.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$400.00",
+   "post": {
+    "id": "x_2133120940326228118",
+    "title": "Many People Asked About Exchanges Here Are Our Recommended Exchanges \n\n@BINGXOFFICIAL \n\nAnd we have ",
+    "body": "Many People Asked About Exchanges Here Are Our Recommended Exchanges \n\n@BINGXOFFICIAL \n\nAnd we have good and interesting campaign going on right now register, deposit and keep trading consistently don't miss this opportunity.\n\n🎧 BingX Africa Beat Drop – Every Draw Wins!\n\n🌍 Eligibility: Africa users only.\n\n🎁 Win Exciting Rewards:\n\n- Pioneer DJ + JBL Speaker – 400 USDT\n- Sony ULT WEAR Headphones – 200 USDT\n- Oraimo FreePods – 20 USDT\n- Boomplay Premium, Vouchers & Tokens.\n\n🚀 How to Earn Draws:\n\n- Sign Up: 1 free draw.\n- First Deposit: 2 draws + extra draws.\n- First Futures Trade: 3 draws + up to 19 extra.\n- Daily Futures Trading: Up to 6 draws.\n- Invite Friends: 3 draws per referral (up to 5 friends).\n\n🔥 Complete tasks, earn more draws, and win exciting rewards!\n\n🔗 Join Now: https://t.co/sApwZ55qSQ",
+    "url": "https://x.com/WiserTr04/status/2133120940326228118",
+    "permalink": "https://x.com/WiserTr04/status/2133120940326228118",
+    "author": "WiserTr04",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://bingx.com/en/activity/turntable/grid/6016269191?themeType=2&ref=WiserTrader"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133099973873115407": {
+   "date": "2026-12-16",
+   "summary": "if you still farming projects, dont fade these early access\n\n1. @KinIdentity - l1, human layer of th",
+   "reason": "Vague list of early-access farming projects with no concrete reward amounts or live offer dates stated.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$5,000,000.00",
+   "post": {
+    "id": "x_2133099973873115407",
+    "title": "if you still farming projects, dont fade these early access\n\n1. @KinIdentity - l1, human layer of th",
+    "body": "if you still farming projects, dont fade these early access\n\n1. @KinIdentity - l1, human layer of the internet. Reserve username + get 2 $KYN welcome bonus\nhttps://t.co/hhcQ8MZgQV\n\n2. @tickoxyz - onchain trading (perps / global markets) pool $100k\nhttps://t.co/FsbN61RpQu\n\n3. @blinktrade - high-performance exchange for spots and perps on Sol\nhttps://t.co/Xudmg7g9gQ\n\n4. @layerv_official - onchain options venue, graduate of binance labs and Arbitrum Mentorship Program.\nhttps://t.co/u76zHZ1Uhn\n\n5. @proto_xyz - prediction markets raised $5M (support leverage 10x)\nhttps://t.co/KW3nig0x4A\n\n6. @selfxyz - crypto privacy agent, Trusted by Google & Opera with 20M+ users\nhttps://t.co/k2ZiouHFRR\n\n7. @wormwtf - leveraged prediction markets on Sol\nhttps://t.co/ojm4EyBThV\n\n8. @Loafmarkets - physical markets, pool $15k for 2000 slots\nhttps://t.co/ERtwgYDsyC\n\nbonus: @byzanlink - RWA / defi backed by outlier ventures, airdrop waitlist just opened register for token drop and discord alpha role.\nhttps://t.co/Y3fNqdJxqt\n\nnfa and dyor please!",
+    "url": "https://x.com/quang250802/status/2133099973873115407",
+    "permalink": "https://x.com/quang250802/status/2133099973873115407",
+    "author": "quang250802",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://waitlist.kinidentity.com/",
+     "http://app.ticko.xyz/waitlist",
+     "https://blink.trade",
+     "https://medium.com/@LayerV/introducing-layerv-the-volatility-layer-of-defi-ecfaa9de5b49",
+     "http://useproto.xyz",
+     "https://self.xyz/cpa",
+     "https://www.worm.wtf/waitlist",
+     "http://loafmarkets.com",
+     "http://markets.byzanlink.com/waitlist"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133116806374019296": {
+   "date": "2026-12-16",
+   "summary": "🚀 Conso Miner is Live - Mine ZAPs\n\nLooking for a good free airdrop opportunity? Keep an eye on Conso",
+   "reason": "Conso Mining: points farming with no stated conversion rate or instant redemption; future airdrop potential only.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133116806374019296",
+    "title": "🚀 Conso Miner is Live - Mine ZAPs\n\nLooking for a good free airdrop opportunity? Keep an eye on Conso",
+    "body": "🚀 Conso Miner is Live - Mine ZAPs\n\nLooking for a good free airdrop opportunity? Keep an eye on Conso!\n\nThey have recently launched their mining app.\n\nUsers can download the Conso app, mine ZAPs (Points), and complete missions to potentially qualify for a future token airdrop.\n\n@conso_xyz is a next-gen Consumer Reputation Layer that converts your online activities across social media, gaming, AI and Web3 into a unified, verifiable digital identity.\n\nConso is officially supported by @WalrusProtocol\n\nSteps 👇\n\n→ Visit: https://t.co/9qRbVeRgGE\n→ Download the Conso App\n→ Click Continue with Email\n→ Enter your email and click Continue\n→ Enter the email verification code and Verify\n→ Enter a referral code for a boost\n→ My referral code 👉 CPEPO\n→ Click Continue\n→ Create a username and Continue\n→ Check the box and click Verify & Sign\n→ Open the Profile tab\n→ Connect X, Discord & Telegram\n→ Open the Missions tab\n→ Complete all missions to earn ZAPs\n→ Click the ⚡ icon to start mining ZAPs\n\nImportant:\n\n• Mining will start on December 18.\n• To import your Conso bots, connect your X account.\n• Each Conso bot will give you a 25% mining boost.\n\nI'll share a step-by-step video guide covering Conso Mining, Bots, ZAPs, and the Airdrop on my YouTube channel on December 18.\n\n#Conso #ConsoMiner #ConsoBot",
+    "url": "https://x.com/CryptoGurujiOG/status/2133116806374019296",
+    "permalink": "https://x.com/CryptoGurujiOG/status/2133116806374019296",
+    "author": "CryptoGurujiOG",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://conso.xyz/app"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133105524698718455": {
+   "date": "2026-12-16",
+   "summary": "Connect socials, complete tasks, check in daily for future $MMIX eligibility; no payout stated.",
+   "reason": "Speculative points farming with no instant conversion or TGE date; unclear token value.",
+   "project": "mmix",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133105524698718455",
+    "title": "FREE Airdrop is here guys: check it out \n\ncost : ZERO \n\nWhat is @MMIX_io ?\nUnlike standard open chai",
+    "body": "FREE Airdrop is here guys: check it out \n\ncost : ZERO \n\nWhat is @MMIX_io ?\nUnlike standard open chains, MMIX is a permissioned, EVM-compatible Layer 1 built specifically for enterprise businesses and Real-World Assets (RWAs).\n\nAt the center of the ecosystem is $MMIX (MMIX Coin) used to pay network gas fees and power every transaction across partnered businesses.\n\nHow to position for Airdrop \ngo to : https://t.co/hDygqOqvnV\n-connect your x \n-discord \n-telegram \n-complete tasks \n-check in daily\ndone \n\nNote: No TGE date or exact token conversion has been announced yet, and points count toward future eligibility depending on official campaign terms.\n\nlike and Retweet for others",
+    "url": "https://x.com/Monothiez/status/2133105524698718455",
+    "permalink": "https://x.com/Monothiez/status/2133105524698718455",
+    "author": "Monothiez",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://hub.mmix.io/points?referral_code=C4AU6C22"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133102426161045931": {
+   "date": "2026-12-16",
+   "summary": "Install app, sign up, complete daily missions to earn ZAP points; no price or conversion guaranteed.",
+   "reason": "ZAP points with no stated conversion rate or instant redemption; airdrop not guaranteed.",
+   "project": "conso",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133102426161045931",
+    "title": "⚡ Your phone activity is now the reward!\n\nConso turns missions into ZAP points — connect X, Discord ",
+    "body": "⚡ Your phone activity is now the reward!\n\nConso turns missions into ZAP points — connect X, Discord & Telegram, finish daily missions, stack ZAP. Consumer Graph + Payments, powered by Walrus Protocol.\n\n✅ Install Conso from Play Store\n✅ Sign up with Google/Email\n✅ Complete missions → earn ZAP\n\n🎟️ Referral Code: CONSO-LOBWB\n\n⚠️ ZAP is points for now — no price or airdrop guaranteed. One account per person, no bots.\n\n@conso_xyz #Conso #ZAP #Walrus #Airdrop #Crypto",
+    "url": "https://x.com/Quasar_crypto/status/2133102426161045931",
+    "permalink": "https://x.com/Quasar_crypto/status/2133102426161045931",
+    "author": "Quasar_crypto",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133119452329996770": {
+   "date": "2026-12-16",
+   "summary": "Install app, sign up with referral code, link socials; earn up to $500 in NFT/token rewards.",
+   "reason": "Vague reward range ($100–$500) with no concrete payout terms; unclear if NFT/token value is stated.",
+   "project": "conso",
+   "tier": "cash",
+   "amount": "$500.00",
+   "post": {
+    "id": "x_2133119452329996770",
+    "title": "free $100-$500 airdrop coming\n\n@conso_xyz airdrop is live on mobile, and every user can join free to",
+    "body": "free $100-$500 airdrop coming\n\n@conso_xyz airdrop is live on mobile, and every user can join free to earn NFT and token rewards! \n join: \n\n• install→ https://t.co/LRNNVADFRo\n• sign up with google \n• must use refer code→ CONSO-KWLW0\n• link your social  account\n• done! https://t.co/QqGLKYzano",
+    "url": "https://x.com/acryptokids/status/2133119452329996770",
+    "permalink": "https://x.com/acryptokids/status/2133119452329996770",
+    "author": "acryptokids",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://tinyurl.com/33hfwsnp"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133116322762633539": {
+   "date": "2026-12-16",
+   "summary": "Play Zeronom/Catsniper games to claim $DEFISNIPER bonus; exact rewards unclear.",
+   "reason": "Vague reward tiers (Easy 100, Rare 1000, MAX WIN) with no clear payout; claim mechanism unclear.",
+   "project": "defisniper",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133116322762633539",
+    "title": "BONUS CLAIM IS LIVE\nPlay Zeronom Games and Catsniper Game\nclaim $defisniper\nEasy 100 Rare 1000 MAX W",
+    "body": "BONUS CLAIM IS LIVE\nPlay Zeronom Games and Catsniper Game\nclaim $defisniper\nEasy 100 Rare 1000 MAX WIN\nFree to play https://t.co/chFHDQL2vv",
+    "url": "https://x.com/catizenzou/status/2133116322762633539",
+    "permalink": "https://x.com/catizenzou/status/2133116322762633539",
+    "author": "catizenzou",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133099213906960714": {
+   "date": "2026-12-16",
+   "summary": "Download, sign up with referral code, link X/Telegram/Discord; earn unspecified NFT and token rewards.",
+   "reason": "No specific reward stated; vague \"NFT and token rewards\" with no payout details.",
+   "project": "conso",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133099213906960714",
+    "title": "@conso_xyz airdrop is live on mobile, and every user can join free to earn NFT and token rewards.\n» ",
+    "body": "@conso_xyz airdrop is live on mobile, and every user can join free to earn NFT and token rewards.\n» Download \nhttps://t.co/Fqum80Rsoj\n» Sign up and use code CONSO-PP9LW\n» Link your X account\n» Link your Telegram account\n» Link your Discord account\n» Done\n\nDid you join Conso yet?",
+    "url": "https://x.com/KurdishTon/status/2133099213906960714",
+    "permalink": "https://x.com/KurdishTon/status/2133099213906960714",
+    "author": "KurdishTon",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://play.google.com/store/apps/details?id=conso.xyz"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133123746848461283": {
+   "date": "2026-12-16",
+   "summary": "Sign up with referral code for access to 15k+ USDT rewards pool; exact per-user amount and claim steps unclear.",
+   "reason": "Personal KOL commentary promoting a trading platform; no concrete per-user reward stated, only vague pools and features.",
+   "project": "alphax",
+   "tier": "cash",
+   "amount": "$400.00",
+   "post": {
+    "id": "x_2133123746848461283",
+    "title": "I've been checking out @AlphaX_DEX and it offers some interesting features for traders focusing i re",
+    "body": "I've been checking out @AlphaX_DEX and it offers some interesting features for traders focusing i really love that i can share with you guy's the rewords and features they giving\n\nNew users can access a 15,000+ USDT welcome rewards pool, including up to $400 in position vouchers. AlphaX also offers 0-fee trading on crypto and TradFi, up to 5% APY on eligible funds, and up to 1000x leverage across crypto, commodities, and US stocks.\n\nOther features include deposit cashback of up to 105%, copy trading with up to 32.5% profit share, and first-trade and weekly risk protection. The platform also supports trading without KYC.\n\nIf you're looking for a new platform to explore, 1000x with no KYC you gonna love this try it yourself use my code below to get future benefits 🫡\n\nReferral Code: Rakesh100\n\nSign up: https://t.co/XiF0Id3EpN",
+    "url": "https://x.com/Rakeshshawaskme/status/2133123746848461283",
+    "permalink": "https://x.com/Rakeshshawaskme/status/2133123746848461283",
+    "author": "Rakeshshawaskme",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.alphax.com/partner/Rakesh100"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133102873567465535": {
+   "date": "2026-12-16",
+   "summary": "GenLayer 空投领取  \n\n🔗 Go To - https://t.co/8ChrDnOrdT https://t.co/bGyNKoeXyx",
+   "reason": "Vague airdrop claim link with no project name, steps, or reward details stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133102873567465535",
+    "title": "GenLayer 空投领取  \n\n🔗 Go To - https://t.co/8ChrDnOrdT https://t.co/bGyNKoeXyx",
+    "body": "GenLayer 空投领取  \n\n🔗 Go To - https://t.co/8ChrDnOrdT https://t.co/bGyNKoeXyx",
+    "url": "https://x.com/brown_john27001/status/2133102873567465535",
+    "permalink": "https://x.com/brown_john27001/status/2133102873567465535",
+    "author": "brown_john27001",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://airdrop.genlayer.com"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133100167394124265": {
+   "date": "2026-12-16",
+   "summary": "OKX Sage prediction market: 300k USDT pool, monthly/weekly leaderboards, rank-based prizes, no guaranteed payout.",
+   "reason": "Leaderboard/prize-pool competition (300k USDT pool split by rank), not a fixed per-user reward; speculative points farming with no instant c",
+   "project": "okx",
+   "tier": "cash",
+   "amount": "$300,000.00",
+   "post": {
+    "id": "x_2133100167394124265",
+    "title": "OKX 的预言家我今天才开号，实测完说一句：这个行情，能免费撸的就一定要参与，还可以顺便做做星球，一鱼多吃。\n\n@okxchinese 预言家是欧易官方的免费积分预测活动，用任务送的 XP 猜事件，不",
+    "body": "OKX 的预言家我今天才开号，实测完说一句：这个行情，能免费撸的就一定要参与，还可以顺便做做星球，一鱼多吃。\n\n@okxchinese 预言家是欧易官方的免费积分预测活动，用任务送的 XP 猜事件，不用自己掏本金。排名看预测盈亏，任务 XP 只是弹药，押对赚的才算成绩。\n\n🎁奖励机制：\n\n1、总奖池 300,000 USDT\n2、月榜 80,000 USDT，前 6,000 名瓜分，门槛已经 286 XP，新号别想\n3、周榜 35,000 USDT，前 4,000 名瓜分，保底 6U。这周到 12 月 22 日截止，我今天看了一眼，盈利 18 XP 左右就能进，门槛不高，现在来还不晚\n\n👉参与步骤\n\n1、打开 OKX App，首页 → 星球 → 预言家，Welcome XP 自动到账。开局 XP 随机，有人拿八百多，我只拿了 142\n2、先做免费任务补弹药：星球阅读滑动看满 1 分钟、点赞关注互动约 15 XP、发一条带仓位卡片的帖子，至少 50 字，审核通过才给 XP。XP 手动领，当天 00:00 前不领作废\n3、选事件下注：点事件，价格就是概率，92¢ 就是市场认为 92% 会发生。第一次下注要先创建链上钱包，按提示走就行\n4、每天至少下一注解锁每日预测任务，金额不限，留点 XP 别一把下完，明天没 XP 下任务就断了\n\n👉我的选事件标准\n\n1、结算在 12 月 22 日之前的才进周榜，月底结算的看着稳也别押，XP 锁半个月\n2、价格选 80–95¢，太低胜率不够，太高赚太少，一次翻车亏掉几十次盈利\n3、只押自己判断比市场准的。我第一注押 BTC 到 12 月 20 日不触及 52,500，84¢ 下了 60 XP。现价 44,600，熊市 4 天涨 17.7%，概率我觉得比市场给的低，这个差价就是利润\n4、一注不超过总 XP 四成，活下来滚轮次比一注赚多少重要\n\n提示：零成本，输光不亏真钱。每日交易任务要真金 10U，只给 XP 弹药，不做不影响排名。实盘跟单别碰，排名靠前的都不开。多账号封号，一个号稳稳滚。发帖时仓位卡片刚买完可能显示没有，等十几分钟同步出来再发。\n\n以上，DYOR\n\n@misaENFP @star_okx @okxchinese \n#OKX #预言家 #撸毛",
+    "url": "https://x.com/Alpha_sister/status/2133100167394124265",
+    "permalink": "https://x.com/Alpha_sister/status/2133100167394124265",
+    "author": "Alpha_sister",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133105848851333135": {
+   "date": "2026-12-16",
+   "summary": "BlinkTrade testnet opens Thursday; submit waitlist; no reward or token details stated.",
+   "reason": "Testnet waitlist signup with no concrete steps, reward amount, or distribution date; speculative points/airdrop potential only.",
+   "project": "blinktrade",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133105848851333135",
+    "title": "测试网周四开放\n\n现在可以提交候补名单\n\n✅🔗：https://t.co/FEFVDihZBL\n\n@blinktrade  是一个传统金融级交易执行基础设施，测试网即将上线\n\n提示：仅信息整理，不构成",
+    "body": "测试网周四开放\n\n现在可以提交候补名单\n\n✅🔗：https://t.co/FEFVDihZBL\n\n@blinktrade  是一个传统金融级交易执行基础设施，测试网即将上线\n\n提示：仅信息整理，不构成投资建议 DYOR https://t.co/m7gQKqTooM",
+    "url": "https://x.com/yujuhao/status/2133105848851333135",
+    "permalink": "https://x.com/yujuhao/status/2133105848851333135",
+    "author": "yujuhao",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.blink.trade/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -7989,6 +8304,11 @@
   "rocx-testnet.com": {
    "status": "unclear",
    "evidence": "No geographic restrictions or supported countries list provided in excerpts. (rocx-testnet.com)",
+   "checked": "2026-12-16"
+  },
+  "trapix.com": {
+   "status": "unclear",
+   "evidence": "couldn't read trapix.com's terms — check manually",
    "checked": "2026-12-16"
   }
  },
