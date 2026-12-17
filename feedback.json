@@ -2674,6 +2674,55 @@
    "project": "visionmakers",
    "summary": "Train AI agents & complete tasks for $VMKS airdrop; 5–15× boosts for $ACN holders/stakers.",
    "date": "2026-12-17"
+  },
+  "x_2133586222987813104": {
+   "author": "Mrkage077",
+   "source": "x",
+   "project": "binance",
+   "summary": "New users: 60% cashback (max 5 USDC) on first card purchase + 5 USDC bonus; existing users: 50% cashback (max 5 USDC) + 5 USDC bonus.",
+   "date": "2026-12-17"
+  },
+  "x_2133589076712509791": {
+   "author": "0xEveld6",
+   "source": "x",
+   "project": "million",
+   "summary": "Complete trading challenges (deposit + volume combos) or daily trading tasks to earn contract insurance vouchers; up to 12,250 USDT across tiers.",
+   "date": "2026-12-17"
+  },
+  "x_2133595915860767194": {
+   "author": "Airdropinsider_",
+   "source": "x",
+   "project": "binance",
+   "summary": "Complete Bitcoin quiz on Binance; earn 1,000 Sats free, new users registered after Dec 1, first 5,000 only.",
+   "date": "2026-12-17"
+  },
+  "x_2133599571934912759": {
+   "author": "MoyuCrypto",
+   "source": "x",
+   "project": "gate",
+   "summary": "Gate exchange: register, verify ID, deposit ≥100 USDT, trade to earn up to 85 USDT vouchers + 70% lifetime fee rebate.",
+   "date": "2026-12-17"
+  },
+  "x_2133594280769781902": {
+   "author": "MaxiBkh",
+   "source": "x",
+   "project": "ducatstable",
+   "summary": "Connect wallet, pass quiz, complete missions for $DUCAT airdrop on live Ducatstable mainnet.",
+   "date": "2026-12-17"
+  },
+  "x_2133605234194981121": {
+   "author": "OkkTawhid",
+   "source": "x",
+   "project": "seasdefi",
+   "summary": "Connect Solana wallet, daily check-in earns $SEAS: 1 daily + 11 (7 days) + 22 (14 days) bonus.",
+   "date": "2026-12-17"
+  },
+  "x_2133600614789882246": {
+   "author": "Kennetoshi",
+   "source": "x",
+   "project": "lilmisfits",
+   "summary": "Free public mint of 100 NFTs on Robinhood Chain, 1 per wallet, first come first served.",
+   "date": "2026-12-17"
   }
  },
  "likes": [
@@ -2718,7 +2767,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 1.391832
+  "2026-12": 1.434357
  },
  "stats": {
   "2026-11-26": {
@@ -2869,11 +2918,11 @@
    "tweets": 778
   },
   "2026-12-17": {
-   "alerts": 39,
-   "scanned": 991,
-   "runs": 26,
-   "ai": 0.398123,
-   "tweets": 687
+   "alerts": 46,
+   "scanned": 1118,
+   "runs": 27,
+   "ai": 0.440648,
+   "tweets": 765
   }
  },
  "history": [
@@ -3673,6 +3722,14 @@
   "interlinklabs.ai": {
    "created": "2024-10-04",
    "checked": "2026-12-17"
+  },
+  "ducatprotocol.com": {
+   "created": "2024-03-15",
+   "checked": "2026-12-17"
+  },
+  "seasonsprotocol.com": {
+   "created": "2026-08-25",
+   "checked": "2026-12-17"
   }
  },
  "commands_version": 6,
@@ -4100,8 +4157,8 @@
   "okktawhid": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-28"
+   "alerts": 2,
+   "last": "2026-12-17"
   },
   "chainlabs0": {
    "up": 0,
@@ -5282,8 +5339,8 @@
   "maxibkh": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-16"
+   "alerts": 2,
+   "last": "2026-12-17"
   },
   "jamboochuuu999": {
    "up": 0,
@@ -5502,6 +5559,36 @@
    "last": "2026-12-17"
   },
   "yahuzai51625": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "mrkage077": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "0xeveld6": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "airdropinsider_": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "moyucrypto": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "kennetoshi": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -11378,6 +11465,218 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2133579828444237933": {
+   "date": "2026-12-17",
+   "summary": "🚀 Binance Referral Quest! 🎁\n\nInvite friends &amp; earn rewards!\n\n✅ Complete KYC\n✅ Deposit 5 USDT via",
+   "reason": "Requires deposit of 5 USDT and trading volume; no stated referral reward per friend.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$5.00",
+   "post": {
+    "id": "x_2133579828444237933",
+    "title": "🚀 Binance Referral Quest! 🎁\n\nInvite friends &amp; earn rewards!\n\n✅ Complete KYC\n✅ Deposit 5 USDT via",
+    "body": "🚀 Binance Referral Quest! 🎁\n\nInvite friends &amp; earn rewards!\n\n✅ Complete KYC\n✅ Deposit 5 USDT via P2P\n✅ Trade 5 USDT via Spot/Convert\n⏳ Complete within 7 days.\n\n🔗 Sign Up:\nhttps://t.co/e2Y0qpZ01v\n\n🎯 Event Link:\nhttps://t.co/bESpK7hDOf\n\n#Binance #Crypto https://t.co/r3GAKqAJyJ",
+    "url": "https://x.com/SUJON123488/status/2133579828444237933",
+    "permalink": "https://x.com/SUJON123488/status/2133579828444237933",
+    "author": "SUJON123488",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.binance.com/referral/tier-reward/referral-quest-2026/claim?ref=GRO_100048823_A9R3S",
+     "https://www.binance.com/referral/tier-reward/referral-quest-2026/claim?ref=GRO_100048823_A9R3S&utm_medium=web_share_copy"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133591802955673623": {
+   "date": "2026-12-17",
+   "summary": "New users can unlock a deposit bonus on their first deposit.\n\nDeposit and reach the required trading",
+   "reason": "Deposit bonus requires deposit + trading volume; bonus is loss insurance (50% buffer), not direct cash reward.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$25,000.00",
+   "post": {
+    "id": "x_2133591802955673623",
+    "title": "New users can unlock a deposit bonus on their first deposit.\n\nDeposit and reach the required trading",
+    "body": "New users can unlock a deposit bonus on their first deposit.\n\nDeposit and reach the required trading volume for your tier within 14 days to activate the bonus. \n\nThe offer remains open to new accounts until January 1.\n\nAvailable tiers:\n- Deposit 1,000 USDT to receive a 100 USDT bonus\n- Deposit 5,000 USDT to receive a 500 USDT bonus\n- Deposit 25,000 USDT to receive a 1,000 USDT bonus\n\nOnce unlocked on @EVEDEX the bonus covers 50% of every losing trade until the full amount is used. \n\nThis structure provides a buffer on losing positions while traders build volume on the platform.\n\nThe bonus is available only to new users who complete the volume requirement within the stated period.\n\nSign up here: https://t.co/9xLJKmgrYu",
+    "url": "https://x.com/mdmominul337/status/2133591802955673623",
+    "permalink": "https://x.com/mdmominul337/status/2133591802955673623",
+    "author": "mdmominul337",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://exchange.evedex.com"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133603126171074668": {
+   "date": "2026-12-17",
+   "summary": "🪂 Vanta Exchange Airdrop Guide → 1,000,000 Points Pool Live\n\n@Vanta_exchange is a self-custodial per",
+   "reason": "Points pool airdrop with no stated individual reward amount; speculative farming for future TGE allocation.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133603126171074668",
+    "title": "🪂 Vanta Exchange Airdrop Guide → 1,000,000 Points Pool Live\n\n@Vanta_exchange is a self-custodial per",
+    "body": "🪂 Vanta Exchange Airdrop Guide → 1,000,000 Points Pool Live\n\n@Vanta_exchange is a self-custodial perp DEX backed by YZi Labs. Frontier Season is still early.\n\n⇨ Cost: Low\n⇨ Reward: 1,000,000 Vanta Points\n⇨ Epoch 2 Ends: December 21\n⇨ Backed By: YZi Labs\n\n🔗https://t.co/zvjGbohisB\n\n🔻Joining Full Guide:\n\n» Open Vanta Exchange\n» Connect your self-custodial wallet\n» Deposit USDT or supported assets\n» Trade perps consistently\n» Stay active till Epoch ends\n» Done\n\n→ Extra Ways To Earn\n\nUse referral link, provide liquidity if available, submit product feedback, and avoid pure wash trading.\n\n→ Why It Matters\n\nPoints are expected to matter for future allocation. Early users in Frontier Season usually get the best chance.\n\n#Vanta #Airdrop #PerpDEX",
+    "url": "https://x.com/income360pro/status/2133603126171074668",
+    "permalink": "https://x.com/income360pro/status/2133603126171074668",
+    "author": "income360pro",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://trade.vanta.exchange"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133601622047457395": {
+   "date": "2026-12-17",
+   "summary": "Ink Airdrop Update: Ink Points from Kraken Pro\n\n@krakenpro now lets you farm Ink Points with a simpl",
+   "reason": "Speculative points farming with no instant conversion rate; airdrop potential but no guaranteed payout stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133601622047457395",
+    "title": "Ink Airdrop Update: Ink Points from Kraken Pro\n\n@krakenpro now lets you farm Ink Points with a simpl",
+    "body": "Ink Airdrop Update: Ink Points from Kraken Pro\n\n@krakenpro now lets you farm Ink Points with a simple daily Check-In (previously points were only awarded for trading). If you're hoping for an airdrop of $INK tokens from the @inkonchain Layer 2 network, it's worth farming Ink Points, as they may also influence the distribution.\n\nWhat you need to do:\n📲 Go to the Kraken Pro page: https://t.co/tAmik2pVGz\n> Claim 500 Ink Points for registering in the campaign.\n> Come back every day and hit Claim to earn additional Ink Points.\n\nI'd also recommend making a small deposit on the exchange and doing a few trades, just in case inactive accounts get filtered out.\n\n🕒 Deadline: TBA\n💰 Reward: Ink Points\n💳 Cost: $0",
+    "url": "https://x.com/cryptobullart/status/2133601622047457395",
+    "permalink": "https://x.com/cryptobullart/status/2133601622047457395",
+    "author": "cryptobullart",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://pro.kraken.com/app/promos/ink-points"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133598092813299787": {
+   "date": "2026-12-17",
+   "summary": "Reserve your username before Kin ID opens and start earning $KYN while you wait 🪂\n\nAirdrop confirmed",
+   "reason": "No stated reward amount; daily check-in mining is speculative points farming for future airdrop, not a live cash reward.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$1,500,000,000.00",
+   "post": {
+    "id": "x_2133598092813299787",
+    "title": "Reserve your username before Kin ID opens and start earning $KYN while you wait 🪂\n\nAirdrop confirmed",
+    "body": "Reserve your username before Kin ID opens and start earning $KYN while you wait 🪂\n\nAirdrop confirmed\n\nTotal Supply: 1.5B $KYN (fixed, no extra minting)\n\nCommunity Rewards: 70% (1.05B)\n\nHow to join:\n\nVisit: https://t.co/PdpWR2MN2N\n\nSearch your username & sign up (Google, X, or email)\n\nComplete registration ✅\n\nClaim daily check-in rewards to mine $KYN\n\nJoining @KinIdentity  early?",
+    "url": "https://x.com/0xcbharat/status/2133598092813299787",
+    "permalink": "https://x.com/0xcbharat/status/2133598092813299787",
+    "author": "0xcbharat",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://mykin.id/@cbharat"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133582620067758374": {
+   "date": "2026-12-17",
+   "summary": "Most of the AI infrastructure conversation in crypto has been dominated by compute, inference and au",
+   "reason": "Eligibility checker open but no concrete tasks stated; claims scheduled for Dec 25 with vague eligibility criteria.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$3,600,000.00",
+   "post": {
+    "id": "x_2133582620067758374",
+    "title": "Most of the AI infrastructure conversation in crypto has been dominated by compute, inference and au",
+    "body": "Most of the AI infrastructure conversation in crypto has been dominated by compute, inference and autonomous agents\n\n$GAEA is approaching the sector from a different angle: emotional intelligence\n\nThe project is building a data network around human emotions, behavioral signals and physiological data collected through wearable devices\n\nIt's an unusual intersection of AI, DePIN and consumer hardware, with $3.6M in reported funding and development within the Base ecosystem\n\nNow GAEA is preparing for its token launch\n\nThe Round 1 $GAEA Airdrop Checker is live, with claims scheduled for December 25 and TGE on December 28\n\nEligibility Checker: https://t.co/MyAeMI2ZQ7\n\nI'm particularly interested in how GAEA intends to commercialize its emotional data infrastructure beyond the crypto-native audience\n https://t.co/3Oys5mY0P4",
+    "url": "https://x.com/narrativeflow_/status/2133582620067758374",
+    "permalink": "https://x.com/narrativeflow_/status/2133582620067758374",
+    "author": "narrativeflow_",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://aigaea.waitlist.cfd/airdrop",
+     "https://x.com/GAEA_Core/status/2133433184075305062/photo/1"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133594911119413708": {
+   "date": "2026-12-17",
+   "summary": "Titan Exchange: Week 11 Points Have Been Distributed @TitanExchange_\n\nTrade, Learn & Earn Points (Ai",
+   "reason": "Speculative points farming with no instant conversion or stated token distribution amount.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133594911119413708",
+    "title": "Titan Exchange: Week 11 Points Have Been Distributed @TitanExchange_\n\nTrade, Learn & Earn Points (Ai",
+    "body": "Titan Exchange: Week 11 Points Have Been Distributed @TitanExchange_\n\nTrade, Learn & Earn Points (Airdrop) ✔️\n\nWE ARE CURRENTLY IN THE TOP #4 🔝\n\nBut when are we hitting #1 👀\n\nLet's push harder, guys 🫵\n\nStart Now ⤵️ \nhttps://t.co/t6ofpB0T2R\n\nPrivacy + Perp DEX = 🔥\n\nDon't want to miss out? Watch our latest video below ⬇️\n\n📺https://t.co/Nc94dbHEyH\n\nA Special Announcement 🚀\nI will be giving away 50%+ of my allocation to our community\n\n👉 Refferal Volume Is Crazy: 10.4B+ \n\n536 People From Our Community \n\nI want to help everyone, especially those who don't have enough funds to participate on Mainnet.\n\nFull Detailed Post About Titan Exchange \nhttps://t.co/vhNClFM64m\n\nNext year is going to be exciting! So, please focus more on learning and gaining knowledge rather than just farming points.\n\nHow many points have you earned so far ⁉️",
+    "url": "https://x.com/XYZCryptos/status/2133594911119413708",
+    "permalink": "https://x.com/XYZCryptos/status/2133594911119413708",
+    "author": "XYZCryptos",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://testnet.titanx.cc/?ref=XYZCRYPTO",
+     "https://youtu.be/jRKXg-tCgAA?si=XATk2_9Wjbx7oZRP",
+     "https://x.com/XYZCryptos/status/2130655102826668168?s=19"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133588095857541336": {
+   "date": "2026-12-17",
+   "summary": "距离海妖亲儿子 $INK Q1 TGE 只剩两三个月，零撸积分指南收好了\n\nInk Foundation 刚放出了 $INK 代币预览，TGE 定在 2027 年第一季度，满打满算也就两三个月\n\n作为",
+   "reason": "Speculative points farming for future token (TGE 2027 Q1) with no instant conversion or stated airdrop amount.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2133588095857541336",
+    "title": "距离海妖亲儿子 $INK Q1 TGE 只剩两三个月，零撸积分指南收好了\n\nInk Foundation 刚放出了 $INK 代币预览，TGE 定在 2027 年第一季度，满打满算也就两三个月\n\n作为",
+    "body": "距离海妖亲儿子 $INK Q1 TGE 只剩两三个月，零撸积分指南收好了\n\nInk Foundation 刚放出了 $INK 代币预览，TGE 定在 2027 年第一季度，满打满算也就两三个月\n\n作为 @krakenfx 旗下的 L2，这次代币分配里最关注的就是 50% 给了生态系统，社区也包含在里面。具体空投比例、快照时间和兑换规则都还没出，但每天花几十秒免费领点积分，零成本肯定不亏\n\n我把代币分配、每日领取入口，还有几个容易忽略的积分加成整理了一下，没注意到的兄弟们 可以看看\n\n一、 $INK  代币怎么分\n\n总供应量固定 10 亿：\n• 50% 生态系统：合作伙伴、生态项目及社区增长激励，覆盖 Kraken Pro 和链上活动（Kraken 母公司 Payward 是首个生态合作伙伴）\n• 37% 网络：网络开发和基金会储备\n• 10% 团队\n• 3% 公开发售\n\n后续 Kraken Pro 积分和链上活动具体怎么分这 50%，等官方进一步披露\n\n二、每天免费领 Ink Points（零撸 不用交易）\n\n1. 注册账户\n还没号走我邀请链接：（享专属福利：价值 $10 BTC）\nhttps://t.co/s0TFlCm6vU\n充值100u，交易100u任意现货即可\n\n2. 完成 KYC\n按提示走一遍基础认证，老用户忽略这一步\n\n3. 领每日 Ink Points\n登录 Kraken Pro（@krakenpro）网页版 → Rewards（奖励）→ Ink Points 页面领取，直接领基础 500 积分\n\n4. 别漏了底下的 Boosts\n很多人领完直接关页面，其实往下滑还有一块 Boosts，每天能额外领大约 20–40 积分\n\n⏰ 重置时间：UTC 00:00（北京时间早上 8:00），早 8 点后点一下就行\n\n三、3个容易忽略的交易加成\n\n如果平时本来就在 Kraken Pro 交易，这几项可以顺带叠加：\n• 连续交易 5 天：+1,000 积分\n• 使用移动端交易：+500 积分\n• 挂单交易（Maker）：2 倍积分\n\n纯粹想零撸的，没必要为了积分硬刷交易量，天天白领免费分就好\n\n四、最后说两句\n\n以前我也没太把交易所积分当回事，觉得一天几十几百分没啥意思。但这回看 $INK 生态占比给到了一半，背后又是 Kraken，花几十秒零成本坚持领到 2027 年 Q1，看看最后能开出多少盲盒吧 😂\n\n注册入口：https://t.co/s0TFlCm6vU",
+    "url": "https://x.com/ETH116688/status/2133588095857541336",
+    "permalink": "https://x.com/ETH116688/status/2133588095857541336",
+    "author": "ETH116688",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://proinvite.kraken.com/rrru/china",
+     "https://proinvite.kraken.com/rrru/china"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133596069510496709": {
+   "date": "2026-12-17",
+   "summary": "你在 Awarizon 排行榜上排第几？🏆\n\n签到、运行节点、完成任务，不断攀升，领取空投。👉\n\nhttps://t.co/WJY5dvmrtB\n@awarizon",
+   "reason": "Vague leaderboard/task-based airdrop with no concrete reward amount or distribution date stated.",
+   "project": "awarizon",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133596069510496709",
+    "title": "你在 Awarizon 排行榜上排第几？🏆\n\n签到、运行节点、完成任务，不断攀升，领取空投。👉\n\nhttps://t.co/WJY5dvmrtB\n@awarizon",
+    "body": "你在 Awarizon 排行榜上排第几？🏆\n\n签到、运行节点、完成任务，不断攀升，领取空投。👉\n\nhttps://t.co/WJY5dvmrtB\n@awarizon",
+    "url": "https://x.com/xiaoweb00/status/2133596069510496709",
+    "permalink": "https://x.com/xiaoweb00/status/2133596069510496709",
+    "author": "xiaoweb00",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://testnet.awarizon.com/?ref=7E473DCA"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -12167,6 +12466,21 @@
   "interlinklabs.ai": {
    "status": "unclear",
    "evidence": "Excerpts mention global programs and ambassadors worldwide, but no explicit country eligibility list or Nigeria restrictions provided. (interlinklabs.ai)",
+   "checked": "2026-12-17"
+  },
+  "ducatprotocol.com": {
+   "status": "unclear",
+   "evidence": "Terms mention legal restrictions and sanctions compliance but do not specify Nigeria or any country restrictions. (ducatprotocol.com)",
+   "checked": "2026-12-17"
+  },
+  "seasonsprotocol.com": {
+   "status": "unclear",
+   "evidence": "Terms list sanctioned countries (Cuba, Iran, North Korea, Syria) but Nigeria not explicitly named as restricted or supported. (seasonsprotocol.com)",
+   "checked": "2026-12-17"
+  },
+  "opensea.io": {
+   "status": "unclear",
+   "evidence": "couldn't read opensea.io's terms — check manually",
    "checked": "2026-12-17"
   }
  },
