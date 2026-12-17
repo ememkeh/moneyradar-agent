@@ -1,5 +1,5 @@
 {
- "offset": 100371457,
+ "offset": 100371459,
  "alerts": {
   "x_2126041814427931130": {
    "author": "ashfisarkar",
@@ -2736,14 +2736,16 @@
    "source": "x",
    "project": "soficrypto",
    "summary": "SoFi Crypto: new members get up to $2027 in crypto welcome bonus through Jan 31.",
-   "date": "2026-12-17"
+   "date": "2026-12-17",
+   "voted": "down"
   },
   "x_2133659853025685854": {
    "author": "DigitalAirdrops",
    "source": "x",
    "project": "moviton",
    "summary": "Moviton $MVON: check address, connect wallet, claim on ETH mainnet; 5% upfront + 12-month vesting.",
-   "date": "2026-12-17"
+   "date": "2026-12-17",
+   "voted": "down"
   }
  },
  "likes": [
@@ -2776,6 +2778,14 @@
   {
    "summary": "Deposit and earn position vouchers + up to $400 signup bonuses; instant rewards.",
    "date": "2026-12-16"
+  },
+  {
+   "summary": "Moviton $MVON: check address, connect wallet, claim on ETH mainnet; 5% upfront + 12-month vesting.",
+   "date": "2026-12-17"
+  },
+  {
+   "summary": "SoFi Crypto: new members get up to $2027 in crypto welcome bonus through Jan 31.",
+   "date": "2026-12-17"
   }
  ],
  "bad_authors": {
@@ -2783,7 +2793,9 @@
   "salamcryptobro": 1,
   "airdropdesk_1": 1,
   "yujuhao": 1,
-  "mrpraetorian": 1
+  "mrpraetorian": 1,
+  "digitalairdrops": 1,
+  "sofi": 1
  },
  "muted": [],
  "spend": {
@@ -2972,6 +2984,14 @@
   {
    "kind": "dislike",
    "author": "mrpraetorian"
+  },
+  {
+   "kind": "dislike",
+   "author": "digitalairdrops"
+  },
+  {
+   "kind": "dislike",
+   "author": "sofi"
   }
  ],
  "paused": false,
@@ -5631,13 +5651,13 @@
   },
   "sofi": {
    "up": 0,
-   "down": 0,
+   "down": 1,
    "alerts": 1,
    "last": "2026-12-17"
   },
   "digitalairdrops": {
    "up": 0,
-   "down": 0,
+   "down": 1,
    "alerts": 1,
    "last": "2026-12-17"
   }
