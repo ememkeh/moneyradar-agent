@@ -2604,6 +2604,48 @@
    "project": "binancealpha",
    "summary": "Hold ≥241 Alpha points, claim 3100 GWEI (descending threshold every 5 min); 24h to confirm on Binance Wallet.",
    "date": "2026-12-17"
+  },
+  "x_2133543512427934094": {
+   "author": "BinanceFutures",
+   "source": "x",
+   "project": "binance",
+   "summary": "Trade 100 USDT on MU pairs to claim 25 USDT voucher + up to 28 USDT in rewards; ends Dec 23.",
+   "date": "2026-12-17"
+  },
+  "x_2133524989819207857": {
+   "author": "dreamchaserjtk",
+   "source": "x",
+   "project": "bybit",
+   "summary": "Sign up and trade derivatives (≥$100 volume for $5, up to $100k for $20); limited to 200.",
+   "date": "2026-12-17"
+  },
+  "x_2133536728627716130": {
+   "author": "BILL_Airdrop",
+   "source": "x",
+   "project": "mexc",
+   "summary": "Sign up and trade on MEXC; claim up to $140 USDT bonus.",
+   "date": "2026-12-17"
+  },
+  "x_2133544893893251097": {
+   "author": "TianCi_Club",
+   "source": "x",
+   "project": "weex",
+   "summary": "Deposit ≥100 USDT, trade GRAM spot: earn $10–$15 bonus, up to $50 loss refund.",
+   "date": "2026-12-17"
+  },
+  "x_2133526258185347159": {
+   "author": "liudaji978",
+   "source": "x",
+   "project": "timegpt",
+   "summary": "Post about Rarelist, complete social tasks to earn RARS token; TGE Dec 22.",
+   "date": "2026-12-17"
+  },
+  "x_2133543896604979611": {
+   "author": "gunnerups",
+   "source": "x",
+   "project": "cardsale",
+   "summary": "[Nigeria & Ghana] Download CARDSALE, sign up, receive ₦3,200 or GH₵12 referral reward instantly.",
+   "date": "2026-12-17"
   }
  },
  "likes": [
@@ -2648,7 +2690,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 1.281293
+  "2026-12": 1.35486
  },
  "stats": {
   "2026-11-26": {
@@ -2799,11 +2841,11 @@
    "tweets": 778
   },
   "2026-12-17": {
-   "alerts": 29,
-   "scanned": 681,
-   "runs": 17,
-   "ai": 0.287584,
-   "tweets": 479
+   "alerts": 35,
+   "scanned": 857,
+   "runs": 18,
+   "ai": 0.361151,
+   "tweets": 603
   }
  },
  "history": [
@@ -3590,6 +3632,10 @@
   },
   "tacit.finance": {
    "created": "2026-05-06",
+   "checked": "2026-12-17"
+  },
+  "rarelist.io": {
+   "created": null,
    "checked": "2026-12-17"
   }
  },
@@ -5366,6 +5412,42 @@
    "last": "2026-12-17"
   },
   "kimberlyemin": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "binancefutures": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "dreamchaserjtk": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "bill_airdrop": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "tianci_club": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "liudaji978": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "gunnerups": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -10812,6 +10894,391 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2133532687142928777": {
+   "date": "2026-12-17",
+   "summary": "Trade and invite to compete for share of 125k USDT prize pool via leaderboard.",
+   "reason": "Pool-based prize draw (125k USDT split among random winners), not guaranteed per-user reward.",
+   "project": "ourbit",
+   "tier": "cash",
+   "amount": "$125,000.00",
+   "post": {
+    "id": "x_2133532687142928777",
+    "title": "🎅 Ho Ho Ho! Your Christmas surprise has arrived!\n\nThe Ourbit Xmas Surprise Party is live! Unwrap you",
+    "body": "🎅 Ho Ho Ho! Your Christmas surprise has arrived!\n\nThe Ourbit Xmas Surprise Party is live! Unwrap your share of 125,000 USDT in Christmas gifts!\n\n🎁 New User First Trade: Unwrap gift boxes for up to 15 USDT (100% win rate)\n\n🎄 Trade Daily: Light up the Christmas tree to earn up to 150 USDT\n\n🥂 Invite Friends: You and your friend each get 3 USDT. Climb the leaderboard to win another 300 USDT\n\n12.17 10:00 – 12.27 10:00 (UTC)\n\nMerry Christmas & Happy Trading!\n👉 Join the party now: https://t.co/xA9DoYUjON",
+    "url": "https://x.com/Old_Guy_Shorts/status/2133532687142928777",
+    "permalink": "https://x.com/Old_Guy_Shorts/status/2133532687142928777",
+    "author": "Old_Guy_Shorts",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.ourbit.com/activity/kol?id=8080c90996c547f29c524b7cc386b41b"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133545996046995557": {
+   "date": "2026-12-17",
+   "summary": "Connect wallet to claim $KOR tokens; no concrete steps or amount disclosed.",
+   "reason": "No concrete steps or amount stated; vague 'connect wallet & verify, claim $KOR tokens' with no detail on eligibility.",
+   "project": "korprotocol",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133545996046995557",
+    "title": "🚀 KOR Protocol Unveils $KOR Rewards  \nRewarding early creators, mirroring fantom:native’s fast‑scale",
+    "body": "🚀 KOR Protocol Unveils $KOR Rewards  \nRewarding early creators, mirroring fantom:native’s fast‑scale tech.  \nReward Flow:  \n🔎 Visit portal now  \n🔗 Connect wallet &amp; verify  \n💎 Claim $KOR tokens  \n🔗 https://t.co/uwmC3tdjBE  \n#DePIN #EVM #Airdrop https://t.co/4R8jDnzF5r",
+    "url": "https://x.com/Fox_Looper/status/2133545996046995557",
+    "permalink": "https://x.com/Fox_Looper/status/2133545996046995557",
+    "author": "Fox_Looper",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://tr.ee/kor"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133532456816922762": {
+   "date": "2026-12-17",
+   "summary": "Complete tasks to earn XMZ tokens; no detail on steps, amounts or claim date.",
+   "reason": "Vague link and no concrete steps, amounts, or timeline stated; looks like incomplete spam.",
+   "project": "monzero",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133532456816922762",
+    "title": "https://t.co/St9fbvBBAh\nJoin Monzero Goals — complete tasks and earn XMZ! 🚀\n\n#Airdrop #Mining #Priva",
+    "body": "https://t.co/St9fbvBBAh\nJoin Monzero Goals — complete tasks and earn XMZ! 🚀\n\n#Airdrop #Mining #Privacy #Crypto #Menero #Bitcoin #ZEC https://t.co/Yy7YDp1r1l",
+    "url": "https://x.com/mooncrypto_16/status/2133532456816922762",
+    "permalink": "https://x.com/mooncrypto_16/status/2133532456816922762",
+    "author": "mooncrypto_16",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://t.me/MonzeroGoalsBot?start=Fiq1KXtDA5oAbLmSUtoQ4cPjJ8BQiAuyJRzh9Kw7_shkc8u"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133537705246040516": {
+   "date": "2026-12-17",
+   "summary": "Sign up and claim daily check-in rewards; exact payout and claim date unclear.",
+   "reason": "Vague airdrop with no stated token amount per user; daily check-in rewards suggest speculative farming.",
+   "project": "kinidentity",
+   "tier": "cash",
+   "amount": "$1,500,000,000.00",
+   "post": {
+    "id": "x_2133537705246040516",
+    "title": "KYN Token Mining is Coming 🪂\n\nLaunch date to be announced soon. You can join early.\n\n→ Airdrop Confi",
+    "body": "KYN Token Mining is Coming 🪂\n\nLaunch date to be announced soon. You can join early.\n\n→ Airdrop Confirmed.\n→ Total Supply: 1.5B $KYN\n→ Community Rewards: 70% (1.05B)\n\nFixed supply. No extra minting. \n\nHow to start:\n\n1. Visit: https://t.co/1ZuqDRDk17 \n2. Search for your username.\n3. Sign up using Google, X, or email.\n4. Complete your registration.\n5. Claim your daily check-in rewards.\n\nThat's it. Start mining and keep collecting $KYN.\n\nWith 70% allocated to the community, are you joining @KinIdentity early?",
+    "url": "https://x.com/Crypto4gift_/status/2133537705246040516",
+    "permalink": "https://x.com/Crypto4gift_/status/2133537705246040516",
+    "author": "Crypto4gift_",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://mykin.id/@cryptogift"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133529375832228017": {
+   "date": "2026-12-17",
+   "summary": "Binance Alpha: convert 241 Alpha Points to 3,100 $GWEI; claim live for 24 hours.",
+   "reason": "Retrospective commentary on a points-to-token conversion claim already in progress; no campaign details or steps.",
+   "project": "ethgas",
+   "tier": "cash",
+   "amount": "$3,100.00",
+   "post": {
+    "id": "x_2133529375832228017",
+    "title": "🪂 Binance Alpha airdrop alert!\n\nETHGas $GWEI Round 3 claim is LIVE 🚨\n\n241 Alpha Points = 3,100 $GWEI",
+    "body": "🪂 Binance Alpha airdrop alert!\n\nETHGas $GWEI Round 3 claim is LIVE 🚨\n\n241 Alpha Points = 3,100 $GWEI\n⏰ Confirm within 24 hours — first come, first served!\n\nAre you claiming or holding your points? 👇\n\n#Binance #Airdrop #Crypto\nDYOR",
+    "url": "https://x.com/AbzalHusen8937/status/2133529375832228017",
+    "permalink": "https://x.com/AbzalHusen8937/status/2133529375832228017",
+    "author": "AbzalHusen8937",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133528608161628419": {
+   "date": "2026-12-17",
+   "summary": "Eligibility checker live for $200K giveaway; no specific steps or per-user reward stated.",
+   "reason": "KOL commentary without official campaign link or exact reward steps; eligibility checker open but no concrete user action stated.",
+   "project": "gaea",
+   "tier": "airdrop",
+   "amount": "$200,000.00",
+   "post": {
+    "id": "x_2133528608161628419",
+    "title": "Big news from Gaea Foundation! 🎉\n\nThe airdrop eligibility checker is finally live, and the $200K giv",
+    "body": "Big news from Gaea Foundation! 🎉\n\nThe airdrop eligibility checker is finally live, and the $200K giveaway getting extended makes things even more exciting.\n\nBeen following Gaea’s journey, and it’s great to see another step forward. Good luck to everyone participating!",
+    "url": "https://x.com/egugcunt/status/2133528608161628419",
+    "permalink": "https://x.com/egugcunt/status/2133528608161628419",
+    "author": "egugcunt",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133524913298579498": {
+   "date": "2026-12-17",
+   "summary": "Cashmere $CSM eligibility checker is live; claim and distribution details unclear.",
+   "reason": "KOL post about live eligibility checker; no campaign details, steps, or reward amount stated.",
+   "project": "cashmere",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133524913298579498",
+    "title": "The goats have finally delivered.\n\nCashmere's $CSM Eligibility Checker is live. Quite a wait for thi",
+    "body": "The goats have finally delivered.\n\nCashmere's $CSM Eligibility Checker is live. Quite a wait for this one.\n\nhttps://t.co/Nrl1kzsN8Q",
+    "url": "https://x.com/Darrangedd/status/2133524913298579498",
+    "permalink": "https://x.com/Darrangedd/status/2133524913298579498",
+    "author": "Darrangedd",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://cashmere.eligibility.cfd"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133524446145356106": {
+   "date": "2026-12-17",
+   "summary": "$CSM airdrop eligibility checker live; TGE Dec 21, claim opens Dec 21, 14:00 UTC.",
+   "reason": "Eligibility checker open but no concrete tasks listed; unclear what qualifies users for $CSM airdrop.",
+   "project": "cashmere",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133524446145356106",
+    "title": "$CSM Eligibility Checker is LIVE\n\nTGE: Dec 21, 10:00 UTC.\nClaim: Dec 21, 14:00 UTC.\n\nWatching initia",
+    "body": "$CSM Eligibility Checker is LIVE\n\nTGE: Dec 21, 10:00 UTC.\nClaim: Dec 21, 14:00 UTC.\n\nWatching initial float and liquidity\n\nhttps://t.co/eceYeUmMqF",
+    "url": "https://x.com/awpSOL5/status/2133524446145356106",
+    "permalink": "https://x.com/awpSOL5/status/2133524446145356106",
+    "author": "awpSOL5",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://cashmere.eligibility.cfd"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133548201185546719": {
+   "date": "2026-12-17",
+   "summary": "Elyon 今天 TGE，但官网并没有开放申领入口。\n\n按官方分配页的说法，今天（12 月 17 日）是 ELN 首次上中心化交易所的日子，同时也是 TGE 解锁节点。页面写明解锁 8160 万枚，其",
+   "reason": "TGE occurred today but claim button not yet live; vesting contract shows 0 released; no instant reward available now.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133548201185546719",
+    "title": "Elyon 今天 TGE，但官网并没有开放申领入口。\n\n按官方分配页的说法，今天（12 月 17 日）是 ELN 首次上中心化交易所的日子，同时也是 TGE 解锁节点。页面写明解锁 8160 万枚，其",
+    "body": "Elyon 今天 TGE，但官网并没有开放申领入口。\n\n按官方分配页的说法，今天（12 月 17 日）是 ELN 首次上中心化交易所的日子，同时也是 TGE 解锁节点。页面写明解锁 8160 万枚，其中流动性 7200 万、空投部分只有 960 万，剩下的 7040 万没有一次性到账，而是从 2027 年 1 月 17 日到 11 月 17 日分 11 个月、每月 640 万释放。链上 vesting 合约的计数目前仍是 0 枚已释放。\n\n换句话说，今天没有可以点的领取按钮，官方也没公布任务积分怎么换算成 ELN。任何现在跳出来让你连钱包签名的 ELN 申领页，都不是官方入口。\n\n任务页本身是公开的，连接钱包即可，官方写明无需 Gas、无需社交账号。九步任务里有每日领水、发一笔测试交易、委托验证者、铸造徽章和每日推文等，页面显示完成进度 0/9。已经刷了积分的人，接下来能做的是继续把任务跑完，并在官方 explorer 的 vesting 地址上核对释放记录，而不是去找兑换页。\n\n后续观察点是 2027 年 1 月 17 日的第一笔月度解锁；在那之前，是否开放申领、积分按什么比例换算，都要等官方公告。\n\n活动入口：https://t.co/hGgolT5tBh\n\n#Web3空投 #Elyon #TGE #空投避坑 #归属释放",
+    "url": "https://x.com/wobupingyong/status/2133548201185546719",
+    "permalink": "https://x.com/wobupingyong/status/2133548201185546719",
+    "author": "wobupingyong",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://airdrop.elyon.network"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133545199548981467": {
+   "date": "2026-12-17",
+   "summary": "Ink 50% 代币给生态，空投要来了！\n\nKraken是美国合规平台，旗下公链lnk 已经公布代币经济模型：\n\n50%给生态，团队只拿10%，2027年Q1 赛季发币。\n\n现在在kraken pro",
+   "reason": "Speculative points farming with no instant conversion; token distribution planned Q1 2027, conversion rate unclear.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133545199548981467",
+    "title": "Ink 50% 代币给生态，空投要来了！\n\nKraken是美国合规平台，旗下公链lnk 已经公布代币经济模型：\n\n50%给生态，团队只拿10%，2027年Q1 赛季发币。\n\n现在在kraken pro",
+    "body": "Ink 50% 代币给生态，空投要来了！\n\nKraken是美国合规平台，旗下公链lnk 已经公布代币经济模型：\n\n50%给生态，团队只拿10%，2027年Q1 赛季发币。\n\n现在在kraken pro 交易就能攒积分，现货合约都算，积分到时候可以领取空投代币，还能兑换商品，抽奖，解锁权益！\n\n反正手续费在哪交都是交，在合规平台交，还能多攒一份空投期权，等于白捡，何况它合约费率比币安还低。\n\n注册链接: https://t.co/iKet0VVlYH\n邀请码:dmdm8358",
+    "url": "https://x.com/dmdm8358/status/2133545199548981467",
+    "permalink": "https://x.com/dmdm8358/status/2133545199548981467",
+    "author": "dmdm8358",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.kraken.com/sign-up?rfr=pro-web&inviteCode=dmdm8358"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133538454981988546": {
+   "date": "2026-12-17",
+   "summary": "在币圈待得越久，越明白选择平台的重要性。币安 Binance、欧易 OKX 注册返佣指南：真正的老玩家，都懂得控制交易成本\n\n👑 币安注册：https://t.co/RlGDJDmEOg\n🌟 币安备用",
+   "reason": "Exchange referral links with general hand-fee rebate info but no specific stated reward amount or steps.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$127,750.00",
+   "post": {
+    "id": "x_2133538454981988546",
+    "title": "在币圈待得越久，越明白选择平台的重要性。币安 Binance、欧易 OKX 注册返佣指南：真正的老玩家，都懂得控制交易成本\n\n👑 币安注册：https://t.co/RlGDJDmEOg\n🌟 币安备用",
+    "body": "在币圈待得越久，越明白选择平台的重要性。币安 Binance、欧易 OKX 注册返佣指南：真正的老玩家，都懂得控制交易成本\n\n👑 币安注册：https://t.co/RlGDJDmEOg\n🌟 币安备用：https://t.co/JwBCxJUYDK\n🔶 欧易OKX注册：https://t.co/T6GCZqdbu7\n🔶 欧易OKX备用：https://t.co/vaAUkFSt3s\n⚡ 邀请码 D8866\n💰 20%手续费优惠｜自动返佣方案\n进入币圈已经12年，做手续费返佣服务也有五年了。从最初的比特币交易，到后来的DeFi、Web3、元宇宙，再到现在的美股、股票代币、稳定币支付，整个行业的变化确实很大。\n但有两件事情始终没有改变：一是交易平台的选择，二是交易成本的控制。\n🟡 为什么长期关注币安和欧易OKX？\n币安 Binance 和欧易 OKX 都属于全球头部加密货币交易平台，在用户规模、资金流动性、交易深度、技术投入、风险控制和产品生态方面拥有长期积累。\n这些年见过不少小交易平台从高调宣传到停止运营，有的突然关闭提现，有的流动性严重不足，还有的直接卷款跑路。\n\n选择交易平台，不能只看注册奖励有多少，更要关注长期经营能力、交易体验以及安全机制。大型平台也并非没有风险，账户安全和资金管理始终不能忽视。\n\n币安拥有丰富的现货、合约、支付及Web3生态；欧易OKX则在衍生品交易、交易工具、模拟盘和Web3钱包等方面具有丰富的产品体系。\n\n对于长期交易者来说，交易深度、滑点、撮合效率以及手续费，都是值得关注的细节。\n\n💰 不要白白浪费自己的交易手续费\n\n很多人每天研究行情、分析K线，却很少认真计算自己一年究竟支付了多少手续费。\n\n假设每天产生350U符合返佣条件的手续费，按照20%计算：\n\n每天节省70U；\n每月节省2,100U；\n一年节省25,550U；\n五年累计节省127,750U。\n\n以上是按照固定手续费支出和返佣比例进行的假设计算。\n\n交易金额越大、交易频率越高，长期手续费优惠的价值就越明显。注册时可以填写邀请码 D8866，并确认账户获得的返佣比例。\n\n返佣不是一次性的注册礼物，而是一种长期降低交易成本的方式。不要为了返佣而增加交易，但原本需要支付的手续费，能节省自然没有必要浪费。\n\n🌟 币安、欧易OKX注册及App下载教程\n\n对于刚接触加密货币的新朋友，注册流程并不复杂。\n① 打开经过域名验证的注册页面。\n② 使用邮箱或者手机号码创建账户。\n③ 填写邀请码，确认邀请关系。\n④ 设置独立的高强度账户密码。\n⑤ 根据真实身份及居住情况选择国家或地区。\n⑥ 提交身份认证资料，完成人脸识别。\n⑦ 下载安装App并登录账户。\n⑧ 开启谷歌验证器、Passkey通行密钥等安全功能。\n国内QQ邮箱、中国身份证和护照都是常见资料，用户需要符合当地法律及平台服务资格。\n🍎 苹果用户可以了解日本、韩国、新加坡、中国台湾等地区Apple ID的应用供应差异。美国地区的https://t.co/VlN3nNf4P8与国际版Binance并不是同一个交易应用。\n\n不要通过网络节点或虚假身份绕过地区限制。如果遇到App下载安装、登录、身份认证或者安全设置方面的问题，都可以找我交流。\n\n🚀 现在的币安和欧易，已经不只是炒币\n\n传统金融与加密金融正在逐渐融合。\n\n币安已经拓展美股、港股、ETF以及股票代币业务，欧易OKX也推出了美股相关永续合约产品。\n\n符合资格的用户，可以通过USDT等支持的资产参与部分传统金融相关交易，了解苹果、英伟达、特斯拉等上市公司相关产品。\n\n传统股票、股票代币和股票合约属于不同类型的金融产品。股票代币不等于直接持有上市公司股份，股票合约也存在杠杆和强平风险。\n从比特币、以太坊，到美股、港股及传统金融资产相关产品，交易平台的生态正在变得更加丰富。\n🌏 U卡、AI订阅与海外消费\n现在不少朋友接触稳定币，并不是单纯为了炒币，而是因为有跨境消费和海外支付需求。\n例如：\n🔸 ChatGPT、Claude、Gemini订阅。\n🔸 海外软件及数字服务会员。\n🔸 海外电商购物。\n🔸 出国旅游、餐饮消费。\n🔸 日常消费与跨境支付。\n符合服务资格的用户，可以通过币安 Binance 或欧易 OKX 获取稳定币，再使用支持相应资产的合规支付产品。\n欧易OKX Card和OKX Pay正在拓展稳定币消费生态，为符合条件的用户提供更多支付选择。\n\n币安自带的Binance Pay也已经接入日本PayPay、越南VietQR等部分二维码支付渠道。在支持的商户消费时，可以通过App扫码付款。\n\n至于Wise、iFAST、Neverless、海外银行、U卡等跨境金融服务，每种产品都有独立的资金来源及转账规则，不能简单理解为全部直接互通。\n\n数字资产正在从单纯的交易工具，逐渐延伸到现实生活中的消费场景。\n\n💛 币圈12年，返佣服务五年，坚持长期合作\n\n这些年积累了不少长期交易用户，其中也有大户、高频交易者、量化交易者以及做社群的朋友。\n\n五年前认识的一些老客户，现在依然保持联系。\n\n我比较看重诚信和信用，不做一次性生意，更不会注册完成之后就找不到人。\n\n如果你是带团队、做社群、带单或者做量化交易的朋友，也可以联系我交流助力人模式及40%高返佣合作条件。\n\n无论是新用户注册、App下载安装、实名认证、手续费返佣查询，还是账户安全设置，都可以随时沟通。\n\n市场行情会变化，行业热点会变化，但认真做好长期服务这件事情不会变。\n\n不要浪费自己的手续费，也不要忽视账户安全。长期交易，既要关注市场机会，也要管理好每一笔成本。\n\n🔔 私信、留言、站内信、Telegram电报都可以找到我。长期在线，诚信合作，持续提供服务，新老朋友有问题随时联系！",
+    "url": "https://x.com/kenzienkaytlyn1/status/2133538454981988546",
+    "permalink": "https://x.com/kenzienkaytlyn1/status/2133538454981988546",
+    "author": "kenzienkaytlyn1",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.binance.com/zh-CN/join?ref=D8866",
+     "https://www.bsmkweb.net/join?ref=D8866",
+     "https://www.okx.com/join/D8866",
+     "https://www.mitxcqvwnhj.com/join/D8866",
+     "http://Binance.US"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133535933068677362": {
+   "date": "2026-12-17",
+   "summary": "空仓三天，比亏钱还难受。\n\n做币圈的兄弟应该都有过这种时候。\n\n行情不动，手里没单，盯着 K 线一根一根走。\n\n越看越慌，总觉得别人都在赚，就自己在错过。\n\n最后随便找个理由开一单。\n\n开完才发现，自",
+   "reason": "Personal trading commentary and referral links for exchanges without stated reward amounts.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$3,600.00",
+   "post": {
+    "id": "x_2133535933068677362",
+    "title": "空仓三天，比亏钱还难受。\n\n做币圈的兄弟应该都有过这种时候。\n\n行情不动，手里没单，盯着 K 线一根一根走。\n\n越看越慌，总觉得别人都在赚，就自己在错过。\n\n最后随便找个理由开一单。\n\n开完才发现，自",
+    "body": "空仓三天，比亏钱还难受。\n\n做币圈的兄弟应该都有过这种时候。\n\n行情不动，手里没单，盯着 K 线一根一根走。\n\n越看越慌，总觉得别人都在赚，就自己在错过。\n\n最后随便找个理由开一单。\n\n开完才发现，自己都说不清为什么进场。\n\n说白了，很多人亏钱不是因为看错。\n\n是因为坐不住。\n\n好的趋势、舒服的结构，不是天天都有。\n\n一个月里真正值得下重手的机会，可能就那么两三次。\n\n剩下的日子，要么等，要么被行情收割。\n\n可大部分人等不了。\n\n做交易这么多年，这个毛病我也有过。\n\n后来想明白一件事：\n\n手痒不是病，乱开单才是。\n\n既然管不住想进场的那只手，那就给它一个小一点、快一点、看得清的单子。\n\n这就是福利群短线单的意思。\n\n以太抓十几美金，大饼抓 500 到 1000 点。\n\n进场位、止盈位、止损位一起给，到了就走。\n\n不扛夜盘，不用熬到凌晨等变盘。\n\n拿得短，仓位轻，碰上黑天鹅的时间就少。\n\n昨天以太 1385 给的多单，一根针打到 1414.97，止盈出来。\n\n以太坊：1386做空，比特币：43800附近做空！\n\n短线做得多，还有一笔账很多人没算过：手续费。\n\n5 万 U 的仓位，一天开平两次。\n\n按 Bitget 吃单费率，一个月光手续费就是 3600 U。\n\n这笔钱，交易所其实是愿意退一部分给你的。\n\n现在通过我的链接注册：\n🔹 Bitget 自动返 60%\n🔹 WEEX 自动返 60%\n🔹 币安返 35%\n\n注册完，福利群直接免费进。\n\n外面很多群是收钱的。\n\n我这里不收。\n\n我拿的是交易所给的推广分成，不用再从你口袋里掏一分钱。\n\n最后说句实在的。\n\n短线单不是稳赚。\n\n会止损，也会错过。\n\n它不是让你一夜暴富的，是让你在没有大行情的日子里，别把本金交出去。\n\n活下来，等大行情来的那天，你手里才有子弹。\n\n你是哪一种？\n\nA. 空仓一天就手痒\n\nB. 扛单扛到爆仓\n\nC. 手续费交得比亏的还多\n\nD. 管得住手，就等大行情\n\n链接放评论区第一条。\n\n#比特币  #以太坊 #返佣 #币圈",
+    "url": "https://x.com/cfsq143/status/2133535933068677362",
+    "permalink": "https://x.com/cfsq143/status/2133535933068677362",
+    "author": "cfsq143",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133527316492107868": {
+   "date": "2026-12-17",
+   "summary": "目前已囤0.9152BNB\n$XRP  $KITE  现货交易赛开始了\n18点开始，记得先去点参与\nXRP/USDC\nKITE/USDT\n二选一别刷错了\n\n相当于拿手续费换BNB\n1000名以后安交易",
+   "reason": "Trading competition commentary with hand-fee math; no concrete reward stated, only pool splitting by rank.",
+   "project": "",
+   "tier": "cash",
+   "amount": "0.9152BNB",
+   "post": {
+    "id": "x_2133527316492107868",
+    "title": "目前已囤0.9152BNB\n$XRP  $KITE  现货交易赛开始了\n18点开始，记得先去点参与\nXRP/USDC\nKITE/USDT\n二选一别刷错了\n\n相当于拿手续费换BNB\n1000名以后安交易",
+    "body": "目前已囤0.9152BNB\n$XRP  $KITE  现货交易赛开始了\n18点开始，记得先去点参与\nXRP/USDC\nKITE/USDT\n二选一别刷错了\n\n相当于拿手续费换BNB\n1000名以后安交易量平分奖池\n现货500交易量\n251一买一卖也就0.5U左右的手续费\n\n最近的2个低保\n单号奖励0.31U\n被反撸了\n我只是刷习惯了\n相当于拿手续费换BNB\n\n1000的交易量\n手续费大概1*0.75=0.75U\n减去返佣的话\n就是0.75*0.6=0.45U\n\n混个低保就行了\n交易赛排名有风险\n容易被反撸，参与需慎重\n记得打开BNB手续费折扣\n可以打7.5折\n拿到奖励还是继续换成BNB，慢慢屯",
+    "url": "https://x.com/happyhaha0302/status/2133527316492107868",
+    "permalink": "https://x.com/happyhaha0302/status/2133527316492107868",
+    "author": "happyhaha0302",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133523070556213341": {
+   "date": "2026-12-17",
+   "summary": "WEEX WWFC 2026: 500M USDT prize pool for trading/team leaderboard, 12/3–12/23.",
+   "reason": "Trading competition with prize pool, not a fixed per-user reward; leaderboard-based prize split, not 'cash'.",
+   "project": "weex",
+   "tier": "cash",
+   "amount": "1,000 BTC",
+   "post": {
+    "id": "x_2133523070556213341",
+    "title": "WEEX 这届 WWFC 2026，最高 500 万 USDT 奖池，活动玩法还挺丰富的，自己参赛或者拉上朋友组队都可以。\n\n这次比赛主要分为个人赛和团队赛：\n\n个人赛：设有交易量榜和盈亏榜，喜欢自己",
+    "body": "WEEX 这届 WWFC 2026，最高 500 万 USDT 奖池，活动玩法还挺丰富的，自己参赛或者拉上朋友组队都可以。\n\n这次比赛主要分为个人赛和团队赛：\n\n个人赛：设有交易量榜和盈亏榜，喜欢自己研究行情、独立交易的，可以冲个人排名。\n\n团队赛：可以邀请朋友一起组队，团队也有独立的排名和奖励。\n\n比较不错的是，个人和团队成绩分开统计，符合条件的话，两边奖励都能拿，不会冲突。\n\n除了排行榜，这次还有神秘盲盒福利。报名就能领 1 个，完成指定任务还能继续攒。盲盒分为标准、高级、尊享三档，抽取次数越多等级越高，攒够 9 个还能十连抽。已经报名的朋友记得去任务页面看看，别只顾着冲榜，把额外奖励给漏了。\n\n再补充一个大家比较关心的信息：WEEX 安全吗？\n\nWEEX 官网有公开的储备金证明页面，展示了 1:1 储备机制、1,000 BTC 保护基金，以及对应的钱包地址和验证入口，感兴趣的可以自己查阅、核对链上记录。\n\n储备金证明：https://t.co/2h14kV4tgQ\n\n📅主赛时间：12 月 3 日—12 月 23 日\n\n500 万 USDT 奖池，个人能打，团队也能打，玩法还是比较灵活的。\n\n已经参赛的朋友现在排到第几了？盲盒又开出了什么好东西？评论区交流一下 👀\n\n👉 参与 WEEX WWFC 2026：\nhttps://t.co/BrhXpNSptp\n\n做合约，来 WEEX 💛\n\n#WEEX #WWFC2026 #交易赛",
+    "url": "https://x.com/RealAlphaPaw/status/2133523070556213341",
+    "permalink": "https://x.com/RealAlphaPaw/status/2133523070556213341",
+    "author": "RealAlphaPaw",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.weex.com/zh-CN/proof-of-reserves",
+     "https://app.sensor.weex.tech:8106/t/Lr2?vipCode=ckny&qrType=activity"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133520074611065179": {
+   "date": "2026-12-17",
+   "summary": "WEEX WWFC 2026: 500M USDT pool, individual & team trading leaderboards, 12/3–12/23.",
+   "reason": "Trading competition with prize pool split by leaderboard rank, not a fixed per-user reward.",
+   "project": "weex",
+   "tier": "cash",
+   "amount": "1,000 BTC",
+   "post": {
+    "id": "x_2133520074611065179",
+    "title": "兄弟们，WEEX WWFC 2026 正在进行中，这次交易赛总奖池高达 500 万 USDT，喜欢合约交易的朋友可以关注一下。\n\n活动分为个人赛和团队赛，个人可以独立参赛，也可以邀请朋友一起组队。个人",
+    "body": "兄弟们，WEEX WWFC 2026 正在进行中，这次交易赛总奖池高达 500 万 USDT，喜欢合约交易的朋友可以关注一下。\n\n活动分为个人赛和团队赛，个人可以独立参赛，也可以邀请朋友一起组队。个人赛看交易量和盈亏表现，团队赛也有独立榜单，两边成绩分别统计，符合活动规则还有机会同时获得奖励。\n\n这次还有一个比较有意思的玩法，就是神秘盲盒。报名可以拿到 1 个，完成活动任务还能继续领取。盲盒分为标准、高级和尊享三档，抽取次数达到要求还可以升级，9 个盲盒可以一次十连抽。\n\n至于大家关心的平台资产保障，WEEX 官网也公开了储备金证明，介绍 1:1 储备机制和 1,000 BTC 保护基金，相关信息可以自行查看和核验。\n\n官方储备金页面：https://t.co/ot7DJ7mEUh\n\n比赛时间：12 月 3 日—12 月 23 日\n\n比赛已经开始，想参加的朋友可以了解一下规则，别忘了还有盲盒任务可以完 成。\n\n参与 WEEX WWFC 2026 交易赛\n\n👉 活动入口：https://t.co/yR23uhds0L\n\n做合约，来 WEEX 💛\n\n#WEEX #WWFC2026 #交易赛",
+    "url": "https://x.com/bixiaochao/status/2133520074611065179",
+    "permalink": "https://x.com/bixiaochao/status/2133520074611065179",
+    "author": "bixiaochao",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.weex.com/zh-CN/proof-of-reserves",
+     "https://app.sensor.weex.tech:8106/t/Lr2?vipCode=9nmpd&qrType=activity"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133542989532381619": {
+   "date": "2026-12-17",
+   "summary": "INK Foundation 2027 Q1 TGE roadmap; no live airdrop tasks or claim date yet.",
+   "reason": "Speculative airdrop potential; no live tasks, no concrete steps, no claim date — only 2027 Q1 TGE roadmap announcement.",
+   "project": "ink",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133542989532381619",
+    "title": "🔥等了这么久，INK终于有动静了？\n\n兄弟们，准备好迎接福报了吗？\n\nINK Foundation正式放出2027年路线预览，目标是在2027年第一季度上线。\n\n这次不只是画饼，代币经济模型也终于有了",
+    "body": "🔥等了这么久，INK终于有动静了？\n\n兄弟们，准备好迎接福报了吗？\n\nINK Foundation正式放出2027年路线预览，目标是在2027年第一季度上线。\n\n这次不只是画饼，代币经济模型也终于有了初步信息：\n\n📌INK代币信息\n\n•总供应量：1,0亿枚\n•生态分配：50%\n•网络发展：37%\n•团队：10%\n•公开销售：3%\n\n另外Payword已成为首个合作伙伴，生态合作名单包括Tydro、Nado、Kraken Pro、xStocks。\n\n说实话，之前一直在关注Ink生态，这次总算看到实质性进展了。\n\n但接下来更值得关注的是：\n\n1️⃣ TGE具体时间和规则\n2️⃣早期生态用户有没有空投机会\n3️⃣积分、交互和贡献如何计算\n4️⃣代币上线后的实际价值捕获\n\n2027年Q1，Ink要来了！\n\n一路交互到现在，终于快到开奖时刻了！\n\n兄弟们，你们还在坚持吗？\n\n#Ink #TGE #Web3",
+    "url": "https://x.com/faith_wqfg/status/2133542989532381619",
+    "permalink": "https://x.com/faith_wqfg/status/2133542989532381619",
+    "author": "faith_wqfg",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133539344510230687": {
+   "date": "2026-12-17",
+   "summary": "⚡️ 友友们， $INK 把 50% 的代币留给了生态，这是 L2 里很少见的一手明牌。\n\n大多数 L2 的生态分配停在 10% 上下，Ink 直接拉到 50%，总量 10 亿枚，5 亿枚划给生态，3",
+   "reason": "Speculative airdrop potential with no concrete live tasks or stated reward amounts; TGE in 2027 Q1 is future-dated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133539344510230687",
+    "title": "⚡️ 友友们， $INK 把 50% 的代币留给了生态，这是 L2 里很少见的一手明牌。\n\n大多数 L2 的生态分配停在 10% 上下，Ink 直接拉到 50%，总量 10 亿枚，5 亿枚划给生态，3",
+    "body": "⚡️ 友友们， $INK 把 50% 的代币留给了生态，这是 L2 里很少见的一手明牌。\n\n大多数 L2 的生态分配停在 10% 上下，Ink 直接拉到 50%，总量 10 亿枚，5 亿枚划给生态，3% 留给公开销售，生态池是公售的 16 倍以上。\n\n官方点名了 Nado、Tydro、Kraken Pro、xStocks、Tether 和社区，方向很明确：不是把币卖给二级市场，是把筹码塞回用链的人手里。\n\n链上已经有真实体量，Nado 的合约累计成交超过 1180 亿美元，Tydro 的存款规模 11 亿美元级别，代币还没发，产品先跑出了真实体量。 这跟先画空投预期、再补产品的通用 L2 剧本是两条路。\n\nInk 真正的定位，是给 Kraken 体系内的借贷、衍生品和代币化股票做链上结算层，生态分配高，是因为它需要把流动性留在自己的闭环里。\n\n2027 Q1 TGE 已有明确时间预期。比起盲目交互，更重要的是找到真正有生态价值的参与方式。我会继续关注 Nado 的交易活动、Tydro 的借贷生态，以及后续 NFT 和其他应用有没有新的激励安排。\n\nKraken 背书，加上已经有一定规模的链上应用，接下来的生态季值得持续跟进。这次准备认真参与一下。 @inkonchain",
+    "url": "https://x.com/0x10Me/status/2133539344510230687",
+    "permalink": "https://x.com/0x10Me/status/2133539344510230687",
+    "author": "0x10Me",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -11275,8 +11742,8 @@
   },
   "mexc.com": {
    "status": "unclear",
-   "evidence": "Excerpts contain UI strings and generic language about country restrictions, but no explicit country list or Nigeria mention found. (mexc.com)",
-   "checked": "2026-12-14"
+   "evidence": "Excerpts contain event rules and technical code but no geographic restrictions or Nigeria support information. (mexc.com)",
+   "checked": "2026-12-17"
   },
   "web.app": {
    "status": "unclear",
@@ -11581,6 +12048,16 @@
   "railway.app": {
    "status": "unclear",
    "evidence": "couldn't read railway.app's terms — check manually",
+   "checked": "2026-12-17"
+  },
+  "bybitglobal.com": {
+   "status": "unclear",
+   "evidence": "Heading 'Restricted Countries' shown but no list provided in excerpts. (bybitglobal.com)",
+   "checked": "2026-12-17"
+  },
+  "rarelist.io": {
+   "status": "unclear",
+   "evidence": "couldn't read rarelist.io's terms — check manually",
    "checked": "2026-12-17"
   }
  },
