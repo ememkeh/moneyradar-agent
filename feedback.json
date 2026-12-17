@@ -2401,6 +2401,55 @@
    "project": "surgence",
    "summary": "Winterdrop live: connect X, register, complete door tasks for hidden prize entries.",
    "date": "2026-12-16"
+  },
+  "x_2133392992081965329": {
+   "author": "kucoincom",
+   "source": "x",
+   "project": "kucoin",
+   "summary": "KuCoin: trade futures, earn Futures Points redeemable for cash before year-end reset.",
+   "date": "2026-12-17"
+  },
+  "x_2133382037193027689": {
+   "author": "GateFutures",
+   "source": "x",
+   "project": "gate",
+   "summary": "Gate referral: invite friend to trade, earn cash + bonus up to 600 USDT; friend 100% wins crypto reward.",
+   "date": "2026-12-17"
+  },
+  "x_2133352898197360641": {
+   "author": "baiyazhong",
+   "source": "x",
+   "project": "bitgetwallet",
+   "summary": "Bitget Wallet Card: spend in chosen category (AI, food, ride, retail), earn 10% + 3% = max 13% cashback; $5 per referral.",
+   "date": "2026-12-17"
+  },
+  "x_2133421400405024873": {
+   "author": "8Million_Crypto",
+   "source": "x",
+   "project": "bybit",
+   "summary": "Bybit: 8-year anniversary (8 pts/week = pool share), Stock Buzz AI trading (top 500k USDT), referral top 200 (25k USDT share), code 8Million for 33% fees.",
+   "date": "2026-12-17"
+  },
+  "x_2133418551822492051": {
+   "author": "Minted_labs",
+   "source": "x",
+   "project": "kototrade",
+   "summary": "KotoTrade × Monochrome: trade, earn 50% fee rebate + points (until 1/17). Referral signup 50% cashback.",
+   "date": "2026-12-17"
+  },
+  "x_2133348794616148436": {
+   "author": "web3musnow",
+   "source": "x",
+   "project": "usd8",
+   "summary": "USD8: post daily tweets with #USD8 hashtag, submit link weekly for token airdrop.",
+   "date": "2026-12-17"
+  },
+  "x_2133354448499933441": {
+   "author": "OGlamozda",
+   "source": "x",
+   "project": "kraken",
+   "summary": "Sign up Kraken Pro, claim 500 Ink Points daily free until TGE.",
+   "date": "2026-12-17"
   }
  },
  "likes": [
@@ -2445,7 +2494,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 0.993709
+  "2026-12": 1.110491
  },
  "stats": {
   "2026-11-26": {
@@ -2594,6 +2643,13 @@
    "runs": 36,
    "ai": 0.405187,
    "tweets": 778
+  },
+  "2026-12-17": {
+   "alerts": 7,
+   "scanned": 252,
+   "runs": 1,
+   "ai": 0.116782,
+   "tweets": 202
   }
  },
  "history": [
@@ -3309,6 +3365,34 @@
   "netlify.app": {
    "created": "2018-05-08",
    "checked": "2026-12-16"
+  },
+  "eligibility.cfd": {
+   "created": null,
+   "checked": "2026-12-17"
+  },
+  "mountain-cashmere.cfd": {
+   "created": "2026-12-16",
+   "checked": "2026-12-17"
+  },
+  "jumper.exchange": {
+   "created": null,
+   "checked": "2026-12-17"
+  },
+  "usd8.ai": {
+   "created": "2026-08-11",
+   "checked": "2026-12-17"
+  },
+  "bgw.live": {
+   "created": "2025-01-16",
+   "checked": "2026-12-17"
+  },
+  "twimg.com": {
+   "created": "2008-09-22",
+   "checked": "2026-12-17"
+  },
+  "koto.trade": {
+   "created": "2026-05-21",
+   "checked": "2026-12-17"
   }
  },
  "commands_version": 6,
@@ -3316,8 +3400,8 @@
   "kucoincom": {
    "up": 0,
    "down": 0,
-   "alerts": 6,
-   "last": "2026-12-16"
+   "alerts": 7,
+   "last": "2026-12-17"
   },
   "zoomexofficial": {
    "up": 0,
@@ -3334,8 +3418,8 @@
   "gatefutures": {
    "up": 0,
    "down": 0,
-   "alerts": 2,
-   "last": "2026-12-15"
+   "alerts": 3,
+   "last": "2026-12-17"
   },
   "singo_io": {
    "up": 0,
@@ -4956,6 +5040,36 @@
    "down": 0,
    "alerts": 1,
    "last": "2026-12-16"
+  },
+  "baiyazhong": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "8million_crypto": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "minted_labs": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "web3musnow": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "oglamozda": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
   }
  },
  "watched": [],
@@ -8981,6 +9095,722 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2133396685657428155": {
+   "date": "2026-12-17",
+   "summary": "AlphaX Rewards Hub currently has limited-time and weekly tasks\n\nLimited-time:\n- Invite friends: 600 ",
+   "reason": "Position Vouchers are trading credits, not cash withdrawals; requires trading activity and deposit of own funds.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$30,000.00",
+   "post": {
+    "id": "x_2133396685657428155",
+    "title": "AlphaX Rewards Hub currently has limited-time and weekly tasks\n\nLimited-time:\n- Invite friends: 600 ",
+    "body": "AlphaX Rewards Hub currently has limited-time and weekly tasks\n\nLimited-time:\n- Invite friends: 600 USDT Position Voucher per successful referral (up to 50 friends) → up to 30,000 USDT\n- Flexible Savings: 5% APY on USDT with no lock-up — put idle funds to work\n- Bind X + Follow + Share: 100 USDT Position Voucher\n\nWeekly Futures:\n- Trading Days: ≥200 USDT daily volume\n 1 day: 100 | 3 days: 300 | 5 days: 500 | 7 days: 1,000 USDT voucher\n\n- PnL challenge:\n ≥10 → 10 | ≥100 → 50 | ≥500 → 300 | ≥3k → 1,000 | ≥10k → 5,000 | ≥30k → 10,000 USDT voucher\n\nPosition Vouchers can be used for real futures trading\n\nLink: https://t.co/R9gGEIXnHp\n\n@AlphaX_DEX ZERO FEE - Absolute 0 fees across crypto & TradFi markets",
+    "url": "https://x.com/catinat25/status/2133396685657428155",
+    "permalink": "https://x.com/catinat25/status/2133396685657428155",
+    "author": "catinat25",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://alphax.com/en/activity/reward-center"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133381730757185913": {
+   "date": "2026-12-17",
+   "summary": "🔥 Who’ll copy your next trade?\n📢 Gate’s 10th Lead Trader recruitment round is open with 37,000 USDT ",
+   "reason": "Pool of 37,000 USDT split among winners; rewards depend on trading performance and recruitment, not guaranteed per user.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$37,000.00",
+   "post": {
+    "id": "x_2133381730757185913",
+    "title": "🔥 Who’ll copy your next trade?\n📢 Gate’s 10th Lead Trader recruitment round is open with 37,000 USDT ",
+    "body": "🔥 Who’ll copy your next trade?\n📢 Gate’s 10th Lead Trader recruitment round is open with 37,000 USDT in rewards!\n\n🏆 Switch to Gate, keep your tier and get a chance to earn up to 500 USDT.\n🎁 Qualify as a first-time Lead Trader to earn 100 USDT. Complete the futures and CFD lead trading tasks for another 220 USDT.\n🧑‍🤝‍🧑 Invite friends to copy trades for a share of 5,000 USDT.\n\n👉 Sign up now https://t.co/OP5Y8jP9F8",
+    "url": "https://x.com/Gate_Launch/status/2133381730757185913",
+    "permalink": "https://x.com/Gate_Launch/status/2133381730757185913",
+    "author": "Gate_Launch",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://gate.onelink.me/7pdk/a96f1a3b2e6afe35"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133351468895985838": {
+   "date": "2026-12-17",
+   "summary": "🚨Bitget Offer Alert! 🚨\n\nWant to earn a massive deposit bonus? Bitget is offering up to 30,000 USDT i",
+   "reason": "Deposit bonus requires meeting trading volume thresholds; user's own capital at risk and reward amount varies by tier.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$30,000.00",
+   "post": {
+    "id": "x_2133351468895985838",
+    "title": "🚨Bitget Offer Alert! 🚨\n\nWant to earn a massive deposit bonus? Bitget is offering up to 30,000 USDT i",
+    "body": "🚨Bitget Offer Alert! 🚨\n\nWant to earn a massive deposit bonus? Bitget is offering up to 30,000 USDT in rewards. 💸💸💸\n\n👌Just sign up via the link, make your net deposit, and meet the trading volume requirements to qualify for your tier.\n\n👉 Get started here:  https://t.co/6fj0dhnnyX\n\n📌 UK viewers: Promotional crypto offers are restricted in your region, so these links are disabled.\n\n🔔 EU Viewers: Crypto Disclaimer 🔔Please read before clicking Exchange Links: https://t.co/NMXFF1JCrG \n\n⚠️ Crypto trading involves risks. Do your own research before using any exchange. #Bitget #CryptoBonus #USDT #Trading #AD",
+    "url": "https://x.com/CheekyCrypto/status/2133351468895985838",
+    "permalink": "https://x.com/CheekyCrypto/status/2133351468895985838",
+    "author": "CheekyCrypto",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://partner.bitget.com/bg/CheekyCrypto30k",
+     "https://cheekycrypto.medium.com/eu-viewers-crypto-disclaimer-35c4bd0bf00b"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133337604112482616": {
+   "date": "2026-12-17",
+   "summary": "🚀 https://t.co/cBCB0k2N2q (GNOT) Airdrop+ is live on MEXC!\n\nA total of 1,351,500 GNOT + 20,000 USDT ",
+   "reason": "Pool-based reward split across participants; deposit required for base claim.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$20,000.00",
+   "post": {
+    "id": "x_2133337604112482616",
+    "title": "🚀 https://t.co/cBCB0k2N2q (GNOT) Airdrop+ is live on MEXC!\n\nA total of 1,351,500 GNOT + 20,000 USDT ",
+    "body": "🚀 https://t.co/cBCB0k2N2q (GNOT) Airdrop+ is live on MEXC!\n\nA total of 1,351,500 GNOT + 20,000 USDT is up for grabs.\n\n🎁 Deposit $100 or 5,000 GNOT to claim 160 GNOT.\n📈 Complete Spot or Futures trading tasks to share additional rewards.\n🔥 New users can also compete for a share of 10,000 USDT in Futures bonuses.\n\n📅 Campaign ends December 20.\n\nJoin Now🔥",
+    "url": "https://x.com/CryptoMas_2024/status/2133337604112482616",
+    "permalink": "https://x.com/CryptoMas_2024/status/2133337604112482616",
+    "author": "CryptoMas_2024",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://Gno.land"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133337411593932889": {
+   "date": "2026-12-17",
+   "summary": "Cashmere Labs is opening its $CSM eligibility checker on December 17.\n\n33.3M tokens are reserved for",
+   "reason": "Future announcement; checker opens December 17, claims at TGE—not live yet.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133337411593932889",
+    "title": "Cashmere Labs is opening its $CSM eligibility checker on December 17.\n\n33.3M tokens are reserved for",
+    "body": "Cashmere Labs is opening its $CSM eligibility checker on December 17.\n\n33.3M tokens are reserved for the community airdrop, with the first claim opening at TGE\n\nhttps://t.co/mFc12Qtrgi",
+    "url": "https://x.com/SeekeerHodl/status/2133337411593932889",
+    "permalink": "https://x.com/SeekeerHodl/status/2133337411593932889",
+    "author": "SeekeerHodl",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://mountain.eligibility.cfd"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133325307772076490": {
+   "date": "2026-12-17",
+   "summary": "Noticed the $AGE eligibility checker today.\n\nThe requirements are listed on the event page.\n\nCA: 0x5",
+   "reason": "Vague eligibility check post with no concrete steps, reward amount, or distribution details.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133325307772076490",
+    "title": "Noticed the $AGE eligibility checker today.\n\nThe requirements are listed on the event page.\n\nCA: 0x5",
+    "body": "Noticed the $AGE eligibility checker today.\n\nThe requirements are listed on the event page.\n\nCA: 0x5733507868F46D96907132F98431DCeEf67c69CC\nhttps://t.co/PELXZsRvPP",
+    "url": "https://x.com/karen0321554034/status/2133325307772076490",
+    "permalink": "https://x.com/karen0321554034/status/2133325307772076490",
+    "author": "karen0321554034",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://main-dex-giveaway-chain-j7w.netlify.app/claim?contract=0x5733507868F46D96907132F98431DCeEf67c69CC&cfg=giveaway&pid=hgIAK"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133324923951038661": {
+   "date": "2026-12-17",
+   "summary": "The $AGE holder event has an eligibility checker.\n\nRequirements and details:\n\nCA: 0x5733507868F46D96",
+   "reason": "Vague eligibility check post with no concrete steps, reward amount, or distribution details.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133324923951038661",
+    "title": "The $AGE holder event has an eligibility checker.\n\nRequirements and details:\n\nCA: 0x5733507868F46D96",
+    "body": "The $AGE holder event has an eligibility checker.\n\nRequirements and details:\n\nCA: 0x5733507868F46D96907132F98431DCeEf67c69CC\nhttps://t.co/5Rh3j7Ou8E",
+    "url": "https://x.com/karen0321554034/status/2133324923951038661",
+    "permalink": "https://x.com/karen0321554034/status/2133324923951038661",
+    "author": "karen0321554034",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://main-dex-giveaway-chain-j7w.netlify.app/claim?contract=0x5733507868F46D96907132F98431DCeEf67c69CC&cfg=giveaway&pid=moKnh"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133324541749555435": {
+   "date": "2026-12-17",
+   "summary": "Had a look at the $AMC eligibility checker.\n\nRead the event terms alongside it.\n\nCA: 0xE0514A254B465",
+   "reason": "Vague eligibility check post with no concrete steps, reward amount, or distribution details.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133324541749555435",
+    "title": "Had a look at the $AMC eligibility checker.\n\nRead the event terms alongside it.\n\nCA: 0xE0514A254B465",
+    "body": "Had a look at the $AMC eligibility checker.\n\nRead the event terms alongside it.\n\nCA: 0xE0514A254B465C8c804F77230FB1059f84b21E18\nhttps://t.co/PnWqVo7fdy",
+    "url": "https://x.com/karen0321554034/status/2133324541749555435",
+    "permalink": "https://x.com/karen0321554034/status/2133324541749555435",
+    "author": "karen0321554034",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://main-dex-giveaway-chain-j7w.netlify.app/claim?contract=0xE0514A254B465C8c804F77230FB1059f84b21E18&cfg=giveaway&pid=tiwIr"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133323984351432738": {
+   "date": "2026-12-17",
+   "summary": "Just checked the $TAO holder page.\n\nThe eligibility checker is available.\n\nCA: 0xf3081494B87e8D5fb79",
+   "reason": "Vague eligibility check post with no concrete steps, reward amount, or distribution details.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133323984351432738",
+    "title": "Just checked the $TAO holder page.\n\nThe eligibility checker is available.\n\nCA: 0xf3081494B87e8D5fb79",
+    "body": "Just checked the $TAO holder page.\n\nThe eligibility checker is available.\n\nCA: 0xf3081494B87e8D5fb7960f066E931D1D0e6E3d67\nhttps://t.co/i1K8NCaYFr",
+    "url": "https://x.com/karen0321554034/status/2133323984351432738",
+    "permalink": "https://x.com/karen0321554034/status/2133323984351432738",
+    "author": "karen0321554034",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://main-dex-giveaway-chain-j7w.netlify.app/claim?contract=0xf3081494B87e8D5fb7960f066E931D1D0e6E3d67&cfg=giveaway&pid=p3mxE"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133323695573880850": {
+   "date": "2026-12-17",
+   "summary": "Just checked the $GME holder page.\n\nThe eligibility checker is available.\n\nCA: 0xEF67e3064bEf1a27e81",
+   "reason": "Vague eligibility check post with no concrete steps, reward amount, or distribution details.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133323695573880850",
+    "title": "Just checked the $GME holder page.\n\nThe eligibility checker is available.\n\nCA: 0xEF67e3064bEf1a27e81",
+    "body": "Just checked the $GME holder page.\n\nThe eligibility checker is available.\n\nCA: 0xEF67e3064bEf1a27e81925eC7132f23E533bd5f6\nhttps://t.co/oPLQuarver",
+    "url": "https://x.com/EPatience55038/status/2133323695573880850",
+    "permalink": "https://x.com/EPatience55038/status/2133323695573880850",
+    "author": "EPatience55038",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://main-dex-giveaway-chain-j7w.netlify.app/claim?contract=0xEF67e3064bEf1a27e81925eC7132f23E533bd5f6&cfg=giveaway&pid=xqDea"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133320117127720971": {
+   "date": "2026-12-17",
+   "summary": "CT 👀\n\nThe $BULL eligibility checker is live.\n\nRequirements are on the page.\n\nCA: 0x49bac47750F3dCdBa",
+   "reason": "Vague eligibility check post with no concrete steps, reward amount, or distribution details.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133320117127720971",
+    "title": "CT 👀\n\nThe $BULL eligibility checker is live.\n\nRequirements are on the page.\n\nCA: 0x49bac47750F3dCdBa",
+    "body": "CT 👀\n\nThe $BULL eligibility checker is live.\n\nRequirements are on the page.\n\nCA: 0x49bac47750F3dCdBa49350B5D74fd399e90f97C6\nhttps://t.co/WNOb6GHzzs",
+    "url": "https://x.com/imfsy95231264/status/2133320117127720971",
+    "permalink": "https://x.com/imfsy95231264/status/2133320117127720971",
+    "author": "imfsy95231264",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://main-dex-giveaway-chain-p8v.netlify.app/claim?contract=0x49bac47750F3dCdBa49350B5D74fd399e90f97C6&cfg=giveaway&pid=Il0xA"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133319110847336745": {
+   "date": "2026-12-17",
+   "summary": "Had a look at the $BULL eligibility checker.\n\nRead the event terms alongside it.\n\nCA: 0x49bac47750F3",
+   "reason": "Vague eligibility check post with no concrete steps, reward amount, or distribution details.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133319110847336745",
+    "title": "Had a look at the $BULL eligibility checker.\n\nRead the event terms alongside it.\n\nCA: 0x49bac47750F3",
+    "body": "Had a look at the $BULL eligibility checker.\n\nRead the event terms alongside it.\n\nCA: 0x49bac47750F3dCdBa49350B5D74fd399e90f97C6\nhttps://t.co/dXNLXHzedB",
+    "url": "https://x.com/karen0321554034/status/2133319110847336745",
+    "permalink": "https://x.com/karen0321554034/status/2133319110847336745",
+    "author": "karen0321554034",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://main-dex-giveaway-chain-p8v.netlify.app/claim?contract=0x49bac47750F3dCdBa49350B5D74fd399e90f97C6&cfg=giveaway&pid=GorDV"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133315313999712409": {
+   "date": "2026-12-17",
+   "summary": "Noticed the $ANSEM eligibility checker today.\n\nThe requirements are listed on the event page.\n\nCA: 0",
+   "reason": "Vague eligibility check post with no concrete steps, reward amount, or distribution details.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133315313999712409",
+    "title": "Noticed the $ANSEM eligibility checker today.\n\nThe requirements are listed on the event page.\n\nCA: 0",
+    "body": "Noticed the $ANSEM eligibility checker today.\n\nThe requirements are listed on the event page.\n\nCA: 0x521934eA44568164cd3A578E5823DBa0dE700880\nhttps://t.co/eAK4UUG0z8",
+    "url": "https://x.com/AnnelieseS3534/status/2133315313999712409",
+    "permalink": "https://x.com/AnnelieseS3534/status/2133315313999712409",
+    "author": "AnnelieseS3534",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://main-dex-giveaway-chain-p8v.netlify.app/claim?contract=0x521934eA44568164cd3A578E5823DBa0dE700880&cfg=giveaway&pid=7cKbu"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133313873247863158": {
+   "date": "2026-12-17",
+   "summary": "Noticed the $PONS eligibility checker today.\n\nThe requirements are listed on the event page.\n\nCA: 0x",
+   "reason": "Vague eligibility check post with no concrete steps, reward amount, or distribution details.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133313873247863158",
+    "title": "Noticed the $PONS eligibility checker today.\n\nThe requirements are listed on the event page.\n\nCA: 0x",
+    "body": "Noticed the $PONS eligibility checker today.\n\nThe requirements are listed on the event page.\n\nCA: 0x39dBED3a2bd333467115dE45665cC57F813C4571\nhttps://t.co/AvZYrPfOJy",
+    "url": "https://x.com/EPatience55038/status/2133313873247863158",
+    "permalink": "https://x.com/EPatience55038/status/2133313873247863158",
+    "author": "EPatience55038",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://main-dex-giveaway-chain-p8v.netlify.app/claim?contract=0x39dBED3a2bd333467115dE45665cC57F813C4571&cfg=giveaway&pid=R82HQ"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133312038453829785": {
+   "date": "2026-12-17",
+   "summary": "Noticed the $TAO eligibility checker today.\n\nThe requirements are listed on the event page.\n\nCA: 0xf",
+   "reason": "Vague eligibility check post with no concrete steps, reward amount, or distribution details.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133312038453829785",
+    "title": "Noticed the $TAO eligibility checker today.\n\nThe requirements are listed on the event page.\n\nCA: 0xf",
+    "body": "Noticed the $TAO eligibility checker today.\n\nThe requirements are listed on the event page.\n\nCA: 0xf3081494B87e8D5fb7960f066E931D1D0e6E3d67\nhttps://t.co/XDV4JBNXnU",
+    "url": "https://x.com/EPatience55038/status/2133312038453829785",
+    "permalink": "https://x.com/EPatience55038/status/2133312038453829785",
+    "author": "EPatience55038",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://main-dex-giveaway-chain-p8v.netlify.app/claim?contract=0xf3081494B87e8D5fb7960f066E931D1D0e6E3d67&cfg=giveaway&pid=ULvZY"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133311911030931634": {
+   "date": "2026-12-17",
+   "summary": "Had a look at the $ANSEM eligibility checker.\n\nRead the event terms alongside it.\n\nCA: 0x521934eA445",
+   "reason": "Personal commentary on an eligibility checker with no concrete steps or reward stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133311911030931634",
+    "title": "Had a look at the $ANSEM eligibility checker.\n\nRead the event terms alongside it.\n\nCA: 0x521934eA445",
+    "body": "Had a look at the $ANSEM eligibility checker.\n\nRead the event terms alongside it.\n\nCA: 0x521934eA44568164cd3A578E5823DBa0dE700880\nhttps://t.co/bXtfdNjRgR",
+    "url": "https://x.com/karen0321554034/status/2133311911030931634",
+    "permalink": "https://x.com/karen0321554034/status/2133311911030931634",
+    "author": "karen0321554034",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://main-dex-giveaway-chain-p8v.netlify.app/claim?contract=0x521934eA44568164cd3A578E5823DBa0dE700880&cfg=giveaway&pid=Jl1DH"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133311487934664771": {
+   "date": "2026-12-17",
+   "summary": "CT 👀\n\nThe $TAO eligibility checker is live.\n\nRequirements are on the page.\n\nCA: 0xf3081494B87e8D5fb7",
+   "reason": "Personal commentary on an eligibility checker with no concrete steps or reward stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133311487934664771",
+    "title": "CT 👀\n\nThe $TAO eligibility checker is live.\n\nRequirements are on the page.\n\nCA: 0xf3081494B87e8D5fb7",
+    "body": "CT 👀\n\nThe $TAO eligibility checker is live.\n\nRequirements are on the page.\n\nCA: 0xf3081494B87e8D5fb7960f066E931D1D0e6E3d67\nhttps://t.co/gTqAuEzBjl",
+    "url": "https://x.com/imfsy95231264/status/2133311487934664771",
+    "permalink": "https://x.com/imfsy95231264/status/2133311487934664771",
+    "author": "imfsy95231264",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://main-dex-giveaway-chain-p8v.netlify.app/claim?contract=0xf3081494B87e8D5fb7960f066E931D1D0e6E3d67&cfg=giveaway&pid=qjY2W"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133308632720957736": {
+   "date": "2026-12-17",
+   "summary": "Just checked the $SANTA holder page.\n\nThe eligibility checker is available.\n\nCA: 0x47488b3FBaD81Ab6b",
+   "reason": "Personal commentary on an eligibility checker with no concrete steps or reward stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$6.00",
+   "post": {
+    "id": "x_2133308632720957736",
+    "title": "Just checked the $SANTA holder page.\n\nThe eligibility checker is available.\n\nCA: 0x47488b3FBaD81Ab6b",
+    "body": "Just checked the $SANTA holder page.\n\nThe eligibility checker is available.\n\nCA: 0x47488b3FBaD81Ab6b7dAe0151EE1f3E274776957\nhttps://t.co/gbFfCjim6U",
+    "url": "https://x.com/AnnelieseS3534/status/2133308632720957736",
+    "permalink": "https://x.com/AnnelieseS3534/status/2133308632720957736",
+    "author": "AnnelieseS3534",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://main-dex-giveaway-chain-p8v.netlify.app/claim?contract=0x47488b3FBaD81Ab6b7dAe0151EE1f3E274776957&cfg=giveaway&pid=HroBe"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133308620934664413": {
+   "date": "2026-12-17",
+   "summary": "Had a look at the $BULL eligibility checker.\n\nRead the event terms alongside it.\n\nCA: 0x49bac47750F3",
+   "reason": "Personal commentary on an eligibility checker with no concrete steps or reward stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133308620934664413",
+    "title": "Had a look at the $BULL eligibility checker.\n\nRead the event terms alongside it.\n\nCA: 0x49bac47750F3",
+    "body": "Had a look at the $BULL eligibility checker.\n\nRead the event terms alongside it.\n\nCA: 0x49bac47750F3dCdBa49350B5D74fd399e90f97C6\nhttps://t.co/GqDaKXGaBA",
+    "url": "https://x.com/imfsy95231264/status/2133308620934664413",
+    "permalink": "https://x.com/imfsy95231264/status/2133308620934664413",
+    "author": "imfsy95231264",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://main-dex-giveaway-chain-p8v.netlify.app/claim?contract=0x49bac47750F3dCdBa49350B5D74fd399e90f97C6&cfg=giveaway&pid=LRxFX"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133308352419561499": {
+   "date": "2026-12-17",
+   "summary": "Had a look at the $AMC eligibility checker.\n\nRead the event terms alongside it.\n\nCA: 0xE0514A254B465",
+   "reason": "Personal commentary on an eligibility checker with no concrete steps or reward stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133308352419561499",
+    "title": "Had a look at the $AMC eligibility checker.\n\nRead the event terms alongside it.\n\nCA: 0xE0514A254B465",
+    "body": "Had a look at the $AMC eligibility checker.\n\nRead the event terms alongside it.\n\nCA: 0xE0514A254B465C8c804F77230FB1059f84b21E18\nhttps://t.co/qyfeGhua0N",
+    "url": "https://x.com/imfsy95231264/status/2133308352419561499",
+    "permalink": "https://x.com/imfsy95231264/status/2133308352419561499",
+    "author": "imfsy95231264",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://main-dex-giveaway-chain-p8v.netlify.app/claim?contract=0xE0514A254B465C8c804F77230FB1059f84b21E18&cfg=giveaway&pid=3rGjL"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133307921836757283": {
+   "date": "2026-12-17",
+   "summary": "Noticed the $SANTA eligibility checker today.\n\nThe requirements are listed on the event page.\n\nCA: 0",
+   "reason": "Personal commentary on an eligibility checker with no concrete steps or reward stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133307921836757283",
+    "title": "Noticed the $SANTA eligibility checker today.\n\nThe requirements are listed on the event page.\n\nCA: 0",
+    "body": "Noticed the $SANTA eligibility checker today.\n\nThe requirements are listed on the event page.\n\nCA: 0x47488b3FBaD81Ab6b7dAe0151EE1f3E274776957\nhttps://t.co/L3hJ2xcAAx",
+    "url": "https://x.com/imfsy95231264/status/2133307921836757283",
+    "permalink": "https://x.com/imfsy95231264/status/2133307921836757283",
+    "author": "imfsy95231264",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://main-dex-giveaway-chain-p8v.netlify.app/claim?contract=0x47488b3FBaD81Ab6b7dAe0151EE1f3E274776957&cfg=giveaway&pid=C9Xre"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133306797683507260": {
+   "date": "2026-12-17",
+   "summary": "Just checked the $HOOD holder page.\n\nThe eligibility checker is available.\n\nCA: 0x2932B2f5761cadCa5c",
+   "reason": "Personal commentary on an eligibility checker with no concrete steps or reward stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133306797683507260",
+    "title": "Just checked the $HOOD holder page.\n\nThe eligibility checker is available.\n\nCA: 0x2932B2f5761cadCa5c",
+    "body": "Just checked the $HOOD holder page.\n\nThe eligibility checker is available.\n\nCA: 0x2932B2f5761cadCa5cB3e09D940092cA723D9EE2\nhttps://t.co/O9HkKcdWWM",
+    "url": "https://x.com/imfsy95231264/status/2133306797683507260",
+    "permalink": "https://x.com/imfsy95231264/status/2133306797683507260",
+    "author": "imfsy95231264",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://main-dex-giveaway-chain-p8v.netlify.app/claim?contract=0x2932B2f5761cadCa5cB3e09D940092cA723D9EE2&cfg=giveaway&pid=l7sXu"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133306451062116585": {
+   "date": "2026-12-17",
+   "summary": "Just checked the $FAMI holder page.\n\nThe eligibility checker is available.\n\nCA: 0x5D2e81cB3A6FECe856",
+   "reason": "Personal commentary on an eligibility checker with no concrete steps or reward stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133306451062116585",
+    "title": "Just checked the $FAMI holder page.\n\nThe eligibility checker is available.\n\nCA: 0x5D2e81cB3A6FECe856",
+    "body": "Just checked the $FAMI holder page.\n\nThe eligibility checker is available.\n\nCA: 0x5D2e81cB3A6FECe856B824Dfd7e1d6D3dbaD8cd9\nhttps://t.co/Wl9vduXpfD",
+    "url": "https://x.com/EPatience55038/status/2133306451062116585",
+    "permalink": "https://x.com/EPatience55038/status/2133306451062116585",
+    "author": "EPatience55038",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://main-dex-giveaway-chain-p8v.netlify.app/claim?contract=0x5D2e81cB3A6FECe856B824Dfd7e1d6D3dbaD8cd9&cfg=giveaway&pid=sM9ZC"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133411869587132630": {
+   "date": "2026-12-17",
+   "summary": "Free mint of 3,000 NFTs; timing pending; white-list via The Republic creator activity.",
+   "reason": "Free NFT mint announced but mint time is undefined ('待定'), no concrete steps or timing provided.",
+   "project": "ama",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133411869587132630",
+    "title": "ama @ama_protocol 要发 NFT 了\n\n总量：3000\n\n铸造：免费 Mint\n\n铸造时间：待定\n\n白名单渠道：\n\n创作者活动已在 The Republic 开启\n\n需要发 X 参与争",
+    "body": "ama @ama_protocol 要发 NFT 了\n\n总量：3000\n\n铸造：免费 Mint\n\n铸造时间：待定\n\n白名单渠道：\n\n创作者活动已在 The Republic 开启\n\n需要发 X 参与争取白名单资格 https://t.co/pqQUWQnTrt",
+    "url": "https://x.com/yujuhao/status/2133411869587132630",
+    "permalink": "https://x.com/yujuhao/status/2133411869587132630",
+    "author": "yujuhao",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133403312808501442": {
+   "date": "2026-12-17",
+   "summary": "Complete tasks to earn points and rewards; early contributor rewards live.",
+   "reason": "Vague airdrop post with no concrete steps, task details, or reward amounts stated; speculative points farming without instant conversion.",
+   "project": "elyon",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133403312808501442",
+    "title": "ELYON 空投现已开启\n\n 下一章现在开始。\n@Elyon_Chain  #ElyonAirdrop，\n我们正在奖励从一开始就相信 Elyon 的社区。⚡️\n🎁 完成任务\n🏆 赚取积分和奖励\n🌐 成",
+    "body": "ELYON 空投现已开启\n\n 下一章现在开始。\n@Elyon_Chain  #ElyonAirdrop，\n我们正在奖励从一开始就相信 Elyon 的社区。⚡️\n🎁 完成任务\n🏆 赚取积分和奖励\n🌐 成为早期的 Elyon 贡献者\nhttps://t.co/3qTYO5K1NK",
+    "url": "https://x.com/xiaoweb00/status/2133403312808501442",
+    "permalink": "https://x.com/xiaoweb00/status/2133403312808501442",
+    "author": "xiaoweb00",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://airdrop.elyon.network/r/82JQWSW"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133378305277788408": {
+   "date": "2026-12-17",
+   "summary": "Cancore Genesis Season 1 points farm; trade/bridge/LP to earn $CNRX (5% of supply), claim at TGE.",
+   "reason": "Points farming with no instant conversion; snapshot at TGE, payout date uncertain.",
+   "project": "cancore",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133378305277788408",
+    "title": "今日Mint提醒：低成本埋伏机会\n\n🔥 Cancore @Cancore｜金V官方机构认证｜16.4万粉丝\n\n💰 融资与投资方：720 万美元种子轮，代币估值 6000 万美元，ArkStream C",
+    "body": "今日Mint提醒：低成本埋伏机会\n\n🔥 Cancore @Cancore｜金V官方机构认证｜16.4万粉丝\n\n💰 融资与投资方：720 万美元种子轮，代币估值 6000 万美元，ArkStream Capital、MH Ventures、dao5 等参投\n\n📌 项目是干什么的：\nCancore 是 Canton 原生、同时连接 EVM 公链的代币化资产流动性操作系统，采用非托管与原子结算，用户用钱包直接交易，资产不经第三方托管。目前接入 Canton、Ethereum、Arbitrum、BNB Chain、Robinhood Chain、TRON 与 Base 共七条网络，支持原生资产跨链、自动交易策略以及 AI 代理经 MCP 提议交易由用户签名确认。官方还推出 Zero-TVL 跨链桥，由独立流动性提供者按意图成交，不共享桥池。\n\n⚡ 最新看点：\n官方 12 月 10 日宣布 Genesis 第一季上线，起始奖池为 5000 万枚 $CNRX 即代币总量的 5%，并称这是下限，随社区增长会继续追加公布。平台自 4 月 7 日以来的每一笔成交都被记录，交易、AI 代理交易、Canton 资产交易、跨链、自动策略、流动性、连续活跃周与邀请均计入积分，每周按当周主题发放，主题会把某一类动作翻倍；内容与社区任务另设 Genesis Voice 给分。官方页面写明积分在快照时停止累计，随后开放查询并在 TGE 时领取。$CNRX 尚未 TGE，目前尚无公开交易对。\n\n🛠️ 保姆级操作步骤：\n打开 https://t.co/hjNjsr4E9p 连接钱包与 X 账号，先看当前积分与任务页\n在 Cancore 主网做真实交易：兑换、跨链、流动性或 AI 代理经 MCP 执行的交易都计分，每周主题会让某一类动作翻倍\n到 https://t.co/nA6I1pJbKB 完成 X 上的关注、引用与原创内容任务，并在 Discord 领角色拿快照加成\n邀请好友可拿对方所得积分的 5%；流动性仓位需留存 72 小时才开始按天计分；积分在快照时停止累计，TGE 时领取\n\n🔗 官网入口：https://t.co/koznkPZunk\n\n💵 成本：内容与社区任务免费；链上交易需自付 Gas，且用真实资产刷量存在行情波动与滑点风险\n\n⚠️ 结尾提醒：链上交互要注意风险，自行调研 DYOR，请用分仓钱包并认准官方蓝V/金V链接！\n\n#Web3空投 #撸毛教程",
+    "url": "https://x.com/AIAIISWANG/status/2133378305277788408",
+    "permalink": "https://x.com/AIAIISWANG/status/2133378305277788408",
+    "author": "AIAIISWANG",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://genesis.cancore.io",
+     "http://genesis.cancore.io/earn",
+     "https://genesis.cancore.io"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133369483322695717": {
+   "date": "2026-12-17",
+   "summary": "Elyon Season 1 task farming for $ELN; claim details and conversion rate not yet published.",
+   "reason": "Points farming with no stated reward amount or conversion; waiting for official TGE details.",
+   "project": "elyon",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133369483322695717",
+    "title": "Elyon 每日打卡 ✅ 今天继续做 @elyon_chain 的 Season 1 任务，积分慢慢攒，等官方公布 $ELN 领取细节。只认 https://t.co/Fjrtjybnxd，别点来路不",
+    "body": "Elyon 每日打卡 ✅ 今天继续做 @elyon_chain 的 Season 1 任务，积分慢慢攒，等官方公布 $ELN 领取细节。只认 https://t.co/Fjrtjybnxd，别点来路不明的链接。#Elyon #Airdrop #空投 @Elyon_Network #ElyonAirdrop",
+    "url": "https://x.com/shuiy235540/status/2133369483322695717",
+    "permalink": "https://x.com/shuiy235540/status/2133369483322695717",
+    "author": "shuiy235540",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://airdrop.elyon.network"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133359850621133132": {
+   "date": "2026-12-17",
+   "summary": "Surgence/CausisResearch winter airdrop: follow accounts, like/retweet/comment for raffle draw (500 USD pool).",
+   "reason": "Prize pool ($500 shared) with raffle entries; no guaranteed per-user reward stated.",
+   "project": "surgence",
+   "tier": "airdrop",
+   "amount": "$500.00",
+   "post": {
+    "id": "x_2133359850621133132",
+    "title": "Surgence @surgence_io 冬季空投\n\n第二扇空投门，奖金池：$500\n\n合作方：CausisResearch（AI 研究实验室）\n\n项目介绍：CausisResearch 正在开发 ",
+    "body": "Surgence @surgence_io 冬季空投\n\n第二扇空投门，奖金池：$500\n\n合作方：CausisResearch（AI 研究实验室）\n\n项目介绍：CausisResearch 正在开发 Anna，一款支持人类与 AI 智能体协同协作的即时通讯应用\n\n活动入口：https://t.co/wQFsN98SLL\n\n✅ 任务清单：\n\n1. 关注页面内 3 个 Causis 账号\n\n2. 点赞 / 转发 / 评论它们的帖子，获得抽奖资格\n\n3. 在 X（原推特）分享你的门卡，额外 +5 次抽奖机会\n\n时效提示：该通道还有 3 天关闭\n\n提示：这是社群抽奖活动，不保证一定中奖，DYOR",
+    "url": "https://x.com/yujuhao/status/2133359850621133132",
+    "permalink": "https://x.com/yujuhao/status/2133359850621133132",
+    "author": "yujuhao",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://winterdrop.surgence.io"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133426986823680498": {
+   "date": "2026-12-17",
+   "summary": "BTC 不动，钱先动：Ducat 主网的 BTC 金库机制\n\n2022 年之后，我看 BTC 借贷只先看一个位置问题：抵押品在哪。\n\n交给公司，就是对手方风险；包一层再过桥到以太坊，等于多背一层桥的风",
+   "reason": "Educational analysis of Ducat BTC lending mechanism; no active airdrop or reward task with stated amount or eligibility steps.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133426986823680498",
+    "title": "BTC 不动，钱先动：Ducat 主网的 BTC 金库机制\n\n2022 年之后，我看 BTC 借贷只先看一个位置问题：抵押品在哪。\n\n交给公司，就是对手方风险；包一层再过桥到以太坊，等于多背一层桥的风",
+    "body": "BTC 不动，钱先动：Ducat 主网的 BTC 金库机制\n\n2022 年之后，我看 BTC 借贷只先看一个位置问题：抵押品在哪。\n\n交给公司，就是对手方风险；包一层再过桥到以太坊，等于多背一层桥的风险。Ducat 的方案很直接：原生 BTC 留在比特币 L1 的金库里，不包装、不过桥。主网已经上线，这套机制值得认真看看。\n\n金库存 BTC，借出来的是 UNIT，一枚美元计价的稳定币。债务不是挂在某个账户余额上，而是记在你这个金库里。这点挺关键：抵押品和债务对应关系清晰，借款状态也能通过金库进行管理。\n\n还款这块有个容易忽略的细节。把 UNIT 全额还清、债务清零后，金库会进入Cleared 状态，但BTC 还不会自动回到你手上。要真正提走抵押品，还得再走一步Close，而且必须借款人和守护者群组一起签名。这里的设计是刻意把两个流程分开的：债务清零和解锁抵押品本来就是两件事，关闭金库还需要借款人与守护者群组共同签署，确保BTC 的释放经过双方协作验证。\n\n风险也得说明白。抵押品价值往下走，仓位会逼近清算线，脚本里备好了清算路径，真触发，BTC是可能被清算的。借多少、留多少缓冲，全是自己的事。额度能借满，不代表就该借满，这段行情里尤其明显。\n\n撸了几年空投，我见过太多项目把积分规则写得复杂又模糊。Ducat 这次的奖励机制相对明确：符合条件的BTC 金库存款，按官方公布的条款和倍数获得DUCAT 奖励。具体规则还是要以官方公布的信息为准。DUCAT的 TGE 计划在 2027 年第一季度，时间点就摆在那，别自己脑补成下个月。\n\n写这些不是劝谁冲。BTC 借贷真正稀缺的从来不是收益，是“东西还在自己手里”这件事。以前想守住后半句，就得放弃流动性；想要流动性，就得交出去。Ducat试着把这两件事塞进同一笔比特币交易里，这个方向我愿意盯着看。 @Ducatstable\n\n细节都在这份文档里： https://t.co/IFjmDOhfr2 \n\n公告链接：https://t.co/dvFEaWGMB7",
+    "url": "https://x.com/lubijiaocheng/status/2133426986823680498",
+    "permalink": "https://x.com/lubijiaocheng/status/2133426986823680498",
+    "author": "lubijiaocheng",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://docs.ducatprotocol.com/how-ducat-works/vaults?utm_source=x&utm_medium=creator&utm_campaign=ducat_mainnet_follow_on&utm_content=lubijiaocheng",
+     "http://x.com/Ducatstable/status/2133216640359673959"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133365933788074110": {
+   "date": "2026-12-17",
+   "summary": "打开 RocX 的 Identity & Reputation 页，会看到一排计划中的档位：D Novice、C Explorer、B Pioneer、A Guardian、S Sovereign。\n",
+   "reason": "RocX reputation system not yet live; tiers not assigned, no actual task reward stated, only speculative potential.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133365933788074110",
+    "title": "打开 RocX 的 Identity & Reputation 页，会看到一排计划中的档位：D Novice、C Explorer、B Pioneer、A Guardian、S Sovereign。\n",
+    "body": "打开 RocX 的 Identity & Reputation 页，会看到一排计划中的档位：D Novice、C Explorer、B Pioneer、A Guardian、S Sovereign。\n\n很多人第一反应是：自己现在落在哪一档。官方文档现在的状态写得很清楚：Current status: Not assessed / Policy pending。档位说明能看见，但评分还没启动，也没有人被分到任何一档。\n\n还有一句容易被忽略的纠正：\n· Not assessed 不等于 Tier D\n· Not assessed 也不等于分数是 0\n· 页面上的档位表，只是设计参考，不是已经生效的评级结果\n\n文档对 Reputation 的定位也分得很开：它想概括的是账户做过什么、贡献有没有用、参与是否连贯；它不是法律身份核验，也不是金融信用分。测试网水龙头代币更不能被包装成已验证的财富或可直接搬到主网的分数。\n\n落到现在还能做的事：\n· 继续按规则做 PoA：每天登记 1 条原创、认真做评估\n· 把 Yapping 的原创帖提交到 Campaign 选项卡\n· 先把可验证的活动记录攒扎实，而不是盯着还没开始的档位\n\n@RocX_official 的 Yapping Campaign 仍在进行，截止 1 月 8 日 12:00（北京时间）。\n\n不保证空投，以官方最新规则为准。\n\n邀请链接：https://t.co/1y5sPzlEUo\n#RocX",
+    "url": "https://x.com/yuanpin29599/status/2133365933788074110",
+    "permalink": "https://x.com/yuanpin29599/status/2133365933788074110",
+    "author": "yuanpin29599",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://rocx-testnet.com/app/my-page/referral?ref=RAM6J7KO"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133377892214296592": {
+   "date": "2026-12-17",
+   "summary": "⏳ THE FINAL SET IS APPROACHING!\n\nThe CyberRock stage has been alive with energy, but every great sho",
+   "reason": "Raffle/lucky draw: 200 random winners from pool of 20,000 USDT; not a guaranteed per-user reward.",
+   "project": "kucoin",
+   "tier": "cash",
+   "amount": "$20,000.00",
+   "post": {
+    "id": "x_2133377892214296592",
+    "title": "⏳ THE FINAL SET IS APPROACHING!\n\nThe CyberRock stage has been alive with energy, but every great sho",
+    "body": "⏳ THE FINAL SET IS APPROACHING!\n\nThe CyberRock stage has been alive with energy, but every great show eventually reaches its final set.\n\nDon’t leave your chance behind.\n\nSign up and complete a Futures trade of more than 200 USDT to qualify for a chance to win a 100 USDT Airdrop.\n\n200 winners. 20,000 USDT in rewards.\n\nThe countdown is on, KuFam!\n\n👉 Get Your Move In!\nhttps://t.co/lIixVzkGzz\n🎶 DON’T JUST WATCH THE SHOW. BE PART OF IT!\nhttps://t.co/7D2TBOGpv6\n#KuCoin #CyberRock",
+    "url": "https://x.com/kucoincom/status/2133377892214296592",
+    "permalink": "https://x.com/kucoincom/status/2133377892214296592",
+    "author": "kucoincom",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.kucoin.com/campaigns/CyberRock?utm_source=CyberRock&utm_medium=Social&utm_campaign=CyberRock",
+     "https://gleam.io/dP1bs/cyberrock-drop-your-favorite-rock-song-win-a-share-of-100-usdt"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -9005,7 +9835,7 @@
   "gate.com": {
    "status": "unclear",
    "evidence": "couldn't read gate.com's terms — check manually",
-   "checked": "2026-12-15"
+   "checked": "2026-12-17"
   },
   "singo.fans": {
    "status": "unclear",
@@ -9249,8 +10079,8 @@
   },
   "bybit.com": {
    "status": "unclear",
-   "evidence": "Restricted Countries section heading visible but no list of countries provided in excerpts. (bybit.com)",
-   "checked": "2026-11-28"
+   "evidence": "Heading 'Restricted Countries' shown but no list provided in excerpts. (bybit.com)",
+   "checked": "2026-12-17"
   },
   "bitbase.com": {
    "status": "unclear",
@@ -9339,8 +10169,8 @@
   },
   "kraken.com": {
    "status": "unclear",
-   "evidence": "Excerpts mention geographic restrictions and location-based promotions, but Nigeria is not explicitly named as supported or restricted. (kraken.com)",
-   "checked": "2026-11-29"
+   "evidence": "couldn't read kraken.com's terms — check manually",
+   "checked": "2026-12-17"
   },
   "chaingpt.org": {
    "status": "unclear",
@@ -9686,6 +10516,21 @@
    "status": "unclear",
    "evidence": "Terms are incomplete draft; eligibility and restricted countries section not yet written. (surgence.io)",
    "checked": "2026-12-16"
+  },
+  "bgw.live": {
+   "status": "unclear",
+   "evidence": "couldn't read bgw.live's terms — check manually",
+   "checked": "2026-12-17"
+  },
+  "koto.trade": {
+   "status": "unclear",
+   "evidence": "couldn't read koto.trade's terms — check manually",
+   "checked": "2026-12-17"
+  },
+  "usd8.ai": {
+   "status": "unclear",
+   "evidence": "couldn't read usd8.ai's terms — check manually",
+   "checked": "2026-12-17"
   }
  },
  "force_catchup": false
