@@ -2450,6 +2450,62 @@
    "project": "kraken",
    "summary": "Sign up Kraken Pro, claim 500 Ink Points daily free until TGE.",
    "date": "2026-12-17"
+  },
+  "x_2133457166736732319": {
+   "author": "TrapixExchange",
+   "source": "x",
+   "project": "trapix",
+   "summary": "$100 USDT welcome bonus on signup.",
+   "date": "2026-12-17"
+  },
+  "x_2133443649539015049": {
+   "author": "bizixun",
+   "source": "x",
+   "project": "million",
+   "summary": "[Ends Dec 26] Trade ≥30k USDT for 5–12 days: earn 5–50 USDT; referral 20 USDT; Dec 24–25 earn up to 1,225 USDT.",
+   "date": "2026-12-17"
+  },
+  "x_2133454656319705427": {
+   "author": "realxds",
+   "source": "x",
+   "project": "million",
+   "summary": "[Ends Dec 26] Trade ≥500k USDT Dec 24–25, earn up to 1,225 USDT; referral 20 USDT; trading challenges 300–12,250 USDT.",
+   "date": "2026-12-17"
+  },
+  "x_2133457232889278525": {
+   "author": "skcrypto24",
+   "source": "x",
+   "project": "binance",
+   "summary": "Referral bonus: mystery box worth 1–25 USDC. Sign up, KYC, buy $6 P2P & trade $10 BNB/USDT.",
+   "date": "2026-12-17"
+  },
+  "x_2133441508481351938": {
+   "author": "EarningRashu",
+   "source": "x",
+   "project": "binance",
+   "summary": "Free gifts: T-shirts, hoodies, duffle bags, 3–15 USDC vouchers, mystery boxes 10–1,000 USDC. Complete tasks.",
+   "date": "2026-12-17"
+  },
+  "x_2133446926972453246": {
+   "author": "VIP520_",
+   "source": "x",
+   "project": "weex",
+   "summary": "Complete 1 trade via referral link, get 30 USDT + 7-day VIP + 85% rebate. Dec 16–22.",
+   "date": "2026-12-17"
+  },
+  "x_2133443168066761109": {
+   "author": "AIAIISWANG",
+   "source": "x",
+   "project": "x1ecochain",
+   "summary": "X1 EcoChain testnet airdrop: bind X, follow, retweet, mint Multichain Score; snapshot Dec 25; free, earn ECO points.",
+   "date": "2026-12-17"
+  },
+  "x_2133448601305260412": {
+   "author": "phill76815",
+   "source": "x",
+   "project": "termix",
+   "summary": "TermiX × MossAI beta: follow X, join TG, share tweet for chance to win up to 10k USDT + OG Pass NFT; deadline Dec 20.",
+   "date": "2026-12-17"
   }
  },
  "likes": [
@@ -2494,7 +2550,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 1.110491
+  "2026-12": 1.162683
  },
  "stats": {
   "2026-11-26": {
@@ -2645,11 +2701,11 @@
    "tweets": 778
   },
   "2026-12-17": {
-   "alerts": 7,
-   "scanned": 259,
-   "runs": 4,
-   "ai": 0.116782,
-   "tweets": 209
+   "alerts": 15,
+   "scanned": 377,
+   "runs": 5,
+   "ai": 0.168974,
+   "tweets": 277
   }
  },
  "history": [
@@ -3393,6 +3449,26 @@
   "koto.trade": {
    "created": "2026-05-21",
    "checked": "2026-12-17"
+  },
+  "million.com": {
+   "created": "1997-05-20",
+   "checked": "2026-12-17"
+  },
+  "xiodos.com": {
+   "created": "2025-03-04",
+   "checked": "2026-12-17"
+  },
+  "x1ecochain.com": {
+   "created": "2025-03-28",
+   "checked": "2026-12-17"
+  },
+  "moss.site": {
+   "created": "2025-04-03",
+   "checked": "2026-12-17"
+  },
+  "wpewehx.site": {
+   "created": "2026-05-05",
+   "checked": "2026-12-17"
   }
  },
  "commands_version": 6,
@@ -3430,8 +3506,8 @@
   "trapixexchange": {
    "up": 0,
    "down": 0,
-   "alerts": 2,
-   "last": "2026-12-16"
+   "alerts": 3,
+   "last": "2026-12-17"
   },
   "oussou_eric": {
    "up": 0,
@@ -4516,8 +4592,8 @@
   "aiaiiswang": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-15"
+   "alerts": 2,
+   "last": "2026-12-17"
   },
   "defuliu332748": {
    "up": 0,
@@ -4642,8 +4718,8 @@
   "skcrypto24": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-15"
+   "alerts": 2,
+   "last": "2026-12-17"
   },
   "yjy040604": {
    "up": 0,
@@ -5066,6 +5142,36 @@
    "last": "2026-12-17"
   },
   "oglamozda": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "bizixun": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "realxds": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "earningrashu": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "vip520_": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "phill76815": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -9811,6 +9917,211 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2133449615357718943": {
+   "date": "2026-12-17",
+   "summary": "Got friends who are into art and Web3? \n\nHere's a reason to bring them into the ULTILAND community.\n",
+   "reason": "Prize pool split across multiple tiers and lucky draw; no guaranteed per-user reward.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$500.00",
+   "post": {
+    "id": "x_2133449615357718943",
+    "title": "Got friends who are into art and Web3? \n\nHere's a reason to bring them into the ULTILAND community.\n",
+    "body": "Got friends who are into art and Web3? \n\nHere's a reason to bring them into the ULTILAND community.\n\nThere's 500 $ARTX up for grabs in @ULTILAND's Discord Invite Sprint!\n\nHere's how you can earn your share:\n\n› Top Inviters: Earn up to 110 $ARTX.\n\n› 5+ Invites: Share 200 $ARTX in milestone rewards.\n\n› 2+ Invites: Enter the lucky draw, where 20 winners get 4 $ARTX each.\n\nInvite friends, grow the community and get rewarded for bringing new people in.\n\nDecember 15–22 (UTC+8)\n\nGenerate your invite link in the designated Discord channel and get started!",
+    "url": "https://x.com/Pareshayy_1/status/2133449615357718943",
+    "permalink": "https://x.com/Pareshayy_1/status/2133449615357718943",
+    "author": "Pareshayy_1",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133445211921817628": {
+   "date": "2026-12-17",
+   "summary": "KYN Token Mining is Coming 🪂\n\nLaunch date to be announced soon. You can join early.\n\n→ Airdrop Confi",
+   "reason": "Launch date not announced, airdrop unconfirmed, speculative future token distribution with no live eligibility snapshot.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$1,500,000,000.00",
+   "post": {
+    "id": "x_2133445211921817628",
+    "title": "KYN Token Mining is Coming 🪂\n\nLaunch date to be announced soon. You can join early.\n\n→ Airdrop Confi",
+    "body": "KYN Token Mining is Coming 🪂\n\nLaunch date to be announced soon. You can join early.\n\n→ Airdrop Confirmed.\n→ Total Supply: 1.5B $KYN\n→ Community Rewards: 70% (1.05B)\n\nFixed supply. No extra minting. \n\nHow to start:\n\n1. Visit: https://t.co/tTzQp99ujE\n2. Search for your username.\n3. Sign up using Google, X, or email.\n4. Complete your registration.\n5. Claim your daily check-in rewards.\n\nThat's it. Start mining and keep collecting $KYN.\n\nWith 70% allocated to the community, are you joining @KinIdentity early?",
+    "url": "https://x.com/Coco_Airdrop/status/2133445211921817628",
+    "permalink": "https://x.com/Coco_Airdrop/status/2133445211921817628",
+    "author": "Coco_Airdrop",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://tinyurl.com/3kcv4f6t"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133449614267453934": {
+   "date": "2026-12-17",
+   "summary": "🤯 50% Ecosystem For $INK → Q1 2027 TGE Gets Serious\n\n@inkfndhq finally previewed $INK tokenomics, an",
+   "reason": "Speculative airdrop with no concrete steps, eligibility, or distribution date announced; allocation does not equal airdrop.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133449614267453934",
+    "title": "🤯 50% Ecosystem For $INK → Q1 2027 TGE Gets Serious\n\n@inkfndhq finally previewed $INK tokenomics, an",
+    "body": "🤯 50% Ecosystem For $INK → Q1 2027 TGE Gets Serious\n\n@inkfndhq finally previewed $INK tokenomics, and half the supply goes to ecosystem growth.\n\n⇨ Cost: $0 FREE\n⇨ Network: Ink, Kraken-backed\n⇨ Ecosystem: 50%\n⇨ TGE: Q1 2027\n\n🔗https://t.co/kEbXNuARGj\n» Open the official preview\n» Read the full allocation\n» Stay active in Ink ecosystem\n» Farm xStocks points if eligible\n» Done\n\n→ Full Initial Allocation\n» Ecosystem: 50% for partners and initiatives\n» Network: 37% for long-term growth and Foundation reserve\n» Team: 10% for early and future contributors\n» Public Sale: Only 3%\n\n→ Ecosystem Names To Watch\nCommunity, Tether, Kraken Pro, xStocks, Nado, Tydro and more are listed inside the 50% ecosystem allocation.\n\n→ Important Reality Check\n50% ecosystem does not mean 50% airdrop at TGE. Allocation, eligibility, checker and unlock schedule are still not announced.\n\nBut with Kraken, Payward and Tether connected, $INK is now one of the most interesting Q1 2027 launches to watch.\n\nAfter so many disappointing airdrops, hopefully $INK will finally cook.\n\n#INK #Airdrop #Kraken",
+    "url": "https://x.com/income360pro/status/2133449614267453934",
+    "permalink": "https://x.com/income360pro/status/2133449614267453934",
+    "author": "income360pro",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://inkonchain.com/2027preview"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133435338551144834": {
+   "date": "2026-12-17",
+   "summary": "@danishnazirwani Late claim is live with a 10% penalty fee from your original holdings.",
+   "reason": "Late claim with penalty; no context, project name, or eligibility details provided.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133435338551144834",
+    "title": "@danishnazirwani Late claim is live with a 10% penalty fee from your original holdings.",
+    "body": "@danishnazirwani Late claim is live with a 10% penalty fee from your original holdings.",
+    "url": "https://x.com/RK3paper/status/2133435338551144834",
+    "permalink": "https://x.com/RK3paper/status/2133435338551144834",
+    "author": "RK3paper",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133443179307569504": {
+   "date": "2026-12-17",
+   "summary": "我擦嘞，差点忘记 @primus_labs 第三期马上就要结束\n\n第二期拿了个24名，现在还没TGE前只能硬着头皮继续写了，毕竟项目融资很不错的，融资了950万美元的隐私赛道项目\n\n第三期21号结束，",
+   "reason": "Personal farming commentary on a points/task campaign; no live steps, distribution date, or token conversion stated; speculative TGE.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$9,500,000.00",
+   "post": {
+    "id": "x_2133443179307569504",
+    "title": "我擦嘞，差点忘记 @primus_labs 第三期马上就要结束\n\n第二期拿了个24名，现在还没TGE前只能硬着头皮继续写了，毕竟项目融资很不错的，融资了950万美元的隐私赛道项目\n\n第三期21号结束，",
+    "body": "我擦嘞，差点忘记 @primus_labs 第三期马上就要结束\n\n第二期拿了个24名，现在还没TGE前只能硬着头皮继续写了，毕竟项目融资很不错的，融资了950万美元的隐私赛道项目\n\n第三期21号结束，第四期写着待定\n\n我估计这个行情确实不敢TGE，上线不了会继续开第四期去了😂\n\n目前能参与的角度也没多少，只有官方积分任务做做：\nhttps://t.co/m6WJdynw35\n\n每次验证需要一点点base链手续费，大概0.06U。这行情估计也没剩多少撸毛兄弟了，我就干点号搏一搏低保算了",
+    "url": "https://x.com/Feng_btc/status/2133443179307569504",
+    "permalink": "https://x.com/Feng_btc/status/2133443179307569504",
+    "author": "Feng_btc",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://s.kaito.ai/NOu3a8O"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133441519373946941": {
+   "date": "2026-12-17",
+   "summary": "Million exchange 122.5k USDT pool: deposit ≥50k USDT + trade 100M USDT for top prize, or tiered rewards; no fixed reward per user.",
+   "reason": "Prize pool (122,500 USDT total) with leaderboard/tiered rewards tied to deposit + trading volume; not a fixed per-user payout.",
+   "project": "million",
+   "tier": "cash",
+   "amount": "$500,000.00",
+   "post": {
+    "id": "x_2133441519373946941",
+    "title": "🎄 Million 圣诞狂欢季，热辣开跑！\n122,500 USDT 圣诞大奖，谁来拿下？\n\n圣诞倒计时已经开始，@Million_Xchange 直接把奖池砸出来——122,500 USDT 等你来",
+    "body": "🎄 Million 圣诞狂欢季，热辣开跑！\n122,500 USDT 圣诞大奖，谁来拿下？\n\n圣诞倒计时已经开始，@Million_Xchange 直接把奖池砸出来——122,500 USDT 等你来领！\n\n单人最高直接冲到 12,250 USDT 合约保险券，这波福利够硬吧？\n\n这次一共 4 种玩法，充值、交易、每日打卡、拉好友，总有一款适合你。选自己最擅长的路子，轻松参与！\n\n🎁 任务一：圣诞交易挑战，直接冲大奖！\n活动期间完成指定净充值 + 累计合约交易量，就能按档位领取合约保险券。\n\n奖励从 300 USDT 起步，一路飙到最高 12,250 USDT！\n想拿满大奖？净充值达到 50,000 USDT + 累计合约交易量 1 亿 USDT 即可锁定。\n\n🎁 任务二：圣诞 12 天交易日，坚持就有奖！\n\n每天合约交易量达到 30,000 USDT，就算一个有效交易日。\n\n累计打卡 5 / 7 / 10 / 12 天，分别拿对应奖励。\n\n坚持满 12 天，最高直接领 50 USDT 合约保险券，稳稳的！\n\n🎁 任务三：平安夜 + 圣诞节双日空投，瓜分 5 万！\n\n12 月 24–25 日，特别开启 50,000 USDT 圣诞空投奖池。\n\n两天累计合约交易量达到 500,000 USDT 就能参与瓜分，个人最高可拿 1,225 USDT。\n\n交易量越大，分到的份额越多，这波真的香！\n\n🎁 任务四：邀请好友，双方一起领！\n好友通过你的专属链接注册，并完成指定净充值 + 合约交易任务：\n•  你拿 20 USDT 合约保险券\n•  好友拿 10 USDT\n 每位邀请人最多可拿 10 位有效好友奖励，最高 200 USDT，拉人就有奖！\n📅 活动时间：2026 年 12 月 2 日 – 12 月 26 日 23:59:59（UTC+8）\n\n👉 活动详情：https://t.co/au4DRrGTIg\n\n🎯 还没注册的朋友，直接用我的专属链接上车：\n👉 注册链接：https://t.co/EtGDj3A5xu\n\n已经注册的朋友记得先报名，再按任务要求冲量！\n\n圣诞福利不等人，别光看着奖池流口水——现在就加入 Million 圣诞狂欢季，一起冲一波属于自己的圣诞奖励吧！\n\n#Million #圣诞狂欢季 #圣诞福利 #合约交易 #USDT奖励",
+    "url": "https://x.com/CryptoPilot3226/status/2133441519373946941",
+    "permalink": "https://x.com/CryptoPilot3226/status/2133441519373946941",
+    "author": "CryptoPilot3226",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.million.com/zh-cn/n/active/landing/26",
+     "https://www.million.com/zh-cn/n/register?inviteCode=DS6306"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133435646492717157": {
+   "date": "2026-12-17",
+   "summary": "Million Christmas 122.5k USDT pool: tiered rewards for deposits + trading volume, trading days, or referral; no guaranteed per-user payout.",
+   "reason": "Prize pool campaign with tiered/conditional rewards tied to deposit and trading volume; not a fixed cash reward.",
+   "project": "million",
+   "tier": "cash",
+   "amount": "$100,000,000.00",
+   "post": {
+    "id": "x_2133435646492717157",
+    "title": "🎄 Million 圣诞狂欢季正式开启！122,500 USDT 圣诞大奖等你来拿！\n\n圣诞节即将到来，这次 Million @Million_Xchange 为大家准备了一场丰厚的圣诞福利活动！\n\n",
+    "body": "🎄 Million 圣诞狂欢季正式开启！122,500 USDT 圣诞大奖等你来拿！\n\n圣诞节即将到来，这次 Million @Million_Xchange 为大家准备了一场丰厚的圣诞福利活动！\n\n本次活动总奖池高达 122,500 USDT，完成指定任务就有机会获得合约保险券奖励，单人最高可获得 12,250 USDT 合约保险券！\n\n这次活动共有 4 种玩法，不管是充值、合约交易，还是坚持每日交易、邀请好友，都有机会领取奖励。参与方式多样，大家可以根据自己的情况选择参与！\n\n🎁 任务一：圣诞交易挑战，最高领取 12,250 USDT！\n\n活动期间完成指定净充值和累计合约交易量，即可领取对应档位的合约保险券。奖励从 300 USDT 到 12,250 USDT 不等，最高档位要求净充值达到 50,000 USDT，累计合约交易量达到 100,000,000 USDT，即可获得 12,250 USDT 圣诞大奖！\n\n🎁 任务二：圣诞 12 天交易日，最高领取 50 USDT！\n\n活动期间每天坚持参与合约交易，当天交易量达到 30,000 USDT，就能累计一个有效交易日。累计完成 5 天、7 天、10 天或 12 天，即可领取对应奖励。完成 12 个有效交易日，最高可获得 50 USDT 合约保险券！\n\n🎁 任务三：平安夜 + 圣诞节双日空投，瓜分 50,000 USDT！\n\n12 月 24 日至 25 日，Million 特别准备了 50,000 USDT 圣诞空投奖池。两天累计合约交易量达到 500,000 USDT，即可参与瓜分，个人最高奖励可达 1,225 USDT！交易量越高，获得的奖励份额也越大。\n\n🎁 任务四：邀请好友，双方都有奖励！\n\n邀请好友通过你的专属链接注册 Million，并完成指定净充值和合约交易任务，邀请人可以获得 20 USDT 合约保险券，被邀请的好友也能获得 10 USDT。每位邀请人最多可获得 10 位有效好友奖励，最高拿到 200 USDT！\n\n📅 活动时间：2026 年 12 月 2 日至 12 月 26 日 23:59:59（UTC+8）\n\n👉 活动详情：https://t.co/jqlfXqOUH5\n\n🎯 还没有注册 Million 的朋友，可以通过我的专属邀请链接注册。\n\n👉 注册链接：https://t.co/v5xFmFUF7w\n\n已经注册的朋友记得先报名活动，再按照任务要求完成对应的任务。\n\n圣诞福利不等人，赶紧加入 Million 圣诞狂欢季，一起参与活动，争取拿下属于自己的圣诞奖励！\n\n#Million #圣诞狂欢季 #圣诞福利",
+    "url": "https://x.com/bixiaochao/status/2133435646492717157",
+    "permalink": "https://x.com/bixiaochao/status/2133435646492717157",
+    "author": "bixiaochao",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.million.com/zh-cn/n/active/landing/26",
+     "https://www.million.com/zh-cn/n/register?inviteCode=HU1272"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133432122677617022": {
+   "date": "2026-12-17",
+   "summary": "BullShot: 5% of 1B supply for airdrop, 70% unlocked at TGE; requires mining Gems; no live campaign or deadline stated.",
+   "reason": "Project tokenomics recap (5% airdrop pool) with no live campaign, concrete steps, or eligibility check; vague farming potential.",
+   "project": "bullshot",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133432122677617022",
+    "title": "兄弟们，这个项目大家玩了吗？？\n\n好像这个项目  @Bullshot911  代币经济学已经公布了\n\n总供应量：1,000,000,000 枚，其中空投占5%\n\n空投释放规则：TGE 解锁 70%，剩",
+    "body": "兄弟们，这个项目大家玩了吗？？\n\n好像这个项目  @Bullshot911  代币经济学已经公布了\n\n总供应量：1,000,000,000 枚，其中空投占5%\n\n空投释放规则：TGE 解锁 70%，剩余部分在接下来 3 个月线性释放\n\n而且只有挖到的宝石（Gems）才算空投额度。\n\n🔗https://t.co/sT4CuAl487\n项目只做分享，不做投资建议 https://t.co/p0ZELMnOeY",
+    "url": "https://x.com/liudaji978/status/2133432122677617022",
+    "permalink": "https://x.com/liudaji978/status/2133432122677617022",
+    "author": "liudaji978",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://gem.bullshot.io/r/0xfb33d812"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133455225994572237": {
+   "date": "2026-12-17",
+   "summary": "Kraken 的 Ink 终于把 $INK 摊牌了！\n\n基金会官推：总量 10 亿，生态 50%、网络 37%、团队 10%、公募 3%，计划 2027 Q1 上线，生态份额点名 Tydro、Nado",
+   "reason": "Speculative points farming: Ink ecosystem interaction earns points with no instant conversion; token TGE planned 2027 Q1, no live claim or c",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133455225994572237",
+    "title": "Kraken 的 Ink 终于把 $INK 摊牌了！\n\n基金会官推：总量 10 亿，生态 50%、网络 37%、团队 10%、公募 3%，计划 2027 Q1 上线，生态份额点名 Tydro、Nado",
+    "body": "Kraken 的 Ink 终于把 $INK 摊牌了！\n\n基金会官推：总量 10 亿，生态 50%、网络 37%、团队 10%、公募 3%，计划 2027 Q1 上线，生态份额点名 Tydro、Nado、Kraken Pro 和社区\n\n没写\"空投\"俩字，但这盘子，交互现在不做啥时候做？\n\n空投链接；https://t.co/rFgablq7IF https://t.co/8x2FRDEZPp",
+    "url": "https://x.com/VIP8888883/status/2133455225994572237",
+    "permalink": "https://x.com/VIP8888883/status/2133455225994572237",
+    "author": "VIP8888883",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://inkonchain.com/2027preview"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -9875,7 +10186,7 @@
   "binance.com": {
    "status": "unclear",
    "evidence": "couldn't read binance.com's terms — check manually",
-   "checked": "2026-12-14"
+   "checked": "2026-12-17"
   },
   "mec.me": {
    "status": "unclear",
@@ -10530,6 +10841,26 @@
   "usd8.ai": {
    "status": "unclear",
    "evidence": "couldn't read usd8.ai's terms — check manually",
+   "checked": "2026-12-17"
+  },
+  "million.com": {
+   "status": "unclear",
+   "evidence": "couldn't read million.com's terms — check manually",
+   "checked": "2026-12-17"
+  },
+  "wpewehx.site": {
+   "status": "unclear",
+   "evidence": "Excerpts are Chinese UI text strings. No geographic restrictions or Nigeria support mentioned. (wpewehx.site)",
+   "checked": "2026-12-17"
+  },
+  "x1ecochain.com": {
+   "status": "unclear",
+   "evidence": "couldn't read x1ecochain.com's terms — check manually",
+   "checked": "2026-12-17"
+  },
+  "moss.site": {
+   "status": "unclear",
+   "evidence": "Excerpts show reward tiers and verification tasks but do not mention Nigeria's eligibility or any geographic restrictions. (moss.site)",
    "checked": "2026-12-17"
   }
  },
