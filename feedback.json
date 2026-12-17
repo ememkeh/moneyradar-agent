@@ -2548,6 +2548,62 @@
    "project": "bullshot",
    "summary": "Connect wallet, apply as creator, DM @Bullshot to verify; 5% token airdrop (10B supply).",
    "date": "2026-12-17"
+  },
+  "x_2133509119663395262": {
+   "author": "playforestpixel",
+   "source": "x",
+   "project": "forestpixel",
+   "summary": "100 FPX per person (100 spots, first-come), complete tasks on MintMe.",
+   "date": "2026-12-17"
+  },
+  "tg_binance_announcements/9250": {
+   "author": "binance_announcements",
+   "source": "telegram",
+   "project": "binance",
+   "summary": "Hold RLUSD on Binance, earn weekly RLUSD rewards automatically; up to 1.3x base APR.",
+   "date": "2026-12-17"
+  },
+  "x_2133498490189988057": {
+   "author": "hardriver",
+   "source": "x",
+   "project": "tacitfi",
+   "summary": "Deposit ETH/DAI/TAC in Starfish V2, earn 30-day deposit points; also unclaimed historical TAC airdrop (deadline 12/21).",
+   "date": "2026-12-17"
+  },
+  "x_2133517580459749465": {
+   "author": "youshang888888",
+   "source": "x",
+   "project": "kraken",
+   "summary": "[Global] Kraken: $5–100 BTC (deposit $20, trade $100 options); up to $50 cash loss rebate on first futures; 20% fee rebate via code.",
+   "date": "2026-12-17"
+  },
+  "x_2133512112538542291": {
+   "author": "itsjusttu_",
+   "source": "x",
+   "project": "portaldot",
+   "summary": "Free SBT + daily Hash Match draws (USDT prizes, $5–$50/ticket, until Dec 31).",
+   "date": "2026-12-17"
+  },
+  "x_2133506506297638994": {
+   "author": "kamal_mama52404",
+   "source": "x",
+   "project": "kinidentify",
+   "summary": "Sign up via X/Google, daily check-in to claim 2 $KYN; instant rewards.",
+   "date": "2026-12-17"
+  },
+  "x_2133496396984832397": {
+   "author": "kulalalaila",
+   "source": "x",
+   "project": "binance",
+   "summary": "Open & close 105U BNB futures (≈0.08U fee), earn 2.4U NVDAB token voucher; Reward Center, limited 4000.",
+   "date": "2026-12-17"
+  },
+  "x_2133513068344914229": {
+   "author": "kimberlyemin",
+   "source": "x",
+   "project": "binancealpha",
+   "summary": "Hold ≥241 Alpha points, claim 3100 GWEI (descending threshold every 5 min); 24h to confirm on Binance Wallet.",
+   "date": "2026-12-17"
   }
  },
  "likes": [
@@ -2592,7 +2648,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 1.228956
+  "2026-12": 1.281293
  },
  "stats": {
   "2026-11-26": {
@@ -2743,11 +2799,11 @@
    "tweets": 778
   },
   "2026-12-17": {
-   "alerts": 21,
-   "scanned": 527,
-   "runs": 13,
-   "ai": 0.235247,
-   "tweets": 377
+   "alerts": 29,
+   "scanned": 669,
+   "runs": 14,
+   "ai": 0.287584,
+   "tweets": 467
   }
  },
  "history": [
@@ -3518,6 +3574,22 @@
   },
   "geton.xyz": {
    "created": "2021-05-01",
+   "checked": "2026-12-17"
+  },
+  "mintme.com": {
+   "created": "2005-04-14",
+   "checked": "2026-12-17"
+  },
+  "railway.app": {
+   "created": "2019-08-01",
+   "checked": "2026-12-17"
+  },
+  "portaldot.dev": {
+   "created": "2026-10-07",
+   "checked": "2026-12-17"
+  },
+  "tacit.finance": {
+   "created": "2026-05-06",
    "checked": "2026-12-17"
   }
  },
@@ -5252,6 +5324,48 @@
    "last": "2026-12-17"
   },
   "vicoindao": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "playforestpixel": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "hardriver": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "youshang888888": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "itsjusttu_": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "kamal_mama52404": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "kulalalaila": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "kimberlyemin": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -10535,6 +10649,169 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2133502702252400913": {
+   "date": "2026-12-17",
+   "summary": "💰 $5 ~ $50 PER CREATOR ON CRYPTO GIRLS PLATFORM 🪂\n\nCrypto Girls is still tipping! Just got paid $14+",
+   "reason": "Vague reward range ($5–$50), unclear approval process, and no concrete payout guarantee; resembles engagement bait.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2133502702252400913",
+    "title": "💰 $5 ~ $50 PER CREATOR ON CRYPTO GIRLS PLATFORM 🪂\n\nCrypto Girls is still tipping! Just got paid $14+",
+    "body": "💰 $5 ~ $50 PER CREATOR ON CRYPTO GIRLS PLATFORM 🪂\n\nCrypto Girls is still tipping! Just got paid $14+ 💸\n\nHow to participate:\n\n➟ Sign up using my referral link below.\n\n➟ Go to your profile and upload a profile picture.\n\n➟ Verify your account here 👇\n\n🔗 https://t.co/lFDhxVwB0O\n\n➟ Head to “Claim your Welcome Bonus up to $100” on your profile.\n\n➟ Complete the required task and wait for approval.\n\nSomeone reportedly got tipped $100 after getting approved 👀\n\nDon’t miss out!\n\nFor more legit paying update, Join my Tg channel: https://t.co/ikbFdFfUth",
+    "url": "https://x.com/0xpjvalor/status/2133502702252400913",
+    "permalink": "https://x.com/0xpjvalor/status/2133502702252400913",
+    "author": "0xpjvalor",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://cryptogirls.net/pjvalor?ref=HX578DRX",
+     "https://t.me/pjvalor01/4278"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133512225071468664": {
+   "date": "2026-12-17",
+   "summary": "Cashmerelabs $CSM Airdrop Eligibility Checker is now live 🪂\n\n🔗 Check Your Eligibility : https://t.co",
+   "reason": "Airdrop eligibility checker with no concrete tasks or distribution details stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133512225071468664",
+    "title": "Cashmerelabs $CSM Airdrop Eligibility Checker is now live 🪂\n\n🔗 Check Your Eligibility : https://t.co",
+    "body": "Cashmerelabs $CSM Airdrop Eligibility Checker is now live 🪂\n\n🔗 Check Your Eligibility : https://t.co/E3tJkMektX\n\nWho is eligible? Comment 👇 https://t.co/jJn5Xa7QDu",
+    "url": "https://x.com/Airdrop_Farming/status/2133512225071468664",
+    "permalink": "https://x.com/Airdrop_Farming/status/2133512225071468664",
+    "author": "Airdrop_Farming",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://mountain.cashmere.exchange/#airdrop"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133502568311525523": {
+   "date": "2026-12-17",
+   "summary": "🎁 Trenches Solana Lucky Mystery Box Phase 2 Is On\n\n📦 Trade Solana tokens, draw Mystery Boxes as you ",
+   "reason": "Prize pool shared among traders; requires trading volume to draw mystery boxes, not a fixed per-user reward.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$30,000.00",
+   "post": {
+    "id": "x_2133502568311525523",
+    "title": "🎁 Trenches Solana Lucky Mystery Box Phase 2 Is On\n\n📦 Trade Solana tokens, draw Mystery Boxes as you ",
+    "body": "🎁 Trenches Solana Lucky Mystery Box Phase 2 Is On\n\n📦 Trade Solana tokens, draw Mystery Boxes as you go, and share a 30,000 USDT airdrop\n💯 100% win rate, prizes credited instantly\n🟢 Regular users: 1 Regular Mystery Box draw for every 200 USDT traded\n💎 Referral-code users: 1 Premium Mystery Box draw for every 500 USDT traded\n🏆 Prizes worth up to 100 USDT are still waiting\n⚡ Limited prizes, first come, first served\n\n⏰ Ends Dec 20, 08:00 (UTC)\n\n👉 Open it to find out. The surprise is in this box\nhttps://t.co/cfBgwJeuDS",
+    "url": "https://x.com/GateTrenches/status/2133502568311525523",
+    "permalink": "https://x.com/GateTrenches/status/2133502568311525523",
+    "author": "GateTrenches",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.gate.com/campaigns/7388Trenches"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133500072486908118": {
+   "date": "2026-12-17",
+   "summary": "GWEI airdrop claim 12/17 18:00 UTC; ~$32 value (reference price $0.0104).",
+   "reason": "Alert summary-only post, no steps or entry link; insufficient detail on how to claim.",
+   "project": "gwei",
+   "tier": "cash",
+   "amount": "$32.20",
+   "post": {
+    "id": "x_2133500072486908118",
+    "title": "🔔 Alpha空投预警\n📋 GWEI (GWEI)\n🕐 领取时间：2026-12-17 18:00 (UTC+8)\n💰 参考价格：$0.0104\n💵 价值：$32.2（仅供参考）\n⚠️ 机器判断，可能",
+    "body": "🔔 Alpha空投预警\n📋 GWEI (GWEI)\n🕐 领取时间：2026-12-17 18:00 (UTC+8)\n💰 参考价格：$0.0104\n💵 价值：$32.2（仅供参考）\n⚠️ 机器判断，可能误报\n🌐 空投预警",
+    "url": "https://x.com/alpha123cc/status/2133500072486908118",
+    "permalink": "https://x.com/alpha123cc/status/2133500072486908118",
+    "author": "alpha123cc",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133503994249261196": {
+   "date": "2026-12-17",
+   "summary": "🎄🔥 Bitget圣诞狂欢来袭！50,000 USDT大奖池等你瓜分！\n\nBitget圣诞代理交易争霸赛正式开启！\n\n🎁 50,000 USDT 豪华奖池\n📅 活动时间：12月4日—12月23日\n\n除",
+   "reason": "Prize pool split among leaderboard winners, not a fixed per-user reward; also personal referral post.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$50,000.00",
+   "post": {
+    "id": "x_2133503994249261196",
+    "title": "🎄🔥 Bitget圣诞狂欢来袭！50,000 USDT大奖池等你瓜分！\n\nBitget圣诞代理交易争霸赛正式开启！\n\n🎁 50,000 USDT 豪华奖池\n📅 活动时间：12月4日—12月23日\n\n除",
+    "body": "🎄🔥 Bitget圣诞狂欢来袭！50,000 USDT大奖池等你瓜分！\n\nBitget圣诞代理交易争霸赛正式开启！\n\n🎁 50,000 USDT 豪华奖池\n📅 活动时间：12月4日—12月23日\n\n除了参与官方活动，还能享受我的专属手续费返佣福利！\n\n🔥 Bitget专属福利\n✅ 60% 手续费返佣\n✅ 手续费自动返还\n✅ 新老用户均可参与返佣福利\n\n🎯 邀请码：XIAORENW\n\n注册链接：\nhttps://t.co/Me8z5yvl30\n\n注册完成后记得把 UID 发我，方便帮你确认开通返佣！\n\n📩 Telegram：\nhttps://t.co/TfI25OdnDU\n\n活动奖励 + 60%手续费返佣，双重福利别错过！\n\n#Bitget #交易大赛 #手续费返佣 #加密货币",
+    "url": "https://x.com/p600kk/status/2133503994249261196",
+    "permalink": "https://x.com/p600kk/status/2133503994249261196",
+    "author": "p600kk",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://partner.bitget.store/bg/2lk3qbqb",
+     "https://t.me/BTCxrw"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133517394031325566": {
+   "date": "2026-12-17",
+   "summary": "WEEX 这届 WWFC 2026，最高 500 万 USDT 奖池，活动玩法还挺丰富的，自己参赛或者拉上朋友组队都可以。\n\n这次比赛主要分为个人赛和团队赛：\n\n个人赛：设有交易量榜和盈亏榜，喜欢自己",
+   "reason": "Leaderboard/prize pool competition; no fixed per-user reward stated, personal KOL commentary.",
+   "project": "",
+   "tier": "cash",
+   "amount": "1,000 BTC",
+   "post": {
+    "id": "x_2133517394031325566",
+    "title": "WEEX 这届 WWFC 2026，最高 500 万 USDT 奖池，活动玩法还挺丰富的，自己参赛或者拉上朋友组队都可以。\n\n这次比赛主要分为个人赛和团队赛：\n\n个人赛：设有交易量榜和盈亏榜，喜欢自己",
+    "body": "WEEX 这届 WWFC 2026，最高 500 万 USDT 奖池，活动玩法还挺丰富的，自己参赛或者拉上朋友组队都可以。\n\n这次比赛主要分为个人赛和团队赛：\n\n个人赛：设有交易量榜和盈亏榜，喜欢自己研究行情、独立交易的，可以冲个人排名。\n\n团队赛：可以邀请朋友一起组队，团队也有独立的排名和奖励。\n\n比较不错的是，个人和团队成绩分开统计，符合条件的话，两边奖励都能拿，不会冲突。\n\n除了排行榜，这次还有神秘盲盒福利。报名就能领 1 个，完成指定任务还能继续攒。盲盒分为标准、高级、尊享三档，抽取次数越多等级越高，攒够 9 个还能十连抽。已经报名的朋友记得去任务页面看看，别只顾着冲榜，把额外奖励给漏了。\n\n再补充一个大家比较关心的信息：WEEX 安全吗？\n\nWEEX 官网有公开的储备金证明页面，展示了 1:1 储备机制、1,000 BTC 保护基金，以及对应的钱包地址和验证入口，感兴趣的可以自己查阅、核对链上记录。\n\n储备金证明：https://t.co/2h14kV4tgQ\n\n📅主赛时间：12 月 3 日—12 月 23 日\n\n500 万 USDT 奖池，个人能打，团队也能打，玩法还是比较灵活的。\n\n已经参赛的朋友现在排到第几了？盲盒又开出了什么好东西？评论区交流一下 👀\n\n👉 参与 WEEX WWFC 2026：\nhttps://t.co/BrhXpNSptp\n\n做合约，来 WEEX 💛\n\n#WEEX #WWFC2026 #交易赛",
+    "url": "https://x.com/RealAlphaPaw/status/2133517394031325566",
+    "permalink": "https://x.com/RealAlphaPaw/status/2133517394031325566",
+    "author": "RealAlphaPaw",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.weex.com/zh-CN/proof-of-reserves",
+     "https://app.sensor.weex.tech:8106/t/Lr2?vipCode=ckny&qrType=activity"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133515559107273073": {
+   "date": "2026-12-17",
+   "summary": "最近看到 WEEX 的 WWFC 2026 交易赛，最高总奖池达到 500 万 USDT，这次的参赛玩法还挺丰富的。\n\n我觉得比较方便的一点是：不管你喜欢自己参赛，还是想和朋友一起组队，都可以参加，不",
+   "reason": "Leaderboard trading competition with prize pool; no guaranteed per-user reward, personal KOL post.",
+   "project": "",
+   "tier": "cash",
+   "amount": "1,000 BTC",
+   "post": {
+    "id": "x_2133515559107273073",
+    "title": "最近看到 WEEX 的 WWFC 2026 交易赛，最高总奖池达到 500 万 USDT，这次的参赛玩法还挺丰富的。\n\n我觉得比较方便的一点是：不管你喜欢自己参赛，还是想和朋友一起组队，都可以参加，不",
+    "body": "最近看到 WEEX 的 WWFC 2026 交易赛，最高总奖池达到 500 万 USDT，这次的参赛玩法还挺丰富的。\n\n我觉得比较方便的一点是：不管你喜欢自己参赛，还是想和朋友一起组队，都可以参加，不需要为了报名专门去找队友。\n\n🏆 个人赛 + 团队赛\n\n个人赛设有交易量榜和盈亏榜，团队赛也有独立排行榜。\n\n个人和团队成绩分开统计，符合活动规则的话，两边奖励都有机会拿到。\n\n平时习惯自己研究行情、独立交易的，可以冲个人榜；有固定交易搭子的，也可以组队挑战团队榜。\n\n🎁 神秘盲盒奖励\n\n这次还有盲盒玩法：\n\n报名即可领取 1 个盲盒\n\n完成指定任务可以继续积累盲盒\n\n分为标准、高级、尊享三个等级\n\n9 个盲盒还可以进行十连抽\n\n所以参加活动之后，除了关注排行榜，也别忘了去任务页面看看有没有遗漏的奖励。\n\n🛡️ 顺便聊聊 WEEX 的资产保障\n\n不少朋友在选择交易平台时，也会关心 WEEX 安不安全。\n\nWEEX 官方公开了储备金证明页面，介绍了 1:1 储备机制，并展示了 1,000 BTC 保护基金及相关验证入口。\n\n保护基金的钱包地址也有公开记录，感兴趣的朋友可以自己进一步核对链上信息。\n\n储备金证明：\nhttps://t.co/8yw7Yaxhiv\n\n📅 WWFC 2026 主赛时间：12 月 3 日—12 月 23 日\n\n最高 500 万 USDT 奖池，个人赛、团队赛、交易量榜、盈亏榜，还有盲盒奖励。\n\n已经参加的朋友，你们目前排到什么位置了？盲盒开出过什么好东西？评论区交流一下 👀\n\n想参加的可以通过我的邀请链接：\n\n🔗 https://t.co/NDHhZx68Ok\n\n做合约，来 WEEX 💛\n\n#WEEX #WWFC2026 #交易赛",
+    "url": "https://x.com/joganicpe/status/2133515559107273073",
+    "permalink": "https://x.com/joganicpe/status/2133515559107273073",
+    "author": "joganicpe",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.weex.com/zh-CN/proof-of-reserves",
+     "https://wqayejx.online/register?vipCode=9l0cd"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -11289,6 +11566,21 @@
   "bullshot.io": {
    "status": "unclear",
    "evidence": "couldn't read bullshot.io's terms — check manually",
+   "checked": "2026-12-17"
+  },
+  "mintme.com": {
+   "status": "unclear",
+   "evidence": "Terms mention residency restrictions and prohibited jurisdictions but do not explicitly name Nigeria or provide a comprehensive restricted l (mintme.com)",
+   "checked": "2026-12-17"
+  },
+  "tacit.finance": {
+   "status": "unclear",
+   "evidence": "couldn't read tacit.finance's terms — check manually",
+   "checked": "2026-12-17"
+  },
+  "railway.app": {
+   "status": "unclear",
+   "evidence": "couldn't read railway.app's terms — check manually",
    "checked": "2026-12-17"
   }
  },
