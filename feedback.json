@@ -2506,6 +2506,48 @@
    "project": "termix",
    "summary": "TermiX × MossAI beta: follow X, join TG, share tweet for chance to win up to 10k USDT + OG Pass NFT; deadline Dec 20.",
    "date": "2026-12-17"
+  },
+  "x_2133483393090568355": {
+   "author": "GenLayer_CN",
+   "source": "x",
+   "project": "genlayer",
+   "summary": "Stake $GEN, earn 1 point/day; points used for validator seat allocation and airdrop distribution.",
+   "date": "2026-12-17"
+  },
+  "x_2133474216746086557": {
+   "author": "binancezh",
+   "source": "x",
+   "project": "binance",
+   "summary": "Hold ≥241 Binance Alpha Points, claim airdrop today 18:00 UTC+8; first-come-first-served.",
+   "date": "2026-12-17"
+  },
+  "x_2133474928934764683": {
+   "author": "Yasmina_sm",
+   "source": "x",
+   "project": "weex",
+   "summary": "WEEX CON campaign: 5 USDT deposit bonus + 5 USDT trading bonus. Deposit 100+ USDT, trade CON/USDT pair.",
+   "date": "2026-12-17"
+  },
+  "x_2133460475153457311": {
+   "author": "CryptoBLACK0511",
+   "source": "x",
+   "project": "ink",
+   "summary": "Free 530 Ink Points daily on Kraken Pro until INK TGE Q1 2027; KYC + login/claim steps.",
+   "date": "2026-12-17"
+  },
+  "x_2133464713917046972": {
+   "author": "yujuhao",
+   "source": "x",
+   "project": "geton",
+   "summary": "Claim boarding pass, check cabin tier, share on X to lock early access.",
+   "date": "2026-12-17"
+  },
+  "x_2133466908943139238": {
+   "author": "VICOINDAO",
+   "source": "x",
+   "project": "bullshot",
+   "summary": "Connect wallet, apply as creator, DM @Bullshot to verify; 5% token airdrop (10B supply).",
+   "date": "2026-12-17"
   }
  },
  "likes": [
@@ -2550,7 +2592,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 1.162683
+  "2026-12": 1.228956
  },
  "stats": {
   "2026-11-26": {
@@ -2701,11 +2743,11 @@
    "tweets": 778
   },
   "2026-12-17": {
-   "alerts": 15,
-   "scanned": 380,
-   "runs": 9,
-   "ai": 0.168974,
-   "tweets": 280
+   "alerts": 21,
+   "scanned": 526,
+   "runs": 10,
+   "ai": 0.235247,
+   "tweets": 376
   }
  },
  "history": [
@@ -3469,6 +3511,14 @@
   "wpewehx.site": {
    "created": "2026-05-05",
    "checked": "2026-12-17"
+  },
+  "bullshot.io": {
+   "created": null,
+   "checked": "2026-12-17"
+  },
+  "geton.xyz": {
+   "created": "2021-05-01",
+   "checked": "2026-12-17"
   }
  },
  "commands_version": 6,
@@ -3818,8 +3868,8 @@
   "yujuhao": {
    "up": 0,
    "down": 1,
-   "alerts": 4,
-   "last": "2026-12-15"
+   "alerts": 5,
+   "last": "2026-12-17"
   },
   "huobiglobal": {
    "up": 0,
@@ -5172,6 +5222,36 @@
    "last": "2026-12-17"
   },
   "phill76815": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "genlayer_cn": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "binancezh": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "yasmina_sm": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "cryptoblack0511": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-17"
+  },
+  "vicoindao": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -10122,6 +10202,339 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2133462670477074860": {
+   "date": "2026-12-17",
+   "summary": "⛏️ ZXOXO Mining Guide – Start Mining $ZXO! 🚀\n\nI’m mining on @zxoxocash (ZXOXO) and building my minin",
+   "reason": "Device mining with no stated reward amount or claim date; speculative farming with unclear payout.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133462670477074860",
+    "title": "⛏️ ZXOXO Mining Guide – Start Mining $ZXO! 🚀\n\nI’m mining on @zxoxocash (ZXOXO) and building my minin",
+    "body": "⛏️ ZXOXO Mining Guide – Start Mining $ZXO! 🚀\n\nI’m mining on @zxoxocash (ZXOXO) and building my mining progress. Now it’s your turn to join!\n\n🔥 What is ZXOXO?\n\nZXOXO is a multi-chain mining ecosystem where users can mine, earn mining rewards and participate in its $ZXO ecosystem.\n\n📌 How to Join ZXOXO:\n\n1. Open my referral link:\n    https://t.co/9rm41DHsh7\n2. Sign up or connect your wallet.\n3. Open the Mining Dashboard.\n4. Follow the on-screen instructions to start device mining.\n5. Keep your miner active and build your Node Power.\n6. Track your mining progress and available rewards.\n7. Check official updates for claiming and reward opportunities.\n\n🎁 Why Join?\n\n* Start device mining in Season 2.\n* Build mining activity over time.\n* Explore multi-chain mining.\n* Participate in the $ZXO ecosystem.\n* Invite friends and grow your mining community.\n\n🔗 JOIN ZXOXO HERE:\nhttps://t.co/9rm41DHsh7\n\nLet’s mine together! ⛏️🔥\n\n#ZXOXO #ZXO #CryptoMining #Airdrop #Web3 #Crypto",
+    "url": "https://x.com/naviali386/status/2133462670477074860",
+    "permalink": "https://x.com/naviali386/status/2133462670477074860",
+    "author": "naviali386",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://zxoxo.xyz/i/naviali386",
+     "https://zxoxo.xyz/i/naviali386"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133485068429431030": {
+   "date": "2026-12-17",
+   "summary": "free Airdrop alpha \n\nLooty is giving $200k worth of key\n\n(join link in below)\n\n- claim username\n- co",
+   "reason": "Vague hype with no named reward amount or concrete steps beyond claim username; speculative pool not user guarantee.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$200,000.00",
+   "post": {
+    "id": "x_2133485068429431030",
+    "title": "free Airdrop alpha \n\nLooty is giving $200k worth of key\n\n(join link in below)\n\n- claim username\n- co",
+    "body": "free Airdrop alpha \n\nLooty is giving $200k worth of key\n\n(join link in below)\n\n- claim username\n- connect X and TG\n- wait for next update \n\ndon't miss 😂 https://t.co/LyChl4P3in",
+    "url": "https://x.com/Riderlxx/status/2133485068429431030",
+    "permalink": "https://x.com/Riderlxx/status/2133485068429431030",
+    "author": "Riderlxx",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133484348355572187": {
+   "date": "2026-12-17",
+   "summary": "BREAKING! AIRDROP ALERT!\n\nThe Drop: Cancore Genesis Points Program — $CNRX Airdrop Confirmed\n\nYour D",
+   "reason": "Points farming with no instant conversion rate; deadline TBA and no stated token distribution date.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133484348355572187",
+    "title": "BREAKING! AIRDROP ALERT!\n\nThe Drop: Cancore Genesis Points Program — $CNRX Airdrop Confirmed\n\nYour D",
+    "body": "BREAKING! AIRDROP ALERT!\n\nThe Drop: Cancore Genesis Points Program — $CNRX Airdrop Confirmed\n\nYour Deadline: TBA\n\nWhat to do:\n• Connect wallet with referral code CGB0C4196E\n• Link X and Discord accounts\n• Complete tasks and trade\n• Monitor weekly points and leaderboards\n\nSource: https://t.co/M5uaMgov3S",
+    "url": "https://x.com/Brusca/status/2133484348355572187",
+    "permalink": "https://x.com/Brusca/status/2133484348355572187",
+    "author": "Brusca",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://x.com/shadatofficial1/status/2131275291104326117"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133484610612855249": {
+   "date": "2026-12-17",
+   "summary": "The ZOVO PLAY Airdrop is LIVE! 🚀💎\nJoin early, complete simple tasks, play games, and claim your shar",
+   "reason": "Task-based airdrop with no stated reward amount or distribution date; unclear if live or speculative.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133484610612855249",
+    "title": "The ZOVO PLAY Airdrop is LIVE! 🚀💎\nJoin early, complete simple tasks, play games, and claim your shar",
+    "body": "The ZOVO PLAY Airdrop is LIVE! 🚀💎\nJoin early, complete simple tasks, play games, and claim your share of $ZOVO tokens for free! 🎁\n​👇 Start earning now:\nhttps://t.co/zY8Y6Ul6G2 \nsoon 👌👌 \n​#ZovoPlay #ZovoNetwork #Airdrop #Crypto https://t.co/HLKgsduSyB",
+    "url": "https://x.com/zovo_network/status/2133484610612855249",
+    "permalink": "https://x.com/zovo_network/status/2133484610612855249",
+    "author": "zovo_network",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://t.me/Playzovo_bot"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133458537535639692": {
+   "date": "2026-12-17",
+   "summary": "Airdrop: 🔥Pantheon Points🔥\nReward Pool: 💵Points for Top 3,000💵\nReferral: Yes\nRate: ⭐️⭐️⭐️⭐️ (4/5)\n\nH",
+   "reason": "Vague reward pool for top 3,000 only; no stated per-user amount, requires trading volume and staking with multipliers (speculative farming).",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133458537535639692",
+    "title": "Airdrop: 🔥Pantheon Points🔥\nReward Pool: 💵Points for Top 3,000💵\nReferral: Yes\nRate: ⭐️⭐️⭐️⭐️ (4/5)\n\nH",
+    "body": "Airdrop: 🔥Pantheon Points🔥\nReward Pool: 💵Points for Top 3,000💵\nReferral: Yes\nRate: ⭐️⭐️⭐️⭐️ (4/5)\n\nHow to Join 👇\n💎Visit Pantheon Airdrop page.\n💎Select a creator token.\n💎Trade for volume points (buy 1.2x).\n💎Hold or stake for multipliers.\n\n🌐 Claim Now 👉 https://t.co/Aa34Qt1lcQ",
+    "url": "https://x.com/freecoins24/status/2133458537535639692",
+    "permalink": "https://x.com/freecoins24/status/2133458537535639692",
+    "author": "freecoins24",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://freecoins24.io/airdrops/pantheon/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133472891723506078": {
+   "date": "2026-12-17",
+   "summary": "Please get ready to claim the Binance Alpha airdrop and trade today at 10:00 (UTC).\n\nUsers with at l",
+   "reason": "Vague announcement with no named token, exact reward, or concrete live steps; says 'further details will be announced soon'.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133472891723506078",
+    "title": "Please get ready to claim the Binance Alpha airdrop and trade today at 10:00 (UTC).\n\nUsers with at l",
+    "body": "Please get ready to claim the Binance Alpha airdrop and trade today at 10:00 (UTC).\n\nUsers with at least 241 Binance Alpha Points can claim the token on a first-come, first-served basis until the airdrop pool is fully distributed or the airdrop event expires. Further details will be announced soon.\n\nPlease stay tuned to Binance's official channels for the specific airdrop tokens and the latest updates.",
+    "url": "https://x.com/BinanceWallet/status/2133472891723506078",
+    "permalink": "https://x.com/BinanceWallet/status/2133472891723506078",
+    "author": "BinanceWallet",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133481861339078997": {
+   "date": "2026-12-17",
+   "summary": "Kraken 的 L2 要发币了，撸空投的现在该布局了 👇\n\nInk 是什么？\n交易所 Kraken 团队做的以太坊 L2（OP Stack），主打 DeFi。生态已经跑起来了：借贷协议 Tydro（",
+   "reason": "Personal farming guide for Ink L2 with speculation about future airdrop; no confirmed user reward or live claim mechanism stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133481861339078997",
+    "title": "Kraken 的 L2 要发币了，撸空投的现在该布局了 👇\n\nInk 是什么？\n交易所 Kraken 团队做的以太坊 L2（OP Stack），主打 DeFi。生态已经跑起来了：借贷协议 Tydro（",
+    "body": "Kraken 的 L2 要发币了，撸空投的现在该布局了 👇\n\nInk 是什么？\n交易所 Kraken 团队做的以太坊 L2（OP Stack），主打 DeFi。生态已经跑起来了：借贷协议 Tydro（Aave 支持）TVL 破 5 亿美元，Ethena 的 USDe 在 Ink 上供应超 4 亿，Circle 的 EURC 也原生发行了。不是空气链。\n\n$INK 代币\n- 总量固定 10 亿枚，2027 年 Q1 上线（官方今天刚预告）\n- 分配：生态 50% / 网络发展 37% / 团队 10% / 公售 3%\n- 生态那 50% 是大头，官方点名了 Tydro、Nado、Kraken Pro 和社区——但具体多少给用户、怎么分，还没公布\n\n现在怎么交互？三条积分渠道，各自独立池子\n1. Tydro（借贷）：存币/借币赚 TydroInkPoints，每周续期，现在最值得做的一条\n2. Kraken Pro：交易、持仓、质押攒 Ink Points，每天更新——有 Kraken 账户的顺手做\n3. Nado（永续）：积分已于 11 月结束，别再往里冲了\n\n我的建议\n- 官方明说积分挂钩未来空投、且有女巫抵抗：少号、真金、持续，别搞几十个号刷量\n- 优先 Tydro 存款吃利息+积分，成本最低；Kraken Pro 有账户的加上\n- Q1 就 TGE，窗口只剩一个季度左右，现在开始不算晚，再拖就赶不上了\n- 警惕假领取链接：官方消息只看 @inkfndhq 和 https://t.co/Q2qdYOFf8Z，现在没有任何 claim 页面\n\n以上为个人参与项目记录，非广也非任何投资建议，NFA&DYOR。\n\n#空投 #Ink #Kraken #L2",
+    "url": "https://x.com/aaron_jiang/status/2133481861339078997",
+    "permalink": "https://x.com/aaron_jiang/status/2133481861339078997",
+    "author": "aaron_jiang",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://inkfnd.com"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133474419867869250": {
+   "date": "2026-12-17",
+   "summary": "Binance Alpha将于今天18:00开放空投领取并交易，门槛为241个积分 是新币吗？",
+   "reason": "Vague question about Binance Alpha token; no concrete steps, reward amount, or confirmation that claim is live.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133474419867869250",
+    "title": "Binance Alpha将于今天18:00开放空投领取并交易，门槛为241个积分 是新币吗？",
+    "body": "Binance Alpha将于今天18:00开放空投领取并交易，门槛为241个积分 是新币吗？",
+    "url": "https://x.com/trwu20/status/2133474419867869250",
+    "permalink": "https://x.com/trwu20/status/2133474419867869250",
+    "author": "trwu20",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133471908133834953": {
+   "date": "2026-12-17",
+   "summary": "Check TAN allocation on Nov 20 snapshot; claim opens soon (date TBA).",
+   "reason": "Airdrop eligibility check page open, but claim button shows 'soon' with no claim date; not live for distribution.",
+   "project": "tangent",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133471908133834953",
+    "title": "姐妹们，平时在Tangent攒积分，最关心的肯定还是这些积分最后能换成多少TAN吧？\n\nTangent应用里现在有个Airdrop页面，可以查自己的TAN分配，依据的是11月20日的快照。这轮一共12",
+    "body": "姐妹们，平时在Tangent攒积分，最关心的肯定还是这些积分最后能换成多少TAN吧？\n\nTangent应用里现在有个Airdrop页面，可以查自己的TAN分配，依据的是11月20日的快照。这轮一共120万枚TAN，分成流动性积分池100万枚和投票积分池20万枚。连上钱包就能看到自己分到的TAN总数和分类明细，流动性积分那一栏会把基础积分和加成积分分开列出来，再算好你在池子里的占比。\n\n有个细节顺手提醒一下，页面上的积分现在还在继续涨。我对照了排行榜，不少钱包现在的积分已经比快照时多出一截，所以Airdrop页面显示的是快照那一刻的份额，和今天页面上的数字对不上很正常，核对的时候别看懵了。\n\n参与过的姐妹可以直接去Airdrop页面连钱包查一下。领取入口目前显示Claim opens soon，具体开放时间还没公布，先把自己能领多少看清楚，等开放了再动。\n\n@Tangent_fi #Tangent #DeFi",
+    "url": "https://x.com/webktsr/status/2133471908133834953",
+    "permalink": "https://x.com/webktsr/status/2133471908133834953",
+    "author": "webktsr",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133468210083299727": {
+   "date": "2026-12-17",
+   "summary": "122.5k USDT pool for trading activity, trading challenges, and referrals by Dec 26.",
+   "reason": "Prize pool / leaderboard campaign requiring deposits and trading; user does not receive a stated amount per person.",
+   "project": "million",
+   "tier": "cash",
+   "amount": "$122,500.00",
+   "post": {
+    "id": "x_2133468210083299727",
+    "title": "Million 这次圣诞活动，奖池直接给到了 12.25 万 USDT\n\n年底各个平台都在做活动，刚刚看了一下 Million 的圣诞安排，发现这次还挺有诚意。\n\n122,500 USDT 的总奖池，",
+    "body": "Million 这次圣诞活动，奖池直接给到了 12.25 万 USDT\n\n年底各个平台都在做活动，刚刚看了一下 Million 的圣诞安排，发现这次还挺有诚意。\n\n122,500 USDT 的总奖池，而且不是只有一种参与方式。对于平时就在 Million 做交易的用户来说，这次可以顺便看看有没有适合自己的奖励。\n\n我大概研究了一下规则，比较值得关注的是几个部分。\n\n首先是交易奖励，平台会根据净充值和合约累计交易量划分不同档位，达到对应条件就能拿保险券。最高一档是 12,250 USDT，不过对应的交易门槛也不低。\n\n其次是圣诞期间的特别空投。12 月 24 日和 25 日两天，平台专门准备了 50,000 USDT 奖池，符合交易量要求的用户可以参与分配，个人最高奖励 1,225 USDT。\n\n另外还有一个比较适合长期参与的玩法：12 天交易打卡。每天达到 30,000 USDT 合约交易量就算完成一天，累计完成指定天数就能领取相应奖励。\n\n如果平时有朋友也在玩合约，还可以通过邀请链接参与活动，好友完成指定任务后，双方都有奖励，邀请奖励最高累计 200 USDT。\n\n我觉得这次活动比较有意思的地方，是把奖励分散到了不同场景，不一定非要盯着最高档位，按照自己的实际交易习惯参与就可以。\n\n活动截止时间是 12 月 26 日 23:59（UTC+8），想参加的记得先去活动页面报名。\n\n活动规则：https://t.co/3xK6cS6leV\n没账号的快来 https://t.co/56FPACxQtD\n\n年底活动不少，不过还是那句话，奖励可以争取，交易风险也要考虑清楚，不要为了完成任务而刻意增加仓位。",
+    "url": "https://x.com/Blackpink_Ox66/status/2133468210083299727",
+    "permalink": "https://x.com/Blackpink_Ox66/status/2133468210083299727",
+    "author": "Blackpink_Ox66",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.million.com/zh-cn/n/active/landing/26",
+     "https://www.million.com/zh-cn/n/register?inviteCode=ZJ8311"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133464392423375151": {
+   "date": "2026-12-17",
+   "summary": "Trade $XTEN ≥1,000 USDT daily to share 354k token pool; fixed 100 $XTEN bonus at thresholds.",
+   "reason": "Prize pool campaign: users split an airdrop pool based on trading volume, not a fixed per-user reward.",
+   "project": "gate",
+   "tier": "cash",
+   "amount": "$1,000.00",
+   "post": {
+    "id": "x_2133464392423375151",
+    "title": "Gate 新一期 #CandyDrop 已开启，本次活动币种为 $XTEN，奖池总量 354,426 枚。\n\n活动规则相对清晰：每日完成 $XTEN 现货交易满 1,000 USDT，即可参与奖池瓜分",
+    "body": "Gate 新一期 #CandyDrop 已开启，本次活动币种为 $XTEN，奖池总量 354,426 枚。\n\n活动规则相对清晰：每日完成 $XTEN 现货交易满 1,000 USDT，即可参与奖池瓜分；当交易量达到指定门槛后，还可直接领取 100 枚 $XTEN。整体设计是交易量越高，可获得的奖励越多，适合有持续交易需求的用户关注。\n\n相比一次性空投，这类按交易量分配的活动对真实交易用户更友好，也减少了单纯刷量的空间。如果近期本身就有 $XTEN 的交易计划，可以结合自身仓位和频率判断是否参与。\n\n活动链接：https://t.co/PQod8ZNGvp\n\n具体门槛和每日分配规则以页面显示为准哦",
+    "url": "https://x.com/LoyalSiman/status/2133464392423375151",
+    "permalink": "https://x.com/LoyalSiman/status/2133464392423375151",
+    "author": "LoyalSiman",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.gate.com/candy-drop/detail/XTEN-386"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133482175836381570": {
+   "date": "2026-12-17",
+   "summary": "好家伙，2026年还没结束，2027年的打新机会已经送上门了😂\n\nKraken 旗下的 L2 网络 Ink 终于放出了 $INK 的发币计划，时间暂定明年第一季度。\n\n有个细节我觉得挺有意思，团队分配",
+   "reason": "Commentary on INK tokenomics and future opportunity; no concrete current tasks or eligibility check link.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133482175836381570",
+    "title": "好家伙，2026年还没结束，2027年的打新机会已经送上门了😂\n\nKraken 旗下的 L2 网络 Ink 终于放出了 $INK 的发币计划，时间暂定明年第一季度。\n\n有个细节我觉得挺有意思，团队分配",
+    "body": "好家伙，2026年还没结束，2027年的打新机会已经送上门了😂\n\nKraken 旗下的 L2 网络 Ink 终于放出了 $INK 的发币计划，时间暂定明年第一季度。\n\n有个细节我觉得挺有意思，团队分配只有10%，生态直接拿走了50%，还专门预留了3%给公售。\n\n按照10亿枚的总供应量来算，这次足足有3000万枚可以用于公开销售。\n\n平时喜欢研究打新、撸空投的兄弟，这个项目可以提前放进自选名单了。\n\n我现在就希望到时候能照顾一下小资金选手，别研究了半天，最后发现认购门槛比我本金还高。\n\nhttps://t.co/EMs0ypTLqz",
+    "url": "https://x.com/laodi888/status/2133482175836381570",
+    "permalink": "https://x.com/laodi888/status/2133482175836381570",
+    "author": "laodi888",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://x.com/inkfndhq/status/2133270452139356525"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133485542285471787": {
+   "date": "2026-12-17",
+   "summary": "说实话，现在看到新公链发币，我已经很难产生什么兴趣了。\n\n但这次 $INK 是个例外。\n\n过去几年大家应该玩过不少为了空投才去交互的公链，发币之前链上热闹得不行，发完币以后，钱包里面甚至都懒得保留一点",
+   "reason": "Analysis of INK project fundamentals and future TGE; no current live airdrop tasks or steps provided.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133485542285471787",
+    "title": "说实话，现在看到新公链发币，我已经很难产生什么兴趣了。\n\n但这次 $INK 是个例外。\n\n过去几年大家应该玩过不少为了空投才去交互的公链，发币之前链上热闹得不行，发完币以后，钱包里面甚至都懒得保留一点",
+    "body": "说实话，现在看到新公链发币，我已经很难产生什么兴趣了。\n\n但这次 $INK 是个例外。\n\n过去几年大家应该玩过不少为了空投才去交互的公链，发币之前链上热闹得不行，发完币以后，钱包里面甚至都懒得保留一点 Gas。\n\n所以我现在判断一条链有没有潜力，会先问自己一个问题。\n\n假如明天项目方宣布永远不发币，我还愿不愿意使用它的产品？\n\n拿 Ink 来说，Nado 的永续合约累计交易量已经超过1180亿美元，Tydro 的存款规模也超过11亿美元，还有 xStocks 这些代币化股票产品。\n\n至少交易、借贷这些需求，即使没有空投也依然存在。\n\n如今官方公布了2027年Q1的发币计划，50%的代币用于生态发展，还有3%的公售份额。\n\n我个人更愿意关注这种已经有一定业务基础，又有 Kraken 用户资源可以利用的项目。",
+    "url": "https://x.com/ddcat80/status/2133485542285471787",
+    "permalink": "https://x.com/ddcat80/status/2133485542285471787",
+    "author": "ddcat80",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133484607542886425": {
+   "date": "2026-12-17",
+   "summary": "刚看完 $INK 的代币经济模型，有个地方我觉得值得单独拿出来聊聊。\n\n总供应量10亿枚，其中5亿枚分配给生态，团队只占10%。\n\n看到这个比例，估计不少撸毛的兄弟已经开始计算自己的空投收益了😂\n\n但",
+   "reason": "Commentary on INK tokenomics and speculation about future rewards; no live airdrop or current steps.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133484607542886425",
+    "title": "刚看完 $INK 的代币经济模型，有个地方我觉得值得单独拿出来聊聊。\n\n总供应量10亿枚，其中5亿枚分配给生态，团队只占10%。\n\n看到这个比例，估计不少撸毛的兄弟已经开始计算自己的空投收益了😂\n\n但",
+    "body": "刚看完 $INK 的代币经济模型，有个地方我觉得值得单独拿出来聊聊。\n\n总供应量10亿枚，其中5亿枚分配给生态，团队只占10%。\n\n看到这个比例，估计不少撸毛的兄弟已经开始计算自己的空投收益了😂\n\n但我个人反而希望项目方不要一次性把太多筹码发出去。\n\n这几年见过太多项目，前期花费大量代币吸引用户，结果TGE当天成了整个项目生命周期里最热闹的一天。\n\n后续想继续做生态激励，发现能用的筹码已经越来越少了。\n\nInk 现在有 Nado、Tydro、Kraken Pro、xStocks 等产品和合作伙伴，完全可以围绕真实交易、长期借贷、持续提供流动性的用户设计不同的奖励机制。\n\n对于真正长期使用产品的人来说，能够持续获得激励，或许比一次性领完空投更有吸引力。\n\n当然，作为一个打新人，我还是希望官方给早期交互用户多分一点。\n\n理性分析归理性分析，钱包是自己的。",
+    "url": "https://x.com/NOT7717/status/2133484607542886425",
+    "permalink": "https://x.com/NOT7717/status/2133484607542886425",
+    "author": "NOT7717",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133487925912649741": {
+   "date": "2026-12-17",
+   "summary": "RocX testnet: daily check-ins, PoA, weekly missions, reputation tracking; exact token payout unclear.",
+   "reason": "Personal farming update and testnet status recap; no stated conversion rate from AE to withdrawable funds.",
+   "project": "rocx",
+   "tier": "points",
+   "amount": "$5,000.00",
+   "post": {
+    "id": "x_2133487925912649741",
+    "title": "[@RocX_official 테스트넷 중간 점검]\n\n실시간으로 순위가 바뀌는 구조라 방심할 순 없지만, 그 동안 매일 체크인하고 PoA랑 주간 미션까지 꾸준히 챙긴 보람은 꽤 있습",
+    "body": "[@RocX_official 테스트넷 중간 점검]\n\n실시간으로 순위가 바뀌는 구조라 방심할 순 없지만, 그 동안 매일 체크인하고 PoA랑 주간 미션까지 꾸준히 챙긴 보람은 꽤 있습니다.\n\n중간 점검 겸 최근 올라온 RocX 업데이트 내용도 한 번에 정리\n\n1. GenLayer 파트너십 발표\n- 개인적으로 제일 눈여겨본 소식입니다. 기여도 분쟁 처리, AI 에이전트 평판, 오프체인 콘텐츠 검증 같은 영역을 GenLayer와 함께 검토·탐색하겠다고 밝혔어요.\n\n- 아직 실제 연동이나 구현이 완료된 단계는 아니라 앞으로 어떻게 녹아들지 지켜봐야겠지만, 소셜 기여 평가에서 늘 문제 되는 '누가 진짜 가치 있는 활동을 했는가'의 객관성 문제를 정면으로 다루려는 방향성 자체는 확실히 흥미롭습니다.\n\n- 앞선 LegosX, Decentralized Intelligence(DI), Alphio AI 등 AI·리서치 쪽 협업에 이어 생태계 퍼즐이 꽤 구체적으로 맞춰지는 느낌이네요.\n\n2. 평판 점수(Reputation) 도입 및 야핑 캠페인\n- DeFi, PoA, Explore 세 축의 활동 기록이 신원·평판 레이어로 이어지면서, 단순 글 복붙이나 양치기보다는 실제 기여 이력이 반영되는 구조로 넘어갔습니다.\n\n- 총 5,000 USDT 규모 야핑 캠페인도 진행 중이고, 상위 100명에게 4,000 USDT가 배분되며 100위 밖 참여자 중에서도 20명을 추첨해 50 USDT씩 지급합니다.\n\n3. 앞으로 마감까지 챙겨볼 체크포인트\n- 야핑 캠페인 마감은 2027년 1월 8일 오후 1시(KST)로 이제 약 3주(22일) 정도 남았습니다.\n\n- 별도로 메인넷 출시 이후 예정된 RocX OG SBT는 총 1,100개(AE 상위 1,000 지갑 + 조건 충족 나머지 지갑 중 추첨 100개) 규모이고, 최소 유효 PoA 링크 10개가 필수 조건입니다. (UTC 기준 하루 원본 링크 1개, 평가 최대 5회 Helpful / 1회 Not Helpful 제한이 있으니 마감 직전에 몰아치기 어렵습니다.)\n\n- 주간 X 포스팅 미션(+500 AE)도 매주 월요일 00:00 UTC에 리셋되니, 미션 등록이랑 Verify까지 빼먹지 않는 게 좋습니다.\n\n아직 토큰 출시나 최종 포인트 전환 구조가 확정된 단계는 아니지만, 입금 부담 없는 Base Sepolia 테스트넷에서 직접 굴려보면서 평판·기여 기반 Web3 모델이 어떻게 굴러가는지 지켜볼 가치는 충분하네요.\n\n남은 3주 동안도 순위 잘 지키면서 꾸준히 기록 쌓아보겠습니다.\n\n #RocX",
+    "url": "https://x.com/grain0829/status/2133487925912649741",
+    "permalink": "https://x.com/grain0829/status/2133487925912649741",
+    "author": "grain0829",
+    "source": "x",
+    "lang": "ko",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -10695,8 +11108,8 @@
   },
   "weex.com": {
    "status": "unclear",
-   "evidence": "Excerpts show event rules and reward mechanics but contain no information about which countries are supported or restricted. (weex.com)",
-   "checked": "2026-12-15"
+   "evidence": "Excerpts show reward terms and conditions but contain no geographic restrictions or country eligibility information. (weex.com)",
+   "checked": "2026-12-17"
   },
   "airdrops.io": {
    "status": "unclear",
@@ -10861,6 +11274,21 @@
   "moss.site": {
    "status": "unclear",
    "evidence": "Excerpts show reward tiers and verification tasks but do not mention Nigeria's eligibility or any geographic restrictions. (moss.site)",
+   "checked": "2026-12-17"
+  },
+  "genlayer.foundation": {
+   "status": "unclear",
+   "evidence": "couldn't read genlayer.foundation's terms — check manually",
+   "checked": "2026-12-17"
+  },
+  "geton.xyz": {
+   "status": "unclear",
+   "evidence": "couldn't read geton.xyz's terms — check manually",
+   "checked": "2026-12-17"
+  },
+  "bullshot.io": {
+   "status": "unclear",
+   "evidence": "couldn't read bullshot.io's terms — check manually",
    "checked": "2026-12-17"
   }
  },
