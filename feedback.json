@@ -3022,10 +3022,10 @@
   },
   "2026-12-18": {
    "alerts": 37,
-   "scanned": 986,
-   "runs": 26,
+   "scanned": 990,
+   "runs": 27,
    "ai": 0.39127,
-   "tweets": 648
+   "tweets": 652
   }
  },
  "history": [
@@ -14197,5 +14197,5 @@
   }
  },
  "force_catchup": false,
- "x_fail_streak": 1
+ "x_fail_streak": 0
 }
