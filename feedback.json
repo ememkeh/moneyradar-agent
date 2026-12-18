@@ -1,20 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2125974629294469581": {
-   "author": "Archicrex",
-   "source": "x",
-   "project": "zmo",
-   "summary": "Complete trading quests Nov 25–Dec 22 to unlock $5–$80 rewards + BTC crash bonus pool, up to $500 per user.",
-   "date": "2026-11-26"
-  },
-  "x_2125986053001768972": {
-   "author": "Urik1215889",
-   "source": "x",
-   "project": "grass",
-   "summary": "Existing Grass users claim USDC phase 2 rewards by Jan 22, 2027 from official account; don't use external links.",
-   "date": "2026-11-26"
-  },
   "x_2125967949236453791": {
    "author": "ETH116688",
    "source": "x",
@@ -2809,6 +2795,20 @@
    "project": "tria",
    "summary": "$10 Tria Visa card credit for new users; sign up via invite link, activate card.",
    "date": "2026-12-18"
+  },
+  "x_2133912109196976277": {
+   "author": "Nospace890",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance new user: sign up + KYC + $30 deposit + $50 trade = up to 12 USDC instantly.",
+   "date": "2026-12-18"
+  },
+  "x_2133925297582170280": {
+   "author": "Emmanuel_Tips",
+   "source": "x",
+   "project": "cardsale",
+   "summary": "[Nigeria] Register with code KOAS: get ₦3,400 free; refer others for ₦100K bonus draw.",
+   "date": "2026-12-18"
   }
  },
  "likes": [
@@ -2863,7 +2863,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 1.792792
+  "2026-12": 1.830148
  },
  "stats": {
   "2026-11-26": {
@@ -3021,11 +3021,11 @@
    "tweets": 864
   },
   "2026-12-18": {
-   "alerts": 31,
-   "scanned": 786,
-   "runs": 20,
-   "ai": 0.332278,
-   "tweets": 541
+   "alerts": 33,
+   "scanned": 900,
+   "runs": 21,
+   "ai": 0.369634,
+   "tweets": 609
   }
  },
  "history": [
@@ -5916,6 +5916,18 @@
    "last": "2026-12-18"
   },
   "botansekai": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-18"
+  },
+  "nospace890": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-18"
+  },
+  "emmanuel_tips": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -12989,6 +13001,192 @@
     "source": "x",
     "lang": "zh",
     "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133926269423407195": {
+   "date": "2026-12-18",
+   "summary": "new airdrop..\n\n🚀 Join Crytex AI - Crypto Airdrop 2027\n\n- $40 Welcome Bonus\n- 2,500 CTX Bonus\n- Earn ",
+   "reason": "Vague offer with unclear steps and no concrete eligibility details; resembles speculative airdrop hype.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$40.00",
+   "post": {
+    "id": "x_2133926269423407195",
+    "title": "new airdrop..\n\n🚀 Join Crytex AI - Crypto Airdrop 2027\n\n- $40 Welcome Bonus\n- 2,500 CTX Bonus\n- Earn ",
+    "body": "new airdrop..\n\n🚀 Join Crytex AI - Crypto Airdrop 2027\n\n- $40 Welcome Bonus\n- 2,500 CTX Bonus\n- Earn even more CTX with simple tasks\n- Explore the Crytex AI ecosystem\n\nJoin now and start earning 👇\nhttps://t.co/FnbeIzyjvN\n\n#Crytex #CTX #Airdrop #Crypto",
+    "url": "https://x.com/Godongjati90/status/2133926269423407195",
+    "permalink": "https://x.com/Godongjati90/status/2133926269423407195",
+    "author": "Godongjati90",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://crytex.io/r/NHPCYKJ"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133911345858826550": {
+   "date": "2026-12-18",
+   "summary": "🎁Looty Airdrop \n💰Get $200,000 Reward Pool\n🎉For All User\n\n▶️Register Here :-\nhttps://t.co/XjhMHA77Rz\n",
+   "reason": "Prize pool ($200k shared among all users) is not a per-user reward; vague eligibility and no concrete amount per user.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$200,000.00",
+   "post": {
+    "id": "x_2133911345858826550",
+    "title": "🎁Looty Airdrop \n💰Get $200,000 Reward Pool\n🎉For All User\n\n▶️Register Here :-\nhttps://t.co/XjhMHA77Rz\n",
+    "body": "🎁Looty Airdrop \n💰Get $200,000 Reward Pool\n🎉For All User\n\n▶️Register Here :-\nhttps://t.co/XjhMHA77Rz\n\n- Claim username &amp; Connect Sol wallet\n- Connect X and Telegram accounts\n- Check your points\n- Done https://t.co/FMS85Jl8NP",
+    "url": "https://x.com/hussain432990/status/2133911345858826550",
+    "permalink": "https://x.com/hussain432990/status/2133911345858826550",
+    "author": "hussain432990",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://looty.fi/ref/hussain"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133926683703116191": {
+   "date": "2026-12-18",
+   "summary": "Tired of pump &amp; dump coins with zero product?\n\nMeet NUSA WORLD ($NUSA) — a real 3D Open-World Ga",
+   "reason": "No concrete airdrop steps, reward amounts, or eligibility criteria stated; promotional game launch post only.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133926683703116191",
+    "title": "Tired of pump &amp; dump coins with zero product?\n\nMeet NUSA WORLD ($NUSA) — a real 3D Open-World Ga",
+    "body": "Tired of pump &amp; dump coins with zero product?\n\nMeet NUSA WORLD ($NUSA) — a real 3D Open-World Game built with Blender 3D, playable FREE in your Mobile &amp; PC browser.\n\nSeason 1 Airdrop is LIVE ($0):\n🎮 https://t.co/EM7tzYAP8m\n💬 https://t.co/jqS1OqL8De 🧵👇 https://t.co/B0KLMtuWOM",
+    "url": "https://x.com/nusaworld3d/status/2133926683703116191",
+    "permalink": "https://x.com/nusaworld3d/status/2133926683703116191",
+    "author": "nusaworld3d",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://nusa-world.pages.dev",
+     "https://t.me/nusaworld3d"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133911024780894446": {
+   "date": "2026-12-18",
+   "summary": "FREE $ZNT Airdrop is LIVE 🔥\n\n ZentraOne - Lending Protocol on Canton Network\n\n ✅ 100% Free, No Gas F",
+   "reason": "Speculative XP farming (10 XP = 1 $ZNT conversion rate unclear if live/redeemable now); no immediate cash conversion proof.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$1.00",
+   "post": {
+    "id": "x_2133911024780894446",
+    "title": "FREE $ZNT Airdrop is LIVE 🔥\n\n ZentraOne - Lending Protocol on Canton Network\n\n ✅ 100% Free, No Gas F",
+    "body": "FREE $ZNT Airdrop is LIVE 🔥\n\n ZentraOne - Lending Protocol on Canton Network\n\n ✅ 100% Free, No Gas Fee\n ✅ Daily Quests: Deposit, Borrow, Repay, Stake, Swap\n ✅ Earn XP -&gt; 10 XP = 1 $ZNT\n ✅ Refer &amp; Earn 15% Extra\n 👇\n https://t.co/TT8tFAvlNr https://t.co/f8cUmhSjOM",
+    "url": "https://x.com/ShayanHuss29256/status/2133911024780894446",
+    "permalink": "https://x.com/ShayanHuss29256/status/2133911024780894446",
+    "author": "ShayanHuss29256",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://app.zentraone.xyz/quests?ref=ZNT-0416AB4BDF703D90"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133932199896367610": {
+   "date": "2026-12-18",
+   "summary": "🚨 BITCOIN HEAD & SHOULDERS — BEARISH SETUP PLAYING OUT! 🐻📉\n\nLast night, I identified a potential hea",
+   "reason": "Technical analysis post with BTCC exchange deposit bonus buried in text; primary content is price commentary, not a live offer.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$44,765.00",
+   "post": {
+    "id": "x_2133932199896367610",
+    "title": "🚨 BITCOIN HEAD & SHOULDERS — BEARISH SETUP PLAYING OUT! 🐻📉\n\nLast night, I identified a potential hea",
+    "body": "🚨 BITCOIN HEAD & SHOULDERS — BEARISH SETUP PLAYING OUT! 🐻📉\n\nLast night, I identified a potential head & shoulders pattern on the $BTC 1-hour timeframe.\n\nInitially, it wasn't a textbook pattern because the right shoulder was smaller than the left. However, as more candles developed, the right shoulder elongated, giving us a more recognizable head & shoulders structure.\n\n📍 Original entry reference: $44,652\n🎯 Projected target: Approximately $42,837\n📉 Actual low: $43,817\n💰 Total price decline: $835.58\n📊 Percentage decline: 1.87%\n✅ Approximately 46% of the projected move completed!\n\nAdding further bearish confluence, the 21 MA has now crossed below the 200 MA!\n\n🚨 KEY LEVEL TO WATCH: $44,765 (200 MA)\n\nBitcoin needs to reclaim the 200 MA with strength and establish it as support to weaken this bearish setup.\n\nIf Bitcoin fails to do so, I believe there's a strong possibility that we continue toward the full projected measured move.\n\nLet's see how price action develops! 👀\n\n👓 Read The 🕯Candles. 💪 Flex The Moves\n\n⚠️ NOT FINANCIAL ADVICE — I'M NOT A FINANCIAL ADVISOR.\n\n🟣 Join my FREE Discord for trading setups, education, technical analysis & more!\n🔗 https://t.co/TLv310G76Q\n\n🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥\n\n💰 Get a $50 BONUS W/ 500 USDT deposit!\n\n🔥 BTCC Exchange is Rewarding New Users!\n\n👇 Sign- Up: \nhttps://t.co/Y8K7Jn8ktD\n\n📈 Get 10% on your first deposit of 500 USDT or more!\n\n#Bitcoin #BTC #BTCC  #BTCUSDT #Crypto #HeadAndShoulders #TechnicalAnalysis #ChartPatterns #PriceAction #CryptoTrading #FlexCandle",
+    "url": "https://x.com/FlexCandle/status/2133932199896367610",
+    "permalink": "https://x.com/FlexCandle/status/2133932199896367610",
+    "author": "FlexCandle",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://discord.gg/flexcandletrading",
+     "https://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133928259309998311": {
+   "date": "2026-12-18",
+   "summary": "🎯 ANOTHER BITCOIN BEAR FLAG PLAYED OUT AS ANTICIPATED! 🔥💪\n\nLast night, I identified a potential bear",
+   "reason": "Technical analysis post with BTCC exchange deposit bonus; primary content is trading setup commentary, not a live offer.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$44,588.00",
+   "post": {
+    "id": "x_2133928259309998311",
+    "title": "🎯 ANOTHER BITCOIN BEAR FLAG PLAYED OUT AS ANTICIPATED! 🔥💪\n\nLast night, I identified a potential bear",
+    "body": "🎯 ANOTHER BITCOIN BEAR FLAG PLAYED OUT AS ANTICIPATED! 🔥💪\n\nLast night, I identified a potential bear flag on the $BTC 15-minute timeframe with an initial projected measured move of $43,500.\n\nAs I continued monitoring the setup and more candles developed, the bear flag structure had to be adjusted, giving us a new measured move of approximately $43,800.\n\n📍 Initial entry reference: $44,588\n🎯 Original target: $43,500\n🎯 Adjusted target: $43,800\n📉 Actual low: $43,817\n💰 Total price decline: $771\n📊 Percentage decline: 1.73%\n✅ 97.84% of the adjusted projected move completed!\n\nBitcoin came within just $17 of our revised target!\n\nThe original bearish thesis remained intact: if Bitcoin couldn't reclaim the 21 MA with strength and establish it as support, further downside was likely.\n\nThe pattern evolved, but the bearish outlook remained the same. This is why continuously monitoring and adapting to price action is so important!\n\nCongratulations to everyone who caught this move! 🔥💪\n\nWant access to more potential trade setups, technical analysis and updates throughout the day?\n\n👓 Read The 🕯Candles. 💪 Flex The Moves\n\n⚠️ NOT FINANCIAL ADVICE — I'M NOT A FINANCIAL ADVISOR. \n\n🟣 Join my FREE Discord for trading setups, education, technical analysis & more!\n🔗 https://t.co/TLv310G76Q\n\n🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥\n\n💰 Get a $50 BONUS W/ 500 USDT deposit!\n\n🔥 BTCC Exchange is Rewarding New Users!\n\n👇 Sign- Up: \nhttps://t.co/Y8K7Jn8ktD\n\n📈 Get 10% on your first deposit of 500 USDT or more!\n\n#Bitcoin #BTC #BTCUSDT #BTCC #Crypto #BearFlag #TechnicalAnalysis #ChartPatterns #PriceAction #CryptoTrading #FlexCandle",
+    "url": "https://x.com/FlexCandle/status/2133928259309998311",
+    "permalink": "https://x.com/FlexCandle/status/2133928259309998311",
+    "author": "FlexCandle",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://discord.gg/flexcandletrading",
+     "https://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133940796290211913": {
+   "date": "2026-12-18",
+   "summary": "OKX 闪赚 Lite 新一期来了，瓜分 400 万枚 STRN，光是 BTC 池就占了 60%\n\n这次一共开放了 4 个池子👇\n\n🔸 BTC：240 万枚，0.001 BTC 起\n🔸 OKB：60 ",
+   "reason": "Prize pool split by deposit size; no fixed reward per user. Users must hold/deposit BTC/OKB/RLUSD to participate in proportional share.",
+   "project": "",
+   "tier": "cash",
+   "amount": "0.001 BTC",
+   "post": {
+    "id": "x_2133940796290211913",
+    "title": "OKX 闪赚 Lite 新一期来了，瓜分 400 万枚 STRN，光是 BTC 池就占了 60%\n\n这次一共开放了 4 个池子👇\n\n🔸 BTC：240 万枚，0.001 BTC 起\n🔸 OKB：60 ",
+    "body": "OKX 闪赚 Lite 新一期来了，瓜分 400 万枚 STRN，光是 BTC 池就占了 60%\n\n这次一共开放了 4 个池子👇\n\n🔸 BTC：240 万枚，0.001 BTC 起\n🔸 OKB：60 万枚，1 OKB 起\n🔸 RLUSD：60 万枚，1 RLUSD 起\n🔸 STRN：40 万枚，135 STRN 起\n\n手里有闲置 BTC 的兄弟，那就是舒服了，平时币放着也是放着，除了原本的简单赚币利息，还能额外撸一份 STRN 空投，按小时计算奖励，随时可以赎回\n\n⏰ 12月18日 15:00 ～ 12月23日 15:00\n\n个人觉得这类活动最适合长期囤币的朋友，有现成的币就顺手参与一下，没必要为了撸空投专门去买币\n\n毕竟发的是 STRN，实际收益还得看币价表现\n\n@okxchinese @misaENFP @star_okx",
+    "url": "https://x.com/MrQin_BTC/status/2133940796290211913",
+    "permalink": "https://x.com/MrQin_BTC/status/2133940796290211913",
+    "author": "MrQin_BTC",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133927192270872589": {
+   "date": "2026-12-18",
+   "summary": "平时看盘的时候，大家都有自己的习惯。有人喜欢先刷一圈新闻，看看有没有什么突发消息；有人习惯问 AI，整理一下市场逻辑；也有人更相信 K 线和技术指标，觉得价格走势才是最直接的答案。📊\n\n最近看到 #W",
+   "reason": "News/commentary on WEEX trading contest and security fund; no specific new user reward amount or steps clearly stated.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$1,000.00",
+   "post": {
+    "id": "x_2133927192270872589",
+    "title": "平时看盘的时候，大家都有自己的习惯。有人喜欢先刷一圈新闻，看看有没有什么突发消息；有人习惯问 AI，整理一下市场逻辑；也有人更相信 K 线和技术指标，觉得价格走势才是最直接的答案。📊\n\n最近看到 #W",
+    "body": "平时看盘的时候，大家都有自己的习惯。有人喜欢先刷一圈新闻，看看有没有什么突发消息；有人习惯问 AI，整理一下市场逻辑；也有人更相信 K 线和技术指标，觉得价格走势才是最直接的答案。📊\n\n最近看到 #WEEX 官推分享的 #WWFC 直播精华，两位参赛选手聊到了各自的交易习惯，感觉还挺有意思。毕竟市场每天都有新消息，真正重要的不是看了多少信息，而是能不能从中找到适合自己的交易思路。\n\n另外，WWFC 2026 已经进入最后冲刺阶段，主赛将在 12 月 23 日收官，总奖池最高达到 500 万 USDT。喜欢看交易比赛的朋友，可以关注一下选手们最后的表现。🏁\n\n还有一点值得关注，大家参与合约交易，资金安全肯定也是绕不开的话题。针对大家关心的「WEEX交易所诈骗」相关疑问，WEEX 公开了 1,000 $BTC 用户保护基金的规则及钱包地址，符合条件的特定资金损失可以按照流程申请核实，相关保障范围也有明确说明。\n\n说到底，交易还是要有自己的判断，平台安全也不能忽视。\n\n你们平时看盘更依赖新闻、AI，还是 K 线？\n\n做合约，来WEEX💛\n\n赛事入口：https://t.co/CiY4nSRLR6\n\n限时【10真U】新人奖励，老用户回归交易100%奖励：https://t.co/k2Wv8KbGKE\n\n#WEEX #WWFC #交易赛",
+    "url": "https://x.com/Awei521188485/status/2133927192270872589",
+    "permalink": "https://x.com/Awei521188485/status/2133927192270872589",
+    "author": "Awei521188485",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://app.sensor.weex.tech:8106/t/Bc2?vipCode=3IVC&qrType=activity",
+     "https://app.sensor.weex.tech:8106/t/JQ2?vipCode=3IVC&qrType=activity"
+    ]
    },
    "in_digest": false,
    "rescued": false
