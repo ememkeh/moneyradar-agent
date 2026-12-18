@@ -1,20 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126118816350454043": {
-   "author": "kucoincom",
-   "source": "x",
-   "project": "kucoin",
-   "summary": "100 USDT bonus + 20k USDT pool. Sign up, make a Futures trade. 26 Nov–10 Dec.",
-   "date": "2026-11-27"
-  },
-  "x_2126103856358552050": {
-   "author": "ZoomexOfficial",
-   "source": "x",
-   "project": "zoomex",
-   "summary": "Sign up at Zoomex, deposit & trade to earn $5 coupon + $50 trial bonus + $30 withdrawable task bonus, ends Nov 30.",
-   "date": "2026-11-27"
-  },
   "x_2126179235698016570": {
    "author": "Toobit_official",
    "source": "x",
@@ -2809,6 +2795,20 @@
    "project": "bybit",
    "summary": "20 USDT position airdrop for Bybit derivatives users: spot trade ≥$100, claim via Reward Hub.",
    "date": "2026-12-18"
+  },
+  "x_2133985651645202847": {
+   "author": "remitano",
+   "source": "x",
+   "project": "remitano",
+   "summary": "First 50 to trade ≥$30 get 2 USDT + up to 5 USDT from 5 missions; sign up and trade.",
+   "date": "2026-12-18"
+  },
+  "x_2133971544774946936": {
+   "author": "soccertrader_io",
+   "source": "x",
+   "project": "onepro",
+   "summary": "Earn 20% commission on Pro referrals, withdraw to bank instantly; share your link.",
+   "date": "2026-12-18"
   }
  },
  "likes": [
@@ -2863,7 +2863,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 1.851784
+  "2026-12": 1.860634
  },
  "stats": {
   "2026-11-26": {
@@ -3021,11 +3021,11 @@
    "tweets": 864
   },
   "2026-12-18": {
-   "alerts": 37,
-   "scanned": 993,
-   "runs": 28,
-   "ai": 0.39127,
-   "tweets": 655
+   "alerts": 39,
+   "scanned": 1085,
+   "runs": 29,
+   "ai": 0.40012,
+   "tweets": 699
   }
  },
  "history": [
@@ -3903,6 +3903,10 @@
    "checked": "2026-12-18"
   },
   "cex.io": {
+   "created": null,
+   "checked": "2026-12-18"
+  },
+  "soccertrader.app": {
    "created": null,
    "checked": "2026-12-18"
   }
@@ -5944,6 +5948,18 @@
    "last": "2026-12-18"
   },
   "bs2027vip": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-18"
+  },
+  "remitano": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-18"
+  },
+  "soccertrader_io": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -13018,7 +13034,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133926269423407195": {
@@ -13041,7 +13057,7 @@
      "https://crytex.io/r/NHPCYKJ"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133911345858826550": {
@@ -13064,7 +13080,7 @@
      "https://looty.fi/ref/hussain"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133926683703116191": {
@@ -13088,7 +13104,7 @@
      "https://t.me/nusaworld3d"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133911024780894446": {
@@ -13111,7 +13127,7 @@
      "https://app.zentraone.xyz/quests?ref=ZNT-0416AB4BDF703D90"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133932199896367610": {
@@ -13135,7 +13151,7 @@
      "https://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133928259309998311": {
@@ -13159,7 +13175,7 @@
      "https://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133940796290211913": {
@@ -13180,7 +13196,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133927192270872589": {
@@ -13204,7 +13220,7 @@
      "https://app.sensor.weex.tech:8106/t/JQ2?vipCode=3IVC&qrType=activity"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133965818748703212": {
@@ -13227,7 +13243,7 @@
      "https://onekey.so/campaign/lore-drop/?r=K6E2A4W2"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133965032644075593": {
@@ -13250,7 +13266,7 @@
      "https://onekey.so/campaign/lore-drop/?r=2MV625PL"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133950224578306291": {
@@ -13273,7 +13289,7 @@
      "https://gobull.ai/waitlist"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133958108104069510": {
@@ -13296,7 +13312,7 @@
      "https://www.mexc.com/daily-renewal?utm_source=region_media&utm_medium=tw/hk&utm_campaign=24h_renewal"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "tg_Bybit_Announcements/10293": {
@@ -13317,12 +13333,33 @@
     "lang": null,
     "links": null
    },
-   "in_digest": false,
+   "in_digest": true,
+   "rescued": false
+  },
+  "x_2133984799824240671": {
+   "date": "2026-12-18",
+   "summary": "[Chinese] Redeem referral points by Dec 22 for NFTs or tokens; airdrop payout delayed until future milestone.",
+   "reason": "Points convertible only at future buyback rate (1 pt = 0.1U after Dec 22 deadline); airdrop contingent on MEME reaching $100M market cap (sp",
+   "project": "loop",
+   "tier": "cash",
+   "amount": "$10.00",
+   "post": {
+    "id": "x_2133984799824240671",
+    "title": "听说loop还有很多劲爆消息没有放出来。还在憋大的？\n\n最近LOOP 预注册名单已经定了，拉人获得的积分可以兑换了\n\n这次筛得很严：761,924 个女巫账号被剔除，最后留下 81,711 个真实账号",
+    "body": "听说loop还有很多劲爆消息没有放出来。还在憋大的？\n\n最近LOOP 预注册名单已经定了，拉人获得的积分可以兑换了\n\n这次筛得很严：761,924 个女巫账号被剔除，最后留下 81,711 个真实账号\n积分截止时间是 12 月 22 日 23:59\n\n创世 666 NFT：30,000 积分，每人限兑 1 个，需要社区验证\n\n第一期 MEME-NFT 白名单：5,000 积分，每人限兑 1 个，不能叠加\n\n平台币：10 积分换 50 个\n\n暂时不兑也可以。官方说，没兑换的积分之后会按 1 积分 = 0.1U 回购。之前认真拉过邀请的人，按这个价格算，每邀请到 1 个人大约相当于 10U，邀请得越多，这部分越多。\n平台币总量 10 亿，其中 90% 进矿池。空投要等第一期 MEME 市值到 1 亿美金才会公布。社区前 200 名创作者已经直接拿到白名单空投，不用再拿积分兑。\n\n还没处理积分的，22 号晚上前记得兑。过了这个时间就不能再兑了。\n@looplabsmeme #LOOP #memes #BNB",
+    "url": "https://x.com/Mojito_cx/status/2133984799824240671",
+    "permalink": "https://x.com/Mojito_cx/status/2133984799824240671",
+    "author": "Mojito_cx",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": true,
    "rescued": false
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-12-17",
+ "digest_sent": "2026-12-18",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
@@ -14193,6 +14230,11 @@
   "btcc.com": {
    "status": "unclear",
    "evidence": "couldn't read btcc.com's terms — check manually",
+   "checked": "2026-12-18"
+  },
+  "remitano.net": {
+   "status": "yes",
+   "evidence": "Who can enter: verified Nigerian accounts. You need a verified (KYC) Remitano account to claim any reward. (remitano.net)",
    "checked": "2026-12-18"
   }
  },
