@@ -3023,7 +3023,7 @@
   "2026-12-18": {
    "alerts": 33,
    "scanned": 900,
-   "runs": 22,
+   "runs": 23,
    "ai": 0.369634,
    "tweets": 609
   }
@@ -14058,5 +14058,5 @@
   }
  },
  "force_catchup": false,
- "x_fail_streak": 0
+ "x_fail_streak": 1
 }
