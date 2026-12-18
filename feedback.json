@@ -1,34 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126021983791890506": {
-   "author": "MMHERO9",
-   "source": "x",
-   "project": "popdex",
-   "summary": "First trade Nov 25–Dec 6: qualify for $12K leaderboard, 2K early-bird tickets, $5K invite pool.",
-   "date": "2026-11-26"
-  },
-  "x_2126012255213142140": {
-   "author": "zettelkastten",
-   "source": "x",
-   "project": "alph",
-   "summary": "Post token breakdowns, earn $20–$100/week + referral bonus; new users get trading fees back (up to $15).",
-   "date": "2026-11-26"
-  },
-  "x_2126049359443956200": {
-   "author": "Crypto0xygen",
-   "source": "x",
-   "project": "startale",
-   "summary": "Refer a friend for first card purchase $20+, earn $10 USDC; first 20 rewards, deadline Dec 31 2026.",
-   "date": "2026-11-26"
-  },
-  "x_2126017065882358207": {
-   "author": "FlexCandle",
-   "source": "x",
-   "project": "btcc",
-   "summary": "$50 bonus on 500 USDT deposit + 10% first deposit bonus + up to $30,000 signup rewards for new users.",
-   "date": "2026-11-26"
-  },
   "x_2126027952387416154": {
    "author": "fantasyshz",
    "source": "x",
@@ -2809,6 +2781,34 @@
    "project": "loop",
    "summary": "Loop Labs: redeem points now for tokens (10 pts = 50), NFT whitelist, or genesis NFT; plus 0.1 USDT buyback per point.",
    "date": "2026-12-18"
+  },
+  "x_2133851791792164878": {
+   "author": "OrangeXBOOST",
+   "source": "x",
+   "project": "orangex",
+   "summary": "Register & KYC to claim up to 550 USDT position vouchers + 10 USDT bonus, first-come-first-served.",
+   "date": "2026-12-18"
+  },
+  "x_2133865581237711254": {
+   "author": "0xTiga_H",
+   "source": "x",
+   "project": "looplabs",
+   "summary": "Convert accumulated points: 10 pts = 50 platform tokens; leftover points redeemable at $0.10/pt later.",
+   "date": "2026-12-18"
+  },
+  "x_2133851634136645800": {
+   "author": "Airdrop6_com",
+   "source": "x",
+   "project": "usetria",
+   "summary": "Download UseTria app, connect wallet, generate card, share to earn airdrop across 9 rounds worth $120k total.",
+   "date": "2026-12-18"
+  },
+  "x_2133878073930232295": {
+   "author": "botansekai",
+   "source": "x",
+   "project": "conso",
+   "summary": "Sign up, submit code CONSO-OGW69, connect X, complete daily tasks to mine ZAPs tokens.",
+   "date": "2026-12-18"
   }
  },
  "likes": [
@@ -2863,7 +2863,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 1.710829
+  "2026-12": 1.756483
  },
  "stats": {
   "2026-11-26": {
@@ -3021,11 +3021,11 @@
    "tweets": 864
   },
   "2026-12-18": {
-   "alerts": 25,
-   "scanned": 536,
-   "runs": 12,
-   "ai": 0.250315,
-   "tweets": 389
+   "alerts": 29,
+   "scanned": 679,
+   "runs": 13,
+   "ai": 0.295969,
+   "tweets": 482
   }
  },
  "history": [
@@ -3892,6 +3892,14 @@
   },
   "popdex.xyz": {
    "created": "2026-02-24",
+   "checked": "2026-12-18"
+  },
+  "tria.so": {
+   "created": null,
+   "checked": "2026-12-18"
+  },
+  "orangex.com": {
+   "created": "1998-10-26",
    "checked": "2026-12-18"
   }
  },
@@ -5884,6 +5892,30 @@
    "last": "2026-12-18"
   },
   "eastweb3eth": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-18"
+  },
+  "orangexboost": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-18"
+  },
+  "0xtiga_h": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-18"
+  },
+  "airdrop6_com": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-18"
+  },
+  "botansekai": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -12761,6 +12793,142 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2133879777400332415": {
+   "date": "2026-12-18",
+   "summary": "🔥 Futures Dual Prize Pool Challenge: 10,000 USDT in cash rewards!  \n\nExclusive to Gate website users",
+   "reason": "Requires hitting trading volume targets; not a stated fixed reward per eligible user, dependent on trading performance.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$10,000.00",
+   "post": {
+    "id": "x_2133879777400332415",
+    "title": "🔥 Futures Dual Prize Pool Challenge: 10,000 USDT in cash rewards!  \n\nExclusive to Gate website users",
+    "body": "🔥 Futures Dual Prize Pool Challenge: 10,000 USDT in cash rewards!  \n\nExclusive to Gate website users. Rewards are credited automatically.  \n🎁 Hit trading volume targets to unlock up to 56 USDT.  \n🏆 Hit the sprint target for another 1,200 USDT.  \nEarn up to 1,256 USDT in spot tokens per user across both pools. First come, first served.  \n\n👉 Join now: https://t.co/dffg2JDQ7K",
+    "url": "https://x.com/Gate_Launch/status/2133879777400332415",
+    "permalink": "https://x.com/Gate_Launch/status/2133879777400332415",
+    "author": "Gate_Launch",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.gate.com/announcements/article/103384"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133864872320413854": {
+   "date": "2026-12-18",
+   "summary": "Binance Alpha's second wave of o1. exchange (O) airdrop rewards are here!\n\nUsers with at least 240 B",
+   "reason": "Pool-based airdrop with no guaranteed per-user amount; first-come-first-served with dynamic threshold.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133864872320413854",
+    "title": "Binance Alpha's second wave of o1. exchange (O) airdrop rewards are here!\n\nUsers with at least 240 B",
+    "body": "Binance Alpha's second wave of o1. exchange (O) airdrop rewards are here!\n\nUsers with at least 240 Binance Alpha Points can claim an airdrop of 35 O tokens on a first-come, first-served basis. If the reward pool is not fully distributed, the score threshold will automatically decrease by 5 points every 5 minutes.\n\nPlease note that claiming the airdrop will consume 15 Binance Alpha Points. Users must confirm their claim on the Alpha Events page within 24 hours; otherwise, it will be deemed that users have given up claiming the airdrop.",
+    "url": "https://x.com/BinanceWallet/status/2133864872320413854",
+    "permalink": "https://x.com/BinanceWallet/status/2133864872320413854",
+    "author": "BinanceWallet",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133868677850435784": {
+   "date": "2026-12-18",
+   "summary": "最近发现一个值得参与的积分活动，分享给大家！\n\n@Urightmarket 的积分活动已经正式上线了，整体玩法比较简单，不需要复杂操作，日常花一点时间就能参与。\n\n目前主要有几种积分获取方式：\n\n每天",
+   "reason": "Speculative points farming with no instant conversion rate; future USDC rewards and airdrop unconfirmed.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133868677850435784",
+    "title": "最近发现一个值得参与的积分活动，分享给大家！\n\n@Urightmarket 的积分活动已经正式上线了，整体玩法比较简单，不需要复杂操作，日常花一点时间就能参与。\n\n目前主要有几种积分获取方式：\n\n每天",
+    "body": "最近发现一个值得参与的积分活动，分享给大家！\n\n@Urightmarket 的积分活动已经正式上线了，整体玩法比较简单，不需要复杂操作，日常花一点时间就能参与。\n\n目前主要有几种积分获取方式：\n\n每天登录平台，就能直接领取 1 积分，保持每日活跃即可持续积累。\n\n另外，还可以参与 BTC 15 分钟涨跌预测。根据自己的行情判断选择方向，如果预测成功，还能获得额外积分奖励。\n\n除了日常登录和行情预测，也别忘了邀请好友一起加入。和朋友一起参与，不仅能共同积累积分，还有机会冲击后续奖励。\n\n比较吸引我的地方在于，活动把短周期行情预测和积分机制结合起来，参与门槛相对较低。\n\n对于平时就关注 BTC 行情的朋友来说，可以在观察市场的同时顺便积累积分。\n\n后续还有 USDC 奖励和空投机会，具体权益可以持续关注官方动态。\n\n感兴趣的朋友可以先去看看，早点参与，也能更早熟悉活动规则。\n\n👉 参与入口：https://t.co/QSRb4hg2g7\n\n#URIGHTMARKET #积分活动",
+    "url": "https://x.com/hanhanbtc/status/2133868677850435784",
+    "permalink": "https://x.com/hanhanbtc/status/2133868677850435784",
+    "author": "hanhanbtc",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://urightmarket.com/points"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133861620011188702": {
+   "date": "2026-12-18",
+   "summary": "🔔 Alpha空投预警\n📋 O (O)\n🕐 领取时间：2026-12-18 18:00 (UTC+8)\n💰 参考价格：$0.7483\n💵 价值：$26.2（仅供参考）\n⚠️ 机器判断，可能误报\n🌐 空",
+   "reason": "Vague airdrop alert with no project name, steps, or eligibility details; only a price estimate.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$26.20",
+   "post": {
+    "id": "x_2133861620011188702",
+    "title": "🔔 Alpha空投预警\n📋 O (O)\n🕐 领取时间：2026-12-18 18:00 (UTC+8)\n💰 参考价格：$0.7483\n💵 价值：$26.2（仅供参考）\n⚠️ 机器判断，可能误报\n🌐 空",
+    "body": "🔔 Alpha空投预警\n📋 O (O)\n🕐 领取时间：2026-12-18 18:00 (UTC+8)\n💰 参考价格：$0.7483\n💵 价值：$26.2（仅供参考）\n⚠️ 机器判断，可能误报\n🌐 空投预警",
+    "url": "https://x.com/alpha123cc/status/2133861620011188702",
+    "permalink": "https://x.com/alpha123cc/status/2133861620011188702",
+    "author": "alpha123cc",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133873583038369803": {
+   "date": "2026-12-18",
+   "summary": "从买比特币到关注美股港股，币安欧易注册返佣还有哪些用途？一个交易账户，现在能做的事情越来越多。\n👑 币安注册：https://t.co/ZRla2m2WRU\n🌟 币安备用：https://t.co/d",
+   "reason": "KOL personal commentary on exchange features and products; no specific stated reward or current campaign details.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$1,500.00",
+   "post": {
+    "id": "x_2133873583038369803",
+    "title": "从买比特币到关注美股港股，币安欧易注册返佣还有哪些用途？一个交易账户，现在能做的事情越来越多。\n👑 币安注册：https://t.co/ZRla2m2WRU\n🌟 币安备用：https://t.co/d",
+    "body": "从买比特币到关注美股港股，币安欧易注册返佣还有哪些用途？一个交易账户，现在能做的事情越来越多。\n👑 币安注册：https://t.co/ZRla2m2WRU\n🌟 币安备用：https://t.co/dpV14aOxUW\n🔶 欧易OKX注册https://t.co/5jLN1NWsxt\n⚡ 邀请码 D8866\n💰 币安最高20%手续费优惠｜自动返佣，欧易比例请在注册页面确认\n以前大家聊到加密货币交易所，首先想到的基本上就是比特币、以太坊、现货和合约。\n现在打开交易页面，你会发现传统金融市场与加密金融市场之间的联系越来越紧密。除了数字货币，美股、港股、ETF、股票代币以及各种股票相关衍生品，也开始进入大家的视野。\n对于希望了解全球资产配置的朋友来说，这个变化挺值得关注。\n🟡 为什么越来越多人关注USDT参与股票相关交易？\n\n因为不少长期使用加密货币交易所的用户，本身就持有一定数量的稳定币。\n\n过去想参与海外股票市场，往往需要单独研究证券账户、银行账户、资金兑换以及交易时间。现在部分金融产品允许直接使用USDT参与，操作路径相对集中，查看不同市场行情也比较方便。\n\n以币安 Binance 为例，目前可以看到股票、ETF、美股及港股相关产品入口，同时还有bStocks代币化证券产品，部分股票代币可以使用USDT在现货市场购买。\n\n欧易 OKX 则提供股票永续合约，符合资格的用户可以使用USDT作为保证金，参与相关股票价格的波动。https://t.co/OqThF3FdRx\n\n✨ 这里有几个概念，我建议大家提前弄明白。\n\n传统股票交易\n\n通过证券服务购买相应股票，需要关注持股方式、托管机构、股息处理、交易时段和账户资格。\n\n股票代币\n\n以代币形式提供与相关股票挂钩的金融权益，交易和资产管理更加灵活。购买前需要弄清楚背后由谁发行、如何托管、能否赎回，以及自己能够享有哪些权益。\n\n美股合约及其他股票衍生品\n\n主要参与价格变化，可以涉及多空交易和杠杆机制。即使看对了长期方向，也可能因为短期波动和保证金不足而被强制平仓。\n\n所以看到同一家公司的股票名称时，先看看自己打开的是哪一种产品。直接持股、股票代币和股票合约，在风险方面有很大区别。\n\n我在币圈12年，个人比较喜欢研究这些新产品，但研究归研究，资金安排还是要跟自己的承受能力匹配。\n\n💎 除了产品丰富，选择交易平台还要考虑流动性。\n\n币安和欧易拥有大量活跃用户，主流交易品种的盘口深度、订单工具、行情系统以及风控功能比较完善。对于经常做资产配置的人，统一管理不同交易账户、查看资金明细也能节省不少时间。\n\n小平台有时候推出的活动很诱人，可一旦碰上成交量不足、提现受阻或者经营出现问题，处理起来会非常麻烦。长期稳定性比短期奖励更值得关注。\n\n💰 手续费也要放进自己的成本预算。\n\n假设你每季度累计支付1,500U符合条件的交易手续费，按照20%的返佣比例计算，一个季度能够节省300U，全年四个季度累计就是1,200U。\n\n这笔费用原本就会在交易过程中产生，因此注册的时候记得了解邀请码 D8866 对应的手续费优惠。不同交易产品的返佣范围需要分别查看，不能直接把股票交易费用也全部计算进去。\n\n🍎 注册操作并不复杂。\n\n选择邮箱或手机号创建账户，QQ邮箱可以作为常见邮箱选项。核对邀请码，设置安全密码，按照真实居住情况选择注册国家或地区。\n\n中国用户可以在平台接受的证件范围内，使用中国身份证或护照完成认证、人脸识别。下载App登录，设置通行密钥和谷歌验证器。\n\n苹果用户要留意日本、韩国、新加坡、中国台湾等Apple ID地区的应用差异，美区 https://t.co/yeoWR5cIbN 有独立的服务体系。网络节点可能影响访问体验，但不能替代真实身份和地区资格。\n\n🌏 稳定币的另一个用途就是消费。\n\n海外旅游、购物、软件会员、ChatGPT、Claude、Gemini订阅，都可以了解接受相应付款方式的U卡。欧易OKX Card已经在部分市场提供稳定币消费功能，币安 Binance Pay 也支持部分海外商户，包括日本PayPay扫码场景。\n\n至于Wise、iFAST、Neverless以及跨境银行服务，各自对资金来源有不同要求，规划海外汇款时需要单独处理。OKX Singapore\n\n我做手续费返佣已经五年，平时除了协助注册，也会和长期客户交流新产品、交易费用以及账户使用方面的问题。\n\n🔔 想了解币安欧易注册、返佣查询、美股相关产品或App操作，可以私信、留言、站内信联系我，Telegram电报也可以。我长期在线，欢迎随时交流。",
+    "url": "https://x.com/TheGreatMuda/status/2133873583038369803",
+    "permalink": "https://x.com/TheGreatMuda/status/2133873583038369803",
+    "author": "TheGreatMuda",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.binance.com/zh-CN/join?ref=D8866",
+     "https://www.bsmkweb.net/join?ref=D8866",
+     "https://www.mitxcqvwnhj.com/join/D8866",
+     "http://binance.com",
+     "http://Binance.US"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133857264666828875": {
+   "date": "2026-12-18",
+   "summary": "时间是真的快啊，转眼间，United Stables（ ethereum:0xce24439f2d9c6a2289f741120fe202248b666666 ）@UstablesZH 都上线一周年了",
+   "reason": "KOL anniversary retrospective and commentary; mentions an airdrop activity but no concrete current steps, dates, or eligibility stated.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$1,214.00",
+   "post": {
+    "id": "x_2133857264666828875",
+    "title": "时间是真的快啊，转眼间，United Stables（ ethereum:0xce24439f2d9c6a2289f741120fe202248b666666 ）@UstablesZH 都上线一周年了",
+    "body": "时间是真的快啊，转眼间，United Stables（ ethereum:0xce24439f2d9c6a2289f741120fe202248b666666 ）@UstablesZH 都上线一周年了，而且已经跻身全球前十稳定币了！！！\n\n还记得之前我就经常跟大家说，U是一个被低估的稳定币，如今再回过头看看这一年的成绩，也算是印证了我当初的看法了！\n\n从去年 12 月上线，到今年 3 月流通量突破 10 亿 U，再到现在的 17.5 亿+ U，平均每日交易量 2 亿+ 美元，这一路的成长，大家都是肉眼可见的\n\n当然，能有今天这样的成绩，离不开每一位支持 U 的小伙伴，也离不开老板 @Athena1214u 和背后一直默默努力的团队成员们\n\n比如Eva 姐 @Evavvvva 、 Charlene 小姐姐@Charlenears  、 Luna 小姐姐 @Lunaaav5q\n等等，还有很多没有一一点到名字的小伙伴，大家都辛苦啦！\n\n我这么喜欢 U，不仅仅是因为它生态广、用途多、实用性高、福利多，还有很大一部分原因是喜欢这个团队\n\n几次线下活动接触下来，大家都特别热情、亲切，相处起来也很舒服，能感受到大家是真的在用心做 U 这个项目\n\n喜欢一个项目，有时候不只是因为产品本身，也是因为喜欢那群认真做事的人！💛\n\n借着一周年，也跟大家一起回顾一下 U 这一年到底做了些什么\n\n🟨 生态越来越大，能用到的地方也越来越多\n\n▫️ 覆盖 BNB Chain、Ethereum、TRON、Robinhood Chain 共 4 条链\n\n▫️ 上线 14 家中心化交易所\n\n▫️ 生态合作伙伴超过 90 家\n\n币安、Gate、Bitget、KuCoin、币安钱包、Trust Wallet、SafePal 等我们平时经常使用的平台，都已经支持 U 了\n\n尤其是对于我这种长期使用币安的用户来说，感受还是挺明显的，U 已经覆盖了币安生态中的很多使用场景，不管是炒币、打新、理财，还是炒股，都有机会用到 U，确实越来越方便了\n\n🟨 交易成本更低，资金利用率更高\n\n目前 U 在币安已经拥有 53 个现货交易对，今年 BTC/U 还推出过长达三个月的挂单、吃单零手续费活动\n\n别小看手续费，按照 0.1% 的费率，用 1 万 U 买卖一次 BTC，来回就是 20 U，交易次数多了，省下来的钱可不少\n\n今年 6 月，币安还将 U 的联合保证金折算率从 95% 提高到了 98%，对于有保证金需求的用户来说，资金利用率也更高了\n\n🟨 闲着的资金也能赚点收益\n\n尤其是现在的行情，很多人手里都留着稳定币，等合适的机会入场\n\n刚好，币安和 U 最近推出了 150 万 U 的持仓空投活动，不需要额外锁仓，符合条件的持仓就能参与（说了好几次啦，身边很多朋友都在参与）\n\n12 月 15 日公布的第二期奖励年化数据：\n\n▫️ 基础年化：7.22%\n▫️ 新增持仓达标：10.84%\n▫️ 交易达标：9.39%\n▫️ 两项同时达标：最高约 13%\n\n当然，这些年化收益是动态的，并不是固定收益\n\n一边等交易机会，一边还能赚点收益，这也是我比较喜欢这种活动的原因。\n\n链上也有 Venus、ListaDAO、JustLend 等 DeFi 协议可以使用\n\n🟨 不只是交易，还能拿来消费\n\n现在 Binance Pay、Binance Card、Bitget Card、AEON 等都已经支持 U，还可以通过 Travala 预订酒店和机票\n\n以前做不同的事情，可能还要来回兑换不同的稳定币，现在很多场景直接用 U 就能搞定\n\n其实同样是锚定 1 美元的稳定币，能帮用户省多少钱、能带来多少收益、能在多少地方使用，区别还是挺大的\n\n我觉得 U 这一年做得比较好的一点，就是在不断给用户增加持有和使用它的理由，而不只是单纯追求流通量的增长\n\n祝 U 一周年生日快乐！也希望明年的今天，我们再回过头看这篇文章的时候，会发现现在的 U 依然是被低估的！\n\n让我们继续keep building！@cz_binance\n\n#1YearOfU",
+    "url": "https://x.com/Supers6061/status/2133857264666828875",
+    "permalink": "https://x.com/Supers6061/status/2133857264666828875",
+    "author": "Supers6061",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -13616,7 +13784,18 @@
    "status": "unclear",
    "evidence": "Excerpts contain only marketing copy about trading features and rewards; no geographic restrictions or eligibility information provided. (popdex.xyz)",
    "checked": "2026-12-18"
+  },
+  "orangex.com": {
+   "status": "unclear",
+   "evidence": "Nigeria not listed in excluded jurisdictions (US, Panama, Singapore, South Sudan, Sudan, UK, Venezuela, Israel, Slovakia, India, Ukraine). H (orangex.com)",
+   "checked": "2026-12-18"
+  },
+  "tria.so": {
+   "status": "unclear",
+   "evidence": "Excerpts reference 'restricted-countries', 'restricted-jurisdictions', and 'supported-countries' lists but don't specify which countries are (tria.so)",
+   "checked": "2026-12-18"
   }
  },
- "force_catchup": false
+ "force_catchup": false,
+ "x_fail_streak": 0
 }
