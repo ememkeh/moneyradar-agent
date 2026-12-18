@@ -1,34 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2125967949236453791": {
-   "author": "ETH116688",
-   "source": "x",
-   "project": "tacitfi",
-   "summary": "Complete Praxis contributor ceremony on web to earn up to 5 PRAXIS tokens (1,250 pool total), sent to your EVM address.",
-   "date": "2026-11-26"
-  },
-  "x_2125996386827325850": {
-   "author": "D4LX6IT2",
-   "source": "x",
-   "project": "binance",
-   "summary": "Trade 500+ USDT of SOL/USDC or USUAL/USDT Nov 26–Dec 3 to enter leaderboard for share of 400 BNB prize pool.",
-   "date": "2026-11-26"
-  },
-  "x_2126077452468547846": {
-   "author": "SamiluXBT",
-   "source": "x",
-   "project": "sweepglobal",
-   "summary": "Register wallet, join campaign, connect Twitter to earn $SWEEP airdrop rewards.",
-   "date": "2026-11-26"
-  },
-  "x_2126080891164516729": {
-   "author": "fengchangsheng1",
-   "source": "x",
-   "project": "magmaflop",
-   "summary": "MAGMA: 120 tokens at 250+ points (15 min), threshold drops 5 pts every 5 min if pool full. Flop: 3.6B testnet mining pool live.",
-   "date": "2026-11-26"
-  },
   "x_2126118816350454043": {
    "author": "kucoincom",
    "source": "x",
@@ -2809,6 +2781,34 @@
    "project": "cardsale",
    "summary": "[Nigeria] Register with code KOAS: get ₦3,400 free; refer others for ₦100K bonus draw.",
    "date": "2026-12-18"
+  },
+  "x_2133956118317785381": {
+   "author": "cex_io",
+   "source": "x",
+   "project": "cexio",
+   "summary": "Up to 50 USDC referral reward: invite friend before Dec 31, they deposit $100+, both earn.",
+   "date": "2026-12-18"
+  },
+  "x_2133945758302851239": {
+   "author": "FlexCandle",
+   "source": "x",
+   "project": "btcc",
+   "summary": "Deposit $200–$1,000 USDT, get $40–$200 bonus + VIP 3 status on BTCC exchange.",
+   "date": "2026-12-18"
+  },
+  "x_2133961657571545117": {
+   "author": "BS2027vip",
+   "source": "x",
+   "project": "binanceokx",
+   "summary": "Sign up with invite code BS2027; earn 20% fee rebate + $100 voucher for new users.",
+   "date": "2026-12-18"
+  },
+  "x_2133970565757350255": {
+   "author": "income360pro",
+   "source": "x",
+   "project": "bybit",
+   "summary": "20 USDT position airdrop for Bybit derivatives users: spot trade ≥$100, claim via Reward Hub.",
+   "date": "2026-12-18"
   }
  },
  "likes": [
@@ -2863,7 +2863,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 1.830148
+  "2026-12": 1.851784
  },
  "stats": {
   "2026-11-26": {
@@ -3021,11 +3021,11 @@
    "tweets": 864
   },
   "2026-12-18": {
-   "alerts": 33,
-   "scanned": 900,
-   "runs": 24,
-   "ai": 0.369634,
-   "tweets": 609
+   "alerts": 37,
+   "scanned": 986,
+   "runs": 25,
+   "ai": 0.39127,
+   "tweets": 648
   }
  },
  "history": [
@@ -3901,6 +3901,10 @@
   "orangex.com": {
    "created": "1998-10-26",
    "checked": "2026-12-18"
+  },
+  "cex.io": {
+   "created": null,
+   "checked": "2026-12-18"
   }
  },
  "commands_version": 6,
@@ -4310,8 +4314,8 @@
   "income360pro": {
    "up": 0,
    "down": 0,
-   "alerts": 3,
-   "last": "2026-12-16"
+   "alerts": 4,
+   "last": "2026-12-18"
   },
   "mrptechofficial": {
    "up": 0,
@@ -4910,8 +4914,8 @@
   "flexcandle": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-14"
+   "alerts": 2,
+   "last": "2026-12-18"
   },
   "luckyjudy666": {
    "up": 0,
@@ -5928,6 +5932,18 @@
    "last": "2026-12-18"
   },
   "emmanuel_tips": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-18"
+  },
+  "cex_io": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-18"
+  },
+  "bs2027vip": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -13190,6 +13206,119 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2133965818748703212": {
+   "date": "2026-12-18",
+   "summary": "OneKey Christmas raffle: play game, like, comment, repost to enter draw; no stated reward.",
+   "reason": "Raffle/lucky draw airdrop with no stated reward amount, only entry in a draw.",
+   "project": "onekey",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133965818748703212",
+    "title": "The OneKey Christmas airdrop is live 🎄 Play the game through my link, clear it, then like, comment o",
+    "body": "The OneKey Christmas airdrop is live 🎄 Play the game through my link, clear it, then like, comment on and repost the official post to join the draw 👇 #OneKey #OneKeyLoreDrop @OneKeyHQ\nhttps://t.co/AeMqzGkoeC",
+    "url": "https://x.com/ALeopardi74/status/2133965818748703212",
+    "permalink": "https://x.com/ALeopardi74/status/2133965818748703212",
+    "author": "ALeopardi74",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://onekey.so/campaign/lore-drop/?r=K6E2A4W2"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133965032644075593": {
+   "date": "2026-12-18",
+   "summary": "OneKey Christmas raffle: play game, like, comment, repost to enter draw; no stated reward.",
+   "reason": "Raffle/lucky draw airdrop with no stated reward amount, only entry in a draw.",
+   "project": "onekey",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133965032644075593",
+    "title": "The OneKey Christmas airdrop is live 🎄 Play the game through my link, clear it, then like, comment o",
+    "body": "The OneKey Christmas airdrop is live 🎄 Play the game through my link, clear it, then like, comment on and repost the official post to join the draw 👇 #OneKey #OneKeyLoreDrop @OneKeyHQ\nhttps://t.co/xuNUsmFEA5",
+    "url": "https://x.com/ArturoEMercado/status/2133965032644075593",
+    "permalink": "https://x.com/ArturoEMercado/status/2133965032644075593",
+    "author": "ArturoEMercado",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://onekey.so/campaign/lore-drop/?r=2MV625PL"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133950224578306291": {
+   "date": "2026-12-18",
+   "summary": "$300k mystery box airdrop: register, open box, share, enter draws; reward pool not per-user amount.",
+   "reason": "Pool-based airdrop with no stated per-user reward; potential rewards vague; resembles disliked pattern.",
+   "project": "gobull",
+   "tier": "airdrop",
+   "amount": "$300,000.00",
+   "post": {
+    "id": "x_2133950224578306291",
+    "title": "GoBull $300,000 Mystery Box Airdrop Is Live!\n\nA new opportunity for early supporters. Join the GoBul",
+    "body": "GoBull $300,000 Mystery Box Airdrop Is Live!\n\nA new opportunity for early supporters. Join the GoBull waitlist, open mystery boxes and explore exciting rewards.\n\n-Reward Pool: $300,000 Mystery Box\n-Distribution: After Launch\n- Potential Rewards: USDT, Points & Future Rewards\n\nHow to Join:\n\n1. Visit the link and register with your email.\n2. Verify your email and open your Mystery Box.\n3. Share boxes to unlock more opportunities.\n4. Participate in hourly draws and daily Flash Stock Drops.\n\n🔗 Join Here: https://t.co/i91lBep7hx\n\nEarly supporters may get access to exclusive perks and future rewards. Don't miss out!",
+    "url": "https://x.com/athik03/status/2133950224578306291",
+    "permalink": "https://x.com/athik03/status/2133950224578306291",
+    "author": "athik03",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://gobull.ai/waitlist"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133958108104069510": {
+   "date": "2026-12-18",
+   "summary": "MEXC trading discounts, staking yields, and 72M ETH airdrop with daily rewards for staking USDT/MX/CT.",
+   "reason": "KOL commentary reviewing exchange offerings (zero fees, staking, lottery) without a single concrete, stated per-user reward amount or airdro",
+   "project": "mexc",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133958108104069510",
+    "title": "熊市里，交易所最好的用户回馈是什么？\n\n在我看来，少收点手续费，多给点持币福利，再时不时给大家发点意外之财，就很实在了😂 \n\n最近 @MEXCZH 推出的「日新行动」，有几个福利我觉得蛮适合现在的市场",
+    "body": "熊市里，交易所最好的用户回馈是什么？\n\n在我看来，少收点手续费，多给点持币福利，再时不时给大家发点意外之财，就很实在了😂 \n\n最近 @MEXCZH 推出的「日新行动」，有几个福利我觉得蛮适合现在的市场环境。\n\n🔹 喜欢做交易的，省手续费\n\nSOL、XRP、DOGE 及指定美股合约 0 费率，BTC、黄金挂单免手续费。\n\n经常做短线的朋友应该都有体会，月底一看账单，自己没赚多少，手续费倒是贡献了不少。\n\n🔹 拿着子弹等机会的，看看理财和空投\n\nUSDT 活期增息宝预估年化最高 13%，新用户还有两天期预估年化最高 600% 的专属理财。\n\n另外，质押 USDT、MX 或 CT 就能瓜分 72 万枚 ethereum:0x0a092e544da31150b439a1aaa1a3a2214a867f46 空投，每小时派息，随时可赎回。\n\n🔹 还有我最感兴趣的金砖抽奖\n\n完成指定合约交易任务，参与每日刮奖、每周抽奖，有机会拿下 40 盎司金砖和 BTC，最高解锁 1000 万 USDT 奖池。\n\n讲真，现在比起画饼，我更喜欢交易所直接让利给用户。\n\n牛市大家都不缺赚钱的故事，熊市还能持续给用户发福利，才更容易让人记住。\n\n当然，别为了抽金砖特意去开单，顺手薅羊毛才是正确姿势。💙\n\n👉 四大专场入口：https://t.co/XxTYIXbI7h\n\n#MEXC #DailyRenewalInitiative\n@MEXCZH @Teddy_MEXC",
+    "url": "https://x.com/MEJ50749/status/2133958108104069510",
+    "permalink": "https://x.com/MEJ50749/status/2133958108104069510",
+    "author": "MEJ50749",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.mexc.com/daily-renewal?utm_source=region_media&utm_medium=tw/hk&utm_campaign=24h_renewal"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "tg_Bybit_Announcements/10293": {
+   "date": "2026-12-18",
+   "summary": "Bybit Week 3 anniversary: up to 150k USDT pool + bonus points for Copy Trading task.",
+   "reason": "Vague anniversary campaign mention ('up to 150,000 USDT in pool', bonus points for Copy Trading task) without concrete per-user reward or cl",
+   "project": "bybit",
+   "tier": "cash",
+   "amount": "$150,000.00",
+   "post": {
+    "id": "tg_Bybit_Announcements/10293",
+    "title": "Week 3. More 8th anniversary rewards. ",
+    "body": "Week 3. More 8th anniversary rewards. \n\nUp to 150,000 USDT in this week’s Pieces of 8 pool, plus bonus points for completing the featured Copy Trading task.\n\n#NewFinancialPlatform #Bybit",
+    "url": "https://t.me/Bybit_Announcements/10293",
+    "permalink": null,
+    "author": "Bybit_Announcements",
+    "source": "telegram",
+    "lang": null,
+    "links": null
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -14055,8 +14184,18 @@
    "status": "unclear",
    "evidence": "Excerpts reference 'restricted-countries', 'restricted-jurisdictions', and 'supported-countries' lists but don't specify which countries are (tria.so)",
    "checked": "2026-12-18"
+  },
+  "cex.io": {
+   "status": "unclear",
+   "evidence": "Promo eligibility limited to US states; no mention of Nigeria or global availability for this offer. (cex.io)",
+   "checked": "2026-12-18"
+  },
+  "btcc.com": {
+   "status": "unclear",
+   "evidence": "couldn't read btcc.com's terms — check manually",
+   "checked": "2026-12-18"
   }
  },
  "force_catchup": false,
- "x_fail_streak": 2
+ "x_fail_streak": 0
 }
