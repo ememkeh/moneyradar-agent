@@ -1,13 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126179235698016570": {
-   "author": "Toobit_official",
-   "source": "x",
-   "project": "toobit",
-   "summary": "Register & trade 100 USDT Futures Grid/DCA volume, get 50 USDT voucher, FCFS.",
-   "date": "2026-11-27"
-  },
   "x_2126118974446276958": {
    "author": "GateFutures",
    "source": "x",
@@ -2809,6 +2802,13 @@
    "project": "onepro",
    "summary": "Earn 20% commission on Pro referrals, withdraw to bank instantly; share your link.",
    "date": "2026-12-18"
+  },
+  "x_2134011014471438817": {
+   "author": "BullMindX",
+   "source": "x",
+   "project": "blofin",
+   "summary": "Deposit bonus up to $1,000 + $10 voucher (first 300) + 30 days VIP 1; Dec 18–28.",
+   "date": "2026-12-18"
   }
  },
  "likes": [
@@ -2863,7 +2863,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 1.860634
+  "2026-12": 1.87568
  },
  "stats": {
   "2026-11-26": {
@@ -3021,11 +3021,11 @@
    "tweets": 864
   },
   "2026-12-18": {
-   "alerts": 39,
-   "scanned": 1088,
-   "runs": 31,
-   "ai": 0.40012,
-   "tweets": 702
+   "alerts": 40,
+   "scanned": 1167,
+   "runs": 32,
+   "ai": 0.415166,
+   "tweets": 734
   }
  },
  "history": [
@@ -5960,6 +5960,12 @@
    "last": "2026-12-18"
   },
   "soccertrader_io": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-18"
+  },
+  "bullmindx": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -13355,6 +13361,52 @@
     "links": []
    },
    "in_digest": true,
+   "rescued": false
+  },
+  "x_2134029436181754235": {
+   "date": "2026-12-18",
+   "summary": "GRIND Airdrop Claim is live\n\nhttps://t.co/gF4cxZvD7M",
+   "reason": "No project name, reward amount, or concrete tasks stated—only a link to a claim page.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2134029436181754235",
+    "title": "GRIND Airdrop Claim is live\n\nhttps://t.co/gF4cxZvD7M",
+    "body": "GRIND Airdrop Claim is live\n\nhttps://t.co/gF4cxZvD7M",
+    "url": "https://x.com/Proof_Of_Grind/status/2134029436181754235",
+    "permalink": "https://x.com/Proof_Of_Grind/status/2134029436181754235",
+    "author": "Proof_Of_Grind",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://proofofgrind.xyz"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2134016747716124874": {
+   "date": "2026-12-18",
+   "summary": "Play game, engage on post to enter draw; no stated reward or distribution details.",
+   "reason": "No stated reward amount or token; vague engagement tasks (play game, like, comment, repost) for a draw entry, not a guaranteed per-user payo",
+   "project": "onekey",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2134016747716124874",
+    "title": "The OneKey Christmas airdrop is live 🎄 Play the game through my link, clear it, then like, comment o",
+    "body": "The OneKey Christmas airdrop is live 🎄 Play the game through my link, clear it, then like, comment on and repost the official post to join the draw 👇 #OneKey #OneKeyLoreDrop @OneKeyHQ\nhttps://t.co/aawJ0zoDmJ",
+    "url": "https://x.com/Jagabenz001/status/2134016747716124874",
+    "permalink": "https://x.com/Jagabenz001/status/2134016747716124874",
+    "author": "Jagabenz001",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://onekey.so/campaign/lore-drop/?r=8DVBEEGB"
+    ]
+   },
+   "in_digest": false,
    "rescued": false
   }
  },
