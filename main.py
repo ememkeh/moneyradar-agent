@@ -302,6 +302,9 @@ def run_scan():
     x_down = xs["requests"] > 0 and xs["errors"] >= xs["requests"]
     if x_down:
         print(f"⚠️  X search is failing on every query: {xs['last_error']}")
+        fb["x_fail_streak"] = fb.get("x_fail_streak", 0) + 1
+    else:
+        fb["x_fail_streak"] = 0
     print(f"Fetched {len(x_posts)} posts from X.")
 
     telegram_posts = []
@@ -499,14 +502,21 @@ def run_scan():
         feedback.save(fb)
 
     # AI down (credits empty / bad key): one Telegram warning per day, no spam
-    if x_down:
+    # Warn only when it matters: a credits/key problem right away, but a
+    # "TwitterAPI busy" hiccup only if it lasts 3 runs (~1.5h) in a row.
+    if x_down and (xs["credit_problem"] or fb.get("x_fail_streak", 0) >= 3):
         warn_key = f"xdown_warned_{date.today().isoformat()}"
         if warn_key not in seen_ids:
+            if xs["credit_problem"]:
+                cause = ("Most likely your TwitterAPI.io credits ran out or the key stopped "
+                         "working. Check twitterapi.io/dashboard.")
+            else:
+                cause = ("TwitterAPI.io itself has been busy/down for the last 3 scans "
+                         "(their side, you're not charged). Nothing to do — it should recover.")
             send_text(
                 "⚠️ MoneyRadar can't search X right now — every X search failed.\n\n"
                 f"Reason: {xs['last_error'][:200]}\n\n"
-                "Most likely your TwitterAPI.io credits ran out. Top up at "
-                "twitterapi.io/dashboard. The bot catches up on the last few hours "
+                f"{cause} The bot catches up on the last few hours "
                 "automatically once it works again. (Telegram channels are still scanned.)"
             )
             seen_ids.add(warn_key)

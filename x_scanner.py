@@ -40,7 +40,7 @@ X_MAX_PAGES = getattr(config, "X_MAX_PAGES", 3)
 
 # How the last scan_x() call went — main.py uses this to notice when X is down
 # (e.g. TwitterAPI.io credits ran out) instead of silently scanning nothing.
-X_STATUS = {"requests": 0, "errors": 0, "last_error": ""}
+X_STATUS = {"requests": 0, "errors": 0, "last_error": "", "credit_problem": False}
 
 
 def _query_sets():
@@ -76,7 +76,7 @@ def scan_x(since_timestamp=None, watched=None, keywords=True, accounts_since=Non
         print("[x_scanner] Set TWITTERAPI_IO_KEY as a GitHub Actions secret to activate X scanning.")
         return []
 
-    X_STATUS.update(requests=0, errors=0, last_error="")
+    X_STATUS.update(requests=0, errors=0, last_error="", credit_problem=False)
     pages_cap = int(max_pages or X_MAX_PAGES)
     headers = {"X-API-Key": api_key}
     all_posts = []
@@ -120,7 +120,24 @@ def scan_x(since_timestamp=None, watched=None, keywords=True, accounts_since=Non
                 }
                 X_STATUS["requests"] += 1
                 try:
-                    resp = requests.get(TWITTERAPI_IO_URL, headers=headers, params=params, timeout=20)
+                    # TwitterAPI.io sometimes answers "busy, retry in a few
+                    # seconds" (429/5xx, not charged) — try up to 3 times
+                    for attempt in range(3):
+                        try:
+                            resp = requests.get(TWITTERAPI_IO_URL, headers=headers, params=params, timeout=20)
+                        except (requests.Timeout, requests.ConnectionError):
+                            if attempt == 2:
+                                raise
+                            time.sleep(4 * (attempt + 1))
+                            continue
+                        if resp.status_code == 429 or resp.status_code >= 500:
+                            if attempt < 2:
+                                print(f"[x_scanner] TwitterAPI busy (HTTP {resp.status_code}) — retrying")
+                                time.sleep(4 * (attempt + 1))
+                                continue
+                        break
+                    if resp.status_code in (401, 402, 403):
+                        X_STATUS["credit_problem"] = True
                     if resp.status_code >= 400:
                         X_STATUS["errors"] += 1
                         X_STATUS["last_error"] = f"HTTP {resp.status_code}: {resp.text[:160]}"
