@@ -1,27 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126064008176304280": {
-   "author": "GraficalBen",
-   "source": "x",
-   "project": "pexel",
-   "summary": "PEXEL Exchange airdrop: sign up, verify email, complete tasks, withdraw PEX instantly.",
-   "date": "2026-11-26"
-  },
-  "x_2126045324309639565": {
-   "author": "Deepak_x9x",
-   "source": "x",
-   "project": "pexelexchange",
-   "summary": "Register, verify, connect X/Telegram, complete tasks (5 PEX each), refer friends (15 PEX each).",
-   "date": "2026-11-26"
-  },
-  "x_2126042697110810897": {
-   "author": "OtzyYauw",
-   "source": "x",
-   "project": "longyu",
-   "summary": "Login, connect X, create wallet, complete quests for Longyu airdrop rewards.",
-   "date": "2026-11-26"
-  },
   "x_2126043517185098056": {
    "author": "smartcoded",
    "source": "x",
@@ -2809,6 +2788,27 @@
    "project": "super",
    "summary": "$SUPER claim live now; check Genesis Portal for your earned allocation.",
    "date": "2026-12-18"
+  },
+  "x_2133816632221065248": {
+   "author": "Poloniex",
+   "source": "x",
+   "project": "poloniex",
+   "summary": "New users: up to 50 USDT coupons. Refer: 10 USDT per invite (first 200). Trade ≥50 USDT to share 10k USDT pool. Dec 17–Jan 3.",
+   "date": "2026-12-18"
+  },
+  "x_2133801393257423253": {
+   "author": "GateDEX",
+   "source": "x",
+   "project": "gateperpdex",
+   "summary": "First trade ≥500 USDT: 5 USDT reward, up to 30 USDT per user. 350 spots, first-come, first-served. Dec 17–24, 2026.",
+   "date": "2026-12-18"
+  },
+  "x_2133812746688884799": {
+   "author": "wnglu2432",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance: 2.4U from trading tasks, 25U MU position voucher, 200M KITE coupon pool, plus daily Q&A free rewards.",
+   "date": "2026-12-18"
   }
  },
  "likes": [
@@ -2863,7 +2863,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 1.597935
+  "2026-12": 1.644672
  },
  "stats": {
   "2026-11-26": {
@@ -3021,11 +3021,11 @@
    "tweets": 864
   },
   "2026-12-18": {
-   "alerts": 16,
-   "scanned": 246,
-   "runs": 4,
-   "ai": 0.137421,
-   "tweets": 197
+   "alerts": 19,
+   "scanned": 384,
+   "runs": 5,
+   "ai": 0.184158,
+   "tweets": 286
   }
  },
  "history": [
@@ -3876,6 +3876,14 @@
   },
   "bit.com": {
    "created": "1991-05-02",
+   "checked": "2026-12-18"
+  },
+  "poloniex.com": {
+   "created": null,
+   "checked": "2026-12-18"
+  },
+  "gatedex.com": {
+   "created": "2021-08-29",
    "checked": "2026-12-18"
   }
  },
@@ -5814,6 +5822,24 @@
    "last": "2026-12-18"
   },
   "playimpostors": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-18"
+  },
+  "poloniex": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-18"
+  },
+  "gatedex": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-18"
+  },
+  "wnglu2432": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -12287,6 +12313,192 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2133808747697062255": {
+   "date": "2026-12-18",
+   "summary": "125k USDT prize pool. New users: 15 USDT futures bonus. Daily 3k USDT volume: up to 150 USDT. Refer: 3 USDT each. Dec 17–27.",
+   "reason": "Pool-based rewards tied to leaderboard/volume—not guaranteed per-user amount. Referral reward (3 USDT each) is stated but overshadowed by po",
+   "project": "ourbit",
+   "tier": "cash",
+   "amount": "$125,000.00",
+   "post": {
+    "id": "x_2133808747697062255",
+    "title": "🎄 @ourbit Christmas Party is LIVE!\n\nGet ready to share in a massive 125,000 USDT prize pool! 🎁\n\nThre",
+    "body": "🎄 @ourbit Christmas Party is LIVE!\n\nGet ready to share in a massive 125,000 USDT prize pool! 🎁\n\nThree ways to celebrate and earn rewards:\n\n🎅 First Trade Gift: New users can earn up to 15 USDT in Futures Bonus.\n\n🎄 Light Up the Christmas Tree: Complete daily Futures trading volume of 3,000 USDT and check in to unlock rewards worth up to 150 USDT.\n\n🥂 Christmas Referral Party: Invite friends and earn 3 USDT each. Top 20 referrers can win up to 300 USDT!\n\n📅 Event Period: Dec 17 – Dec 27, 2026 (UTC)\n\n⚡ Register on the event page before participating. Rewards are limited and distributed on a first-come, first-served basis.\n\n🎁 Don’t miss your chance to celebrate Christmas with Ourbit!\n\nJoin here: 👇\nhttps://t.co/6lrE8NM8It",
+    "url": "https://x.com/DavidLe6978/status/2133808747697062255",
+    "permalink": "https://x.com/DavidLe6978/status/2133808747697062255",
+    "author": "DavidLe6978",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.ourbit.com/activity/kol?id=8080c90996c547f29c524b7cc386b41b&inviteCode=VFUCX5"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133801901497958843": {
+   "date": "2026-12-18",
+   "summary": "MIAMI NIGHTS. THIS SATURDAY.\nFREE MINT. 3,883 SUPPLY\nELIGIBILITY CHECKER LIVE:\n\nhttps://t.co/R8gqqAx",
+   "reason": "No project name, no reward amount, vague 'free mint' with eligibility checker. Insufficient details to verify.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133801901497958843",
+    "title": "MIAMI NIGHTS. THIS SATURDAY.\nFREE MINT. 3,883 SUPPLY\nELIGIBILITY CHECKER LIVE:\n\nhttps://t.co/R8gqqAx",
+    "body": "MIAMI NIGHTS. THIS SATURDAY.\nFREE MINT. 3,883 SUPPLY\nELIGIBILITY CHECKER LIVE:\n\nhttps://t.co/R8gqqAx6VG https://t.co/fpZNQQYKGe",
+    "url": "https://x.com/spinnadev/status/2133801901497958843",
+    "permalink": "https://x.com/spinnadev/status/2133801901497958843",
+    "author": "spinnadev",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://opensea.io/collection/miami-nights-players/overview"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133818591699259731": {
+   "date": "2026-12-18",
+   "summary": "How much of your trading profit are you actually losing to fees?\n\nAs an active trader, I know how qu",
+   "reason": "KOL commentary ('I'll be keeping a close eye'), not an official campaign post. 'Up to $400' and '15,000+ USDT in advertised rewards' are vag",
+   "project": "alphaxdex",
+   "tier": "cash",
+   "amount": "$1,000,000.00",
+   "post": {
+    "id": "x_2133818591699259731",
+    "title": "How much of your trading profit are you actually losing to fees?\n\nAs an active trader, I know how qu",
+    "body": "How much of your trading profit are you actually losing to fees?\n\nAs an active trader, I know how quickly trading fees can eat into monthly profits. At $1M in trading volume, even a 0.05% fee costs you $500.\n\nThat’s exactly why @AlphaX_DEX caught my attention.\n\nOne USDT account gives you access to crypto, gold, silver, oil and US stocks  with some particularly interesting features. 👇\n\n⚡ Zero Trading Fees\n0% maker and taker fees on eligible markets.\n\n💰 Earn While You Trade\nUp to 5% APY on available balances, pending limit orders and active trading margins.\n\n🎁 Exclusive Welcome Rewards\n15,000+ USDT in advertised rewards, including up to $400 in Position Vouchers.\n\n🔥 105% Deposit Cashback\nUp to $22,000 in Position Vouchers, subject to campaign conditions.\n\n📈 Multi-Asset Trading\nUp to 1000x leverage on selected markets.\n\n🤝 Copy Trading\nFollow experienced traders or become a lead trader and earn up to 32.5% profit share.\n\n🛡️ Trading Protection\nUp to $100 in first-trade protection and $100 in weekly loss coverage for eligible users.\n\nWhat interests me most is the combination of zero trading fees and yield on active margin. For high-volume traders, capital efficiency matters just as much as finding a good entry.\n\nI’ll be keeping a close eye on how AlphaX develops and sharing more trading insights with my community.\n\nWho else is trading on AlphaX? How has your experience been so far? 👀\n\n🎟️ Referral Code: huuhoang\n\n👉 https://t.co/r9A9XggF4Z\n\n#AlphaX #AlphaXFutures #DeFi #TradFi",
+    "url": "https://x.com/HuuHoang88/status/2133818591699259731",
+    "permalink": "https://x.com/HuuHoang88/status/2133818591699259731",
+    "author": "HuuHoang88",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.alphax.com/partner/huuhoang"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133805883172003980": {
+   "date": "2026-12-18",
+   "summary": "Deposit BTC, mint UNIT, earn DUCAT points; token TGE Q1 2027, no current conversion rate.",
+   "reason": "Speculative points farming with no instant conversion; TGE planned 2027 Q1, no live token trading.",
+   "project": "ducat",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133805883172003980",
+    "title": "Web3空投日报，今天这条条件不错\n\n🔥 Ducat @Ducatstable｜蓝V认证账号｜4.5万粉丝\n\n💰 融资与投资方：官方未披露融资轮次、金额与投资方\n\n📌 项目是干什么的：\nDucat 是",
+    "body": "Web3空投日报，今天这条条件不错\n\n🔥 Ducat @Ducatstable｜蓝V认证账号｜4.5万粉丝\n\n💰 融资与投资方：官方未披露融资轮次、金额与投资方\n\n📌 项目是干什么的：\nDucat 是原生运行在比特币 Layer 1 上的借贷协议，用户把原生 BTC 锁进比特币金库作为抵押，借出锚定美元的稳定币 UNIT，全程不包装、不过桥、不交给托管方。抵押品由比特币脚本锁定，贷款状态写入比特币交易，15 个独立守护者组成的网络用门限签名共同把关，任何一方都无法单独动用资金。官方 12 月 16 日宣布主网正式上线，任何人都可以无许可借出 UNIT。\n\n⚡ 最新看点：\n官方 12 月 11 日公布赚取 DUCAT 的方式：把 BTC 存入金库并铸造 UNIT，第一季奖池按铸造的 UNIT 数量分配，铸造越多份额越大，做内容、连账号做任务与 Bitcoin Passport 都能叠加倍率。第一季奖池为 4650 万枚 DUCAT，TGE 计划在 2027 年第一季度；官方 11 月 25 日说明，持有稀有或老币的地址通过 Bitcoin Passport 最高可拿到空投池的 15%。DUCAT 是计划中的治理代币，目前尚未 TGE，目前尚无公开交易对，代币总量与完整分配官方未披露。\n\n🛠️ 保姆级操作步骤：\n打开 https://t.co/E8XLBf80bP，用 MetaMask 安装 Ducat Snap 并连接钱包，存入原生 BTC 开设金库\n以 BTC 抵押铸造 UNIT，铸造量决定你在第一季 4650 万枚 DUCAT 奖池中的份额，注意 160% 借款下限与 135% 清算阈值\n到 https://t.co/aiao6TxTkD 生成免费 Bitcoin Passport，粘贴自己的比特币地址，币越老越稀有加成越高，最高可拿空投池的 15%\n按官方任务连接社交账号、关注并完成答题叠加倍率，写线程、视频、教程或工具通过审核后还能增加分配额度\n\n🔗 官网入口：https://t.co/izeXeDfBaQ\n\n💵 成本：开户与 Bitcoin Passport 免费，链上操作需自付比特币网络手续费；抵押 BTC 借币存在清算风险，铸造的 UNIT 需偿还才能取回抵押品\n\n⚠️ 结尾提醒：链上交互要注意风险，自行调研 DYOR，请用分仓钱包并认准官方蓝V/金V链接！\n\n#Web3空投 #撸毛教程",
+    "url": "https://x.com/AIAIISWANG/status/2133805883172003980",
+    "permalink": "https://x.com/AIAIISWANG/status/2133805883172003980",
+    "author": "AIAIISWANG",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://app.ducatprotocol.com",
+     "http://passport.ducatprotocol.com",
+     "https://www.ducatprotocol.com"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133794889317896563": {
+   "date": "2026-12-18",
+   "summary": "Complete Paper Swap tasks to earn QP points; no stated redemption value or live conversion.",
+   "reason": "Personal farming commentary on Quip points with no stated payout or conversion to cash.",
+   "project": "quip",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133794889317896563",
+    "title": "别急着研究空投，先做一次可以验证的小实验。\n\n很多人参加一个新项目，第一件事就是打开积分页面，盯着数字看半天。\n\n但我越来越觉得研究积分最好的方式，不是先猜未来能值多少钱，而是亲手完成一次任务，看看系",
+    "body": "别急着研究空投，先做一次可以验证的小实验。\n\n很多人参加一个新项目，第一件事就是打开积分页面，盯着数字看半天。\n\n但我越来越觉得研究积分最好的方式，不是先猜未来能值多少钱，而是亲手完成一次任务，看看系统究竟记录了什么。\n\n拿 @quipnetwork 来说，我觉得新用户可以从一个很小的实验开始：\n\n先进入 Quip 的 Points 页面，找到 Paper swaps 任务，记下当前的 QP 数量。\n\n接着打开 QuipSwap 的练习订单簿，挑选一笔模拟挂单，认真读一遍它提供什么、想要什么，再完成一次 Paper Swap。\n\n然后回到积分页面，看看任务状态和 QP 有没有发生变化。\n\n这个过程很简单，却能同时理解三个东西：订单簿如何表达交易条件、纸面交换如何模拟交易流程，以及任务积分如何反馈用户行为。\n\n按照 Creator Kit 的任务说明，每次符合条件的 Paper Swap 可获得 1 QP，每天最多计算 5 次。\n\n具体上限和完成条件，还是应该以页面当时显示的任务卡为准。\n\n这里还有一个值得留意的地方：QP 不等于固定数量的代币，也不代表确定的美元收益。\n\n积分页面展示的是你在当前活动中的积分进度和对应份额，而当其他参与者持续获得积分时，整个活动的总积分也会变化，个人份额自然可能随之变化。\n\n所以我更愿意把它看成一场持续更新的参与记录，而不是一个可以提前写好收益结论的数字游戏。\n\n如果你也想做这次小实验，可以从我的邀请入口进入：https://t.co/b7ApPROaQe\n\n先完成一次纸面交换，再回来看看自己的积分变化。\n\n你觉得一个好的积分活动，最应该让用户看见的是参与过程、任务反馈，还是最终的奖励份额？",
+    "url": "https://x.com/yeyoucao/status/2133794889317896563",
+    "permalink": "https://x.com/yeyoucao/status/2133794889317896563",
+    "author": "yeyoucao",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://app.quip.network/?ref=0xB36E31DEbf44BE86fb0d2ec9Bd26909AD90b71D0"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133808691636035613": {
+   "date": "2026-12-18",
+   "summary": "Bybit Card referral (code VIP33) with 33% fee reduction and 10 USDT airdrop claimed, but no live bonus amount stated.",
+   "reason": "Product review/vlog of Bybit Card; mentions referral code but no stated cash reward or bonus amount.",
+   "project": "bybit",
+   "tier": "cash",
+   "amount": "$22.00",
+   "post": {
+    "id": "x_2133808691636035613",
+    "title": "「我不刷卡了，我餓了！」😂\n\n為了吃一碗麵，我一連問了好幾家店能不能刷卡，問到大方嫂都不想陪我測了。沒想到，同一張卡拿到上海的公立醫院，掛號、繳費倒是一路順利。\n\n哈囉大家好，我是大方，歡迎來到我的頻",
+    "body": "「我不刷卡了，我餓了！」😂\n\n為了吃一碗麵，我一連問了好幾家店能不能刷卡，問到大方嫂都不想陪我測了。沒想到，同一張卡拿到上海的公立醫院，掛號、繳費倒是一路順利。\n\n哈囉大家好，我是大方，歡迎來到我的頻道。\n\n這張澳洲版 Bybit Card，已經陪伴我整整三年了，一直是我在海外的主力消費卡。但每次回到國內，由於無法正常綁定微信和支付寶，也就很少使用。\n\n這次正好來到上海，我決定跟大方嫂一起做個實驗。\n\n如果不用微信、不用支付寶，僅僅依靠一張 U 卡，能不能在上海正常生活一天？\n\n從便利店買東西、餐廳吃飯、搭乘地鐵，一直到公立醫院支付醫療費用，我們一路實測，看看帳戶裡的 USDT 到底能不能順利花出去。\n\n過程中，還意外發現了一個透過美團和大眾點評直接使用境外銀行卡付款的方法。\n00:00 不用微信、支付寶，靠 U 卡在上海過一天？\n00:21 用了三年的 Bybit 澳洲卡\n01:03 出師不利！第一次刷卡失敗\n01:55 7-Eleven 挑戰成功！第一筆消費 8 元\n02:22 U 卡是如何把 USDT 花出去的？\n02:50 大方嫂：我不刷卡了，我餓了！\n03:28 意外發現！美團、大眾點評直接綁卡付款\n04:15 如何省下微信、支付寶的 3% 服務費？\n05:06 Bybit 卡真實手續費怎麼計算？\n05:48 消費返現最高 10%？返現規則詳解\n06:49 上海地鐵直接刷 U 卡進站\n07:25 挑戰上海公立醫院掛號及繳費\n08:19 公開真實醫療消費帳單及手續費\n08:41 再次挑戰早上的便利店\n09:19 在上海只靠 U 卡生活到底行不行？\n09:49 申請 Bybit 卡的注意事項\n10:50 為什麼我要考慮註銷用了三年的澳洲卡？\n\n本期影片將跟大家分享：\nApple Pay 和 Bybit 實體卡在國內的使用體驗\n美團、大眾點評如何直接使用境外銀行卡付款\n如何有機會省下微信、支付寶的 3% 服務費\nBybit 卡的外幣轉換費及加密貨幣轉換費\n消費返現制度與每月返現上限\n上海地鐵及公立醫院刷卡實測\n真實消費帳單及實際扣款金額\n申請 Bybit 卡需要注意的幾個問題\n為什麼我考慮註銷用了三年的澳洲卡？\n下一期，我也打算在確認符合重新申請條件之後，親自體驗一下大家最近討論比較多的 Bybit 格魯吉亞卡，看看綁定微信和支付寶到底有沒有大家說的那麼絲滑。\n\n你目前正在使用哪一張 U 卡？在國內的使用體驗怎麼樣？歡迎在留言區跟大家分享。\n\n📌 Bybit 交易所註冊連結 https://t.co/PJTWLfqMCb \n或输入邀请码：VIP33 （\n终身减免33%交易手续费，开卡 10U 空投奖励） \n 📌 Bybit 開卡邀請碼：VIP33\n\n⚠️ 本片僅分享個人實際使用經驗，不同地區、卡片版本及商戶的使用情況可能有所差異。申請資格、手續費及返現政策請以官方最新規定為準。影片內容不構成任何投資建議。\n\n#BybitCard #U卡 #USDT #上海實測 #加密貨幣 \n@Bybit_ZH @Bybit_Official @benbybit @BybitMartin",
+    "url": "https://x.com/dafangbigfang/status/2133808691636035613",
+    "permalink": "https://x.com/dafangbigfang/status/2133808691636035613",
+    "author": "dafangbigfang",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://partner.bybit.com/b/VIP33"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133819919976587655": {
+   "date": "2026-12-18",
+   "summary": "Flop testnet voucher system updated; compute mining with hardware cost; no live token distribution date stated.",
+   "reason": "Testnet voucher mechanism update with conflicting rules and no confirmed airdrop schedule; speculative points farming.",
+   "project": "flop",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133819919976587655",
+    "title": "昨天已经跑 Flop 测试网的人，今天要先做一件事：去账户页看 voucher 有没有按新公式对齐。\n\n这次改的是凭证本身：官方 12 月 17 日 18:43（北京）公告，1.14.57 运行时已上",
+    "body": "昨天已经跑 Flop 测试网的人，今天要先做一件事：去账户页看 voucher 有没有按新公式对齐。\n\n这次改的是凭证本身：官方 12 月 17 日 18:43（北京）公告，1.14.57 运行时已上线，同一笔交易手续费比升级前低九成以上；代理按自己支付的推理费拿 voucher，矿工按收到的推理费拿，两边都以实际成交金额为上限。旧稿写过凭证自第 448,897 块起计入创世空投，该说法未确认适用于新系统，官网 airdrop 页仍标 Draft，并写明水龙头发放本身不产生份额，持有测试币也不计分。真正冲突在测试网页：状态还是 Live · unscored opening，原文写着 Voucher earning and trading are disabled，和公告里的新系统同时挂在网上。官网把计分阶段称为通往创世分配的唯一路径，但没给启动日期；公告说 voucher 交易开放前会按已公布公式对齐早期凭证，公式和折算比例这次都没贴出来。现在能做的只有核对账户页计数，不能把余额当作已锁定份额。要跑矿的先算硬件和电费：官方建议单卡 16GB 显存起，运行有电费，成本不等于低成本。下次看节点更新、voucher 交易开放和计分阶段公告，三者任何一条落地都要重算这笔账。\n\n活动入口：https://t.co/KrtQFzedUY\n\n#测试网 #凭证机制 #规则冲突 #硬件成本",
+    "url": "https://x.com/wobupingyong/status/2133819919976587655",
+    "permalink": "https://x.com/wobupingyong/status/2133819919976587655",
+    "author": "wobupingyong",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://flop.finance/testnet/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133802242193125817": {
+   "date": "2026-12-18",
+   "summary": "[Korea] KOTO × Monochrome trading contest until 1/17; earn points & compete for prize pool; future airdrop speculative.",
+   "reason": "Trading competition with prize pool and leaderboard rewards, not guaranteed cash per user; future token airdrop speculative.",
+   "project": "koto",
+   "tier": "cash",
+   "amount": "$3,000,000,000.00",
+   "post": {
+    "id": "x_2133802242193125817",
+    "title": "KOTO x Monochrome 트레이딩 대회\n\n한 번 입금으로 여러 퍼프덱스를 쓰는 @kototrade 가 Monochrome과 1/17(일)까지 트레이딩 대회 진행\n\n✅ 대회 ",
+    "body": "KOTO x Monochrome 트레이딩 대회\n\n한 번 입금으로 여러 퍼프덱스를 쓰는 @kototrade 가 Monochrome과 1/17(일)까지 트레이딩 대회 진행\n\n✅ 대회 개요\n- 기간: 진행 중 ~ 1/17(일)\n- KOTO 왼쪽 메뉴 Compete → 트레이딩 이벤트 Join 눌러야 참여\n- KOTO 포인트 파밍, 추후 KOTO 토큰 에어드랍\n- Monochrome 포인트 파밍, 추후 Monochrome 토큰 에어드랍\n- 거래량 기준 트레이딩 상금\n- 한국 대표 레퍼럴로 가입하면 거래 수수료 50% 페이백\n- 페이백은 레퍼럴 가입자만 추적 가능, 참여 후 그룹챗 입장 필요\n- 무기한 선물은 원금 전액 손실 가능\n\n✅ KOTO\n- 누적 거래량 $3B 돌파\n- GRVT·Lighter·Arcus·Monochrome 지원\n- DCA·그리드·마켓메이킹 자동매매\n- 투자사: https://t.co/1OWgfwtkNF, Nomad Capital, Arbitrium, Monochrome, Arcane VC, Aquanow\n\n✅ Monochrome\n- 바이낸스 호주 전 CEO Jeff Yew가 설립한 거래소\n- 거래 마켓 260개 이상\n- 미국 주식·ETF·금·원유·암호화폐\n- OpenAI·Anthropic 등 비상장 기업 관련 상품\n- 자체 토큰 $MCR\n\n🔗 링크는 아래 👇",
+    "url": "https://x.com/gemhive99/status/2133802242193125817",
+    "permalink": "https://x.com/gemhive99/status/2133802242193125817",
+    "author": "gemhive99",
+    "source": "x",
+    "lang": "ko",
+    "links": [
+     "http://Blockchain.com"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -13126,6 +13338,16 @@
   "looplabs.meme": {
    "status": "unclear",
    "evidence": "couldn't read looplabs.meme's terms — check manually",
+   "checked": "2026-12-18"
+  },
+  "poloniex.com": {
+   "status": "unclear",
+   "evidence": "couldn't read poloniex.com's terms — check manually",
+   "checked": "2026-12-18"
+  },
+  "gatedex.com": {
+   "status": "unclear",
+   "evidence": "Restricted Locations list includes specific countries but Nigeria not explicitly named; list says 'and so on' suggesting incompleteness. (gatedex.com)",
    "checked": "2026-12-18"
   }
  },
