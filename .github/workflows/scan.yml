@@ -53,6 +53,14 @@ jobs:
           git diff --staged --quiet && exit 0
           git commit -m "Update seen posts + feedback [skip ci]"
           # If you edited a file while the scan was running, merge that first
-          # If another run saved in the meantime, keep both (ours wins on clashes)
-          git pull --rebase -X theirs origin main || { git rebase --abort; git pull --no-rebase -X ours origin main; }
-          git push
+          # Save to GitHub. Tries 4 times, so a brief GitHub network blip
+          # doesn't fail the run. If another run saved in the meantime,
+          # both are kept (ours wins on clashes).
+          for i in 1 2 3 4; do
+            if git pull --rebase -X theirs origin main && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            echo "Save failed (try $i) - waiting and retrying"
+            sleep $((i * 10))
+          done
+          echo "Could not save after 4 tries - next run will catch up"
+          exit 1
