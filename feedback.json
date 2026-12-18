@@ -1,48 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126043517185098056": {
-   "author": "smartcoded",
-   "source": "x",
-   "project": "mmix",
-   "summary": "Complete Quest Hub tasks to earn points and potential MMIX airdrop + NFT eligibility.",
-   "date": "2026-11-26"
-  },
-  "x_2125972058135810220": {
-   "author": "MaHaDi71Dm",
-   "source": "x",
-   "project": "changer",
-   "summary": "TaskOn quest: 0.35 USDT per winner, FCFS, on-chain transfer task, live until Dec 2.",
-   "date": "2026-11-26"
-  },
-  "x_2126053107670954121": {
-   "author": "CoachLambrechts",
-   "source": "x",
-   "project": "aster",
-   "summary": "Stage 6 claim live for $ASTER token; check if you earned points and chose 6-month vest.",
-   "date": "2026-11-26"
-  },
-  "x_2126016732896870438": {
-   "author": "income360pro",
-   "source": "x",
-   "project": "qyrolabs",
-   "summary": "Join, play daily Dogfights, earn 10K+ XP, hold Pass, set wallet by snapshot for $QYRO airdrop.",
-   "date": "2026-11-26"
-  },
-  "x_2125985857878327539": {
-   "author": "bravelion99",
-   "source": "x",
-   "project": "ult",
-   "summary": "Enter promo code, deposit $50, trade for lucky draw tickets. $2,000 + 10×$100 prizes.",
-   "date": "2026-11-26"
-  },
-  "x_2126034038527754526": {
-   "author": "noelpi2nd",
-   "source": "x",
-   "project": "popdex",
-   "summary": "3 valid referrals = $10 USDT, plus share of $3,000 pool. First come, first served.",
-   "date": "2026-11-26"
-  },
   "x_2126021983791890506": {
    "author": "MMHERO9",
    "source": "x",
@@ -2809,6 +2767,48 @@
    "project": "binance",
    "summary": "Binance: 2.4U from trading tasks, 25U MU position voucher, 200M KITE coupon pool, plus daily Q&A free rewards.",
    "date": "2026-12-18"
+  },
+  "x_2133829048795300294": {
+   "author": "Cber_CMC",
+   "source": "x",
+   "project": "cber",
+   "summary": "Cber referral: invite friends to burn computing power, earn up to 20 USDT total; bonuses credited next day.",
+   "date": "2026-12-18"
+  },
+  "x_2133849499260895334": {
+   "author": "TheAwal024",
+   "source": "x",
+   "project": "remitano",
+   "summary": "Complete 45-second survey + 45–60 min interview, earn $10 within 7 days.",
+   "date": "2026-12-18"
+  },
+  "x_2133841685490852235": {
+   "author": "greenhandwe",
+   "source": "x",
+   "project": "popdex",
+   "summary": "PopDEX: trade Dec 14–Jan 11, win daily/weekly/total leaderboard prizes up to 124k USDT; no signup fee or min deposit.",
+   "date": "2026-12-18"
+  },
+  "x_2133846764369158579": {
+   "author": "Brusca",
+   "source": "x",
+   "project": "bybit",
+   "summary": "Bybit referral airdrop: invite friends, they complete KYC & trade ≥$50, deadline Jan 10 2027.",
+   "date": "2026-12-18"
+  },
+  "x_2133846370230346046": {
+   "author": "wickoracle",
+   "source": "x",
+   "project": "alphax",
+   "summary": "AlphaX trading bonus: $20–$9,400 USDT based on volume ($1K–$250M), plus up to $1K deposit bonus, Dec 14–23.",
+   "date": "2026-12-18"
+  },
+  "x_2133821118721269998": {
+   "author": "eastweb3eth",
+   "source": "x",
+   "project": "loop",
+   "summary": "Loop Labs: redeem points now for tokens (10 pts = 50), NFT whitelist, or genesis NFT; plus 0.1 USDT buyback per point.",
+   "date": "2026-12-18"
   }
  },
  "likes": [
@@ -2863,7 +2863,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 1.644672
+  "2026-12": 1.710829
  },
  "stats": {
   "2026-11-26": {
@@ -3021,11 +3021,11 @@
    "tweets": 864
   },
   "2026-12-18": {
-   "alerts": 19,
-   "scanned": 385,
-   "runs": 8,
-   "ai": 0.184158,
-   "tweets": 287
+   "alerts": 25,
+   "scanned": 536,
+   "runs": 9,
+   "ai": 0.250315,
+   "tweets": 389
   }
  },
  "history": [
@@ -3884,6 +3884,14 @@
   },
   "gatedex.com": {
    "created": "2021-08-29",
+   "checked": "2026-12-18"
+  },
+  "remitano.net": {
+   "created": "2018-08-09",
+   "checked": "2026-12-18"
+  },
+  "popdex.xyz": {
+   "created": "2026-02-24",
    "checked": "2026-12-18"
   }
  },
@@ -5840,6 +5848,42 @@
    "last": "2026-12-18"
   },
   "wnglu2432": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-18"
+  },
+  "cber_cmc": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-18"
+  },
+  "theawal024": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-18"
+  },
+  "greenhandwe": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-18"
+  },
+  "brusca": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-18"
+  },
+  "wickoracle": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-18"
+  },
+  "eastweb3eth": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -12499,6 +12543,224 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2133831564920529153": {
+   "date": "2026-12-18",
+   "summary": "AlphaX user review discussing 0% fees and trading experience; mentions up-to-100 USDT futures bonus but not withdrawable.",
+   "reason": "Personal KOL trading commentary and review with referral link; no campaign details, stated reward amount unclear.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$500,000.00",
+   "post": {
+    "id": "x_2133831564920529153",
+    "title": "Following up on my previous post about @AlphaX_DEX  you already saw how 0% fees work on paper. Now l",
+    "body": "Following up on my previous post about @AlphaX_DEX  you already saw how 0% fees work on paper. Now let's look at what they mean in practice. \n\nLet's zoom out on the math this time: $100K monthly volume at 0.05% = $50/month = $600 a year. Now scale it $500K/month becomes $3,000 a year. That's an entire bonus, gone, before you've made a single trading decision.\n\nAfter a few days actually trading on AlphaX, here are my initial impressions:\n\n⚡️ Trading fees  0% Maker & Taker in the Zero-Fee Zone, confirmed live in my own fee history. \n\n⚡️ Order execution  smooth on major pairs so far; I still prefer Limit Orders for price control, and fills land reliably close to my levels.\n\n⚡️ Deposits & withdrawals quick and straightforward in my experience, no friction worth reporting.\n\n⚡️ Market access  one account covers crypto + TradFi; handy when rotating into gold or forex exposure without leaving the platform.\n\nStill too early for a full review I'll keep trading and come back with concrete numbers. But the zero-fee model is the feature I'd want any serious futures trader to verify for themselves.\n\nYou can't control where the market goes, but you can control what it costs you to trade.\n\n👉 My referral link here: https://t.co/0afYWOfcgT\n\n New users can go after the up-to-100 USDT Futures Bonus (breakdown in my first post — heads up, it's a trading bonus, not withdrawable cash).\n\nBased on my personal experience, not financial advice. Futures trading carries significant risk. Always read the platform's terms and manage your risk accordingly.",
+    "url": "https://x.com/TT_BTCs/status/2133831564920529153",
+    "permalink": "https://x.com/TT_BTCs/status/2133831564920529153",
+    "author": "TT_BTCs",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.alphax.com/partner/Tio8p9"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133848623779594712": {
+   "date": "2026-12-18",
+   "summary": "$200k reward pool, connect wallet to Bitget/Metamask/Trustwallet, claim via link; no task details or distribution date.",
+   "reason": "Pool-based airdrop with no named project, concrete tasks, or distribution mechanism; just 'connect wallet' and claim link.",
+   "project": "looty",
+   "tier": "airdrop",
+   "amount": "$200,000.00",
+   "post": {
+    "id": "x_2133848623779594712",
+    "title": "$200,000 Reward Pool ~ Looty Airdrop 💰\n📍 For All Users \n▶️ Watch Video Guide Above  \n\n🔗 Copy the lin",
+    "body": "$200,000 Reward Pool ~ Looty Airdrop 💰\n📍 For All Users \n▶️ Watch Video Guide Above  \n\n🔗 Copy the link to your wallet: https://t.co/aRGD8eE3dT\n\n- Paste the link on your wallet (Bitget wallet or Metamask or Trustwallet...) and load it to connect wallet https://t.co/hbQPMrp8gg",
+    "url": "https://x.com/Bigsavageofweb3/status/2133848623779594712",
+    "permalink": "https://x.com/Bigsavageofweb3/status/2133848623779594712",
+    "author": "Bigsavageofweb3",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://looty.fi/ref/bigsavageofweb3"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133837705582989487": {
+   "date": "2026-12-18",
+   "summary": "$16 instant earning in USDT + XAUT claimed; complete tasks via bot; reward structure and eligibility unclear.",
+   "reason": "Post claims $16 instant earning but links only to a task bot; no stated reward mechanism, project name unclear (AppMyAge snapshot + AGE/XAUT",
+   "project": "appmyage",
+   "tier": "cash",
+   "amount": "$10,000,000,000.00",
+   "post": {
+    "id": "x_2133837705582989487",
+    "title": "I found $16 Instant earning source for all ( In $USDT + $XAUT)  😱\n\n@appmyage Taken their airdrop sna",
+    "body": "I found $16 Instant earning source for all ( In $USDT + $XAUT)  😱\n\n@appmyage Taken their airdrop snapshot already with 10B $AGE token. But stll here have a biggest opportunity to earn $AGE &amp; $XAUT + $USDT \n\nHOW TO EARN? 👇\nhttps://t.co/jAWPJuKkpn\n\n→Start bot\n→ Complete tasks. https://t.co/kD2TMbYGL6",
+    "url": "https://x.com/CryptoLover778/status/2133837705582989487",
+    "permalink": "https://x.com/CryptoLover778/status/2133837705582989487",
+    "author": "CryptoLover778",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://t.me/MyAgeApp?startapp=r1729068339"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133835076395757842": {
+   "date": "2026-12-18",
+   "summary": "$MU and $NKE have been getting plenty of attention around earnings, but there's another side of stoc",
+   "reason": "Educational explainer on stock options with incomplete campaign details (cut off mid-sentence).",
+   "project": "",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2133835076395757842",
+    "title": "$MU and $NKE have been getting plenty of attention around earnings, but there's another side of stoc",
+    "body": "$MU and $NKE have been getting plenty of attention around earnings, but there's another side of stock trading worth understanding: OPTIONS.\n\nI've been looking more closely at how stock options work on Bitget, especially the ability to move from an options position into tokenized stock.\n\nHere's a simple example.\n\nBuying a call gives you the right to buy a stock at a predetermined price (the strike price) before or at expiry.\n\nYou pay a premium upfront, and that premium plus applicable fees is the maximum you can lose if you buy the option and it expires worthless.\n\nOn @bitget, one stock options contract covers 100 shares, and you can pay for it using USDT.\n\nWhat makes the setup interesting is what happens when your call finishes in the money.\n\nYou can close the option for USDT or exercise it and receive the corresponding rToken in your Bitget account.\n\nSo you're not necessarily limited to receiving a cash settlement. You can end up holding tokenized exposure to the underlying stock within the same account.\n\nThere are a few things to understand before trying it:\n- Choose your strike price carefully.\n- Pay attention to the expiry date.\n- Understand the premium you're risking.\n- Remember that being right about direction isn't enough if the timing is wrong.\n\nBitget also has a stock options campaign where a qualifying first purchase of 100 USDT or more can earn $2.50 in rNVDA, with a higher reward under the campaign's eligibility conditions.\n\nI'm interested in how these products connect traditional stock exposure with the flexibility of crypto trading. But understanding the contract and its expiry should always come before placing an order.",
+    "url": "https://x.com/LastHair_Bender/status/2133835076395757842",
+    "permalink": "https://x.com/LastHair_Bender/status/2133835076395757842",
+    "author": "LastHair_Bender",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133837532584714704": {
+   "date": "2026-12-18",
+   "summary": "Alpha 18:00 空投，240 分门槛现状：今天18:00东八区开放空投领取并上线交易，门槛240分，先到先得，币种暂未披露。调整：与12/9那期STRN同档240分，扣15分、24小时内确认，",
+   "reason": "Vague offer: no project name, coin type unnamed, 'first come first served' pool, insufficient clarity on reward mechanics.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133837532584714704",
+    "title": "Alpha 18:00 空投，240 分门槛现状：今天18:00东八区开放空投领取并上线交易，门槛240分，先到先得，币种暂未披露。调整：与12/9那期STRN同档240分，扣15分、24小时内确认，",
+    "body": "Alpha 18:00 空投，240 分门槛现状：今天18:00东八区开放空投领取并上线交易，门槛240分，先到先得，币种暂未披露。调整：与12/9那期STRN同档240分，扣15分、24小时内确认，池没发完每5分钟降5分。我的：先看开出什么币种，分不够的别追第一波，等降到200分附近再动手。你们的分够得着吗？ https://t.co/xxy9RKcNSx",
+    "url": "https://x.com/0xLeonard_eth/status/2133837532584714704",
+    "permalink": "https://x.com/0xLeonard_eth/status/2133837532584714704",
+    "author": "0xLeonard_eth",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133831464563429605": {
+   "date": "2026-12-18",
+   "summary": "现在注册 LOOP，可参与平台币空投，也有机会进入首发 MEME 的 NFT 白名单。创世权益只留给最早加入的人。\n\n这一次，让我们一起创造历史。点击邀请链接，抢先加入。 https://t.co/2",
+   "reason": "Generic hype post with no concrete reward amount or steps; vague 'participate in token airdrop' without details.",
+   "project": "loop",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133831464563429605",
+    "title": "现在注册 LOOP，可参与平台币空投，也有机会进入首发 MEME 的 NFT 白名单。创世权益只留给最早加入的人。\n\n这一次，让我们一起创造历史。点击邀请链接，抢先加入。 https://t.co/2",
+    "body": "现在注册 LOOP，可参与平台币空投，也有机会进入首发 MEME 的 NFT 白名单。创世权益只留给最早加入的人。\n\n这一次，让我们一起创造历史。点击邀请链接，抢先加入。 https://t.co/2j0NU2c3gJ",
+    "url": "https://x.com/chang948085401/status/2133831464563429605",
+    "permalink": "https://x.com/chang948085401/status/2133831464563429605",
+    "author": "chang948085401",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://join.looplabs.meme/zh/i/LOOP-XE1RM?c=c-fxqe7ifc"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133826452097478953": {
+   "date": "2026-12-18",
+   "summary": "请大家准备今天 18:00（UTC+8）领取币安 Alpha 空投并交易！\n\n持有至少 240 个币安 Alpha 积分的用户可申领代币空投。先到先得。直至空投池领取完毕或活动结束。\n\n具体空投币种敬",
+   "reason": "Vague announcement with no named token, unclear reward amount, and no concrete steps.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133826452097478953",
+    "title": "请大家准备今天 18:00（UTC+8）领取币安 Alpha 空投并交易！\n\n持有至少 240 个币安 Alpha 积分的用户可申领代币空投。先到先得。直至空投池领取完毕或活动结束。\n\n具体空投币种敬",
+    "body": "请大家准备今天 18:00（UTC+8）领取币安 Alpha 空投并交易！\n\n持有至少 240 个币安 Alpha 积分的用户可申领代币空投。先到先得。直至空投池领取完毕或活动结束。\n\n具体空投币种敬请关注币安官方渠道，及时获取活动最新动态。",
+    "url": "https://x.com/binancezh/status/2133826452097478953",
+    "permalink": "https://x.com/binancezh/status/2133826452097478953",
+    "author": "binancezh",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133822275216712064": {
+   "date": "2026-12-18",
+   "summary": "今天的Alpha老币空投就在18:00，门槛240分\n\n昨天被241卡一分的人，今天只要240，刚好就可以领取了\n\n我现在分数不够不能领，祝大伙们都能顺利抢到👍\n\n@USD8infinity #USD",
+   "reason": "Vague mention of an airdrop at 18:00 with threshold (240 points) but no named project, reward amount, or official steps.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$8.00",
+   "post": {
+    "id": "x_2133822275216712064",
+    "title": "今天的Alpha老币空投就在18:00，门槛240分\n\n昨天被241卡一分的人，今天只要240，刚好就可以领取了\n\n我现在分数不够不能领，祝大伙们都能顺利抢到👍\n\n@USD8infinity #USD",
+    "body": "今天的Alpha老币空投就在18:00，门槛240分\n\n昨天被241卡一分的人，今天只要240，刚好就可以领取了\n\n我现在分数不够不能领，祝大伙们都能顺利抢到👍\n\n@USD8infinity #USD8 #usd8infinity https://t.co/M5G0WqTe1A",
+    "url": "https://x.com/caringtank/status/2133822275216712064",
+    "permalink": "https://x.com/caringtank/status/2133822275216712064",
+    "author": "caringtank",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133824603252285760": {
+   "date": "2026-12-18",
+   "summary": "Past participants can redeem points for NFT/whitelist; future 0.1 USDT buyback unconfirmed.",
+   "reason": "Past campaign recap; points conversion to USDT (0.1 rate) is future/unconfirmed, not live redemption.",
+   "project": "looplabs",
+   "tier": "cash",
+   "amount": "$10.00",
+   "post": {
+    "id": "x_2133824603252285760",
+    "title": "之前参加过 @looplabsmeme、手里有积分的朋友，记得看看这次兑换公告，千万别忘了。\n\n创世 NFT、首期 MEME 的白名单，以及 $LOOP 平台币相关兑换。\n\n看下自己的积分能换什么、需",
+    "body": "之前参加过 @looplabsmeme、手里有积分的朋友，记得看看这次兑换公告，千万别忘了。\n\n创世 NFT、首期 MEME 的白名单，以及 $LOOP 平台币相关兑换。\n\n看下自己的积分能换什么、需要多少分，再决定怎么兑换。\n\n白名单是参与资格，不等于免费拿币，也不等于保证盈利。\n\n不着急兑换的，也可以先了解保留积分的安排，平台后续计划以 1积分对应0.1 USDT 回购，具体时间、额度和资格还要看正式规则。\n\n之前有做过邀请的，可以算一下自己的有效积分：假如一次有效邀请确实计入100分，按这个回购口径，对应的是10 USDT。\n\n祝大伙都能麻。\n#LOOP #BNBChain",
+    "url": "https://x.com/xx03199/status/2133824603252285760",
+    "permalink": "https://x.com/xx03199/status/2133824603252285760",
+    "author": "xx03199",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2133842155902771408": {
+   "date": "2026-12-18",
+   "summary": "Binance Alpha airdrop claim live 19:00 KST for ≥240 points; token name TBA.",
+   "reason": "News/alert summary with unconfirmed details (token name private, eligibility unclear); second item is delistings, not an opportunity.",
+   "project": "binance",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2133842155902771408",
+    "title": "🚨 12/18 크립토 수시 알림 (16:55 KST)\n\n① 바이낸스 알파 에어드랍, 오늘 19:00 KST 클레임·거래 개시\n• 무엇: 바이낸스 월렛이 16:02 KST에 공지함.",
+    "body": "🚨 12/18 크립토 수시 알림 (16:55 KST)\n\n① 바이낸스 알파 에어드랍, 오늘 19:00 KST 클레임·거래 개시\n• 무엇: 바이낸스 월렛이 16:02 KST에 공지함. 오늘 19:00 KST(10:00 UTC)부터 바이낸스 알파 에어드랍 클레임과 거래가 열림. 대상 토큰명은 아직 비공개이고 추후 공지 예정임\n• 조건:\n - 자격: 바이낸스 알파 포인트 240점 이상 보유자\n - 방식: 선착순. 에어드랍 풀이 소진되거나 이벤트 기간이 끝나면 종료됨\n - 클레임 시 포인트 차감 여부·수량: 미확인\n - 필요 계정·KYC 등급, 참여 가능 국가: 미확인. 한국 거주자 참여 가능 여부도 미확인\n - 최소·최대 수령량: 미확인\n• 기회: 포인트 기준선을 넘겼다면 선착순이라 19:00 정각 클레임이 핵심임\n• 리스크: 토큰명이 미공개라 상장 직후 가격 변동성이 큼. 클레임 직후 매도 물량이 몰릴 수 있음\n• 체크: 내 알파 포인트 240점 이상인지, 19:00 전에 바이낸스 공식 채널에서 토큰명 공지 확인\n\n② 업비트·빗썸, 시빅(CVC)·아하토큰(AHT) 동시 거래지원 종료 결정\n• 무엇: 업비트와 빗썸이 오늘 두 코인의 거래지원 종료를 공지함. 종료 시각은 2027년 1월 18일 15:00 KST임\n• 가격:\n • CVC 13.9원 (업비트, 전일 대비 -8.6%)\n • AHT 0.777원 (업비트, 전일 대비 -9.9%)\n• 원인: 업비트 설명 기준으로 CVC는 중요사항 공시와 프로젝트 용도·기능이 미흡했음. AHT는 용도·기능, 관련 사업의 진위성·지속가능성이 미흡했음. 추가 검토 후에도 해소되지 않았다고 함\n• 기회: 국내 양대 거래소가 동시에 상장폐지하는 것이라 원화 유동성이 빠르게 줄어들 가능성이 큼. 보유자는 매도 시점을 검토해야 함\n• 리스크: 상장폐지 직전에 투기성 급등락이 나올 수 있음. 상장폐지 테마 단타는 손실 위험이 큼\n• 체크: 업비트 출금은 2027년 2월 17일까지 가능함. 해외 거래소 상장 여부 확인 필요\n\n투자 조언 아님 #비트코인 #크립토",
+    "url": "https://x.com/CriticOptiMR/status/2133842155902771408",
+    "permalink": "https://x.com/CriticOptiMR/status/2133842155902771408",
+    "author": "CriticOptiMR",
+    "source": "x",
+    "lang": "ko",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -12613,7 +12875,7 @@
   "blofin.com": {
    "status": "unclear",
    "evidence": "couldn't read blofin.com's terms — check manually",
-   "checked": "2026-12-15"
+   "checked": "2026-12-18"
   },
   "dhorse.fun": {
    "status": "unclear",
@@ -13348,6 +13610,11 @@
   "gatedex.com": {
    "status": "unclear",
    "evidence": "Restricted Locations list includes specific countries but Nigeria not explicitly named; list says 'and so on' suggesting incompleteness. (gatedex.com)",
+   "checked": "2026-12-18"
+  },
+  "popdex.xyz": {
+   "status": "unclear",
+   "evidence": "Excerpts contain only marketing copy about trading features and rewards; no geographic restrictions or eligibility information provided. (popdex.xyz)",
    "checked": "2026-12-18"
   }
  },
