@@ -1,13 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126206984978677923": {
-   "author": "mackpeterm88538",
-   "source": "x",
-   "project": "zayrotrade",
-   "summary": "Zayro testnet: claim free tokens, earn points daily via tasks/trading (0.1 pt per $1), redeem for prizes; ref link +10% bonus.",
-   "date": "2026-11-27"
-  },
   "x_2126154141546266806": {
    "author": "Drofcredit",
    "source": "x",
@@ -2809,6 +2802,13 @@
    "project": "binance",
    "summary": "Binance Alpha: spot trading races (ALLO, KITE, STRN) with prize pools, ends Dec 23–24; STRN gives 4× bonus積分 multiplier.",
    "date": "2026-12-19"
+  },
+  "x_2134171674111279234": {
+   "author": "Sk_Official04",
+   "source": "x",
+   "project": "coinw",
+   "summary": "Existing CoinW users: log in, check eligibility, claim $1–$7 worth of $CWC free, no deposit.",
+   "date": "2026-12-19"
   }
  },
  "likes": [
@@ -2863,7 +2863,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 1.966944
+  "2026-12": 1.985328
  },
  "stats": {
   "2026-11-26": {
@@ -3028,11 +3028,11 @@
    "tweets": 735
   },
   "2026-12-19": {
-   "alerts": 12,
-   "scanned": 170,
-   "runs": 4,
-   "ai": 0.091264,
-   "tweets": 128
+   "alerts": 13,
+   "scanned": 252,
+   "runs": 5,
+   "ai": 0.109648,
+   "tweets": 168
   }
  },
  "history": [
@@ -4939,8 +4939,8 @@
   "sk_official04": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-30"
+   "alerts": 2,
+   "last": "2026-12-19"
   },
   "0x_janeee": {
    "up": 0,
@@ -11967,6 +11967,100 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2134178012350623869": {
+   "date": "2026-12-19",
+   "summary": "Excited to announce that I’ve officially partnered with @Bitbase_Global as a VIP 5 Official Partner.",
+   "reason": "Personal KOL partnership post, not an official campaign with stated, guaranteed rewards.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$5,000.00",
+   "post": {
+    "id": "x_2134178012350623869",
+    "title": "Excited to announce that I’ve officially partnered with @Bitbase_Global as a VIP 5 Official Partner.",
+    "body": "Excited to announce that I’ve officially partnered with @Bitbase_Global as a VIP 5 Official Partner.\n\nGet 50% Trading Fee Cashback on every trade (futures & spot).\n\n✅ Welcome Bonus for new users\n✅ Deposit Bonus up to 20%\n✅ Trade Rewards up to 5,000 USDT\n\nJoin with my link:\nhttps://t.co/7qsia0uA8d\nCode: MICPI50\n\nDM me for more info or turn on notifications for future promos.\n\n#Bitbase #Crypto",
+    "url": "https://x.com/Micpi818/status/2134178012350623869",
+    "permalink": "https://x.com/Micpi818/status/2134178012350623869",
+    "author": "Micpi818",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.bitbase.com/accounts/invite/MICPI50"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2134170027125563432": {
+   "date": "2026-12-19",
+   "summary": "🎄 Get 100 FREE Points just by joining the BingX Christmas event!\n\nCollect points to win a MacBook M5",
+   "reason": "Prize pool (MacBook, trip, up to 1,000 USDT) with leaderboard/raffle mechanics, not a guaranteed per-user reward; points are not redeemable ",
+   "project": "",
+   "tier": "cash",
+   "amount": "$1,500.00",
+   "post": {
+    "id": "x_2134170027125563432",
+    "title": "🎄 Get 100 FREE Points just by joining the BingX Christmas event!\n\nCollect points to win a MacBook M5",
+    "body": "🎄 Get 100 FREE Points just by joining the BingX Christmas event!\n\nCollect points to win a MacBook M5 Pro, Japan trip, and up to 1,000 USDT cash on @BingXOfficial\n\nEarn points by:\n• First deposit ≥1 USDT: +1,500 pts\n• First Futures trade ≥50 USDT: +3,000 pts\n• Trade Futures for 2 days (100 USDT volume): +3,500 pts\n• Invite 1 friend: +3,000 pts\n• Every 1,500 USDT Futures volume: +50 pts\n\nJoin now and start collecting your Christmas rewards!\n\nRegister here:\nhttps://t.co/Ls4Kgko0Ji\n\nJoin my Telegram for more crypto campaigns:\nhttps://t.co/8cobIhisHV",
+    "url": "https://x.com/AGrup99/status/2134170027125563432",
+    "permalink": "https://x.com/AGrup99/status/2134170027125563432",
+    "author": "AGrup99",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://bingx.com/id/activity/pointsActivity/8201935226?themeType=2&ch=bd&ref=cessdrop",
+     "https://t.me/CMI2222"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2134170454436819032": {
+   "date": "2026-12-19",
+   "summary": "Web3零撸教程：今天的标的是它\n\n🔥 Mulle Protocol @MulleProtocol｜蓝V认证账号｜3,066粉丝\n\n💰 融资与投资方：官方未披露融资金额与投资方；由 GIWA 加速器加",
+   "reason": "Testnet points campaign with no stated token conversion rate or guaranteed airdrop details; TGE timing and allocation unconfirmed.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$9.00",
+   "post": {
+    "id": "x_2134170454436819032",
+    "title": "Web3零撸教程：今天的标的是它\n\n🔥 Mulle Protocol @MulleProtocol｜蓝V认证账号｜3,066粉丝\n\n💰 融资与投资方：官方未披露融资金额与投资方；由 GIWA 加速器加",
+    "body": "Web3零撸教程：今天的标的是它\n\n🔥 Mulle Protocol @MulleProtocol｜蓝V认证账号｜3,066粉丝\n\n💰 融资与投资方：官方未披露融资金额与投资方；由 GIWA 加速器加速，GIWA 为 Upbit 关联的区块链生态\n\n📌 项目是干什么的：\nMulle Protocol 是构建在 GIWA 上的分层 RWA 收益协议，把现实世界资产收益拆成优先级与次级金库，让用户按风险偏好选择份额。官网产品页列出 BlackOpal LiquidStone II 等产品，采用链上可核对的净值，优先级拿固定收益，次级吃剩余收益。官方同时宣布与 Deuslaunch 的 Earn 板块合作，DeSpell 用户可直接用文字指令向 Mulle 金库存入资金。\n\n⚡ 最新看点：\n官方 11 月 23 日开放抢先体验候补与积分计划，11 月 30 日解锁测试网充值任务：在任意 Mulle 测试网产品完成首次充值并在积分页验证，可一次性拿到 100 积分，每个钱包仅限一次。官网积分页显示，验证标准是钱包存在未关闭的测试网充值请求，或测试网份额价值至少 9 USDC，且明确该活动仅限测试网、与主网无关。官方尚未公布代币 TGE 时间与空投细则，目前尚无公开交易对。\n\n🛠️ 保姆级操作步骤：\n打开 https://t.co/9jobf8NBtZ 连接 EVM 钱包并登录，加入早期体验候补，首次加入得 10 积分\n绑定 X 账号，完成关注 @MulleProtocol 得 20 积分，转发指定活动帖得 30 积分\n完成 Discover 引导与三道答对的测验拿 10 积分，每天答对三道测验题拿 3 积分，每周在不同 UTC 日期完成三次测验可再拿周奖励\n向任意 Mulle 测试网金库充值并在积分页验证，每个钱包一次性拿 100 积分，验证要求存在未关闭的测试网充值请求或测试网份额价值至少 9 USDC\n\n🔗 官网入口：https://t.co/nSEknzYg3I\n\n💵 成本：测试网充值只用测试资产，不涉及真实资金；关注、转发与答题任务需真实 X 账号，积分不代表代币承诺\n\n⚠️ 结尾提醒：链上交互要注意风险，自行调研 DYOR，请用分仓钱包并认准官方蓝V/金V链接！\n\n#Web3空投 #撸毛教程",
+    "url": "https://x.com/AIAIISWANG/status/2134170454436819032",
+    "permalink": "https://x.com/AIAIISWANG/status/2134170454436819032",
+    "author": "AIAIISWANG",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://mulle.io/en/points",
+     "https://mulle.io/en/points"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2134159194375033147": {
+   "date": "2026-12-19",
+   "summary": "Earn free Ink Points daily (~530/day) on Kraken; claim until 2027 Q1 TGE with unknown conversion.",
+   "reason": "Speculative points farming with no instant conversion or stated claim date; distribution depends on unknown future snapshot and exchange rat",
+   "project": "ink",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2134159194375033147",
+    "title": "兄弟们下午好史诗级大毛 Ink终于要发币了，时间定格在2027年第一季度，现在距离现在只剩最后两三个月了。\n\nInk Foundation 刚刚公布代币预览：\n\n总供应量固定 10 亿枚，分配如下：\n",
+    "body": "兄弟们下午好史诗级大毛 Ink终于要发币了，时间定格在2027年第一季度，现在距离现在只剩最后两三个月了。\n\nInk Foundation 刚刚公布代币预览：\n\n总供应量固定 10 亿枚，分配如下：\n\n生态 50%（一半筹码直接留给生态，空投预期还是挺足的）\n\n网络开发 37%\n\n团队 10%\n\n公开销售 3%\n\n母公司 Payward 也被列为首个生态合作伙伴。\n\n窗口期真的不长了，还没开始刷的，先把每天零成本的免费积分领起来。目前一天白拿约 530 Ink Points（500 + 30），一分钟就能搞定。\n\n操作步骤：\n\n1⃣先注册https://t.co/zAxxEhL1Ok\n\n2⃣完成 KYC\n\n3⃣每日登录领取积分\n\n登录 Kraken Pro 网页版 → 进入 Rewards（奖励）→ Ink Points，直接领取每日免费积分；\n\n再往下滑到 Boosts 板块，还能再领额外积分，顺手看看有没有其他加成任务。\n\n每天 UTC 00:00（北京时间早上 8 点） 重置，记得按时点一下。\n\n这种头部大所 L2 临近 TGE 的零撸积分，不管后面快照和兑换比例怎么定，每天花一分钟都绝对不亏。\n\n今天先注册上，一直领到 TGE 当天。",
+    "url": "https://x.com/xifancry/status/2134159194375033147",
+    "permalink": "https://x.com/xifancry/status/2134159194375033147",
+    "author": "xifancry",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://invite.kraken.com/JDNW/9993kb4w"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -12066,7 +12160,7 @@
   "coinw.com": {
    "status": "unclear",
    "evidence": "couldn't read coinw.com's terms — check manually",
-   "checked": "2026-11-27"
+   "checked": "2026-12-19"
   },
   "dgrid.ai": {
    "status": "unclear",
