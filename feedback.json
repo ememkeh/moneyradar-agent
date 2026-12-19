@@ -3029,8 +3029,8 @@
   },
   "2026-12-19": {
    "alerts": 13,
-   "scanned": 1042,
-   "runs": 28,
+   "scanned": 1081,
+   "runs": 29,
    "ai": 0.109648,
    "tweets": 169
   }
@@ -11399,7 +11399,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133881427431219636": {
@@ -11420,7 +11420,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133898157490618611": {
@@ -11784,7 +11784,7 @@
      "https://proofofgrind.xyz"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2134016747716124874": {
@@ -11807,7 +11807,7 @@
      "https://onekey.so/campaign/lore-drop/?r=8DVBEEGB"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2134113349063557618": {
@@ -11830,7 +11830,7 @@
      "https://hub.teneo.pro/signup?ref=VSHENTXP"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2134139058586788194": {
@@ -11851,7 +11851,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2134091348873490574": {
@@ -11874,7 +11874,7 @@
      "http://genesis.cancore.io/?ref=CG44FD0AF1"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2134149706922205383": {
@@ -11895,7 +11895,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2134073412029166039": {
@@ -11919,7 +11919,7 @@
      "https://rgb.dhorse.fun/?ref=DHORSE-HWXXF8&lang=zh"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2134081852407468169": {
@@ -11940,7 +11940,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2134114599838371850": {
@@ -11965,7 +11965,7 @@
      "https://rgb.dhorse.fun/?ref=E8JG8R&lang=en"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2134178012350623869": {
@@ -11988,7 +11988,7 @@
      "https://www.bitbase.com/accounts/invite/MICPI50"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2134170027125563432": {
@@ -12012,7 +12012,7 @@
      "https://t.me/CMI2222"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2134170454436819032": {
@@ -12036,7 +12036,7 @@
      "https://mulle.io/en/points"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2134159194375033147": {
@@ -12059,12 +12059,12 @@
      "http://invite.kraken.com/JDNW/9993kb4w"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-12-18",
+ "digest_sent": "2026-12-19",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
@@ -12979,5 +12979,5 @@
   }
  },
  "force_catchup": false,
- "x_fail_streak": 21
+ "x_fail_streak": 22
 }
