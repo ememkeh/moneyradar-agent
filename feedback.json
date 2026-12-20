@@ -3036,8 +3036,8 @@
   },
   "2026-12-20": {
    "alerts": 0,
-   "scanned": 944,
-   "runs": 28,
+   "scanned": 975,
+   "runs": 29,
    "ai": 0.007646,
    "tweets": 0
   }
@@ -9256,7 +9256,7 @@
      "https://looty.fi/ref/bigsavageofweb3"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133837705582989487": {
@@ -9279,7 +9279,7 @@
      "https://t.me/MyAgeApp?startapp=r1729068339"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133835076395757842": {
@@ -9300,7 +9300,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133837532584714704": {
@@ -9321,7 +9321,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133831464563429605": {
@@ -9344,7 +9344,7 @@
      "https://join.looplabs.meme/zh/i/LOOP-XE1RM?c=c-fxqe7ifc"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133826452097478953": {
@@ -9365,7 +9365,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133822275216712064": {
@@ -9386,7 +9386,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133824603252285760": {
@@ -9407,7 +9407,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133842155902771408": {
@@ -9428,7 +9428,7 @@
     "lang": "ko",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133879777400332415": {
@@ -9451,7 +9451,7 @@
      "https://www.gate.com/announcements/article/103384"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133864872320413854": {
@@ -9472,7 +9472,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133868677850435784": {
@@ -9495,7 +9495,7 @@
      "https://urightmarket.com/points"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133861620011188702": {
@@ -9516,7 +9516,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133873583038369803": {
@@ -9543,7 +9543,7 @@
      "http://Binance.US"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133857264666828875": {
@@ -9564,7 +9564,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133891752767463624": {
@@ -10250,7 +10250,7 @@
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-12-19",
+ "digest_sent": "2026-12-20",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
@@ -11165,5 +11165,5 @@
   }
  },
  "force_catchup": false,
- "x_fail_streak": 55
+ "x_fail_streak": 56
 }
