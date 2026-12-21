@@ -3043,8 +3043,8 @@
   },
   "2026-12-21": {
    "alerts": 1,
-   "scanned": 803,
-   "runs": 28,
+   "scanned": 830,
+   "runs": 29,
    "ai": 0.007954,
    "tweets": 0
   }
@@ -6748,7 +6748,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133744525722194073": {
@@ -6773,7 +6773,7 @@
      "https://arcus.xyz"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133752127512035605": {
@@ -6794,7 +6794,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133753532872626208": {
@@ -6817,7 +6817,7 @@
      "https://gte.xyz"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133808747697062255": {
@@ -6840,7 +6840,7 @@
      "https://www.ourbit.com/activity/kol?id=8080c90996c547f29c524b7cc386b41b&inviteCode=VFUCX5"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133801901497958843": {
@@ -6863,7 +6863,7 @@
      "https://opensea.io/collection/miami-nights-players/overview"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133818591699259731": {
@@ -6886,7 +6886,7 @@
      "https://www.alphax.com/partner/huuhoang"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133805883172003980": {
@@ -6911,7 +6911,7 @@
      "https://www.ducatprotocol.com"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133794889317896563": {
@@ -6934,7 +6934,7 @@
      "https://app.quip.network/?ref=0xB36E31DEbf44BE86fb0d2ec9Bd26909AD90b71D0"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133808691636035613": {
@@ -6957,7 +6957,7 @@
      "https://partner.bybit.com/b/VIP33"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133819919976587655": {
@@ -6980,7 +6980,7 @@
      "https://flop.finance/testnet/"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133802242193125817": {
@@ -7003,7 +7003,7 @@
      "http://Blockchain.com"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133831564920529153": {
@@ -7026,7 +7026,7 @@
      "https://www.alphax.com/partner/Tio8p9"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2133848623779594712": {
@@ -8059,7 +8059,7 @@
     "lang": null,
     "links": null
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "tg_Bybit_Announcements/10299": {
@@ -8080,12 +8080,12 @@
     "lang": null,
     "links": null
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-12-20",
+ "digest_sent": "2026-12-21",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
@@ -9000,5 +9000,5 @@
   }
  },
  "force_catchup": false,
- "x_fail_streak": 89
+ "x_fail_streak": 90
 }
