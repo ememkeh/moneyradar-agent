@@ -1,13 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126154141546266806": {
-   "author": "Drofcredit",
-   "source": "x",
-   "project": "sprucemoney",
-   "summary": "Spruce Money fintech: $100 referral bonus.",
-   "date": "2026-11-27"
-  },
   "x_2126182479455228053": {
    "author": "Misstang1102",
    "source": "x",
@@ -2809,6 +2802,13 @@
    "project": "coinw",
    "summary": "Existing CoinW users: log in, check eligibility, claim $1–$7 worth of $CWC free, no deposit.",
    "date": "2026-12-19"
+  },
+  "tg_binance_announcements/9259": {
+   "author": "binance_announcements",
+   "source": "telegram",
+   "project": "binance",
+   "summary": "Complete tasks on Binance (trading, Earn, Square) to earn up to $200 USDC vouchers.",
+   "date": "2026-12-21"
   }
  },
  "likes": [
@@ -2863,7 +2863,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 1.997519
+  "2026-12": 2.000928
  },
  "stats": {
   "2026-11-26": {
@@ -3042,10 +3042,10 @@
    "tweets": 0
   },
   "2026-12-21": {
-   "alerts": 0,
-   "scanned": 372,
-   "runs": 13,
-   "ai": 0.004545,
+   "alerts": 1,
+   "scanned": 401,
+   "runs": 14,
+   "ai": 0.007954,
    "tweets": 0
   }
  },
@@ -9000,5 +9000,5 @@
   }
  },
  "force_catchup": false,
- "x_fail_streak": 74
+ "x_fail_streak": 75
 }
