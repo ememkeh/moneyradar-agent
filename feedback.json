@@ -2863,7 +2863,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 1.992974
+  "2026-12": 1.995223
  },
  "stats": {
   "2026-11-26": {
@@ -3039,6 +3039,13 @@
    "scanned": 1130,
    "runs": 34,
    "ai": 0.007646,
+   "tweets": 0
+  },
+  "2026-12-21": {
+   "alerts": 0,
+   "scanned": 29,
+   "runs": 1,
+   "ai": 0.002249,
    "tweets": 0
   }
  },
@@ -8033,6 +8040,27 @@
    },
    "in_digest": true,
    "rescued": false
+  },
+  "tg_Bybit_Announcements/10297": {
+   "date": "2026-12-21",
+   "summary": "Refer friends to Bybit; top 200 share 25,000 USDT pool (amount per user unstated).",
+   "reason": "Prize pool split among top 200 winners is a leaderboard/raffle, not a stated per-user reward.",
+   "project": "bybit",
+   "tier": "airdrop",
+   "amount": "$25,000.00",
+   "post": {
+    "id": "tg_Bybit_Announcements/10297",
+    "title": "More Friends, Bigger Holiday Rewards!",
+    "body": "More Friends, Bigger Holiday Rewards!\n\nThis festive season, invite your friends to Bybit and compete for your share of 25,000 USDT in airdrops!\n\nTop 200 share the prize pool.",
+    "url": "https://t.me/Bybit_Announcements/10297",
+    "permalink": null,
+    "author": "Bybit_Announcements",
+    "source": "telegram",
+    "lang": null,
+    "links": null
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -8951,5 +8979,5 @@
   }
  },
  "force_catchup": false,
- "x_fail_streak": 61
+ "x_fail_streak": 62
 }
