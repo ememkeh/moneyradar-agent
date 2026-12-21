@@ -2863,7 +2863,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 1.995223
+  "2026-12": 1.997519
  },
  "stats": {
   "2026-11-26": {
@@ -3043,9 +3043,9 @@
   },
   "2026-12-21": {
    "alerts": 0,
-   "scanned": 232,
-   "runs": 8,
-   "ai": 0.002249,
+   "scanned": 261,
+   "runs": 9,
+   "ai": 0.004545,
    "tweets": 0
   }
  },
@@ -8061,6 +8061,27 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "tg_Bybit_Announcements/10299": {
+   "date": "2026-12-21",
+   "summary": "Hold USD1 on Bybit, share 500k USD1 pool, up to 8% APR; no lock-up.",
+   "reason": "Prize pool shared among participants, not a stated per-user reward; resembles disliked airdrop-style distribution.",
+   "project": "bybit",
+   "tier": "cash",
+   "amount": "$1.00",
+   "post": {
+    "id": "tg_Bybit_Announcements/10299",
+    "title": "Hold USD1. Earn Daily Rewards. 💰",
+    "body": "Hold USD1. Earn Daily Rewards. 💰\n\nUSD1 Hold & Earn is back! Share a 500,000 USD1 reward pool and earn up to 8% APR simply by holding USD1 in eligible Bybit accounts.\n\n- No subscription\n- No lock-up\n- Minimum holding: 1 USD1\n- Identity Verification Lv.1 required",
+    "url": "https://t.me/Bybit_Announcements/10299",
+    "permalink": null,
+    "author": "Bybit_Announcements",
+    "source": "telegram",
+    "lang": null,
+    "links": null
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -8979,5 +9000,5 @@
   }
  },
  "force_catchup": false,
- "x_fail_streak": 69
+ "x_fail_streak": 70
 }
