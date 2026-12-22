@@ -3050,8 +3050,8 @@
   },
   "2026-12-22": {
    "alerts": 0,
-   "scanned": 299,
-   "runs": 10,
+   "scanned": 330,
+   "runs": 11,
    "ai": 0.0,
    "tweets": 0
   }
@@ -7312,5 +7312,5 @@
   }
  },
  "force_catchup": false,
- "x_fail_streak": 105
+ "x_fail_streak": 106
 }
