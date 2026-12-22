@@ -3050,8 +3050,8 @@
   },
   "2026-12-22": {
    "alerts": 0,
-   "scanned": 891,
-   "runs": 28,
+   "scanned": 924,
+   "runs": 29,
    "ai": 0.0,
    "tweets": 0
   }
@@ -6397,7 +6397,7 @@
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-12-21",
+ "digest_sent": "2026-12-22",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
@@ -7312,5 +7312,5 @@
   }
  },
  "force_catchup": false,
- "x_fail_streak": 123
+ "x_fail_streak": 124
 }
