@@ -2863,7 +2863,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 2.000928
+  "2026-12": 2.031695
  },
  "stats": {
   "2026-11-26": {
@@ -3053,6 +3053,13 @@
    "scanned": 1089,
    "runs": 34,
    "ai": 0.0,
+   "tweets": 0
+  },
+  "2026-12-23": {
+   "alerts": 0,
+   "scanned": 36,
+   "runs": 1,
+   "ai": 0.030767,
    "tweets": 0
   }
  },
@@ -7060,5 +7067,177 @@
   }
  },
  "force_catchup": false,
- "x_fail_streak": 129
+ "x_fail_streak": 130,
+ "remit": {
+  "pages": {
+   "https://www.riamoneytransfer.com/en-us/promo/": {
+    "checked": "2026-12-23",
+    "status": "HTTP 403"
+   },
+   "https://www.riamoneytransfer.com/en-gb/promo/": {
+    "checked": "2026-12-23",
+    "status": "HTTP 403"
+   },
+   "https://www.worldremit.com/en/promo-codes": {
+    "checked": "2026-12-23",
+    "hash": "9bd537b8c93a5f91",
+    "status": "ok (0 offer(s))"
+   },
+   "https://www.worldremit.com/en-us/faq/refer-a-friend": {
+    "checked": "2026-12-23",
+    "hash": "6cac28a783c66d58",
+    "status": "ok (4 offer(s))"
+   },
+   "https://www.worldremit.com/en-gb/faq/refer-a-friend": {
+    "checked": "2026-12-23",
+    "hash": "546dd87d48ef395a",
+    "status": "ok (1 offer(s))"
+   },
+   "https://www.xe.com/en-gb/promo/": {
+    "checked": "2026-12-23",
+    "hash": "f2da5303873939e9",
+    "status": "ok (2 offer(s))"
+   },
+   "https://lemfi.com/en-us/promotions": {
+    "checked": "2026-12-23",
+    "hash": "5f058d721c50dc2f",
+    "status": "ok (0 offer(s))"
+   },
+   "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
+    "checked": "2026-12-23",
+    "hash": "40182b7c57174e00",
+    "status": "ok (0 offer(s))"
+   },
+   "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes": {
+    "checked": "2026-12-23",
+    "hash": "45ade6bfa7ac6cbc",
+    "status": "ok (1 offer(s))"
+   }
+  },
+  "offers": {
+   "worldremit|$10|10 reward voucher on first transfer": {
+    "code": "",
+    "offer": "$10 reward voucher on first transfer",
+    "value": "$10",
+    "who": "new US customers sending to Pakistan, Philippines, Zimbabwe, Nigeria, Nepal, or Ghana",
+    "minimum": "",
+    "ends": "",
+    "how": "sign up with friend's referral code, send minimum amount",
+    "app": "WorldRemit",
+    "region": "US",
+    "kind": "official",
+    "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23"
+   },
+   "worldremit|$15|15 reward voucher on first transfer": {
+    "code": "",
+    "offer": "$15 reward voucher on first transfer",
+    "value": "$15",
+    "who": "new US customers sending to Philippines",
+    "minimum": "",
+    "ends": "",
+    "how": "sign up with friend's referral code, send minimum amount",
+    "app": "WorldRemit",
+    "region": "US",
+    "kind": "official",
+    "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23"
+   },
+   "worldremit|$30|30 reward voucher on first transfer": {
+    "code": "",
+    "offer": "$30 reward voucher on first transfer",
+    "value": "$30",
+    "who": "new US customers sending to Zimbabwe or Nepal",
+    "minimum": "",
+    "ends": "",
+    "how": "sign up with friend's referral code, send minimum amount",
+    "app": "WorldRemit",
+    "region": "US",
+    "kind": "official",
+    "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23"
+   },
+   "worldremit|$25|25 reward voucher on first transfer": {
+    "code": "",
+    "offer": "$25 reward voucher on first transfer",
+    "value": "$25",
+    "who": "new US customers sending to Ghana",
+    "minimum": "",
+    "ends": "",
+    "how": "sign up with friend's referral code, send minimum amount",
+    "app": "WorldRemit",
+    "region": "US",
+    "kind": "official",
+    "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23"
+   },
+   "worldremit|£10|10 reward when referred friend sends": {
+    "code": "",
+    "offer": "£10 reward when referred friend sends minimum",
+    "value": "£10",
+    "who": "new UK customers referred by existing user",
+    "minimum": "varies by destination country",
+    "ends": "",
+    "how": "sign up with referrer's referral code or link",
+    "app": "WorldRemit",
+    "region": "UK",
+    "kind": "official",
+    "url": "https://www.worldremit.com/en-gb/faq/refer-a-friend",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23"
+   },
+   "xe|welcome|£30$30": {
+    "code": "WELCOME",
+    "offer": "£/$ 30 voucher on first transfer",
+    "value": "£30/$30",
+    "who": "new UK/US customers, first transfer",
+    "minimum": "£3000/$3000",
+    "ends": "",
+    "how": "enter code WELCOME at checkout",
+    "app": "Xe",
+    "region": "UK/US",
+    "kind": "official",
+    "url": "https://www.xe.com/en-gb/promo/",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23"
+   },
+   "xe|ready30|£30$30": {
+    "code": "READY30",
+    "offer": "£/$ 30 voucher on first transfer",
+    "value": "£30/$30",
+    "who": "new UK/US customers, first transfer",
+    "minimum": "£3000/$3000",
+    "ends": "",
+    "how": "enter code READY30 at checkout",
+    "app": "Xe",
+    "region": "UK/US",
+    "kind": "official",
+    "url": "https://www.xe.com/en-gb/promo/",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23"
+   },
+   "taptap send|finder10|£10": {
+    "code": "FINDER10",
+    "offer": "£10 off your first transfer over £20",
+    "value": "£10",
+    "who": "new UK customers",
+    "minimum": "£20",
+    "ends": "",
+    "how": "enter code FINDER10 at checkout",
+    "app": "Taptap Send",
+    "region": "UK",
+    "kind": "deal site",
+    "url": "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23"
+   }
+  },
+  "last_check": 1798002128,
+  "seeded": true,
+  "seed_count": 8
+ }
 }
