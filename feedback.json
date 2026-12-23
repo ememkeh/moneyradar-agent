@@ -3057,10 +3057,10 @@
   },
   "2026-12-23": {
    "alerts": 0,
-   "scanned": 219,
-   "runs": 6,
+   "scanned": 279,
+   "runs": 7,
    "ai": 0.030767,
-   "tweets": 0
+   "tweets": 23
   }
  },
  "history": [
@@ -7067,7 +7067,7 @@
   }
  },
  "force_catchup": false,
- "x_fail_streak": 135,
+ "x_fail_streak": 0,
  "remit": {
   "pages": {
    "https://www.riamoneytransfer.com/en-us/promo/": {
