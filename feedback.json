@@ -1,13 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126380086429708358": {
-   "author": "AirdropNeuz",
-   "source": "x",
-   "project": "wenwallet",
-   "summary": "Wen Wallet: $1–$10 reward box. Code G47Y7XY, $10 trade, invite 1 friend.",
-   "date": "2026-11-27"
-  },
   "x_2126392657681301639": {
    "author": "Henry_Lucas01",
    "source": "x",
@@ -2807,6 +2800,13 @@
    "project": "badger",
    "summary": "BADGER airdrop live; hold/stake UnseenOrdo NFTs, verify eligibility, sign wallet to claim.",
    "date": "2026-12-23"
+  },
+  "x_2135804869449769161": {
+   "author": "Monirah005",
+   "source": "x",
+   "project": "myera",
+   "summary": "MyEra: 800 $ERA free redeem code, no deposit needed, first come first served.",
+   "date": "2026-12-23"
   }
  },
  "likes": [
@@ -2861,7 +2861,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 2.398574
+  "2026-12": 2.418361
  },
  "stats": {
   "2026-11-26": {
@@ -3054,11 +3054,11 @@
    "tweets": 0
   },
   "2026-12-23": {
-   "alerts": 35,
-   "scanned": 1045,
-   "runs": 35,
-   "ai": 0.397646,
-   "tweets": 510
+   "alerts": 36,
+   "scanned": 1139,
+   "runs": 36,
+   "ai": 0.417433,
+   "tweets": 563
   }
  },
  "history": [
@@ -6295,6 +6295,12 @@
    "down": 0,
    "alerts": 1,
    "last": "2026-12-23"
+  },
+  "monirah005": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
   }
  },
  "watched": [],
@@ -7703,6 +7709,97 @@
     ]
    },
    "in_digest": true,
+   "rescued": false
+  },
+  "x_2135804501260935641": {
+   "date": "2026-12-23",
+   "summary": "Let’s see who is eligible ?\n\nTurn your phone into a Watcher Node, earn $WN by verifying data across ",
+   "reason": "Sign-up link for Watcher Node; no concrete steps, tasks, or reward amount stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135804501260935641",
+    "title": "Let’s see who is eligible ?\n\nTurn your phone into a Watcher Node, earn $WN by verifying data across ",
+    "body": "Let’s see who is eligible ?\n\nTurn your phone into a Watcher Node, earn $WN by verifying data across a decentralized network, and participate in the DeNet Airdrop.\n\n🎁 Sign up through this link to claim your Welcome Bonus:\nhttps://links.denet.app/mobile?app=watcher-node&referrer=0x636e11c55cf8c96ac7e2d879a2a04b7ebdfbfabf",
+    "url": "https://x.com/KurdishTon/status/2135804501260935641",
+    "permalink": "https://x.com/KurdishTon/status/2135804501260935641",
+    "author": "KurdishTon",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://links.denet.app/mobile?app=watcher-node&referrer=0x636e11c55cf8c96ac7e2d879a2a04b7ebdfbfabf"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135798875294433519": {
+   "date": "2026-12-23",
+   "summary": "Free sats for the holidays? Yes please. 🎄\n\nWin up to 25,000 sats on SatsDrop, and catch a bonus pres",
+   "reason": "Vague prize pool giveaway with no concrete steps or eligibility criteria stated.",
+   "project": "",
+   "tier": "cash",
+   "amount": "25,000 sats",
+   "post": {
+    "id": "x_2135798875294433519",
+    "title": "Free sats for the holidays? Yes please. 🎄\n\nWin up to 25,000 sats on SatsDrop, and catch a bonus pres",
+    "body": "Free sats for the holidays? Yes please. 🎄\n\nWin up to 25,000 sats on SatsDrop, and catch a bonus present while you're at it. New ones all week. 🎁",
+    "url": "https://x.com/RhinoBitcoin/status/2135798875294433519",
+    "permalink": "https://x.com/RhinoBitcoin/status/2135798875294433519",
+    "author": "RhinoBitcoin",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135793343976382612": {
+   "date": "2026-12-23",
+   "summary": "Slow start, we know.\n\nBut the first 10 coins to graduate get DexScreener on us. You buy it, post it ",
+   "reason": "Unclear if this is a live offer; appears to be promotional commentary about a service rather than a user reward campaign.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$15,000.00",
+   "post": {
+    "id": "x_2135793343976382612",
+    "title": "Slow start, we know.\n\nBut the first 10 coins to graduate get DexScreener on us. You buy it, post it ",
+    "body": "Slow start, we know.\n\nBut the first 10 coins to graduate get DexScreener on us. You buy it, post it in https://t.me/treidfun, we send $299 to the dev wallet. Unless the dev dumped.\n\nAt $15K market cap your coin also joins our Top 10. 20% of our fees buys and burns those coins.",
+    "url": "https://x.com/treidfun/status/2135793343976382612",
+    "permalink": "https://x.com/treidfun/status/2135793343976382612",
+    "author": "treidfun",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://t.me/treidfun,"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135806588321415529": {
+   "date": "2026-12-23",
+   "summary": "MEXC Christmas campaign: $100 deposit for $5 voucher; first trade eligible for $100 BTC airdrop pool; Rolex raffle.",
+   "reason": "Deposit-linked voucher ($100 deposit → $5 voucher) and trading requirement; also unclear on airdrop pool size and odds.",
+   "project": "mexc",
+   "tier": "cash",
+   "amount": "$27,000.00",
+   "post": {
+    "id": "x_2135806588321415529",
+    "title": "🎄✨ WHAT IF THIS CHRISTMAS CAME WITH A LITTLE EXTRA FORTUNE?\n\nThe festive season is all about surpris",
+    "body": "🎄✨ WHAT IF THIS CHRISTMAS CAME WITH A LITTLE EXTRA FORTUNE?\n\nThe festive season is all about surprises, exciting moments, and unexpected gifts. And MEXC is bringing that festive excitement into the crypto space with its Christmas Fortune campaign! 🎁\n\nThere are some interesting rewards highlighted in this campaign, especially for users looking to explore what MEXC has to offer. @MEXC_AfricaBU \n\nHere’s what caught my attention:\n\n💰 $5 Voucher: Make a $100 deposit and get a $5 voucher, subject to the campaign requirements.\n\n₿ $100 BTC Position Airdrop: Complete your first trade and become eligible for a $100 BTC Position Airdrop.\n\n⌚ A Rolex Sea-Dweller: There’s also an opportunity to win a luxury Rolex Sea-Dweller valued at approximately $27,000!\n\nNow that’s a Christmas surprise worth talking about! 👀\n\nWhat makes campaigns like this interesting is the combination of trading-related rewards and a festive giveaway. Whether you’re already familiar with crypto or just exploring the space, it’s worth taking a closer look at the campaign rules and understanding how participation works.\n\n🎯 Don’t just hear about the rewards from someone else. Check the campaign details, review the eligibility requirements, and see whether you qualify.\n\n🔗 Join mexc here 👇\nhttps://www.mexc.co/acquisition/custom-sign-up?shareCode=mexc-2W25A\n\n🔗 Join the Christmas Fortune campaign:\nhttps://www.mexc.co/campaigns/AFChristmas\n\nLet’s make this festive season an exciting one with MEXC! 🎄🚀",
+    "url": "https://x.com/Samuelayom84417/status/2135806588321415529",
+    "permalink": "https://x.com/Samuelayom84417/status/2135806588321415529",
+    "author": "Samuelayom84417",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.mexc.co/acquisition/custom-sign-up?shareCode=mexc-2W25A",
+     "https://www.mexc.co/campaigns/AFChristmas"
+    ]
+   },
+   "in_digest": false,
    "rescued": false
   }
  },
