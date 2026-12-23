@@ -2861,7 +2861,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 2.360418
+  "2026-12": 2.36633
  },
  "stats": {
   "2026-11-26": {
@@ -3056,8 +3056,8 @@
   "2026-12-23": {
    "alerts": 30,
    "scanned": 952,
-   "runs": 30,
-   "ai": 0.35949,
+   "runs": 31,
+   "ai": 0.365402,
    "tweets": 458
   }
  },
@@ -8484,8 +8484,8 @@
    },
    "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
     "checked": "2026-12-23",
-    "hash": "40182b7c57174e00",
-    "status": "ok (no change)"
+    "hash": "9193c529be4901ca",
+    "status": "ok (0 offer(s))"
    },
    "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes": {
     "checked": "2026-12-23",
@@ -8615,7 +8615,7 @@
     "last_seen": "2026-12-23"
    }
   },
-  "last_check": 1798023631,
+  "last_check": 1798045232,
   "seeded": true,
   "seed_count": 8
  }
