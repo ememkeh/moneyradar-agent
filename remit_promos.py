@@ -77,7 +77,7 @@ def fetch(url):
     Some sites (Ria, deals sites) refuse requests from GitHub's servers. Then the
     page is read once more through a free public reader (REMIT_READER_FALLBACK)."""
     text, note = _fetch_direct(url)
-    if text or not getattr(config, "REMIT_READER_FALLBACK", True):
+    if text or not getattr(config, "REMIT_READER_FALLBACK", False):
         return text, note
     if not re.search(r"HTTP (403|404|429|503)|almost no text|error", note):
         return text, note

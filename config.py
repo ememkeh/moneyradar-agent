@@ -328,9 +328,11 @@ REMIT_CHECK_EVERY_HOURS = 6
 # Fee-free / better-rate offers have no cash value — False = only alert offers
 # that knock money off or add money (£X off, $X bonus, credit, voucher, top-up).
 REMIT_INCLUDE_FEE_WAIVERS = False
-# Some sites (Ria, deals sites) refuse GitHub's servers. True = read those pages
-# once more through r.jina.ai, a free public page reader (it only sees the URL).
-REMIT_READER_FALLBACK = True
+# Some sites (Ria, deals sites) refuse GitHub's servers (HTTP 403), so their
+# pages show as "couldn't read" in /promos. True = read those pages once more
+# through r.jina.ai, a free public page reader (it only sees the page URL).
+# Off until you decide to turn it on.
+REMIT_READER_FALLBACK = False
 
 # "official" = the app's own site. "deal site" = a third-party offers site,
 # shown as such in the alert (less reliable — check in the app).
