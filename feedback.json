@@ -1,13 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126182479455228053": {
-   "author": "Misstang1102",
-   "source": "x",
-   "project": "unseenordo",
-   "summary": "600 UNSEEN Free Mint NFTs from blind box; earn Sparks points via tasks (follow, tweet, refer); future token airdrop possible.",
-   "date": "2026-11-27"
-  },
   "x_2126225599501148496": {
    "author": "Sssheep666",
    "source": "x",
@@ -2809,6 +2802,13 @@
    "project": "binance",
    "summary": "Complete tasks on Binance (trading, Earn, Square) to earn up to $200 USDC vouchers.",
    "date": "2026-12-21"
+  },
+  "x_2135631459641696408": {
+   "author": "niutq0",
+   "source": "x",
+   "project": "kalos",
+   "summary": "KALOS token claim live Dec 24–26; check eligibility now, choose vesting or early-unlock option.",
+   "date": "2026-12-23"
   }
  },
  "likes": [
@@ -2863,7 +2863,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 2.031695
+  "2026-12": 2.049086
  },
  "stats": {
   "2026-11-26": {
@@ -3056,11 +3056,11 @@
    "tweets": 0
   },
   "2026-12-23": {
-   "alerts": 0,
-   "scanned": 336,
-   "runs": 11,
-   "ai": 0.030767,
-   "tweets": 43
+   "alerts": 1,
+   "scanned": 395,
+   "runs": 12,
+   "ai": 0.048158,
+   "tweets": 65
   }
  },
  "history": [
@@ -6103,6 +6103,12 @@
    "down": 0,
    "alerts": 1,
    "last": "2026-12-19"
+  },
+  "niutq0": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
   }
  },
  "watched": [],
@@ -6148,6 +6154,78 @@
     "links": null
    },
    "in_digest": true,
+   "rescued": false
+  },
+  "x_2135635738352079202": {
+   "date": "2026-12-23",
+   "summary": "Go to join \n🚀 Join Crytex AI - Crypto Airdrop 2027\n\n- $40 Welcome Bonus\n- 2,500 $CTX Bonus\n- Earn ev",
+   "reason": "Vague offer; $40 bonus and 2,500 CTX stated but no concrete steps or eligibility criteria provided.",
+   "project": "crytexai",
+   "tier": "cash",
+   "amount": "$2,500.00",
+   "post": {
+    "id": "x_2135635738352079202",
+    "title": "Go to join \n🚀 Join Crytex AI - Crypto Airdrop 2027\n\n- $40 Welcome Bonus\n- 2,500 $CTX Bonus\n- Earn ev",
+    "body": "Go to join \n🚀 Join Crytex AI - Crypto Airdrop 2027\n\n- $40 Welcome Bonus\n- 2,500 $CTX Bonus\n- Earn even more $CTX with simple tasks\n- Explore the Crytex AI ecosystem\n\nJoin now and start earning 👇\nhttps://crytex.io/r/2BXBS5A\n\n#Crytex #CTX #Airdrop #Crypto",
+    "url": "https://x.com/jadijuara01/status/2135635738352079202",
+    "permalink": "https://x.com/jadijuara01/status/2135635738352079202",
+    "author": "jadijuara01",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://crytex.io/r/2BXBS5A"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135634989501018502": {
+   "date": "2026-12-23",
+   "summary": "Claim free \n🚀 Join Crytex AI - Crypto Airdrop 2027\n\n- $40 Welcome Bonus\n- 2,500 $CTX Bonus\n- Earn ev",
+   "reason": "Identical to POST 2; vague with no concrete steps or eligibility details.",
+   "project": "crytexai",
+   "tier": "cash",
+   "amount": "$2,500.00",
+   "post": {
+    "id": "x_2135634989501018502",
+    "title": "Claim free \n🚀 Join Crytex AI - Crypto Airdrop 2027\n\n- $40 Welcome Bonus\n- 2,500 $CTX Bonus\n- Earn ev",
+    "body": "Claim free \n🚀 Join Crytex AI - Crypto Airdrop 2027\n\n- $40 Welcome Bonus\n- 2,500 $CTX Bonus\n- Earn even more $CTX with simple tasks\n- Explore the Crytex AI ecosystem\n\nJoin now and start earning 👇\nhttps://crytex.io/r/JDHZ6VK\n\n#Crytex #CTX #Airdrop #Crypto",
+    "url": "https://x.com/Arieevdenzz/status/2135634989501018502",
+    "permalink": "https://x.com/Arieevdenzz/status/2135634989501018502",
+    "author": "Arieevdenzz",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://crytex.io/r/JDHZ6VK"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135635095927283774": {
+   "date": "2026-12-23",
+   "summary": "🔥 币安新老用户专属福利（邀请码：BNB199）\n\n使用官方邀请码 BNB199 注册，即可永久享受最高 20% 交易手续费减免，新用户额外获赠 19800 USDT 注册大礼包。\n\n币安注册通道\n ",
+   "reason": "19,800 USDT signup bonus is a vague/unverifiable claim; resembles a phishing referral link with lookalike domain structures.",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$19,800.00",
+   "post": {
+    "id": "x_2135635095927283774",
+    "title": "🔥 币安新老用户专属福利（邀请码：BNB199）\n\n使用官方邀请码 BNB199 注册，即可永久享受最高 20% 交易手续费减免，新用户额外获赠 19800 USDT 注册大礼包。\n\n币安注册通道\n ",
+    "body": "🔥 币安新老用户专属福利（邀请码：BNB199）\n\n使用官方邀请码 BNB199 注册，即可永久享受最高 20% 交易手续费减免，新用户额外获赠 19800 USDT 注册大礼包。\n\n币安注册通道\n 👉 https://www.binance.com/zh-CN/join?ref=BNB199\n· 币安 Web3 钱包专属返佣链接\n 👉 https://web3.binance.com/referral?ref=BNB199\n 钱包邀请码同样为：BNB199\n\n📱 APP 下载指南\n\n· 安卓用户\n · 官方 APK 下载（复制到浏览器）：\n https://download.biancecoin.com/pack/BNApp_F0000291.apk\n 若安装受阻，可尝试开启飞行模式或断网后安装。\n · 也可通过 Google Play 搜索“Binance”下载，注册时填写邀请码 BNB199。\n· 苹果 iOS 用户\n · 请使用 台湾、澳门、韩国 等非大陆、非美区、非新加坡的 Apple ID 登录 App Store 搜索“Binance”下载。\n · 若无对应地区 ID，可在币安注册网：http://binancezh.fan里面购买或谷歌搜索“苹果台湾ID购买”获取。\n\n💬 如有任何疑问，请认准官方客服渠道：\n联系 X（原推特）@Binance 或币安 App 内在线客服。\n\n#币安 #币安注册 #币安返佣 #币安下载",
+    "url": "https://x.com/binancefansSOS/status/2135635095927283774",
+    "permalink": "https://x.com/binancefansSOS/status/2135635095927283774",
+    "author": "binancefansSOS",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.binance.com/zh-CN/join?ref=BNB199",
+     "https://web3.binance.com/referral?ref=BNB199",
+     "https://download.biancecoin.com/pack/BNApp_F0000291.apk",
+     "http://binancezh.fan里面购买或谷歌搜索“苹果台湾ID购买”获取。"
+    ]
+   },
+   "in_digest": false,
    "rescued": false
   }
  },
