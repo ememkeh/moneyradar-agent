@@ -3057,8 +3057,8 @@
   },
   "2026-12-23": {
    "alerts": 0,
-   "scanned": 36,
-   "runs": 1,
+   "scanned": 72,
+   "runs": 2,
    "ai": 0.030767,
    "tweets": 0
   }
@@ -7067,7 +7067,7 @@
   }
  },
  "force_catchup": false,
- "x_fail_streak": 130,
+ "x_fail_streak": 131,
  "remit": {
   "pages": {
    "https://www.riamoneytransfer.com/en-us/promo/": {
