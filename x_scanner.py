@@ -31,6 +31,9 @@ from config import X_SEARCH_QUERIES, X_ENABLED
 # header (X-API-Key) and JSON, so only the host changed. Key stays in the
 # TWITTERAPI_IO_KEY secret.
 TWITTERAPI_IO_URL = os.getenv("X_API_URL", "https://api.twittrapi.com/twitter/tweet/advanced_search")
+# Backup provider (same paths/JSON). Only used when TwittrAPI answers "busy"
+# on a search, which mostly happens to keyword searches. Key: BLIPBIRD_KEY secret.
+BLIPBIRD_URL = "https://api.blipbird.com/twitter/tweet/advanced_search"
 
 # Which language sets to run. Remove "zh" or "ko" to switch them off.
 X_LANGUAGES = ["en", "zh", "ko"]
@@ -43,7 +46,7 @@ X_MAX_PAGES = getattr(config, "X_MAX_PAGES", 3)
 
 # How the last scan_x() call went — main.py uses this to notice when X is down
 # (e.g. TwitterAPI.io credits ran out) instead of silently scanning nothing.
-X_STATUS = {"requests": 0, "errors": 0, "last_error": "", "credit_problem": False}
+X_STATUS = {"requests": 0, "errors": 0, "last_error": "", "credit_problem": False, "backup_used": 0, "backup_ok": 0}
 
 
 def _query_sets():
@@ -79,7 +82,8 @@ def scan_x(since_timestamp=None, watched=None, keywords=True, accounts_since=Non
         print("[x_scanner] Set TWITTERAPI_IO_KEY as a GitHub Actions secret to activate X scanning.")
         return []
 
-    X_STATUS.update(requests=0, errors=0, last_error="", credit_problem=False)
+    X_STATUS.update(requests=0, errors=0, last_error="", credit_problem=False, backup_used=0, backup_ok=0)
+    blip_key = os.getenv("BLIPBIRD_KEY", "").strip()
     pages_cap = int(max_pages or X_MAX_PAGES)
     headers = {"X-API-Key": api_key}
     all_posts = []
@@ -112,6 +116,7 @@ def scan_x(since_timestamp=None, watched=None, keywords=True, accounts_since=Non
             first = False
 
             cursor = ""
+            on_backup = False   # once a query moves to the backup, its next pages stay there
             for page in range(pages_cap):
                 if page > 0:
                     time.sleep(1)
@@ -125,7 +130,9 @@ def scan_x(since_timestamp=None, watched=None, keywords=True, accounts_since=Non
                 try:
                     # TwitterAPI.io sometimes answers "busy, retry in a few
                     # seconds" (429/5xx, not charged) — try up to 3 times
-                    for attempt in range(3):
+                    tries = 0 if on_backup else (2 if blip_key else 3)
+                    resp = None
+                    for attempt in range(tries):
                         try:
                             resp = requests.get(TWITTERAPI_IO_URL, headers=headers, params=params, timeout=20)
                         except (requests.Timeout, requests.ConnectionError):
@@ -134,12 +141,34 @@ def scan_x(since_timestamp=None, watched=None, keywords=True, accounts_since=Non
                             time.sleep(4 * (attempt + 1))
                             continue
                         if resp.status_code in (409, 429) or resp.status_code >= 500:
-                            if attempt < 2:
+                            if attempt < tries - 1:
                                 print(f"[x_scanner] TwitterAPI busy (HTTP {resp.status_code}) — retrying")
                                 time.sleep(4 * (attempt + 1))
                                 continue
                         break
-                    if resp.status_code in (401, 402, 403):
+                    busy = resp is None or resp.status_code in (409, 429) or resp.status_code >= 500
+                    if blip_key and busy and (on_backup or page == 0):
+                        # main provider busy → same search on the backup
+                        if not on_backup:
+                            print(f"[x_scanner] busy — using backup (Blipbird) for '{query[:40]}'")
+                        on_backup = True
+                        X_STATUS["backup_used"] += 1
+                        try:
+                            resp = requests.get(BLIPBIRD_URL, headers={"X-API-Key": blip_key},
+                                                params=params, timeout=25)
+                        except (requests.Timeout, requests.ConnectionError):
+                            time.sleep(3)
+                            resp = requests.get(BLIPBIRD_URL, headers={"X-API-Key": blip_key},
+                                                params=params, timeout=25)
+                        if resp.status_code < 400:
+                            X_STATUS["backup_ok"] += 1
+                        else:
+                            print(f"[x_scanner] backup failed too: HTTP {resp.status_code} {resp.text[:120]}")
+                            if resp.status_code in (401, 402, 403):
+                                print("[x_scanner] Blipbird key/credit problem — check blipbird.com")
+                    elif resp is None:
+                        raise requests.ConnectionError("no reply")
+                    if resp.status_code in (401, 402, 403) and not on_backup:
                         X_STATUS["credit_problem"] = True
                     if resp.status_code >= 400:
                         X_STATUS["errors"] += 1
@@ -192,6 +221,8 @@ def scan_x(since_timestamp=None, watched=None, keywords=True, accounts_since=Non
                     print(f"[x_scanner] page limit hit for '{query[:50]}…' — raise X_MAX_PAGES in config.py if this shows often")
 
         print(f"[x_scanner] {lang or qset.get('label', 'accounts')}: {lang_count} tweets from {len(qset['queries'])} queries")
+    if X_STATUS["backup_used"]:
+        print(f"[x_scanner] backup (Blipbird): {X_STATUS['backup_ok']}/{X_STATUS['backup_used']} searches answered")
 
     # Same tweet can match several queries — keep the first copy only
     unique = {}
