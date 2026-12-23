@@ -1,62 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126225599501148496": {
-   "author": "Sssheep666",
-   "source": "x",
-   "project": "gama",
-   "summary": "Testnet airdrop: bind X, earn Heat via tasks, burn to enter GAMA token raffle. GIWA Sepolia network.",
-   "date": "2026-11-27"
-  },
-  "x_2126177475084570921": {
-   "author": "Ciciyingying",
-   "source": "x",
-   "project": "kaisarnetworkpactswapobzidiancashmerelabs",
-   "summary": "Multiple live airdrops: KaisarNetwork node mining, Pact Swap points/trading, Obzidian waitlist tasks, Cashmere Labs whitelist.",
-   "date": "2026-11-27"
-  },
-  "x_2126212661759099120": {
-   "author": "PakSongsLyrics",
-   "source": "x",
-   "project": "pexelexchange",
-   "summary": "Create account, complete airdrop tasks to claim 405 PEX ($20); instant withdrawal.",
-   "date": "2026-11-27"
-  },
-  "x_2126126819162403116": {
-   "author": "Bqlsj2023",
-   "source": "x",
-   "project": "coinw",
-   "summary": "CoinW CWL Mining: trade to earn CWL at high early rates (up 20 CWL/USDT), 10M CWC reward pool, Nov 26–Dec 10.",
-   "date": "2026-11-27"
-  },
-  "x_2126205041493397542": {
-   "author": "lappend4web3",
-   "source": "x",
-   "project": "bitgetwallet",
-   "summary": "Bitget Wallet: 5U debit card bonus, 2–50 USDG Arbitrum airdrop (tiered ≥50/500/2000 USDG), 2.5% DApp cashback.",
-   "date": "2026-11-27"
-  },
-  "x_2126159525333917721": {
-   "author": "YESOFGOD_",
-   "source": "x",
-   "project": "astermining",
-   "summary": "Aster Mining: $7 welcome bonus for campaign signup.",
-   "date": "2026-11-27"
-  },
-  "x_2126169038841917849": {
-   "author": "hongzho93205203",
-   "source": "x",
-   "project": "kukdoo",
-   "summary": "Tap farm game on Telegram: play, earn eggs, complete tasks for $KUKDOO token airdrop.",
-   "date": "2026-11-27"
-  },
-  "x_2126186758849401108": {
-   "author": "okx",
-   "source": "x",
-   "project": "onchainearn",
-   "summary": "Up to 6% APR on spUSDT: ~4% base + limited bonus. 100k USDT pool, daily payouts.",
-   "date": "2026-11-27"
-  },
   "x_2126175430072012942": {
    "author": "gzj12345678",
    "source": "x",
@@ -2809,6 +2753,62 @@
    "project": "kalos",
    "summary": "KALOS token claim live Dec 24–26; check eligibility now, choose vesting or early-unlock option.",
    "date": "2026-12-23"
+  },
+  "x_2135661812884377711": {
+   "author": "GateFutures",
+   "source": "x",
+   "project": "gate",
+   "summary": "Gate.io: register, trade, earn up to 312 USDT (2 USDT first trade + 10 USDT referral + 300 USDT leaderboard).",
+   "date": "2026-12-23"
+  },
+  "x_2135654141666218473": {
+   "author": "TrapixExchange",
+   "source": "x",
+   "project": "trapix",
+   "summary": "$25 USDT welcome bonus; sign up, follow @TrapixExchange, upload proof, claim (first 1,000 users).",
+   "date": "2026-12-23"
+  },
+  "tg_binance_announcements/9266": {
+   "author": "binance_announcements",
+   "source": "telegram",
+   "project": "binance",
+   "summary": "Hold U on Binance; earn weekly rewards from 1.5M U pool at up to 2.0x APR.",
+   "date": "2026-12-23"
+  },
+  "x_2135649054097047664": {
+   "author": "MEJ50749",
+   "source": "x",
+   "project": "htx",
+   "summary": "HTX: register for up to 62 USDT + trade 1000 USDT to share 4W USDT pool.",
+   "date": "2026-12-23"
+  },
+  "x_2135650684234248666": {
+   "author": "gxs272813",
+   "source": "x",
+   "project": "binancealpha",
+   "summary": "Binance Alpha: hold 240 Alpha tokens, claim at 18:00 UTC+8 today; first-come-first-served, trade immediately after.",
+   "date": "2026-12-23"
+  },
+  "x_2135656740997968187": {
+   "author": "zenjiannova",
+   "source": "x",
+   "project": "bybit",
+   "summary": "Bybit Card: spend 100 USDT, get 10 USDT cashback.",
+   "date": "2026-12-23"
+  },
+  "x_2135650538578649331": {
+   "author": "kulalalaila",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance: 1.88 USDC welcome bonus + trading-based rewards; withdrawable, activity ends Jan 6.",
+   "date": "2026-12-23"
+  },
+  "x_2135652471443775645": {
+   "author": "BFB",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance Alpha airdrop: claim if you have 240+ Alpha Points, first-come-first-served, live now.",
+   "date": "2026-12-23"
   }
  },
  "likes": [
@@ -2863,7 +2863,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 2.049086
+  "2026-12": 2.133775
  },
  "stats": {
   "2026-11-26": {
@@ -3056,11 +3056,11 @@
    "tweets": 0
   },
   "2026-12-23": {
-   "alerts": 1,
-   "scanned": 398,
-   "runs": 15,
-   "ai": 0.048158,
-   "tweets": 68
+   "alerts": 9,
+   "scanned": 518,
+   "runs": 16,
+   "ai": 0.132847,
+   "tweets": 149
   }
  },
  "history": [
@@ -4001,8 +4001,8 @@
   "gatefutures": {
    "up": 0,
    "down": 0,
-   "alerts": 3,
-   "last": "2026-12-17"
+   "alerts": 4,
+   "last": "2026-12-23"
   },
   "singo_io": {
    "up": 0,
@@ -4013,8 +4013,8 @@
   "trapixexchange": {
    "up": 0,
    "down": 0,
-   "alerts": 3,
-   "last": "2026-12-17"
+   "alerts": 4,
+   "last": "2026-12-23"
   },
   "oussou_eric": {
    "up": 0,
@@ -5747,8 +5747,8 @@
   "kulalalaila": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-17"
+   "alerts": 2,
+   "last": "2026-12-23"
   },
   "kimberlyemin": {
    "up": 0,
@@ -6109,6 +6109,30 @@
    "down": 0,
    "alerts": 1,
    "last": "2026-12-23"
+  },
+  "mej50749": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "gxs272813": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "zenjiannova": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "bfb": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
   }
  },
  "watched": [],
@@ -6227,6 +6251,549 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2135651832051441994": {
+   "date": "2026-12-23",
+   "summary": "New to @TonMarket_io ?\nDon't worry🙂\nI'm here to tell Everything You Need to Know.\n\nTonMarket is a TO",
+   "reason": "Speculative points farming with no instant conversion; rewards depend on prediction outcomes and unclear payout timing.",
+   "project": "tonmarket",
+   "tier": "cash",
+   "amount": "$1.00",
+   "post": {
+    "id": "x_2135651832051441994",
+    "title": "New to @TonMarket_io ?\nDon't worry🙂\nI'm here to tell Everything You Need to Know.\n\nTonMarket is a TO",
+    "body": "New to @TonMarket_io ?\nDon't worry🙂\nI'm here to tell Everything You Need to Know.\n\nTonMarket is a TON based prediction platform where you can explore different markets, make predictions, earn Points, and participate in Rewards.\n\nHow to get start? It's easy\n\n1️⃣ Open the TonMarket Telegram Mini App.\n2️⃣ Connect your TON Wallet.\n3️⃣ Explore the available prediction categories.\n4️⃣ Choose a market, review its conditions, and make your prediction.\n\n- Explore Different Categories\n\nCrypto: Predict BTC and ETH price movements.\n\nMarket: Predict Forex and Nasdaq price directions.\n\nSports: Participate in predictions on soccer, baseball, and basketball\n\nEvents: Predict YES/NO outcomes on real world events\n\nRewards: Join reward draws using USDT or TMK.\nI made a walkthrough video, watch it below :))\n\n- Points and TMK\n\nYou can earn Points when your predictions are incorrect in Crypto, Market, Sports, and Event categories.\n\n1 USDT participation = 25 Points\n\n100 Points = 1 TMK\n\nAccumulated Points can be converted into TMK and used to participate in supported TonMarket Rewards.\n\n🤝 Referral Program\n\nInvite friends through your personal referral link!\n\n- Earn 100 Points for each Qualified Referral.\n- Unlock referral levels based on your number of qualified referrals.\n- Earn up to 30% of the Platform Fee generated by your referrals.\n\nReferral rewards are paid in USDT or TMK, depending on the participation asset.\n\nA few things to remember:\n\n• Gram is used for network transaction fees.\n• USDT on Ton and TMK are used in supported participation activities.\n• Participation and settlement are processed through smart contracts according to each game's rules.\n\n(This is a Tutorial, not financial advice, DYOR before taking action)\nI Used AI for Voiceover.\n\n#TonMarketXChallenge\n@Mohammad13d20 @koshoolckrkl0u @sibiloee",
+    "url": "https://x.com/satheghishere/status/2135651832051441994",
+    "permalink": "https://x.com/satheghishere/status/2135651832051441994",
+    "author": "satheghishere",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135669176421466224": {
+   "date": "2026-12-23",
+   "summary": "Mm\nOver 500+ Withdrawals completed! 🚀\nView withdrawal records on @OrvethisHQ\n\nNew User Join Now 👇\nht",
+   "reason": "Vague offer; no details on bonus terms, eligibility, or how/when it withdraws; resembles gambling prediction platform.",
+   "project": "orvethis",
+   "tier": "cash",
+   "amount": "$5.00",
+   "post": {
+    "id": "x_2135669176421466224",
+    "title": "Mm\nOver 500+ Withdrawals completed! 🚀\nView withdrawal records on @OrvethisHQ\n\nNew User Join Now 👇\nht",
+    "body": "Mm\nOver 500+ Withdrawals completed! 🚀\nView withdrawal records on @OrvethisHQ\n\nNew User Join Now 👇\nhttps://orvethis.web.app\n\n🎁 $5 welcome bonus for new users.\n📈 Predict crypto, sports & events\n👥 Invite friends: $1 per eligible referral.\n\n#Crypto #Satoshi #bitcoin",
+    "url": "https://x.com/RubabKhan581546/status/2135669176421466224",
+    "permalink": "https://x.com/RubabKhan581546/status/2135669176421466224",
+    "author": "RubabKhan581546",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://orvethis.web.app"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135661507207954618": {
+   "date": "2026-12-23",
+   "summary": "Good job projek 2027\n🚀 Join Crytex AI - Crypto Airdrop 2027\n\n- $40 Welcome Bonus\n- 2,500 $CTX Bonus\n",
+   "reason": "No clear reward amount or task steps; vague 'earn even more' with no payout details or live date confirmation.",
+   "project": "crytexai",
+   "tier": "cash",
+   "amount": "$2,500.00",
+   "post": {
+    "id": "x_2135661507207954618",
+    "title": "Good job projek 2027\n🚀 Join Crytex AI - Crypto Airdrop 2027\n\n- $40 Welcome Bonus\n- 2,500 $CTX Bonus\n",
+    "body": "Good job projek 2027\n🚀 Join Crytex AI - Crypto Airdrop 2027\n\n- $40 Welcome Bonus\n- 2,500 $CTX Bonus\n- Earn even more $CTX with simple tasks\n- Explore the Crytex AI ecosystem\n\nJoin now and start earning 👇\nhttps://crytex.io/r/KGBWAC6\n\n#Crytex #CTX #Airdrop #Crypto",
+    "url": "https://x.com/abet358/status/2135661507207954618",
+    "permalink": "https://x.com/abet358/status/2135661507207954618",
+    "author": "abet358",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://crytex.io/r/KGBWAC6"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135655945967485392": {
+   "date": "2026-12-23",
+   "summary": "If you’ve been thinking about trying a new exchange… FameEX is running a limited-time campaign that ",
+   "reason": "88U signup bonus requires trading; daily rewards are random and unspecified; unclear if bonus is real cash or platform credit.",
+   "project": "fameex",
+   "tier": "cash",
+   "amount": "$88.00",
+   "post": {
+    "id": "x_2135655945967485392",
+    "title": "If you’ve been thinking about trying a new exchange… FameEX is running a limited-time campaign that ",
+    "body": "If you’ve been thinking about trying a new exchange… FameEX is running a limited-time campaign that rewards you for joining, then gives you a reason to come back every day.\n\n🎁 The Welcome Offer\nNew users can sign up and claim an 88U bonus, a nice extra to start with as you explore the platform and find your rhythm.\n\n📅 Trade Daily, Earn Daily\nComplete any trade today, and a random bonus arrives automatically tomorrow:\n✅ Day 1: Trade once, receive your reward on Day 2\n✅ Day 2: Trade once, receive your reward on Day 3\n✅ Day 3: Trade once, receive your reward on Day 4.\nKeep trading each day while the event is live to keep earning. There's no application form, and FameEX sends email and app reminders so you don't lose track.\n\n *Extra Support for New Users\nThe campaign also includes a 30% loss offset for new users. It doesn't remove the risk of trading, but it may soften part of the blow while you're learning.\n\n*Why Check It Out?\n🔹 88U sign-up bonus\n🔹 Random daily trading rewards\n🔹 30% loss offset for new users\n🔹 Sign-up bonus stacks with daily rewards\n\n📝 How to Get Started\n\n1️⃣ Register using this link; https://fex.fameexbtc.com:17801/join/EEVHATTT\n\n2️⃣ Read the event rules and claim your welcome bonus\n\n3️⃣ Make a trade\n\n4️⃣ Look out for your reward the next day\n\n5️⃣ Repeat while the campaign lasts.\n\n👉 Sign up here: https://fex.fameexbtc.com:17801/join/EEVHATTT",
+    "url": "https://x.com/Elva_hyp/status/2135655945967485392",
+    "permalink": "https://x.com/Elva_hyp/status/2135655945967485392",
+    "author": "Elva_hyp",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://fex.fameexbtc.com:17801/join/EEVHATTT",
+     "https://fex.fameexbtc.com:17801/join/EEVHATTT"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135665314285130004": {
+   "date": "2026-12-23",
+   "summary": "🎁 100 USDT Super Bonus for my community!\n\nJoin CoinW through my exclusive link 👇\nhttps://www.coinw.c",
+   "reason": "100 USDT bonus requires 80k USDT trading volume; trading bonus with complex condition, not an unconditional reward.",
+   "project": "coinw",
+   "tier": "cash",
+   "amount": "$80,000.00",
+   "post": {
+    "id": "x_2135665314285130004",
+    "title": "🎁 100 USDT Super Bonus for my community!\n\nJoin CoinW through my exclusive link 👇\nhttps://www.coinw.c",
+    "body": "🎁 100 USDT Super Bonus for my community!\n\nJoin CoinW through my exclusive link 👇\nhttps://www.coinw.com/en_US/register?r=26827680\n\nI’ve lined up this offer for new users: register through my link and reach 80,000 USDT in eligible futures trading volume to unlock your bonus.\n\n🔹 BTC & ETH only · 5x leverage\n🔹 Bonus valid for 7 days\n🔹 Reward issued within 2 hours of completing the task\n\nThis is a trading bonus, not a cash gift. Check the campaign terms before joining.\n\n#CoinW #RED #Crypto #kripto",
+    "url": "https://x.com/Redweb3__/status/2135665314285130004",
+    "permalink": "https://x.com/Redweb3__/status/2135665314285130004",
+    "author": "Redweb3__",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.coinw.com/en_US/register?r=26827680"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135659692982411452": {
+   "date": "2026-12-23",
+   "summary": "BREAKING! AIRDROP ALERT!\n\nThe Drop: RE Protocol Season 1 Airdrop — Claims Open\n\nYour Deadline: TBA\n\n",
+   "reason": "No concrete steps, no reward amount stated, deadline TBA makes it unclear if live.",
+   "project": "reprotocol",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135659692982411452",
+    "title": "BREAKING! AIRDROP ALERT!\n\nThe Drop: RE Protocol Season 1 Airdrop — Claims Open\n\nYour Deadline: TBA\n\n",
+    "body": "BREAKING! AIRDROP ALERT!\n\nThe Drop: RE Protocol Season 1 Airdrop — Claims Open\n\nYour Deadline: TBA\n\nWhat to do:\n• Visit official claim page\n• Connect wallet\n• Check and claim eligible tokens\n\nSource: https://x.com/CryptoLakhan/status/2134296937583280473",
+    "url": "https://x.com/Brusca/status/2135659692982411452",
+    "permalink": "https://x.com/Brusca/status/2135659692982411452",
+    "author": "Brusca",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://x.com/CryptoLakhan/status/2134296937583280473"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135649350269505638": {
+   "date": "2026-12-23",
+   "summary": "Surprise Airdrop from @housebet 🎁\n\nAt first, I wasn’t too convinced, but I just successfully withdre",
+   "reason": "Incomplete post; only shows step 1 (sign up), no reward amount or full steps stated.",
+   "project": "housebet",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135649350269505638",
+    "title": "Surprise Airdrop from @housebet 🎁\n\nAt first, I wasn’t too convinced, but I just successfully withdre",
+    "body": "Surprise Airdrop from @housebet 🎁\n\nAt first, I wasn’t too convinced, but I just successfully withdrew the funds to my wallet\n\nHere’s a step-by-step guide on how to claim your rewards 👇🏻\n\nStep 1: Sign up\n\nhttps://www.housebets.com/r/Cryptovide",
+    "url": "https://x.com/0xcryptovide/status/2135649350269505638",
+    "permalink": "https://x.com/0xcryptovide/status/2135649350269505638",
+    "author": "0xcryptovide",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.housebets.com/r/Cryptovide"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135662333913620616": {
+   "date": "2026-12-23",
+   "summary": "Back with Entry #2 for #NYLUMcreators.\n\nAfter my first \"Night Shift\" piece, I wanted to go deeper on",
+   "reason": "Free claim but no concrete reward amount stated; eligibility checker open does not confirm a user's allocation.",
+   "project": "nylum",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135662333913620616",
+    "title": "Back with Entry #2 for #NYLUMcreators.\n\nAfter my first \"Night Shift\" piece, I wanted to go deeper on",
+    "body": "Back with Entry #2 for #NYLUMcreators.\n\nAfter my first \"Night Shift\" piece, I wanted to go deeper on what makes @Nylum_xyz different—not just running 24/7, but how five specialized intelligences cross-check the same move before you ever act on it.\n\nSo I built a new 42-second signal study:\n→ 01 RESEARCH — find the context\n→ 02 MARKET — read the move\n→ 03 ONCHAIN — follow the first wallet\n→ 04 SOCIAL — separate signal from noise\n→ 05 STRATEGY — one thesis survives\n\nThey don't guess. They verify.\nBy the time you wake up, the signal is already clear.\n\nSeason II closed · Eligibility checker live · 2,222 Genesis Identities claiming soon on Robinhood Chain (free claim, gas only).\n\nSound on for the full experience 🔊👇\n\n@Nylum_xyz #NYLUMcreators",
+    "url": "https://x.com/wallejeet/status/2135662333913620616",
+    "permalink": "https://x.com/wallejeet/status/2135662333913620616",
+    "author": "wallejeet",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135668907876950477": {
+   "date": "2026-12-23",
+   "summary": "ApeX Protocol × Trading Different 🤝\n\nApeX is now integrated into @tradingdiff's liquidation heatmaps",
+   "reason": "Post is incomplete; it lists 1 of 3 campaigns (deposit) but cuts off before full terms and other campaigns.",
+   "project": "apex",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2135668907876950477",
+    "title": "ApeX Protocol × Trading Different 🤝\n\nApeX is now integrated into @tradingdiff's liquidation heatmaps",
+    "body": "ApeX Protocol × Trading Different 🤝\n\nApeX is now integrated into @tradingdiff's liquidation heatmaps, so you can see where leveraged positions cluster before you trade.\n\nTo celebrate, we're giving away 205 free 30-day Trader Packs, worth $89 each.\n\nWhy we're partnering\nTraders on big exchanges have long had pro liquidation data at their fingertips. We want traders on a DEX to have the same insight, without leaving self-custody.\n\nWhat it means:\n• For ApeX traders: see where liquidations cluster across the market, right alongside your trading on ApeX Omni\n• For Trading Different users: its heatmaps now include ApeX, adding a perp DEX to the picture\n• For both: better-informed decisions, built on real-time market data, not guesswork\n\nWhat is Trading Different?\nA professional trading analytics platform, running since 2019. It specialises in liquidation heatmaps: maps of where leveraged positions would be forced to close, which is often where price moves fastest.\n\nWhat's in the Trader Pack (30 days, $89 value):\n• Liquidation heatmaps for BTC and 50+ altcoins, on 5-minute to 1-day timeframes\n• Liquidation risk by leverage level, up to 100x\n• Real-time liquidation data\n• High Frequency Chart, Historical Chart and the TrenDiff indicator\n• Coverage of forex, ETFs and stocks\n\n1️⃣ Deposit campaign: 200 Trader Packs\n23 Dec, 10:00 UTC to 5 Jan, 10:00 UTC\n• Register through the link below\n• Net deposit at least 100 USDT on ApeX Omni\n• Hold it until the campaign ends\nCodes go out first come, first served.\n\n2️⃣ X giveaway: 5 Trader Packs\n23 Dec, 10:00 UTC to 30 Dec, 10:00 UTC\n• Follow @OfficialApeXdex and @tradingdiff\n• Quote this post with your most creative take on how Trading Different's tools help you trade on ApeX Omni\nWinners are contacted by DM from @OfficialApeXdex only, so keep your DMs open.\n\nFull details and terms 👇\nhttps://www.apex.exchange/blog/detail/apex-x-trading-different-free-liquidation-heatmaps\n\n*Heatmaps are an analysis tool, not a price prediction.",
+    "url": "https://x.com/OfficialApeXdex/status/2135668907876950477",
+    "permalink": "https://x.com/OfficialApeXdex/status/2135668907876950477",
+    "author": "OfficialApeXdex",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.apex.exchange/blog/detail/apex-x-trading-different-free-liquidation-heatmaps"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135661001567605203": {
+   "date": "2026-12-23",
+   "summary": "MEXC TCG Chase: NFT raffle for new users; deposit $100, trade $1k, earn draw chances.",
+   "reason": "Requires $100 deposit and $1,000 trade (user money at risk); NFT prize pool with estimated values, not guaranteed per-user rewards.",
+   "project": "mexc",
+   "tier": "cash",
+   "amount": "$1,000.00",
+   "post": {
+    "id": "x_2135661001567605203",
+    "title": "A new MEXC event is here, and this time, it comes with a trading card twist. 🃏\n\nHave you heard about",
+    "body": "A new MEXC event is here, and this time, it comes with a trading card twist. 🃏\n\nHave you heard about MEXC TCG Chase?\n\nIf you are seeing it for the first time, here is how it works and what you need to know before participating.\n\n1. Who can join?\n\nTCG Chase is available to new users from selected regions only.\n\nFor this event, a new user means someone who has never deposited or traded Futures before registering for the event.\n\nEligible users must click Register Now on the event page and complete KYC before the event ends.\n\n2. How does it work?\n\nThere are four main steps:\n\n1️⃣ Register on the TCG Chase event page.\n\n2️⃣ Complete the available missions to earn draw chances, then use those chances.\n\n3️⃣ If you win a prize, submit the prize form before the event ends.\n\n4️⃣ Your NFT will be sent to your wallet within 14 calendar days after the event ends.\n\n3. How do you earn draw chances?\n\nThere are two ways:\n\n• First Futures Trade Challenge: The stated requirement is at least $100 in net deposits and a first Futures trade of at least $1,000. This earns 1 draw chance.\n\n• Referral Rewards: You earn 1 draw chance for each invited friend who reaches at least $100 in net deposits and maintains that amount for at least 24 hours.\n\n4. What can you pull?\n\nThere are five NFT prize tiers:\n\n🏆 Tier S: Estimated ~1,000 USDT\n🥇 Tier A: Estimated ~400 USDT\n🥈 Tier B: Estimated ~150 USDT\n🥉 Tier C: Estimated ~50 USDT\n🎴 Tier D: Estimated ~20 USDT\n\nEstimated values for reference. NFT prices may fluctuate.\n\nKeep in mind that prizes are limited and distributed on a first-come, first-served basis. Once all prizes have been drawn, later draws will not receive a prize.\n\n5. What happens if you win?\n\nYou must submit the prize form before the event ends.\n\nYou’ll need your MEXC UID and a self-custody wallet address that supports BNB Smart Chain (BEP-20).\n\nDon’t use an exchange deposit address. Only one prize form submission is allowed per account.\n\n6. A few things to remember\n\nThe event runs from December 21 to December 28, 2026. Check the event page for the exact start and end times.\n\nParticipation is restricted in some regions, and MEXC does not serve users in the United States. All rewards are subject to MEXC’s risk review.\n\nThat is the breakdown. Always check the official event page for eligibility and the latest details before participating.\n\nExplore TCG Chase here 👇\nhttps://www.mexc.com/campaigns/TCG-Chase\n\n@MEXC #MEXCSquad",
+    "url": "https://x.com/Ay0ooo0/status/2135661001567605203",
+    "permalink": "https://x.com/Ay0ooo0/status/2135661001567605203",
+    "author": "Ay0ooo0",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.mexc.com/campaigns/TCG-Chase"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135660663565332569": {
+   "date": "2026-12-23",
+   "summary": "MEXC TCG Chase: NFT raffle for new users; deposit $100, trade $1k, earn draw chances.",
+   "reason": "Requires $100 deposit and $1,000 trade (user money at risk); NFT prize pool with estimated values, not guaranteed per-user rewards.",
+   "project": "mexc",
+   "tier": "cash",
+   "amount": "$1,000.00",
+   "post": {
+    "id": "x_2135660663565332569",
+    "title": "🃏 MEXC TCG Chase: A Step-by-Step Guide to How It Works\nHave you explored the new TCG Chase event on ",
+    "body": "🃏 MEXC TCG Chase: A Step-by-Step Guide to How It Works\nHave you explored the new TCG Chase event on @MEXC? It introduces a collectible NFT card experience with five prize tiers. Here’s how the program works and what participants need to know before getting started.\n1️⃣ Who Can Participate?\nTCG Chase is available only to new users from selected regions. A new user means someone who had never made a deposit or traded Futures before registering for this event.\nEligible users must:\nClick “Register Now” on the event page.\nComplete KYC verification before the event ends.\n2️⃣ The Four Steps\nThe participation process follows four stages:\nRegister through the TCG Chase event page.\nComplete eligible missions to earn draw chances and use them.\nSubmit the required prize form before the event ends.\nReceive your NFT card in your wallet within 14 calendar days after the event concludes.\n3️⃣ How to Earn Draw Chances\nThere are two ways to earn draw chances:\n🔹 First Futures Trade Challenge: Reach at least $100 in net deposits and complete your first Futures trade worth at least $1,000 to earn one draw chance.\n🔹 Referral Rewards: Earn one draw chance for each invited friend who reaches at least $100 in net deposits and maintains that amount for at least 24 hours.\n4️⃣ What Are the Prize Tiers?\nTCG Chase features five collectible NFT tiers:\nTier\nEstimated Value\nS\n~1,000 USDT\nA\n~400 USDT\nB\n~150 USDT\nC\n~50 USDT\nD\n~20 USDT\nEstimated values are for reference only. NFT prices may vary.\nImportant: Prizes are limited and distributed on a first-come, first-served basis. Once all prizes are claimed, subsequent draws will not receive prizes.\n5️⃣ What If You Win?\nBefore the event ends, submit the prize form with:\nYour MEXC UID.\nYour own self-custody BNB Smart Chain (BEP-20) wallet address.\nDo not use an exchange deposit address. Each account can submit the form only once, so double-check your details.\n6️⃣ Important Dates and Risk Notes\nThe event runs from December 21 to December 28, 2026. Check the event page for the exact timing.\nParticipation is not available in every region. MEXC does not serve users in the United States. All rewards are subject to MEXC’s risk review, and reward distribution is not guaranteed.\nUnderstanding the requirements before participating is essential.\n🔗 Event page: https://www.mexc.com/campaigns/TCG-Chase\n#MEXCSquad",
+    "url": "https://x.com/wahabi1234566/status/2135660663565332569",
+    "permalink": "https://x.com/wahabi1234566/status/2135660663565332569",
+    "author": "wahabi1234566",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.mexc.com/campaigns/TCG-Chase"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135659764491120645": {
+   "date": "2026-12-23",
+   "summary": "MEXC TCG Chase: NFT raffle for new users; deposit $100, trade $1k, earn draw chances.",
+   "reason": "Requires $100 deposit and $1,000 trade (user money at risk); NFT prize pool with estimated values, not guaranteed per-user rewards.",
+   "project": "mexc",
+   "tier": "cash",
+   "amount": "$1,000.00",
+   "post": {
+    "id": "x_2135659764491120645",
+    "title": "🃏 MEXC TCG Chase Tutorial: How Does It Work?\n\nWant to understand how MEXC TCG Chase works? Here’s a ",
+    "body": "🃏 MEXC TCG Chase Tutorial: How Does It Work?\n\nWant to understand how MEXC TCG Chase works? Here’s a step-by-step guide to the event and its NFT rewards 👇\n\n1️⃣ Who Can Join?\n\nThe event is available to new users from selected regions only.\n\nFor this event a new user means someone who has never deposited or traded Futures before registering for the event\n\nVisit the event page, click Register Now and complete KYC before the event ends.\n\n2️⃣ Complete the 4 Steps\n\n🔹 Register on the TCG Chase event page\n🔹 Complete eligible missions to earn draw chances and use them\n🔹 If you win a prize, submit the prize form before the event ends\n🔹 Receive your NFT in your wallet within 14 calendar days after the event ends\n\n3️⃣ How Can You Earn Draw Chances?\n\nThere are two missions listed\n\n🎯 First Futures Trade Challenge: At least $100 in net deposits and a first Futures trade of at least $1,000 qualify for 1 draw chance\n\n🤝 Referral Rewards: Earn 1 draw chance for each invited friend who reaches at least $100 in net deposits and keeps it for at least 24 hours\n\n4️⃣ What Can You Pull?\n\nThe event features five NFT tiers with these estimated values:\n\n🏆 Tier S — Around 1,000 USDT\n🥇 Tier A — Around 400 USDT\n🥈 Tier B — Around 150 USDT\n🥉 Tier C — Around 50 USDT\n🎴 Tier D — Around 20 USDT\n\nEstimated values for reference. NFT prices may fluctuate\n\nPrizes are limited and distributed first come first served. Once all prizes have been drawn, later draws award no prize\n\n5️⃣ What Happens If You Win?\n\nSubmit the prize form before the event ends with:\n\nYour MEXC UID\nA self-custody BNB Smart Chain (BEP-20) wallet address\n\nDo not use an exchange deposit address. Only one submission is allowed per account\n\n6️⃣ Important Things to Know\n\n📅 Event period: December 21–28\n🌍 Availability is limited to selected regions\n🇺🇸 MEXC does not serve US users\n🔎 All rewards are subject to MEXC risk review\n\nCheck the official event page for exact timings and full eligibility requirements\n\n🔗 Join and explore TCG Chase\nhttps://www.mexc.com/campaigns/TCG-Chase\n\n@MEXC #MEXCSquad #MEXC #TCGChase\n\nParticipation and rewards are subject to the official event terms and MEXC review NFT values can fluctuate and participation does not guarantee a prize",
+    "url": "https://x.com/Namiost0/status/2135659764491120645",
+    "permalink": "https://x.com/Namiost0/status/2135659764491120645",
+    "author": "Namiost0",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.mexc.com/campaigns/TCG-Chase"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135659165339017481": {
+   "date": "2026-12-23",
+   "summary": "MEXC TCG Chase: NFT raffle for new users; deposit $100, trade $1k, earn draw chances.",
+   "reason": "Requires $100 deposit and $1,000 trade (user money at risk); NFT prize pool with estimated values, not guaranteed per-user rewards.",
+   "project": "mexc",
+   "tier": "cash",
+   "amount": "$1,000.00",
+   "post": {
+    "id": "x_2135659165339017481",
+    "title": "🃏 Have you heard about MEXC TCG Chase?\n\nIf you’ve come across this event and you’re wondering how it",
+    "body": "🃏 Have you heard about MEXC TCG Chase?\n\nIf you’ve come across this event and you’re wondering how it works, let me break it down.\n\nMEXC TCG Chase is an event where eligible users can complete missions to earn chances to draw NFT cards. Here’s what you need to know before getting started.\n\n1. Who can participate?\n\nThe event is only available to new MEXC users from selected regions.\n\nFor this campaign, a new user means someone who has never made a deposit or traded Futures before registering for the event.\n\nIf you’re eligible, visit the event page, click Register Now, and complete your KYC verification before the event ends.\n\n2. How does the process work?\n\nThere are four main steps:\n\nRegister on the official TCG Chase event page.\nComplete the available missions to earn draw chances and use those chances.\nIf you receive a prize, submit the prize form before the event ends.\nYour NFT will be delivered to your wallet within 14 calendar days after the event ends.\n\nThat’s the basic process from registration to receiving your NFT.\n\n3. How do you get draw chances?\n\nThere are two ways to earn them through the campaign missions.\n\nFirst Futures Trade Challenge\n\nReach at least 100 USDT in net deposits and complete your first Futures trade of at least 1,000 USDT. This qualifies for 1 draw chance.\n\nReferral Rewards\n\nYou receive 1 draw chance for each invited friend who reaches at least 100 USDT in net deposits and keeps that amount for at least 24 hours.\n\n4. What cards are available?\n\nThere are five card tiers in the TCG Chase event, each with an estimated value.\n\nHere’s the breakdown:\n\nTier S: Approximately 1,000 USDT\nTier A: Approximately 400 USDT\nTier B: Approximately 150 USDT\nTier C: Approximately 50 USDT\nTier D: Approximately 20 USDT\n\nEstimated values for reference. NFT prices may fluctuate.\n\nOne thing to keep in mind: the prizes are limited and distributed on a first-come, first-served basis. Once all prizes have been drawn, later draws will not receive a prize.\n\n5. What if you receive a prize?\n\nYou’ll need to complete the prize form before the event ends.\n\nThe form requires your MEXC UID and a self-custody wallet address on BNB Smart Chain (BEP-20).\n\nDon’t use an exchange deposit address. Make sure your wallet details are correct before submitting.\n\nAlso, each account is allowed only one submission.\n\n6. A few important reminders\n\nThe campaign runs from December 21 to December 28, 2026. Check the official event page for the exact start and end times.\n\nThe event isn’t available in every region, and MEXC does not serve users in the United States.\n\nAll rewards are subject to MEXC’s risk review.\n\nIf you want to check the full details and eligibility requirements, here’s the official campaign page:\n\nhttps://www.mexc.com/campaigns/TCG-Chase\n\nIt’s always a good idea to read the event rules before participating.\n\n#MEXCSquad @MEXC",
+    "url": "https://x.com/PsalmieSam/status/2135659165339017481",
+    "permalink": "https://x.com/PsalmieSam/status/2135659165339017481",
+    "author": "PsalmieSam",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.mexc.com/campaigns/TCG-Chase"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135657928627827083": {
+   "date": "2026-12-23",
+   "summary": "Binance Alpha: eligibility check for ≥240 Alpha Points; claim date Dec 23, 2026.",
+   "reason": "No stated reward amount; eligibility check only with vague 'limited pool' and claim cost of 15 Alpha Points.",
+   "project": "binance",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135657928627827083",
+    "title": "Airdrop Details – Binance Alpha Event\n\nTrading Launch: Dec, 23, 2026, at \n10:00 (UTC) / 4:00 PM BD\n\n",
+    "body": "Airdrop Details – Binance Alpha Event\n\nTrading Launch: Dec, 23, 2026, at \n10:00 (UTC) / 4:00 PM BD\n\nAirdrop Reward & Requirements\n- Eligibility: Users with ≥ 240 Alpha Points\n- tokens per eligible user\n- First-come, first-served basis only \n- Limited pool \n- Claim Cost: 15 Alpha",
+    "url": "https://x.com/AntorJr87650356/status/2135657928627827083",
+    "permalink": "https://x.com/AntorJr87650356/status/2135657928627827083",
+    "author": "AntorJr87650356",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135657236953251951": {
+   "date": "2026-12-23",
+   "summary": "MEXC TCG Chase: NFT raffle for new users; deposit $100, trade $1k, earn draw chances.",
+   "reason": "Requires $100 deposit and $1,000 trade (user money at risk); NFT prize pool with estimated values, not guaranteed per-user rewards.",
+   "project": "mexc",
+   "tier": "cash",
+   "amount": "$1,000.00",
+   "post": {
+    "id": "x_2135657236953251951",
+    "title": "🃏 MEXC TCG Chase: A Beginner's Guide to How It Works\n\nEver seen collectible trading cards like these",
+    "body": "🃏 MEXC TCG Chase: A Beginner's Guide to How It Works\n\nEver seen collectible trading cards like these? 👀\n\nMEXC is bringing collectible cards into the NFT space through its TCG Chase campaign.\n\nBut how does it work, who can participate, and what happens if you receive a prize?\n\nLet's break it down step by step.\n\n1️⃣ Who can participate?\n\nTCG Chase is open to new MEXC users from selected regions only.\n\nFor this campaign, a new user means someone who has never made a deposit or traded Futures before registering for the event.\n\nTo qualify:\n• Visit the official event page.\n• Click Register Now.\n• Complete your KYC verification before the event ends.\n\n2️⃣ How does TCG Chase work?\n\nThere are four main steps:\n\n1. Register on the TCG Chase event page.\n2. Complete eligible missions to earn draw chances and use them.\n3. If you receive a prize, submit the required prize form before the event ends.\n4. Your NFT prize will be sent to your wallet within 14 calendar days after the event ends.\n\n3️⃣ How do you earn draw chances?\n\nThere are two missions:\n\n🃏 First Futures Trade Challenge\n\nThe requirement is at least $100 in net deposits and a first Futures trade of at least $1,000. Completing both earns 1 draw chance.\n\n👥 Referral Rewards\n\nYou earn 1 draw chance for each invited friend who reaches at least $100 in net deposits and maintains that amount for at least 24 hours.\n\n4️⃣ What are the available card tiers?\n\nThere are five collectible prize tiers:\n\nTier| Estimated value\nS| ~1,000 USDT\nA| ~400 USDT\nB| ~150 USDT\nC| ~50 USDT\nD| ~20 USDT\n\nEstimated values for reference. NFT prices may fluctuate.\n\nOne important detail: prizes are limited and distributed on a first-come, first-served basis. Once all prizes have been drawn, subsequent draws will award no prize.\n\n5️⃣ What happens if you win?\n\nCheck your draw history on the event page.\n\nIf you've received a prize, submit the prize form before the campaign ends.\n\nYou'll need:\n• Your MEXC UID.\n• Your own self-custody BNB Smart Chain (BEP-20) wallet address.\n\nPlease don't use an exchange deposit address. Also, remember that each account can submit the form only once.\n\n6️⃣ Important things to know ⚠️\n\nThe campaign runs from December 21 to December 28, 2026.\n\nThe official event page lists the period as 10:00 UTC on December 21 to 10:00 UTC on December 28. That's 18:00 to 18:00 in UTC+8.\n\n• Participation is restricted to selected regions.\n• MEXC does not serve US users.\n• KYC must be completed before the event ends.\n• All rewards are subject to MEXC's risk review.\n\nThat's the breakdown!\n\nIf you're interested in understanding the campaign further, read the official rules and check your eligibility before participating.\n\n🔗 Official event page:\nhttps://www.mexc.com/campaigns/TCG-Chase\n\n@MEXC #MEXCSquad",
+    "url": "https://x.com/MercyOFweb3/status/2135657236953251951",
+    "permalink": "https://x.com/MercyOFweb3/status/2135657236953251951",
+    "author": "MercyOFweb3",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.mexc.com/campaigns/TCG-Chase"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135656912402182148": {
+   "date": "2026-12-23",
+   "summary": "MEXC TCG Chase: NFT raffle for new users; deposit $100, trade $1k, earn draw chances.",
+   "reason": "Requires $100 deposit and $1,000 trade (user money at risk); NFT prize pool with estimated values, not guaranteed per-user rewards.",
+   "project": "mexc",
+   "tier": "cash",
+   "amount": "$1,000.00",
+   "post": {
+    "id": "x_2135656912402182148",
+    "title": "🎴 Inside MEXC TCG Chase: From Registration to NFT Delivery\n\nCollecting a digital card is only one pa",
+    "body": "🎴 Inside MEXC TCG Chase: From Registration to NFT Delivery\n\nCollecting a digital card is only one part of the MEXC TCG Chase experience. Before taking part, it's important to understand how registration, missions, draw chances, and prize claims are connected.\n\nHere is how the entire process works.\n\nSTART HERE: Check the entry requirements\n\nTCG Chase is designed for eligible new users in selected regions. For this event, a new user is someone who has never made a deposit or traded Futures before registering.\n\nThe first step is to visit the campaign page, select Register Now, and complete the required KYC verification before the event closes.\n\nHOW THE EVENT WORKS\n\nThink of participation as a four-stage process:\n\nStage 01 — Join the event\n\nRegister directly through the official TCG Chase campaign page.\n\nStage 02 — Complete missions\n\nEligible missions provide draw chances. Once earned, these chances can be used in the event to draw for available NFT prizes.\n\nStage 03 — Claim your prize\n\nIf a prize is awarded, complete the official prize form before the campaign ends.\n\nStage 04 — Receive your NFT\n\nThe NFT is scheduled to arrive in your wallet within 14 calendar days after the event concludes.\n\nWHERE DO DRAW CHANCES COME FROM?\n\nThere are two qualifying mission categories:\n\n• First Futures Trade Challenge: At least 100 USDT in net deposits, combined with a first Futures trade of at least 1,000 USDT, earns one draw chance.\n\n• Referral Rewards: Each invited friend who reaches at least 100 USDT in net deposits and maintains that amount for 24 hours or more earns one draw chance.\n\nA LOOK AT THE CARD TIERS\n\nThe campaign includes five estimated prize categories:\n\nCategory| Estimated value\nTier S| ~1,000 USDT\nTier A| ~400 USDT\nTier B| ~150 USDT\nTier C| ~50 USDT\nTier D| ~20 USDT\n\nEstimated values for reference. NFT prices may fluctuate.\n\nAn important detail: prize availability is limited. Distribution follows a first-come, first-served basis, and draws made after all prizes have been claimed will not receive a prize.\n\nWON A CARD? DON'T MISS THIS STEP\n\nThe prize form must be submitted before the event ends. It requires your MEXC UID and a self-custody wallet address on BNB Smart Chain (BEP-20). Exchange deposit addresses are not accepted, and each account is limited to one submission.\n\nFINAL CHECK BEFORE PARTICIPATING\n\nThe campaign runs from December 21 to December 28, 2026. Confirm the exact event times on the official page.\n\nRegional restrictions apply, MEXC does not serve US users, and every reward remains subject to MEXC's risk control review.\n\nKnowing the process is just as important as knowing the prizes. Review the official rules and eligibility requirements carefully.\n\nOfficial event page:\nhttps://www.mexc.com/campaigns/TCG-Chase\n\n@MEXC #MEXCSquad",
+    "url": "https://x.com/WEGZ_CRYPTO/status/2135656912402182148",
+    "permalink": "https://x.com/WEGZ_CRYPTO/status/2135656912402182148",
+    "author": "WEGZ_CRYPTO",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.mexc.com/campaigns/TCG-Chase"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135656227988209877": {
+   "date": "2026-12-23",
+   "summary": "MEXC TCG Chase: NFT raffle for new users; deposit $100, trade $1k, earn draw chances.",
+   "reason": "Requires $100 deposit and $1,000 trade (user money at risk); NFT prize pool with estimated values, not guaranteed per-user rewards.",
+   "project": "mexc",
+   "tier": "cash",
+   "amount": "$1,000.00",
+   "post": {
+    "id": "x_2135656227988209877",
+    "title": "MEXC TCG Chase: How Does It Actually Work? 🃏\n\nIf you’ve come across the @MEXC TCG Chase campaign but",
+    "body": "MEXC TCG Chase: How Does It Actually Work? 🃏\n\nIf you’ve come across the @MEXC TCG Chase campaign but aren’t quite sure how it works, here’s a breakdown of the process, from registration to the possibility of receiving an NFT reward.\n\n1. Check if you’re eligible\n\nThis campaign is designed for new users from selected regions.\n\nFor this event, a new user is someone who has never made a deposit or traded Futures before registering.\n\n2. Register for the event\n\nVisit the official campaign page, select “Register Now” and complete the required KYC verification before the campaign ends.\n\n3. Complete the missions to earn draw chances\n\nThere are two ways to get a chance to participate in the NFT draw.\n\nFirst Futures Trade Challenge\n\nMake at least $100 in net deposits and complete your first Futures trade with a trading volume of at least $1,000 to earn one draw chance.\n\nReferral Rewards\n\nYou can also earn one draw chance for every invited friend who makes at least $100 in net deposits and maintains that amount for at least 24 hours.\n\n4. Understand the NFT prize tiers\n\nThere are five prize categories, each with a different estimated value.\n\nTier S: Approximately 1,000 USDT\nTier A: Approximately 400 USDT\nTier B: Approximately 150 USDT\nTier C: Approximately 50 USDT\nTier D: Approximately 20 USDT\n\nThese are estimated values, not guaranteed resale prices. NFT values can change.\n\nOne important detail: prizes are limited and distributed on a first-come, first-served basis. Once all available prizes have been claimed, subsequent draws won’t receive a prize.\n\n5. What happens if you win?\n\nYou’ll need to submit the prize form before the campaign ends.\n\nThe required details include your MEXC UID and a self-custody wallet address on BNB Smart Chain (BEP-20).\n\nMake sure you use your own compatible wallet, not an exchange deposit address. Also, only one form submission is allowed per account.\n\nAccording to the campaign conditions, NFT rewards are scheduled to arrive within 14 calendar days after the event ends.\n\n6. Check the campaign dates and restrictions\n\nThe campaign runs from December 21 to December 28, 2026.\n\nParticipation is restricted to selected regions, and users from the United States are not eligible. All rewards are also subject to MEXC’s risk review.\n\nAlways check the official campaign page for the exact timing, eligibility requirements and full conditions.\n\nMy takeaway\n\nThe interesting part of this campaign is that there are two routes to earning draw chances: completing the first Futures trading mission or inviting friends who meet the deposit requirements.\n\nHowever, it’s important to understand the conditions before participating. Don’t deposit money or trade simply because there’s an NFT reward involved. Futures trading carries significant risk, and rewards aren’t guaranteed.\n\nRead the full official campaign rules here:\n\nhttps://www.mexc.com/campaigns/TCG-Chase\n\n@MEXC #MEXCSquad",
+    "url": "https://x.com/Richwa_y/status/2135656227988209877",
+    "permalink": "https://x.com/Richwa_y/status/2135656227988209877",
+    "author": "Richwa_y",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.mexc.com/campaigns/TCG-Chase"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135655853688770830": {
+   "date": "2026-12-23",
+   "summary": "Binance Alpha: eligibility check for ≥240 Alpha Points; $30–$50 reward FCFS today.",
+   "reason": "No stated reward amount; eligibility check only with vague range '$30–$50' and claim time today.",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$50.00",
+   "post": {
+    "id": "x_2135655853688770830",
+    "title": "Today's Binance Alpha -Get Ready!\n\n💰 Rewards: $30–$50 Requirement: 240+ Alpha Points ⏰ Claim Time: T",
+    "body": "Today's Binance Alpha -Get Ready!\n\n💰 Rewards: $30–$50 Requirement: 240+ Alpha Points ⏰ Claim Time: Today at 4:00 PM (BDT) Process: FCFS - First Come, First Served!\n\nIf you have 240+ Alpha Points, open the Alpha section in your Binance app and get ready before exactly 4:00 PM",
+    "url": "https://x.com/tufayel08/status/2135655853688770830",
+    "permalink": "https://x.com/tufayel08/status/2135655853688770830",
+    "author": "tufayel08",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135657476078907703": {
+   "date": "2026-12-23",
+   "summary": "Everyone has a plan for the new year\nVery few have the account set up for it\n\nIf you're starting 202",
+   "reason": "Trading credit is not cash: explicitly non-withdrawable margin, only usable for trading, does not cover losses.",
+   "project": "iux",
+   "tier": "cash",
+   "amount": "$1,500.00",
+   "post": {
+    "id": "x_2135657476078907703",
+    "title": "Everyone has a plan for the new year\nVery few have the account set up for it\n\nIf you're starting 202",
+    "body": "Everyone has a plan for the new year\nVery few have the account set up for it\n\nIf you're starting 2027 with a fresh account, start it with more margin to work with\n\nIUX Trading Credit:\nFirst deposit on a Standard account: 100% in Trading Credit, up to $500\nDeposits after that: 50%, up to $1,000 in total across all of them\n$1,500 max overall\n\nHow to get it:\n1. Visit IUX via the link in reply\n2. Verify your account\n3. Open a Standard account\n4. App: Menu → IUX Trading Credit → Join\n Web: left sidebar → IUX Trading Credit → Join\n5. THEN deposit\n\nIt's extra margin, not cash. Can't be withdrawn. Doesn't cover losses\n\nDeposit window closes 31 January 2027\n\nPaid partnership with IUX",
+    "url": "https://x.com/TraderRozay/status/2135657476078907703",
+    "permalink": "https://x.com/TraderRozay/status/2135657476078907703",
+    "author": "TraderRozay",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135665041508569499": {
+   "date": "2026-12-23",
+   "summary": "圣诞前最后冲刺，3 个官方抽奖不用交易量，核查过才发👇\n\n🎄 1. ZMO 圣诞抽奖｜1,000 USDT 分 10 人\n关注＋点赞＋转发＋tag 3 位朋友，12 月 25 日晚截止，28 日公布。",
+   "reason": "All three are raffle/lucky draw (1,000 USDT split 10 people, etc.); pool divided among random winners, not a stated per-user reward; ZMO win",
+   "project": "",
+   "tier": "cash",
+   "amount": "$1,000.00",
+   "post": {
+    "id": "x_2135665041508569499",
+    "title": "圣诞前最后冲刺，3 个官方抽奖不用交易量，核查过才发👇\n\n🎄 1. ZMO 圣诞抽奖｜1,000 USDT 分 10 人\n关注＋点赞＋转发＋tag 3 位朋友，12 月 25 日晚截止，28 日公布。",
+    "body": "圣诞前最后冲刺，3 个官方抽奖不用交易量，核查过才发👇\n\n🎄 1. ZMO 圣诞抽奖｜1,000 USDT 分 10 人\n关注＋点赞＋转发＋tag 3 位朋友，12 月 25 日晚截止，28 日公布。奖金入 ZMO 账户，要开户才领得到。\n官方帖：https://x.com/zmo_intl/status/2134857642258624713\n\n🎄 2. River4FUN 圣诞许愿｜100 USDT 分 5 人\n关注＋点赞＋转发＋tag 3 位朋友，留言许愿＋River UID，12 月 25 日抽奖。\n官方帖：https://x.com/River4fun/status/2134839879123234950\n\n⚠️ 3. YUBIT 圣诞许愿树｜4 人各 50 USDT bonus\n关注＋点赞转发＋留言愿望和 UID，12 月 27 日截止。提醒大家：这家是小交易所，奖金是 bonus 未必能提现，自己判断。\n官方帖：https://x.com/YUBIT_Exchange/status/2135346408697872871\n\n三个都不用付钱、不用交易。记住官方不会主动私信你领奖，私信来的一律不要信。\n\n你们今年圣诞参加了哪个抽奖？有没有中过奖，留言分享下👇\n\n#圣诞抽奖 #空投 #赏金任务 #加密货币",
+    "url": "https://x.com/Liywi88/status/2135665041508569499",
+    "permalink": "https://x.com/Liywi88/status/2135665041508569499",
+    "author": "Liywi88",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://x.com/zmo_intl/status/2134857642258624713",
+     "https://x.com/River4fun/status/2134839879123234950",
+     "https://x.com/YUBIT_Exchange/status/2135346408697872871"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135655853017735334": {
+   "date": "2026-12-23",
+   "summary": "Bitget: prize draw for top 10 contract traders; physical rewards (ski trips, gear) for high-volume users.",
+   "reason": "Prize/leaderboard giveaway (top 10 contract traders win physical items); reward amount unclear and conditional on ranking.",
+   "project": "bitget",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135655853017735334",
+    "title": "圣诞🎄一个人在家怎么办？ \n这不圣诞老人家印空投礼物🎁了@xiejiayinBitget \n\n这次奖励有点丰厚的哇😯\n杰哥一看全是当下时尚单品！\n滑雪🏂🏻四人游！始祖鸟滑雪套装！\n\n杰哥刚去滑了趟雪可",
+    "body": "圣诞🎄一个人在家怎么办？ \n这不圣诞老人家印空投礼物🎁了@xiejiayinBitget \n\n这次奖励有点丰厚的哇😯\n杰哥一看全是当下时尚单品！\n滑雪🏂🏻四人游！始祖鸟滑雪套装！\n\n杰哥刚去滑了趟雪可是知道这玩意有多吃香了！兄弟们启动！BG这鲜艳的蓝色💙和雪景最配了！\n\n——Tip1 \n记得报名活动喔！\n活动刚开始，时间截止到1月4日👏\n\n——Tip2 \n\n活动期间累计合约交易量排名前10的用户，并且完成领取奖励最低交易量要求，可以获得对应的排名奖励。\n参赛者记得关注交易量榜单☺️奖品很大估计竞争可是会很激烈！\n\n活动传送门！https://www.bitget.cloud/zh-CN/events/activities/new/9cbea84b133a5a9685c0e3dd83b7e0a3?color=dark&groupId=1145557",
+    "url": "https://x.com/0xJason/status/2135655853017735334",
+    "permalink": "https://x.com/0xJason/status/2135655853017735334",
+    "author": "0xJason",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.bitget.cloud/zh-CN/events/activities/new/9cbea84b133a5a9685c0e3dd83b7e0a3?color=dark&groupId=1145557"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135658744700866571": {
+   "date": "2026-12-23",
+   "summary": "兄弟们还记得金标项目\n@KinIdentity 吗？\n\n之前大家都在争取候补名单，现在手机App已经上线了，安卓和Apple同时上线\n\n这个项目主要想做真人身份网络，解决BOT过多的问题\n\n挖矿玩法：",
+   "reason": "Speculative points farming with no instant conversion; vague future TGE promise.",
+   "project": "kinidentity",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135658744700866571",
+    "title": "兄弟们还记得金标项目\n@KinIdentity 吗？\n\n之前大家都在争取候补名单，现在手机App已经上线了，安卓和Apple同时上线\n\n这个项目主要想做真人身份网络，解决BOT过多的问题\n\n挖矿玩法：",
+    "body": "兄弟们还记得金标项目\n@KinIdentity 吗？\n\n之前大家都在争取候补名单，现在手机App已经上线了，安卓和Apple同时上线\n\n这个项目主要想做真人身份网络，解决BOT过多的问题\n\n挖矿玩法：\n\n1.注册有奖励2KIN\n2.走邀请链接再得0.5KIN\n3.6小时挖矿一轮\n4.连续挖矿有奖励加成\n5.完成现有的14个社交任务奖励KIN\n\n项目总量15亿，70%给到社区和挖矿\n\n官方计划27年8.30结束挖矿,九月tge准备上所，项目方自信满满\n\n兄弟们可以准备起来了，反正也是零撸，先埋伏起来\n\n项目方计划明年发币，想必也是有几分依仗的，目前适合咱们光撒网\n\n和我一起加入 Kin ID，真人专属应用。加入时填写我的用户名 @mackpeterm，我们各得 0.5 KYN。https://mykin.id/@mackpeterm88538",
+    "url": "https://x.com/mackpeterm88538/status/2135658744700866571",
+    "permalink": "https://x.com/mackpeterm88538/status/2135658744700866571",
+    "author": "mackpeterm88538",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://mykin.id/@mackpeterm88538"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135661429898289251": {
+   "date": "2026-12-23",
+   "summary": "给准备自己订阅海外 AI、但被市面上五花八门 U 卡搞晕的朋友省个时间，直接上我自用 MPChat 的大实话结论：\n\n适合用它的情况：\n✅ 只有大陆身份证，不想折腾护照和海外证明 \n✅ 长期稳定充 C",
+   "reason": "Product review/comparison, not an active earning offer; $5 signup bonus mentioned but not the main focus.",
+   "project": "mpchat",
+   "tier": "cash",
+   "amount": "$20.00",
+   "post": {
+    "id": "x_2135661429898289251",
+    "title": "给准备自己订阅海外 AI、但被市面上五花八门 U 卡搞晕的朋友省个时间，直接上我自用 MPChat 的大实话结论：\n\n适合用它的情况：\n✅ 只有大陆身份证，不想折腾护照和海外证明 \n✅ 长期稳定充 C",
+    "body": "给准备自己订阅海外 AI、但被市面上五花八门 U 卡搞晕的朋友省个时间，直接上我自用 MPChat 的大实话结论：\n\n适合用它的情况：\n✅ 只有大陆身份证，不想折腾护照和海外证明 \n✅ 长期稳定充 ChatGPT / Claude / Cursor 这类 $20 档订阅 \n✅ 不想交固定月费（它 0 月费 ） \n✅ 怕自己忘充钱被扣拒付罚金（每月前 5 次拒付免费）\n直接劝退的情况：\n❌ 想绑美区 App Store / Apple Pay（它是新加坡卡段，不匹配美区） \n❌ 想当海外银行卡存大额资金（托管卡只适合随用随充当零钱包）\n按自己需求对号入座就行，能少交一笔智商税是一笔\n\n官网注册链接我放下方了↓，通过链接开卡有5U开卡奖励",
+    "url": "https://x.com/xiaosangawa/status/2135661429898289251",
+    "permalink": "https://x.com/xiaosangawa/status/2135661429898289251",
+    "author": "xiaosangawa",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135653960925278521": {
+   "date": "2026-12-23",
+   "summary": "最近 $XMR 走得确实不错，从240刀一路反弹到370刀附近，涨幅已经超过50%了\n\n今天刷到一篇 HTX Research 的研报，发现火币和P网的XMR现货交易量竟然占了全网的50.79%！我还",
+   "reason": "Price analysis and exchange comparison; mixed mentions of multiple rewards but presentation is a commentary, not a campaign announcement.",
+   "project": "htx",
+   "tier": "cash",
+   "amount": "$100,000.00",
+   "post": {
+    "id": "x_2135653960925278521",
+    "title": "最近 $XMR 走得确实不错，从240刀一路反弹到370刀附近，涨幅已经超过50%了\n\n今天刷到一篇 HTX Research 的研报，发现火币和P网的XMR现货交易量竟然占了全网的50.79%！我还",
+    "body": "最近 $XMR 走得确实不错，从240刀一路反弹到370刀附近，涨幅已经超过50%了\n\n今天刷到一篇 HTX Research 的研报，发现火币和P网的XMR现货交易量竟然占了全网的50.79%！我还挺好奇为啥这么高，翻了一下两家的活动，好像有点明白了\n\n先说赚钱，火币HTX最近搞了个XMR百万奖池活动，赚币年化2%，重点是个人申购无上限。对于打算长期持有的兄弟来说，闲着也是闲着，还能多赚点币\n\n另外，新人和邀请奖励合计最高62U，交易赛有10万U奖池，冲榜最高能拿2万U，借贷利息最高返100%。个人觉得没必要卷榜单，交易满1000U参与瓜分4万U就挺香了\n\n👉 注册链接 ：https://www.htx.org.pl/invite/zh-cn/1h?invite_code=nriye223&id=10059\n\n再说省钱，P网直接把XMR现货手续费给免了。经常做波段或者定投的兄弟可以看看，不知道大家有没有算过自己一年给交易所交了多少手续费，反正我算完是真的肉疼\n\n#HTX @justinsuntron @HTX_Molly",
+    "url": "https://x.com/MrQin_BTC/status/2135653960925278521",
+    "permalink": "https://x.com/MrQin_BTC/status/2135653960925278521",
+    "author": "MrQin_BTC",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.htx.org.pl/invite/zh-cn/1h?invite_code=nriye223&id=10059"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -6251,7 +6818,7 @@
   "gate.com": {
    "status": "unclear",
    "evidence": "couldn't read gate.com's terms — check manually",
-   "checked": "2026-12-17"
+   "checked": "2026-12-23"
   },
   "singo.fans": {
    "status": "unclear",
@@ -6291,7 +6858,7 @@
   "binance.com": {
    "status": "unclear",
    "evidence": "couldn't read binance.com's terms — check manually",
-   "checked": "2026-12-17"
+   "checked": "2026-12-23"
   },
   "mec.me": {
    "status": "unclear",
@@ -6866,7 +7433,7 @@
   "trapix.com": {
    "status": "unclear",
    "evidence": "couldn't read trapix.com's terms — check manually",
-   "checked": "2026-12-16"
+   "checked": "2026-12-23"
   },
   "propspace.fun": {
    "status": "unclear",
@@ -7115,8 +7682,8 @@
   },
   "org.pl": {
    "status": "unclear",
-   "evidence": "Excerpts discuss prize pools and eligibility but contain no information about supported countries or Nigeria restrictions. (org.pl)",
-   "checked": "2026-12-19"
+   "evidence": "couldn't read org.pl's terms — check manually",
+   "checked": "2026-12-23"
   },
   "biyapay.com": {
    "status": "unclear",
