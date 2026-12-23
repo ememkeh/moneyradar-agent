@@ -3058,7 +3058,7 @@
   "2026-12-23": {
    "alerts": 9,
    "scanned": 523,
-   "runs": 18,
+   "runs": 19,
    "ai": 0.132847,
    "tweets": 154
   }
@@ -7726,37 +7726,37 @@
    "https://www.worldremit.com/en/promo-codes": {
     "checked": "2026-12-23",
     "hash": "9bd537b8c93a5f91",
-    "status": "ok (0 offer(s))"
+    "status": "ok (no change)"
    },
    "https://www.worldremit.com/en-us/faq/refer-a-friend": {
     "checked": "2026-12-23",
     "hash": "6cac28a783c66d58",
-    "status": "ok (4 offer(s))"
+    "status": "ok (no change)"
    },
    "https://www.worldremit.com/en-gb/faq/refer-a-friend": {
     "checked": "2026-12-23",
     "hash": "546dd87d48ef395a",
-    "status": "ok (1 offer(s))"
+    "status": "ok (no change)"
    },
    "https://www.xe.com/en-gb/promo/": {
     "checked": "2026-12-23",
     "hash": "f2da5303873939e9",
-    "status": "ok (2 offer(s))"
+    "status": "ok (no change)"
    },
    "https://lemfi.com/en-us/promotions": {
     "checked": "2026-12-23",
     "hash": "5f058d721c50dc2f",
-    "status": "ok (0 offer(s))"
+    "status": "ok (no change)"
    },
    "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
     "checked": "2026-12-23",
     "hash": "40182b7c57174e00",
-    "status": "ok (0 offer(s))"
+    "status": "ok (no change)"
    },
    "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes": {
     "checked": "2026-12-23",
     "hash": "45ade6bfa7ac6cbc",
-    "status": "ok (1 offer(s))"
+    "status": "ok (no change)"
    }
   },
   "offers": {
@@ -7881,7 +7881,7 @@
     "last_seen": "2026-12-23"
    }
   },
-  "last_check": 1798002128,
+  "last_check": 1798023631,
   "seeded": true,
   "seed_count": 8
  }
