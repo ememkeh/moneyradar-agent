@@ -1,35 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126268213147406419": {
-   "author": "VIP8888883",
-   "source": "x",
-   "project": "dopplerxtengalxe",
-   "summary": "Three imminent airdrops: Doppler claim by Nov 29; XTEN sign by Nov 29 (TGE Nov 30); Galxe close Dec 15.",
-   "date": "2026-11-27"
-  },
-  "x_2126338841393193032": {
-   "author": "shaweeenx",
-   "source": "x",
-   "project": "giwachain",
-   "summary": "Trade on Giwa testnet (deposit USDC, swap, perpetuals) to earn points and $ZAYRO tokens; stake $ZAYRO for rewards.",
-   "date": "2026-11-27"
-  },
-  "x_2126235732175884676": {
-   "author": "web3_attorney",
-   "source": "x",
-   "project": "pulsarmoney",
-   "summary": "Sign up, deposit USDC to earn commission, earn cashback on card spend, $120/month referral bonus.",
-   "date": "2026-11-27"
-  },
-  "x_2126253076893843542": {
-   "author": "SalamCryptobro",
-   "source": "x",
-   "project": "pexelexchange",
-   "summary": "35 PEX reward. Sign up, verify email, complete tasks, withdraw instantly to Web3 wallet.",
-   "date": "2026-11-27",
-   "voted": "down"
-  },
   "x_2126275429069971840": {
    "author": "ibtc2023",
    "source": "x",
@@ -2808,6 +2779,34 @@
    "project": "badger",
    "summary": "BadgerRGB: hold BTC/Runes/Ordinals/BRC-20/RGBHorse NFTs, claim BADGER tokens (300–30,000 range) on official site.",
    "date": "2026-12-23"
+  },
+  "x_2135707805445398535": {
+   "author": "Maha_BNB",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance Card December: 60% cashback (max 5 USDC) on first purchase + 5 USDC Christmas bonus for 1,000 eligible users.",
+   "date": "2026-12-23"
+  },
+  "x_2135726117797372002": {
+   "author": "Crypto77qi",
+   "source": "x",
+   "project": "popdex",
+   "summary": "PopDEX ambassador period 2: 10,000 USDT pool; earn points via posts, trades, referrals, tasks until Jan 24.",
+   "date": "2026-12-23"
+  },
+  "x_2135712780238151803": {
+   "author": "Jimduizhang1",
+   "source": "x",
+   "project": "million",
+   "summary": "Million: $5 signup + $5 at 5,000 USDT trade volume, up to $20 for 7-day streaks; Dec 22–29.",
+   "date": "2026-12-23"
+  },
+  "x_2135722334635827433": {
+   "author": "wobupingyong",
+   "source": "x",
+   "project": "denshin",
+   "summary": "Denshin Resonance S3: 100 USDT prize pool for top 50 leaderboard; free 100-point Genesis bonus + permanent badge (no cost).",
+   "date": "2026-12-23"
   }
  },
  "likes": [
@@ -2862,7 +2861,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 2.260693
+  "2026-12": 2.314363
  },
  "stats": {
   "2026-11-26": {
@@ -3055,11 +3054,11 @@
    "tweets": 0
   },
   "2026-12-23": {
-   "alerts": 18,
-   "scanned": 705,
-   "runs": 23,
-   "ai": 0.259765,
-   "tweets": 294
+   "alerts": 22,
+   "scanned": 829,
+   "runs": 24,
+   "ai": 0.313435,
+   "tweets": 376
   }
  },
  "history": [
@@ -3986,6 +3985,10 @@
   },
   "cwexb.com": {
    "created": "2026-09-29",
+   "checked": "2026-12-23"
+  },
+  "denshin.io": {
+   "created": null,
    "checked": "2026-12-23"
   }
  },
@@ -5098,8 +5101,8 @@
   "wobupingyong": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-15"
+   "alerts": 2,
+   "last": "2026-12-23"
   },
   "predmrktpicks": {
    "up": 0,
@@ -6186,6 +6189,24 @@
    "down": 0,
    "alerts": 1,
    "last": "2026-12-23"
+  },
+  "maha_bnb": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "crypto77qi": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "jimduizhang1": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
   }
  },
  "watched": [],
@@ -7049,6 +7070,208 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2135725827014988248": {
+   "date": "2026-12-23",
+   "summary": "🏆 TonMarket December Ranking Challenge\n\nPredict More. Invite Friends. Climb the Rankings.\n\nExperienc",
+   "reason": "Leaderboard/ranking prize pool, not a guaranteed per-user reward.",
+   "project": "tonmarket",
+   "tier": "cash",
+   "amount": "$500.00",
+   "post": {
+    "id": "x_2135725827014988248",
+    "title": "🏆 TonMarket December Ranking Challenge\n\nPredict More. Invite Friends. Climb the Rankings.\n\nExperienc",
+    "body": "🏆 TonMarket December Ranking Challenge\n\nPredict More. Invite Friends. Climb the Rankings.\n\nExperience more efficient predictions with TMK 2.0 and compete for a total of 500 USDT in ranking rewards!\n\n💰 TOTAL REWARDS — 500 USDT\n\n🔹 USDT Prediction Ranking — 200 USDT\n\n🟡 1st: 100 | ⚪ 2nd: 40 | 🟤 3rd: 30\n4th: 20 | 5th: 10 USDT\n\n🔹 TMK Prediction Ranking — 150 USDT\n\n🟡 1st: 70 | ⚪ 2nd: 40 | 🟤 3rd: 20\n4th: 10 | 5th: 10 USDT\n\n🔹 Referral Ranking — 150 USDT\n\n🟡 1st: 50 | ⚪ 2nd: 40 | 🟤 3rd: 30\n4th: 20 | 5th: 10 USDT\n\n📊 Ranking Rules\n\n• Prediction: Profit Rank + Volume Rank. The lowest combined score ranks highest.\n• Referral: Based on qualified new referrals.\n• All new and existing users participate automatically.\n• Winning in multiple rankings is possible.\n\n📅 December 1–31, 2026\nEnds at 23:59 UTC on December 31.\n\nAll rewards are paid in USDT. Results and reward distributions will be completed within 3 days after the challenge ends.\n\nThere’s still time to compete!\n\n🔗 https://tonmarket.io\n\nPredict · Participate · Reward",
+    "url": "https://x.com/TonMarket_io/status/2135725827014988248",
+    "permalink": "https://x.com/TonMarket_io/status/2135725827014988248",
+    "author": "TonMarket_io",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://tonmarket.io"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135723566846894232": {
+   "date": "2026-12-23",
+   "summary": "Bitbase has a welcome bonus for new users, with up to 14,550 USDT in rewards. 🎁\n\nHere's how it break",
+   "reason": "Requires deposit and trading volume; conditional futures bonuses with unclear exact payout.",
+   "project": "bitbase",
+   "tier": "cash",
+   "amount": "$14,550.00",
+   "post": {
+    "id": "x_2135723566846894232",
+    "title": "Bitbase has a welcome bonus for new users, with up to 14,550 USDT in rewards. 🎁\n\nHere's how it break",
+    "body": "Bitbase has a welcome bonus for new users, with up to 14,550 USDT in rewards. 🎁\n\nHere's how it breaks down:\n\n• Make your first trade → 500 USDT position airdrop\n• Fund, hold and trade → up to 50 USDT in futures bonuses\n• Hit trading milestones → up to 14,000 USDT in futures bonuses\n\nRewards depend on meeting each task, so please read the full rules before you deposit, and only use funds you're comfortable with.\n\nSign up with my referral code HBFJ6A here 👇\nhttps://www.bitbase.com/accounts/invite/HBFJ6A\n\nWho's planning to try it? 👇\n\n#Bitbase #Crypto",
+    "url": "https://x.com/Crypt0Blur/status/2135723566846894232",
+    "permalink": "https://x.com/Crypt0Blur/status/2135723566846894232",
+    "author": "Crypt0Blur",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.bitbase.com/accounts/invite/HBFJ6A"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135707002789589393": {
+   "date": "2026-12-23",
+   "summary": "Start your crypto journey with an edge! 🚀\n\nSign up for OKX using my exclusive referral link and unlo",
+   "reason": "Vague welcome bonus up to $10,000; no specific per-user reward stated.",
+   "project": "okx",
+   "tier": "cash",
+   "amount": "$10,000.00",
+   "post": {
+    "id": "x_2135707002789589393",
+    "title": "Start your crypto journey with an edge! 🚀\n\nSign up for OKX using my exclusive referral link and unlo",
+    "body": "Start your crypto journey with an edge! 🚀\n\nSign up for OKX using my exclusive referral link and unlock your welcome bonus, trading discounts, and a chance at up to $10,000 in rewards!👇👇👇\n\n👉 The best place for Spot, Futures, and Web3 is waiting.\n\n➡️ Join OKX here: https://okx.com/join/49545451\n\n#OKX #Crypto #Bitcoin #Trading #Web3 #Referral #AD",
+    "url": "https://x.com/CheekyCrypto/status/2135707002789589393",
+    "permalink": "https://x.com/CheekyCrypto/status/2135707002789589393",
+    "author": "CheekyCrypto",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://okx.com/join/49545451"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135719139780038941": {
+   "date": "2026-12-23",
+   "summary": "*Kin Airdrop Is Live 🔥😍*\n\nRemember we position for the whitelist and now the mining activity has bee",
+   "reason": "Vague mining activity with no link, exact steps, or current claim date; speculative points farming.",
+   "project": "kin",
+   "tier": "airdrop",
+   "amount": "$1,500,000,000.00",
+   "post": {
+    "id": "x_2135719139780038941",
+    "title": "*Kin Airdrop Is Live 🔥😍*\n\nRemember we position for the whitelist and now the mining activity has bee",
+    "body": "*Kin Airdrop Is Live 🔥😍*\n\nRemember we position for the whitelist and now the mining activity has been introduced ✅\n\n1.5 Billion $Kin token will be available to eligible miners at TGE \n\nMining ends August 31 2027\n\n6hrs mining \n\nCheck Link In Comments 👇",
+    "url": "https://x.com/Satosh_Satosh/status/2135719139780038941",
+    "permalink": "https://x.com/Satosh_Satosh/status/2135719139780038941",
+    "author": "Satosh_Satosh",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135716784649249149": {
+   "date": "2026-12-23",
+   "summary": "币安Alpha今日18:00开放领取与交易，240积分为门槛，先到先得。DGAI空投符合条件的用户可领43枚，领取消耗15积分且需24小时内确认，逾期视为放弃。积分制是筛选活跃用户的好工具，但它把“领",
+   "reason": "DGAI airdrop on Binance Alpha requires 240 points threshold and 15 points to claim; this is a points-farming offer with no instant cash conv",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135716784649249149",
+    "title": "币安Alpha今日18:00开放领取与交易，240积分为门槛，先到先得。DGAI空投符合条件的用户可领43枚，领取消耗15积分且需24小时内确认，逾期视为放弃。积分制是筛选活跃用户的好工具，但它把“领",
+    "body": "币安Alpha今日18:00开放领取与交易，240积分为门槛，先到先得。DGAI空投符合条件的用户可领43枚，领取消耗15积分且需24小时内确认，逾期视为放弃。积分制是筛选活跃用户的好工具，但它把“领空投”变成了需要定闹钟的日常任务。#Alpha积分",
+    "url": "https://x.com/iamtheboss33a/status/2135716784649249149",
+    "permalink": "https://x.com/iamtheboss33a/status/2135716784649249149",
+    "author": "iamtheboss33a",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135714135065403462": {
+   "date": "2026-12-23",
+   "summary": "Check X username or Hyperliquid address for OneKey Christmas airdrop eligibility; first-come winners.",
+   "reason": "OneKey Christmas airdrop eligibility check is live but outcome is random (some winners announced, check determines if you won); not all user",
+   "project": "onekey",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135714135065403462",
+    "title": "没进 OneKey 圣诞空投名单的，今晚可以再查一遍。\n\n官方下午把白名单翻倍，又补了上千个名额。填 X 用户名或 Hyperliquid 地址就能查，中了直接刮奖还能送 3 位朋友，先到先得；没中也",
+    "body": "没进 OneKey 圣诞空投名单的，今晚可以再查一遍。\n\n官方下午把白名单翻倍，又补了上千个名额。填 X 用户名或 Hyperliquid 地址就能查，中了直接刮奖还能送 3 位朋友，先到先得；没中也能玩小游戏，赶明天平安夜开奖。\n\n零成本顺手查就行，认准官推入口别乱签授权；奖池有硬件钱包，别当必中大件。",
+    "url": "https://x.com/MaoHeShui_Web3/status/2135714135065403462",
+    "permalink": "https://x.com/MaoHeShui_Web3/status/2135714135065403462",
+    "author": "MaoHeShui_Web3",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135724034213986537": {
+   "date": "2026-12-23",
+   "summary": "[Limited region] Ourbit: 100% futures credit on 50–200 USDT deposit, non-withdrawable, 5-day expiry; KYC + KOL link required.",
+   "reason": "Ourbit deposit bonus is 100% contract experience credit (not withdrawable cash), requires deposit and 5-day holding, limited to users referr",
+   "project": "ourbit",
+   "tier": "cash",
+   "amount": "$50,000.00",
+   "post": {
+    "id": "x_2135724034213986537",
+    "title": "注册了还没入金？Ourbit 圣诞嘉年华，新人入金享 100% 回馈，至 12/31 23:59（UTC+8）。\n\n圣诞入金礼仅限新用户，需完成 KYC。合约账户净转入 ≥50／100／200 USD",
+    "body": "注册了还没入金？Ourbit 圣诞嘉年华，新人入金享 100% 回馈，至 12/31 23:59（UTC+8）。\n\n圣诞入金礼仅限新用户，需完成 KYC。合约账户净转入 ≥50／100／200 USDT，分别对应 50／100／200 USDT 体验金，奖励不可叠加。体验金不是可提现现金，合约体验金有效期 5 天。\n\n只有通过合作 KOL 推荐链接注册，并在活动页报名，才可参加。总奖池 50,000 USDT，先到先得。限繁中地区参与。\n以官方条款为准。\n推广 · 邀请码 RSBWYZ\nhttps://www.ourbit.com/activity/kol?id=b9e9765a3d8f4d1597fd7915cec9ebf7&inviteCode=RSBWYZ",
+    "url": "https://x.com/CryptoClev/status/2135724034213986537",
+    "permalink": "https://x.com/CryptoClev/status/2135724034213986537",
+    "author": "CryptoClev",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.ourbit.com/activity/kol?id=b9e9765a3d8f4d1597fd7915cec9ebf7&inviteCode=RSBWYZ"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135709505510068238": {
+   "date": "2026-12-23",
+   "summary": "第一次注册币安、欧易，邀请码和返佣在哪一步看？\n注册用QQ邮箱，还是用手机号？\n👑 币安注册：https://www.binance.com/zh-CN/join?ref=D8866 \n🌟 币安备用：",
+   "reason": "Long-form educational guide with referral links but no stated reward amount or rate; vague commission mention without specifics.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$40.00",
+   "post": {
+    "id": "x_2135709505510068238",
+    "title": "第一次注册币安、欧易，邀请码和返佣在哪一步看？\n注册用QQ邮箱，还是用手机号？\n👑 币安注册：https://www.binance.com/zh-CN/join?ref=D8866 \n🌟 币安备用：",
+    "body": "第一次注册币安、欧易，邀请码和返佣在哪一步看？\n注册用QQ邮箱，还是用手机号？\n👑 币安注册：https://www.binance.com/zh-CN/join?ref=D8866 \n🌟 币安备用：https://www.bsmkweb.net/join?ref=D8866 \n🔶 欧易OKX注册：https://www.mitxcqvwnhj.com/join/D8866 \n⚡ 邀请码：D8866💰 20%手续费优惠｜（永久，返佣自动，无条件考核要求）\n要我选，我会先想一件挺远的事。两年以后换了手机、换了工作，甚至搬了家，哪一种联系方式我还肯定能用？单位邮箱收信再快，离职时也得交回去。临时办的手机卡，回国后停了机，找回账户可就费劲了。\n我给第一次接触币圈的朋友留个顺序，你可以边看边操作，走到哪儿算哪儿。注册完成也不用急着转钱。\n第一步，给登录留条后路\n国内QQ邮箱如果在页面支持范围内，先自己发一封邮件试试，把邮箱的备用联系方式也更新一下。打算用手机号，区号和号码分开看，人在海外的还要考虑将来能不能收到短信。注册入口和最后跳转到的网址都用平台的渠道查询工具检查，确认无误才填资料。\n\n第二步，分清页面上两种码\n\n打开币安 Binance 或欧易 OKX 的注册页面，输入本人邮箱或者手机号码。邮件、短信刚发来的那串数字用来证明账号归你，自己填就好，任何人都不用看。另一个可以公开的是邀请码 D8866。页面已经带出来就核对字母和数字，没带出来就在邀请栏里填，顺便看清手续费优惠适用哪些交易。给新账户单独设个长密码，别把邮箱的密码照搬过来。\n再说你关心的自动返佣。假设每周有四个U的合资格手续费，全年按五十周算，一共两百个U，按20%能省40U。第一笔成交后打开记录，找手续费的金额和币种，再找对应返还。以后交易多起来照样能用这办法，跟领完就结束的新手礼包差别挺大。\n\n第三步，认真看清楚它在问什么\n问国籍就照证件填，问常住地就按本人真实居住国家或地区选。中国用户在当地服务范围内，再看认证菜单收哪些证件。支持中国身份证就按指引拍正反面，选择护照就拍资料页。桌面收拾干净，证件四个角留完整，反光了就挪一下灯。人脸识别由本人做，脸对着窗户往往比背着窗户清楚。所在地区不开放就先停下。\n\n第四步，换到手机上\n\n从可信应用商店核对发布者，下载App。网页已经办完注册，手机上直接点登录。开通通行密钥，再按安全中心的提示添加谷歌验证器。给两个平台的验证条目分别起个自己看得懂的名字，免得赶着输六位数的时候老点错。设置过程里的二维码和恢复资料，别发进聊天窗口。\n🍎 日本、韩国、新加坡、中国台湾的 Apple ID 所在商店各有上架范围。美国市场的 http://Binance.US 与国际版 Binance App 要分清，VPN 节点改变不了你的常住地。以后想买苹果礼品卡，也可以去币安数字商城找相同地区的商品，有货再比价格，礼品卡解决不了应用上架问题。\n\n最后做个小检查。关掉应用再重新打开，看看能不能找到安全中心和帮助入口。遇到翻译看不懂的提示，先把文字记下来。等以后真的需要申诉，至少知道应该去哪里找人。\n为什么第一次注册我常提这两家？两家在全球都有大量用户，主流币种交易深度和流动性通常更好，碰到异常登录能查设备、改验证方式、走风控申诉。小平台开屏奖励再显眼，要是想卖时没人接、提币时没人答复，就很耽误事。大平台也有托管风险，入门先学会保护账号。\n\n剩下的功能挑自己用得上的学。看美股的先认清币安股票服务和股票代币 bStocks 的持有权区别。欧易有以 USDT 作保证金的美股、港股永续合约，存在强平风险。想用U卡付海外软件会员，可以从币安或欧易合规获取稳定币，再选支持该币入金的支付产品。当地开放 OKX Card 的话，先查卡片能否用于 Gemini 订阅。\n\n出门去日本，在接入 PayPay 的指定店铺，符合条件的游客也能用 Binance Pay 扫码买东西。跨境汇款则要分开查 Wise 的加密交易限制、iFAST 的收款政策和 Neverless 的入金币种，不能直接把银行账号当成提币地址。\n\n五年返佣服务做下来，我一直觉得，让新手下次换手机还能自己登录，比替人把每一步都点完强得多。\n\n🔔 卡在第几步就告诉我第几步。留言、私信、站内信或Telegram电报都行，我长期在线，下载、认证、安全设置和返佣查询都能陪你理顺。",
+    "url": "https://x.com/kimberlyemin/status/2135709505510068238",
+    "permalink": "https://x.com/kimberlyemin/status/2135709505510068238",
+    "author": "kimberlyemin",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.binance.com/zh-CN/join?ref=D8866",
+     "https://www.bsmkweb.net/join?ref=D8866",
+     "https://www.mitxcqvwnhj.com/join/D8866",
+     "http://Binance.US"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135715210229092506": {
+   "date": "2026-12-23",
+   "summary": "GPU mining for AI inference on testnet; FLOP token TGE planned 2027 Q1, 25% at launch.",
+   "reason": "Testnet task-based airdrop with speculative future TGE (2027 Q1); no live token distribution now, snapshot time unknown.",
+   "project": "flop",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135715210229092506",
+    "title": "⚡ 显卡真能挖出空投了，Flop 测试网首批奖励已到账！\n\n首个奖励周期里，提供经验证 AI 推理的矿工已收到测试 FLOP 区块奖励和配套凭证。单张 Intel Gaudi 2 现在也能跑 Qwen",
+    "body": "⚡ 显卡真能挖出空投了，Flop 测试网首批奖励已到账！\n\n首个奖励周期里，提供经验证 AI 推理的矿工已收到测试 FLOP 区块奖励和配套凭证。单张 Intel Gaudi 2 现在也能跑 Qwen3-8B，8 张 B200 可部署 DeepSeek V4.1 Flash。\n\n参与：用 GPU 给 AI 智能体提供推理服务，按经验证的实际算力计分，测试币本身不值钱，凭证才是空投依据。\nTGE：创世分配计划 2027 年一季度，规则仍是草案。\n福利：矿工池 12 亿枚，创世时 25% 流通，剩下 75% 在主网赚多少解锁多少。\n截止：测试网进行中，最终快照时间未公布。\n\n#空投 #AI #GPU",
+    "url": "https://x.com/DAFEI_8888/status/2135715210229092506",
+    "permalink": "https://x.com/DAFEI_8888/status/2135715210229092506",
+    "author": "DAFEI_8888",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -7773,7 +7996,7 @@
   "million.com": {
    "status": "unclear",
    "evidence": "couldn't read million.com's terms — check manually",
-   "checked": "2026-12-17"
+   "checked": "2026-12-23"
   },
   "wpewehx.site": {
    "status": "unclear",
@@ -7902,8 +8125,8 @@
   },
   "popdex.xyz": {
    "status": "unclear",
-   "evidence": "Excerpts contain only marketing copy about trading features and rewards; no geographic restrictions or eligibility information provided. (popdex.xyz)",
-   "checked": "2026-12-18"
+   "evidence": "Excerpts contain only marketing copy about trading features and rewards; no geographic availability or restrictions mentioned. (popdex.xyz)",
+   "checked": "2026-12-23"
   },
   "orangex.com": {
    "status": "unclear",
@@ -7978,6 +8201,11 @@
   "badgerbtc.com": {
    "status": "unclear",
    "evidence": "couldn't read badgerbtc.com's terms — check manually",
+   "checked": "2026-12-23"
+  },
+  "denshin.io": {
+   "status": "unclear",
+   "evidence": "Eligibility section states age requirement and 'lawful in your jurisdiction' but does not name Nigeria or specify geographic restrictions. (denshin.io)",
    "checked": "2026-12-23"
   }
  },
