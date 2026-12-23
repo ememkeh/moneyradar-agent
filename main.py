@@ -36,6 +36,7 @@ from ai_verify import classify_many, is_same_campaign
 import feedback
 import link_check
 import eligibility
+import remit_promos
 from telegram_alert import send_alert, send_summary, send_text
 import ai_verify
 
@@ -318,6 +319,30 @@ def run_scan():
 
     all_posts = reddit_posts + x_posts + telegram_posts
     new_alerts = 0
+
+    # ── UK/US remittance transfer promos, read from the apps' own pages ──
+    # (every few hours; doesn't need X, so it works even while X is down)
+    if getattr(config, "REMIT_PROMOS_ENABLED", True) and remit_promos.due(fb):
+        first = not fb.get("remit", {}).get("seeded")
+        try:
+            promos = remit_promos.check(fb)
+        except Exception as e:      # never let this stop the rest of the scan
+            print(f"[remit] promo page check failed: {e}")
+            promos = []
+        if first and fb.get("remit", {}).get("seeded"):
+            n = fb["remit"].get("seed_count", 0)
+            send_text("TRANSFER PROMO WATCH IS ON\n\n"
+                      f"{n} UK/US transfer promo(s) are live on the apps' own pages right now. "
+                      "Send /promos to see the list. From now on, each NEW one gets its own "
+                      "alert, labelled TRANSFER PROMO (UK/US).")
+        for o in promos:
+            project = re.sub(r"[^a-z0-9]", "", o["app"].lower())
+            if project in fb["muted"]:
+                continue
+            _record_campaign(seen_ids, project, f"[{o.get('region')}] {o.get('offer')} code {o.get('code') or '-'}")
+            print(f"✅ TRANSFER PROMO: {o['app']} — {o.get('offer')} ({o.get('code') or 'no code'})")
+            send_text(remit_promos.alert_text(o))
+            new_alerts += 1
     held_back = []
     today_str = date.today().isoformat()
 
@@ -432,8 +457,15 @@ def run_scan():
                 print(f"🚫 BLOCKED (risky link, BLOCK_DANGER on): {post['title'][:60]}")
                 continue
 
+        # UK/US transfer promos: the one exception to the Nigeria rule — no
+        # Nigeria check, never hidden, labelled clearly instead
+        if verdict.get("remit") and getattr(config, "REMIT_PROMOS_ENABLED", True):
+            post["remit"] = True
+            post["eligibility"] = {"status": "remit", "line":
+                "WHO CAN USE IT: UK/US senders (transfer promo) — Nigeria eligibility not checked"}
+            print(f"💸 transfer promo (UK/US) — Nigeria check skipped")
         # Nigeria eligibility (free checks first; one tiny AI call only if terms were found)
-        if getattr(config, "ELIGIBILITY_CHECK", True):
+        elif getattr(config, "ELIGIBILITY_CHECK", True):
             try:
                 elig = eligibility.check(post, fb["elig_cache"])
             except Exception as e:      # never let this stop an alert

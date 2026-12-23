@@ -68,6 +68,8 @@ def send_alert(post, matched_amount, reply_markup=None):
         return False
 
     header = TIER_HEADERS.get(post.get("tier"), "💰 NEW OPPORTUNITY")
+    if post.get("remit"):
+        header = "TRANSFER PROMO (UK/US)"   # remittance promo code, not withdrawable cash
     report = post.get("link_report") or {}
     if report.get("level") == "danger":
         header = "🚨 WARNING: RISKY LINK — likely scam, check before you share\n" + header
@@ -75,7 +77,9 @@ def send_alert(post, matched_amount, reply_markup=None):
     lines = [header, _source_line(post)]
     # Only cash offers show 💵 — for airdrops/points the number found is often a
     # prize pool or a trading requirement ("trade 500 USDT"), not your reward.
-    if matched_amount and post.get("tier", "cash") == "cash":
+    # (transfer promos skip it: the biggest number there is often the minimum
+    #  send, not the discount — the summary states the discount)
+    if matched_amount and post.get("tier", "cash") == "cash" and not post.get("remit"):
         lines.append(f"Reward: {matched_amount}")
 
     summary = (post.get("summary_en") or "").strip()

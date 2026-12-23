@@ -60,6 +60,10 @@ X_SEARCH_QUERIES = [
     f'(naira OR ngn) ("sign up" OR "welcome bonus" OR bonus OR cashback OR "earn") (app OR withdraw OR bank) {_X_EXCLUDE}',
     f'(nigeria OR nigerians OR naija) ("free money" OR "earn money" OR "get paid" OR "instant payment") (app OR "sign up" OR referral) {_X_EXCLUDE}',
     f'("withdraw to your bank" OR "withdraw to bank" OR "free airtime" OR "free data") (app OR "sign up" OR referral OR earn) {_X_EXCLUDE}',
+    # remittance / transfer promo codes for UK or US senders (Ria, Sendwave, LemFi,
+    # Remitly, WorldRemit, Taptap Send...) — not withdrawable, but "send £30, they get £50"
+    f'("promo code" OR "discount code" OR "referral code" OR "use code") ("first transfer" OR "off your transfer" OR "money transfer" OR remittance) (ria OR sendwave OR lemfi OR remitly OR worldremit OR taptap OR "western union" OR xoom OR afriex OR moneygram OR paysend OR transfergo OR "xe money") {_X_EXCLUDE}',
+    f'("£10 off" OR "£15 off" OR "£20 off" OR "$10 off" OR "$15 off" OR "$20 off" OR "£20 bonus" OR "$20 bonus" OR "free transfer") ("first transfer" OR "send money" OR remittance) {_X_EXCLUDE}',
 ]
 
 # Chinese — needs the updated x_scanner.py (uses lang:zh). Not used until then.
@@ -145,6 +149,10 @@ OPPORTUNITY_KEYWORDS = [
     "use code", "instant withdrawal", "withdraw instantly", "instant payment",
     "claim your free", "free bonus", "bonus", "free airtime", "free data",
     "earn ₦", "get ₦", "free ₦",
+    # remittance transfer promos (UK/US senders)
+    "discount code", "transfer code", "voucher code", "first transfer",
+    "off your first transfer", "off your transfer", "transfer bonus", "welcome offer",
+    "£10 off", "£15 off", "£20 off", "$10 off", "$15 off", "$20 off",
     # chinese
     "邀请", "返佣", "注册奖励", "新用户", "新人", "福利", "奖励", "领取",
     # korean
@@ -185,6 +193,12 @@ CATEGORY_KEYWORDS = [
     "₦", "ngn", "opay", "palmpay", "moniepoint", "kuda", "paga", "chipper",
     "fairmoney", "piggyvest", "cowrywise", "risevest", "geegpay", "raenest",
     "cleva", "airtime", "bank transfer",
+    # remittance / money-transfer apps (transfer promo codes for UK/US senders)
+    "ria", "ria money transfer", "sendwave", "lemfi", "remitly", "worldremit",
+    "taptap send", "taptapsend", "western union", "xoom", "afriex", "moneygram",
+    "paysend", "transfergo", "xe money transfer", "nala", "zepz", "boss money",
+    "small world", "wise",
+
     # chinese
     "币", "钱包", "交易所", "链上", "加密", "web3",
     # korean
@@ -296,3 +310,39 @@ HIDE_NOT_ELIGIBLE = False
 # 🔴 lookalike or brand-new claim site). False = 🔴 alerts still come through
 # with a 🚨 warning so you decide. True = 🔴 alerts are dropped entirely.
 BLOCK_DANGER = False
+
+
+# ── REMITTANCE TRANSFER PROMOS (UK / US senders) ──
+# Promo codes, referral codes and first-transfer bonuses on money-transfer apps
+# (Ria, WorldRemit, LemFi, Taptap Send, Xe ...) that UK or US senders can use:
+# "send £30, they receive £50". Not withdrawable cash, so they're the one
+# exception to the Nigeria rule — they alert even if Nigerians can't sign up.
+# Alerts are labelled "TRANSFER PROMO (UK/US)". Same rules as everything else:
+# one alert per offer, no same-day reshare.
+REMIT_PROMOS_ENABLED = True
+
+# Besides X/Telegram posts, the apps' own promo pages are read directly every
+# few hours. The AI only runs when a page's offer text changes, so it's cheap.
+# A page that can't be read is just skipped (shown in /promos).
+REMIT_CHECK_EVERY_HOURS = 6
+# Fee-free / better-rate offers have no cash value — False = only alert offers
+# that knock money off or add money (£X off, $X bonus, credit, voucher, top-up).
+REMIT_INCLUDE_FEE_WAIVERS = False
+
+# "official" = the app's own site. "deal site" = a third-party offers site,
+# shown as such in the alert (less reliable — check in the app).
+REMIT_PROMO_PAGES = [
+    {"app": "Ria", "region": "US", "kind": "official", "url": "https://www.riamoneytransfer.com/en-us/promo/"},
+    {"app": "Ria", "region": "UK", "kind": "official", "url": "https://www.riamoneytransfer.com/en-gb/promo/"},
+    {"app": "WorldRemit", "region": "UK", "kind": "official", "url": "https://www.worldremit.com/en/promo-codes"},
+    {"app": "WorldRemit", "region": "US", "kind": "official", "url": "https://www.worldremit.com/en-us/faq/refer-a-friend"},
+    {"app": "WorldRemit", "region": "UK", "kind": "official", "url": "https://www.worldremit.com/en-gb/faq/refer-a-friend"},
+    {"app": "Xe", "region": "UK/US", "kind": "official", "url": "https://www.xe.com/en-gb/promo/"},
+    {"app": "LemFi", "region": "UK", "kind": "official", "url": "https://lemfi.com/en-gb/promotions"},
+    {"app": "LemFi", "region": "US", "kind": "official", "url": "https://lemfi.com/en-us/promotions"},
+    {"app": "BOSS Money", "region": "US", "kind": "official", "url": "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes"},
+    {"app": "LemFi", "region": "UK", "kind": "deal site", "url": "https://scrimpr.co.uk/offers/lemfi/"},
+    {"app": "Taptap Send", "region": "UK", "kind": "deal site", "url": "https://scrimpr.co.uk/offers/taptap-send/"},
+    {"app": "WorldRemit", "region": "UK", "kind": "deal site", "url": "https://scrimpr.co.uk/offers/worldremit/"},
+    {"app": "Taptap Send", "region": "UK", "kind": "deal site", "url": "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes"},
+]

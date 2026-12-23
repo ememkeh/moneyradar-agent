@@ -246,10 +246,11 @@ COMMANDS = [
     ("unwatch", "stop watching an account, e.g. /unwatch @name"),
     ("nearmiss", "send the near-miss digest at the next run"),
     ("catchup", "rescan the last 6 hours at the next run"),
+    ("promos", "list the UK/US transfer promo codes live right now"),
     ("undo", "undo your last button tap or command"),
     ("help", "show all commands"),
 ]
-COMMANDS_VERSION = 6
+COMMANDS_VERSION = 7
 
 
 def _remember(data, entry):
@@ -427,6 +428,9 @@ def _run_command(data, text):
         data["force_catchup"] = True
         return ("CATCH-UP: rescanning the last 6 hours now. Repeats you were already "
                 "sent are skipped automatically.")
+    if cmd == "promos":
+        import remit_promos
+        return remit_promos.list_text(data)
     if cmd == "undo":
         return "Undo: " + _undo(data)
     return "unknown command. /help shows what I can do."

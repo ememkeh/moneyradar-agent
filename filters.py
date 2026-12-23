@@ -49,6 +49,14 @@ USD_PATTERN = re.compile(
     re.IGNORECASE,
 )
 
+# Matches: £20, GBP 20, 20 pounds, €10, EUR 10, 10 euros — UK/EU transfer
+# promos ("£20 off your first transfer") are quoted in these
+GBP_EUR_PATTERN = re.compile(
+    r'(?:£|€|\bgbp|\beur)\s*' + _NUM +
+    r'|' + _NUM + r'\s*(?:gbp\b|pounds?\b|eur\b|euros?\b|£|€)',
+    re.IGNORECASE,
+)
+
 # Matches: ₩1500, 1,500원, 5만원 (= 50,000)
 KRW_PATTERN = re.compile(r'₩\s*' + _NUM + r'|' + _NUM + r'\s*원')
 KRW_MAN_PATTERN = re.compile(r'(\d+(?:\.\d+)?)\s*만\s*원')
@@ -172,6 +180,10 @@ def meets_currency_threshold(text):
         return True, f"${usd_amount:,.2f}"
     if krw_amount is not None and krw_amount >= MIN_KRW:
         return True, f"₩{krw_amount:,.0f}"
+    gbp_eur = _extract_amount(GBP_EUR_PATTERN, text)
+    if gbp_eur is not None and gbp_eur >= MIN_USD:
+        sym = "£" if re.search(r'£|\bgbp|pounds?\b', text, re.I) else "€"
+        return True, f"{sym}{gbp_eur:,.2f}"
 
     sats = _extract_amount(SATS_PATTERN, text)
     if sats is not None and sats >= SATS_PER_USD * MIN_USD:

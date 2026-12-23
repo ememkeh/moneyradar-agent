@@ -84,6 +84,19 @@ if rejected.
 Learn-and-earn offers (watch lessons, get $X of a token) and brand giveaways \
 ("we'll send you 5,000 sats", "first come, first served") are "cash".
 
+REMITTANCE TRANSFER PROMOS are wanted and count as "cash": a money-transfer / \
+remittance app (Ria, Sendwave, LemFi, Remitly, WorldRemit, Taptap Send, Western \
+Union, Xoom, Afriex, MoneyGram, Paysend, TransferGo, Xe, NALA, BOSS Money and \
+similar) giving a promo code, discount code, referral code or first-transfer bonus \
+that knocks money off or adds money to a transfer ("£20 off your first transfer", \
+"use code X, send $80 and they receive $100", "$10 credit on your first send"). \
+They are not withdrawable and are usually only for UK or US senders — that is \
+fine: NEVER reject them for region or because Nigerians can't use them. Set \
+"remit": true for these, and start summary_en with the sender region in brackets, \
+e.g. "[UK senders] Ria: code ABC gives £20 off a first transfer of £50+". Only a \
+fee waiver or "better exchange rate" with no money amount is NOT cash — reject it \
+(close: true). "remit" is false for everything else.
+
 summary_en: one English line, max 25 words — what it is, the reward, the main steps. \
 If the offer is limited to certain countries (stated, or a well-known US/EU-only \
 app like Robinhood), start with the region in brackets, e.g. "[US/EU only]" or \
@@ -100,7 +113,7 @@ summary_en and project. Always false when verified is true.
 Respond with ONLY a JSON object, nothing else:
 {"verified": true or false, "tier": "cash" | "airdrop" | "points" | "none", \
 "reason": "one short sentence", "project": "name", "summary_en": "one line", \
-"close": true or false}"""
+"close": true or false, "remit": true or false}"""
 
 _CHANCE_ALLOWED = """ — EXCEPTION: free in-app credit (from signup or \
 referrals, no deposit needed) that the user can turn into withdrawable cash counts \
@@ -121,6 +134,11 @@ if getattr(config, "SKIP_QUEST_PLATFORMS", True):
         1,
     )
 
+if not getattr(config, "REMIT_PROMOS_ENABLED", True):
+    _a = SYSTEM_PROMPT.index("REMITTANCE TRANSFER PROMOS")
+    _b = SYSTEM_PROMPT.index('"remit" is false for everything else.') + len('"remit" is false for everything else.')
+    SYSTEM_PROMPT = SYSTEM_PROMPT[:_a] + SYSTEM_PROMPT[_b:]
+
 _RESPOND_SINGLE = SYSTEM_PROMPT[SYSTEM_PROMPT.index("Respond with ONLY a JSON object"):]
 _PROMPT_CORE = SYSTEM_PROMPT[:SYSTEM_PROMPT.index("Respond with ONLY a JSON object")]
 
@@ -129,7 +147,7 @@ Judge each one on its own. Respond with ONLY a JSON array, one object per post, 
 in the same order, nothing else:
 [{"n": 1, "verified": true or false, "tier": "cash" | "airdrop" | "points" | "none", \
 "reason": "one short sentence", "project": "name", "summary_en": "one line", \
-"close": true or false}, ...]"""
+"close": true or false, "remit": true or false}, ...]"""
 
 
 # ── OWNER FEEDBACK (from 👍 / 👎 taps on alerts, set by feedback.py) ──
@@ -223,8 +241,9 @@ def _clean_verdict(verdict, tier_hint):
 
     close = bool(verdict.get("close", False)) and not verified
     guess = tier if tier in VALID_TIERS else (tier_hint if tier_hint in VALID_TIERS else "cash")
+    remit = bool(verdict.get("remit", False)) and (verified or close)
     return {"verified": verified, "tier": tier, "reason": reason, "summary_en": summary,
-            "project": project, "close": close, "tier_guess": guess}
+            "project": project, "close": close, "tier_guess": guess, "remit": remit}
 
 
 BATCH_SIZE = 10
