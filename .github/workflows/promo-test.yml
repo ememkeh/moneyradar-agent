@@ -1,0 +1,31 @@
+name: Transfer promo test
+
+# Manual test of the UK/US transfer promo watcher. Saves nothing.
+#   dry-run   = read the promo pages + check sample posts, print the results
+#   send-test = the same, then send ONE Telegram alert marked TEST
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry-run or send-test"
+        default: "dry-run"
+        required: true
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Run promo test
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODE: ${{ github.event.inputs.mode }}
+        run: |
+          if [ "$MODE" = "send-test" ]; then python remit_promos.py --send-test; else python remit_promos.py --dry-run; fi
