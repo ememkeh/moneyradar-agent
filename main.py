@@ -264,6 +264,9 @@ def run_scan():
     full_every = getattr(config, "FULL_SWEEP_EVERY_MINUTES", 120) * 60
     # 10-min slack so GitHub's cron delays don't push a sweep back a whole slot
     full_sweep = last_full is None or now_ts - last_full >= full_every - 600
+    if os.getenv("FORCE_FULL", "").lower() == "true":
+        print("🔁 manual run asked for a full sweep")
+        full_sweep = True
     forced = bool(fb.get("force_catchup"))
     if forced:
         # /catchup: full sweep of the last 6h, whatever the bookmarks say

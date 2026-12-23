@@ -4,7 +4,12 @@ on:
   # Runs are started every 30 min by cron-job.org (reliable). GitHub's own
   # schedule was removed: it dropped most runs, and the odd one it did start
   # overlapped a cron-job.org run and crashed saving seen_posts.json.
-  workflow_dispatch: {}  # cron-job.org uses this; you can also run it by hand
+  workflow_dispatch:  # cron-job.org uses this; you can also run it by hand
+    inputs:
+      full_sweep:
+        description: "Force a full keyword sweep now"
+        type: boolean
+        default: false
 
 permissions:
   contents: write  # needed so the workflow can commit the updated seen_posts.json back to the repo
@@ -39,6 +44,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TWITTERAPI_IO_KEY: ${{ secrets.TWITTERAPI_IO_KEY }}
           BLIPBIRD_KEY: ${{ secrets.BLIPBIRD_KEY }}
+          FORCE_FULL: ${{ inputs.full_sweep }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python main.py
 
