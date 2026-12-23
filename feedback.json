@@ -1,27 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126392657681301639": {
-   "author": "Henry_Lucas01",
-   "source": "x",
-   "project": "paripesa",
-   "summary": "Deposit ₦2k minimum to earn ₦230,000 welcome bonus on PariPesa.",
-   "date": "2026-11-27"
-  },
-  "x_2126381986520736000": {
-   "author": "CoinListingBot",
-   "source": "x",
-   "project": "gateweb3",
-   "summary": "$USDD airdrop: complete tasks to share 500 $USDD. Campaign until Dec 4.",
-   "date": "2026-11-27"
-  },
-  "x_2126540589143412757": {
-   "author": "kucoincom",
-   "source": "x",
-   "project": "kucoin",
-   "summary": "KuCoin Crypto Loans: take a loan, earn up to 20 USDT interest rebate + share 3,000 USDT rewards + 500 USDT referral pool; ends Dec 1.",
-   "date": "2026-11-28"
-  },
   "x_2126514081045881078": {
    "author": "mjjwiki",
    "source": "x",
@@ -2807,6 +2786,27 @@
    "project": "myera",
    "summary": "MyEra: 800 $ERA free redeem code, no deposit needed, first come first served.",
    "date": "2026-12-23"
+  },
+  "x_2135829141316587573": {
+   "author": "OGCrypto123",
+   "source": "x",
+   "project": "xoxdex",
+   "summary": "XOX'MAS: new users get 10 USDT trial fund + 5 USDT voucher + 20% deposit bonus (1000+ USDT); live to Jan 31.",
+   "date": "2026-12-23"
+  },
+  "x_2135834268404252901": {
+   "author": "eduardodspio",
+   "source": "x",
+   "project": "etherfi",
+   "summary": "ether.fi Cash card: $40 gift code (JOLLYWEQH8UZD) for new members; deposit + spend $40 to unlock; valid until Jan 8.",
+   "date": "2026-12-23"
+  },
+  "x_2135844973836669194": {
+   "author": "Omodenwumi1",
+   "source": "x",
+   "project": "remitly",
+   "summary": "Remitly: code AMB243D gives $20 off first transfer.",
+   "date": "2026-12-23"
   }
  },
  "likes": [
@@ -2861,7 +2861,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 2.418361
+  "2026-12": 2.447422
  },
  "stats": {
   "2026-11-26": {
@@ -3054,11 +3054,11 @@
    "tweets": 0
   },
   "2026-12-23": {
-   "alerts": 36,
-   "scanned": 1145,
-   "runs": 39,
-   "ai": 0.417433,
-   "tweets": 569
+   "alerts": 39,
+   "scanned": 1239,
+   "runs": 40,
+   "ai": 0.446494,
+   "tweets": 622
   }
  },
  "history": [
@@ -4016,6 +4016,10 @@
    "checked": "2026-12-23"
   },
   "atoshi.org": {
+   "created": null,
+   "checked": "2026-12-23"
+  },
+  "xox.exchange": {
    "created": null,
    "checked": "2026-12-23"
   }
@@ -6301,6 +6305,24 @@
    "down": 0,
    "alerts": 1,
    "last": "2026-12-23"
+  },
+  "ogcrypto123": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "eduardodspio": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "omodenwumi1": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
   }
  },
  "watched": [],
@@ -7801,6 +7823,144 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2135849367512948940": {
+   "date": "2026-12-23",
+   "summary": "🎄🚨 SAYLESS EMPIRE 🤝 POLYMARKET! 👑💙\n\nHAPPY POLYDAYS! 🎁\n\n💰 NEW USERS: GET UP TO $70 IN BONUSES!\n\n✅ Dep",
+   "reason": "Requires deposit and 7 days of trading; deposit-based conditional bonus, not guaranteed cash.",
+   "project": "polymarket",
+   "tier": "cash",
+   "amount": "$70.00",
+   "post": {
+    "id": "x_2135849367512948940",
+    "title": "🎄🚨 SAYLESS EMPIRE 🤝 POLYMARKET! 👑💙\n\nHAPPY POLYDAYS! 🎁\n\n💰 NEW USERS: GET UP TO $70 IN BONUSES!\n\n✅ Dep",
+    "body": "🎄🚨 SAYLESS EMPIRE 🤝 POLYMARKET! 👑💙\n\nHAPPY POLYDAYS! 🎁\n\n💰 NEW USERS: GET UP TO $70 IN BONUSES!\n\n✅ Deposit $10\n✅ Trade $10+ daily for 7 days\n✅ Earn a $10 bonus each day!\n\n👑 USE CODE: SAYLESS\n\n🎁 Already trading? You get 7 days of bonuses too!\n🔗https://polymarket-app.onelink.me/S8ac/aukfinay",
+    "url": "https://x.com/sayy_les/status/2135849367512948940",
+    "permalink": "https://x.com/sayy_les/status/2135849367512948940",
+    "author": "sayy_les",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://polymarket-app.onelink.me/S8ac/aukfinay"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135823132078313518": {
+   "date": "2026-12-23",
+   "summary": "I think the hardest part of opening a Reroll pack might actually be deciding what to do after the re",
+   "reason": "Personal KOL farming update with referral link; no official campaign details or concrete reward amount.",
+   "project": "reroll",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135823132078313518",
+    "title": "I think the hardest part of opening a Reroll pack might actually be deciding what to do after the re",
+    "body": "I think the hardest part of opening a Reroll pack might actually be deciding what to do after the reveal \n\n@rerollgg has introduced HyperEVM Packs, where opening a Crypto or RWA pack gives you a leveraged long or short position on Hyperliquid.\n\nNow imagine getting your pull and having to choose between holding it and cashing out.\n\nYou can also send your pull into Portfolio for a chance to compete for the jackpot.\nDefinitely an interesting twist to the usual pack-opening experience.\n\nNew users get 10% extra base $REROLL airdrop points when they register through my link.\nI may also earn a commission from referrals.\n🔗 http://reroll.gg/?r=ayolayo_onchain",
+    "url": "https://x.com/ayolayo_onchain/status/2135823132078313518",
+    "permalink": "https://x.com/ayolayo_onchain/status/2135823132078313518",
+    "author": "ayolayo_onchain",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://reroll.gg/?r=ayolayo_onchain"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135821241387032962": {
+   "date": "2026-12-23",
+   "summary": "Every runner starts as a launch nobody took seriously.\n\nClaim up to $100 deposit bonus if eligible o",
+   "reason": "Vague offer with no stated reward amount or clear eligibility; 'up to $100' is conditional and unclear.",
+   "project": "pumpfun",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2135821241387032962",
+    "title": "Every runner starts as a launch nobody took seriously.\n\nClaim up to $100 deposit bonus if eligible o",
+    "body": "Every runner starts as a launch nobody took seriously.\n\nClaim up to $100 deposit bonus if eligible on Pump fun!\n• Join: https://pump.fun/u/OGPeach\n• Code: OGPeach\n\n#Crypto #PumpFun #SolanaMemecoins #Degen",
+    "url": "https://x.com/Honeybunn030/status/2135821241387032962",
+    "permalink": "https://x.com/Honeybunn030/status/2135821241387032962",
+    "author": "Honeybunn030",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://pump.fun/u/OGPeach"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135850436641038829": {
+   "date": "2026-12-23",
+   "summary": "Christmas came early 🎅\n\nPolymarket has a new user offer: Play $10 Get $25.\n\nNBA & NFL Christmas Day ",
+   "reason": "Requires deposit/play of $10 to unlock $25 bonus; deposit-conditional, not guaranteed cash.",
+   "project": "polymarket",
+   "tier": "cash",
+   "amount": "$25.00",
+   "post": {
+    "id": "x_2135850436641038829",
+    "title": "Christmas came early 🎅\n\nPolymarket has a new user offer: Play $10 Get $25.\n\nNBA & NFL Christmas Day ",
+    "body": "Christmas came early 🎅\n\nPolymarket has a new user offer: Play $10 Get $25.\n\nNBA & NFL Christmas Day games are almost here…\n\nUnlock this with code KOOGA ⬇️\n\nhttps://app.polymarket.us/S8ac/KOOGA",
+    "url": "https://x.com/koogaplays/status/2135850436641038829",
+    "permalink": "https://x.com/koogaplays/status/2135850436641038829",
+    "author": "koogaplays",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://app.polymarket.us/S8ac/KOOGA"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135834076133372273": {
+   "date": "2026-12-23",
+   "summary": "🪂 Free Points To $XCR → Xcroll Season 1 Is Live\n\n@xcroll_official Season 1 is live, and you can earn",
+   "reason": "Points with no stated conversion rate to $XCR; speculative future airdrop, not instant conversion.",
+   "project": "xcroll",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135834076133372273",
+    "title": "🪂 Free Points To $XCR → Xcroll Season 1 Is Live\n\n@xcroll_official Season 1 is live, and you can earn",
+    "body": "🪂 Free Points To $XCR → Xcroll Season 1 Is Live\n\n@xcroll_official Season 1 is live, and you can earn points that will convert to $XCR.\n\n⇨ Cost: $0 FREE\n⇨ Reward: Points Convertible To $XCR\n⇨ Season 1 Ends: Jan 4, 2027\n\n🔗https://xcroll.ai/quests\n\n🔻Joining Full Guide:\n\n» Open the link\n» Login with your Google account\n» Connect your X account\n» Complete all tasks\n» Check in daily\n» Done\n\n→ Important:\nSeason 1 ends on Jan 4, 2027. Daily check-in is important, because missing days means missing points.\n\nFree points today can become real $XCR later. I am not leaving this one unfinished.\n\nHave you started Xcroll Season 1, or are you still sleeping on it?\n\n#Xcroll #XCR #Airdrop",
+    "url": "https://x.com/income360pro/status/2135834076133372273",
+    "permalink": "https://x.com/income360pro/status/2135834076133372273",
+    "author": "income360pro",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://xcroll.ai/quests"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135826307401318703": {
+   "date": "2026-12-23",
+   "summary": "Share 2 BTC in prizes!\nComplete simple tasks and claim up to $330 in BTC\n\n✅ Task 1: Net deposit $50 ",
+   "reason": "Requires net deposit of $50+ and volume thresholds; deposit-conditional bonuses, not guaranteed cash.",
+   "project": "zoomex",
+   "tier": "cash",
+   "amount": "$120,000.00",
+   "post": {
+    "id": "x_2135826307401318703",
+    "title": "Share 2 BTC in prizes!\nComplete simple tasks and claim up to $330 in BTC\n\n✅ Task 1: Net deposit $50 ",
+    "body": "Share 2 BTC in prizes!\nComplete simple tasks and claim up to $330 in BTC\n\n✅ Task 1: Net deposit $50 → Get $10 BTC \n✅ Task 2: Net deposit $150 + $10K futures volume → Get $30 BTC \n🎁 Task 3: Futures volume ≥ $120K → Share a 1 BTC pool (up to $300)\n\n📅 Dec 9, 2026 – Jan 10, 2027 10:00 UTC \nOpen to all users — new and experienced traders\n\n👉 Register & join now http://i.zoomex.com/1eabCU5b \n\n#ZOOMEX #Airdrop",
+    "url": "https://x.com/ZoomexAfrica/status/2135826307401318703",
+    "permalink": "https://x.com/ZoomexAfrica/status/2135826307401318703",
+    "author": "ZoomexAfrica",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://i.zoomex.com/1eabCU5b"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -8755,6 +8915,16 @@
   "atoshi.org": {
    "status": "unclear",
    "evidence": "couldn't read atoshi.org's terms — check manually",
+   "checked": "2026-12-23"
+  },
+  "xox.exchange": {
+   "status": "unclear",
+   "evidence": "Excerpts contain only FAQ sections about referral commissions; no country eligibility or restrictions mentioned. (xox.exchange)",
+   "checked": "2026-12-23"
+  },
+  "ether.fi": {
+   "status": "unclear",
+   "evidence": "couldn't read ether.fi's terms — check manually",
    "checked": "2026-12-23"
   }
  },
