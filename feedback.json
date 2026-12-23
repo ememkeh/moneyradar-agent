@@ -3056,7 +3056,7 @@
   "2026-12-23": {
    "alerts": 35,
    "scanned": 1045,
-   "runs": 34,
+   "runs": 35,
    "ai": 0.397646,
    "tweets": 510
   }
@@ -7381,7 +7381,7 @@
      "https://app.popdex.xyz/tools/app-launch?referralCode=POPDEXYZ"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2135753385022304623": {
@@ -7402,7 +7402,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2135747719230538203": {
@@ -7426,7 +7426,7 @@
      "https://terminal.tradewiz.ai"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2135747707356795336": {
@@ -7449,7 +7449,7 @@
      "https://points.primuslabs.xyz/?ref=kaito-z4kvwr&kaito_click_id=k4HX9QaDjx4hhcnzA4vN1_2p"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2135738153604653352": {
@@ -7470,7 +7470,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2135760128620331228": {
@@ -7496,7 +7496,7 @@
      "https://kamino.com/borrow/reserve/5wJeMrUYECGq41fxRESKALVcHnNX26TAWy4W98yULsua/UvXjBuC7YZYaGB9Rn1PpBD1GySmjzunXgE8Zev9ua8d"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2135755527699525966": {
@@ -7519,7 +7519,7 @@
      "https://app.atoma.fi/?ref=LOGIN"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2135783575505321988": {
@@ -7542,7 +7542,7 @@
      "https://mykin.id/@Robinhoodo"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2135787665622778315": {
@@ -7565,7 +7565,7 @@
      "https://t.me/OGClubappbot"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2135778742417186943": {
@@ -7588,7 +7588,7 @@
      "https://mykin.id/@ferru"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2135786257389060201": {
@@ -7609,7 +7609,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2135779064556269627": {
@@ -7632,7 +7632,7 @@
      "https://app.riverai.inc/airdrop"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2135773238676300278": {
@@ -7656,7 +7656,7 @@
      "https://vperp.io），右上角连钱包或邮箱登录；"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2135785580973977935": {
@@ -7679,7 +7679,7 @@
      "https://x.com/i/article/2135784649427398656"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2135763106101862809": {
@@ -7702,12 +7702,12 @@
      "https://self.xyz/cpa"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-12-22",
+ "digest_sent": "2026-12-23",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
