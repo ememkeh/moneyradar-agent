@@ -345,8 +345,5 @@ REMIT_PROMO_PAGES = [
     {"app": "Xe", "region": "UK/US", "kind": "official", "url": "https://www.xe.com/en-gb/promo/"},
     {"app": "LemFi", "region": "US", "kind": "official", "url": "https://lemfi.com/en-us/promotions"},
     {"app": "BOSS Money", "region": "US", "kind": "official", "url": "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes"},
-    {"app": "LemFi", "region": "UK", "kind": "deal site", "url": "https://scrimpr.co.uk/offers/lemfi/"},
-    {"app": "Taptap Send", "region": "UK", "kind": "deal site", "url": "https://scrimpr.co.uk/offers/taptap-send/"},
-    {"app": "WorldRemit", "region": "UK", "kind": "deal site", "url": "https://scrimpr.co.uk/offers/worldremit/"},
     {"app": "Taptap Send", "region": "UK", "kind": "deal site", "url": "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes"},
 ]
