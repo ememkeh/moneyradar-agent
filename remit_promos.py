@@ -57,8 +57,11 @@ def _text(html):
     html = re.sub(r"(?is)<(script|style|noscript|svg)[^>]*>.*?</\1>", " ", html)
     html = re.sub(r"(?s)<[^>]+>", " ", html)
     for b in blobs:
-        strings = re.findall(r'"((?:[^"\\]|\\.){25,})"', b)
-        html += " " + " ".join(s.encode().decode("unicode_escape", "ignore") for s in strings)
+        for raw in re.findall(r'"((?:[^"\\]|\\.){25,})"', b):
+            try:
+                html += " " + json.loads('"' + raw + '"')
+            except ValueError:
+                html += " " + raw
     html = re.sub(r"&nbsp;|&#160;", " ", html)
     html = re.sub(r"&amp;", "&", html)
     html = re.sub(r"&pound;", "£", html)
@@ -66,8 +69,30 @@ def _text(html):
     return re.sub(r"\s+", " ", html).strip()
 
 
+READER = "https://r.jina.ai/"   # free public page reader, used only when a site blocks GitHub's servers
+
+
 def fetch(url):
-    """Returns (text, status_note). text is '' when the page couldn't be read."""
+    """Returns (text, status_note). text is '' when the page couldn't be read.
+    Some sites (Ria, deals sites) refuse requests from GitHub's servers. Then the
+    page is read once more through a free public reader (REMIT_READER_FALLBACK)."""
+    text, note = _fetch_direct(url)
+    if text or not getattr(config, "REMIT_READER_FALLBACK", True):
+        return text, note
+    if not re.search(r"HTTP (403|404|429|503)|almost no text|error", note):
+        return text, note
+    try:
+        r = requests.get(READER + url, headers={"Accept": "text/plain", "X-Return-Format": "text"},
+                         timeout=40)
+        t = re.sub(r"\s+", " ", r.text or "").strip()
+        if r.status_code == 200 and len(t) > 300 and "404" not in t[:200]:
+            return t, "ok (via reader)"
+        return "", f"{note}; reader: HTTP {r.status_code}"
+    except Exception as e:
+        return "", f"{note}; reader error: {str(e)[:60]}"
+
+
+def _fetch_direct(url):
     try:
         r = requests.get(url, headers=HEADERS, timeout=20, allow_redirects=True, stream=True)
         if r.status_code != 200:
@@ -121,9 +146,10 @@ For each offer give:
   minimum  — minimum send, e.g. "£50", or ""
   ends     — end date as written, or ""
   how      — max 12 words: how to get it, e.g. "enter code at checkout", "use a friend's referral code"
+  for_new_user — true if the person SENDING the transfer gets the money (a new user, or anyone using the code); false if only the referrer gets it
 
 Respond with ONLY a JSON array (empty [] if nothing qualifies):
-[{{"code": "", "offer": "", "value": "", "who": "", "minimum": "", "ends": "", "how": ""}}]"""
+[{{"code": "", "offer": "", "value": "", "who": "", "minimum": "", "ends": "", "how": "", "for_new_user": true}}]"""
 
 
 def extract_offers(page, text):
@@ -152,11 +178,51 @@ def extract_offers(page, text):
         resp.raise_for_status()
         data = resp.json()
         ai_verify._track(data)
-        out = json.loads(ai_verify._strip_fences(data["content"][0]["text"]))
-        return [o for o in out if isinstance(o, dict) and o.get("offer")] if isinstance(out, list) else []
+        raw = ai_verify._strip_fences(data["content"][0]["text"])
+        start = raw.find("[")
+        out = json.JSONDecoder().raw_decode(raw[start:])[0] if start >= 0 else []
+        if not isinstance(out, list):
+            return []
+        keep = []
+        for o in out:
+            if not isinstance(o, dict) or not o.get("offer"):
+                continue
+            if str(o.get("for_new_user", True)).lower() in ("false", "no", "0"):
+                continue        # referrer-only reward — not something you can grab
+            if _ended(o.get("ends", "")):
+                continue        # the AI sometimes keeps expired ones; drop them here
+            keep.append(o)
+        return keep
     except Exception as e:
         print(f"[remit] offer read failed for {page['app']} ({page['url']}): {e}")
         return None
+
+
+_MONTHS = {m: i for i, m in enumerate(
+    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+
+
+def _ended(ends):
+    """True if an end date like 'July 31, 2026', '31 December 2026' or '12/31/26' is past."""
+    e = (ends or "").lower()
+    d = None
+    m = re.search(r"([a-z]{3})[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4})", e) or None
+    if m and m.group(1) in _MONTHS:
+        d = (int(m.group(3)), _MONTHS[m.group(1)], int(m.group(2)))
+    m2 = re.search(r"(\d{1,2})(?:st|nd|rd|th)?\s+([a-z]{3})[a-z]*\.?,?\s+(\d{4})", e)
+    if not d and m2 and m2.group(2) in _MONTHS:
+        d = (int(m2.group(3)), _MONTHS[m2.group(2)], int(m2.group(1)))
+    m3 = re.search(r"\b(\d{1,2})/(\d{1,2})/(\d{2,4})\b", e)
+    if not d and m3:
+        y = int(m3.group(3)); y = y + 2000 if y < 100 else y
+        a, b = int(m3.group(1)), int(m3.group(2))
+        d = (y, a, b) if a <= 12 else (y, b, a)     # US m/d first, else d/m
+    if not d:
+        return False
+    try:
+        return date(*d) < date.today()
+    except ValueError:
+        return False
 
 
 def _offer_key(page, o):

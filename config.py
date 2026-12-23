@@ -328,6 +328,9 @@ REMIT_CHECK_EVERY_HOURS = 6
 # Fee-free / better-rate offers have no cash value — False = only alert offers
 # that knock money off or add money (£X off, $X bonus, credit, voucher, top-up).
 REMIT_INCLUDE_FEE_WAIVERS = False
+# Some sites (Ria, deals sites) refuse GitHub's servers. True = read those pages
+# once more through r.jina.ai, a free public page reader (it only sees the URL).
+REMIT_READER_FALLBACK = True
 
 # "official" = the app's own site. "deal site" = a third-party offers site,
 # shown as such in the alert (less reliable — check in the app).
@@ -338,7 +341,6 @@ REMIT_PROMO_PAGES = [
     {"app": "WorldRemit", "region": "US", "kind": "official", "url": "https://www.worldremit.com/en-us/faq/refer-a-friend"},
     {"app": "WorldRemit", "region": "UK", "kind": "official", "url": "https://www.worldremit.com/en-gb/faq/refer-a-friend"},
     {"app": "Xe", "region": "UK/US", "kind": "official", "url": "https://www.xe.com/en-gb/promo/"},
-    {"app": "LemFi", "region": "UK", "kind": "official", "url": "https://lemfi.com/en-gb/promotions"},
     {"app": "LemFi", "region": "US", "kind": "official", "url": "https://lemfi.com/en-us/promotions"},
     {"app": "BOSS Money", "region": "US", "kind": "official", "url": "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes"},
     {"app": "LemFi", "region": "UK", "kind": "deal site", "url": "https://scrimpr.co.uk/offers/lemfi/"},
