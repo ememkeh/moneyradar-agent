@@ -14,7 +14,7 @@ To cut cost, remove queries in config.py or set X_LANGUAGES below to ["en"].
 Trade-off: this is NOT an official X partner. It's a data reseller. If X changes
 how it blocks scraping, this could stop working with no advance notice.
 
-Setup: sign up at https://twitterapi.io/dashboard, get an API key, set it as the
+Setup: sign up at https://www.twittrapi.com, get an API key, set it as the
 TWITTERAPI_IO_KEY environment variable (GitHub Actions secret), and keep
 X_ENABLED = True in config.py.
 """
@@ -27,7 +27,10 @@ import requests
 import config
 from config import X_SEARCH_QUERIES, X_ENABLED
 
-TWITTERAPI_IO_URL = "https://api.twitterapi.io/twitter/tweet/advanced_search"
+# TwitterAPI.io shut down on Dec 19, 2026. TwittrAPI accepts the same paths,
+# header (X-API-Key) and JSON, so only the host changed. Key stays in the
+# TWITTERAPI_IO_KEY secret.
+TWITTERAPI_IO_URL = os.getenv("X_API_URL", "https://api.twittrapi.com/twitter/tweet/advanced_search")
 
 # Which language sets to run. Remove "zh" or "ko" to switch them off.
 X_LANGUAGES = ["en", "zh", "ko"]
@@ -130,7 +133,7 @@ def scan_x(since_timestamp=None, watched=None, keywords=True, accounts_since=Non
                                 raise
                             time.sleep(4 * (attempt + 1))
                             continue
-                        if resp.status_code == 429 or resp.status_code >= 500:
+                        if resp.status_code in (409, 429) or resp.status_code >= 500:
                             if attempt < 2:
                                 print(f"[x_scanner] TwitterAPI busy (HTTP {resp.status_code}) — retrying")
                                 time.sleep(4 * (attempt + 1))

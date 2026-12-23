@@ -541,7 +541,7 @@ def run_scan():
         if warn_key not in seen_ids:
             if xs["credit_problem"]:
                 cause = ("Most likely your TwitterAPI.io credits ran out or the key stopped "
-                         "working. Check twitterapi.io/dashboard.")
+                         "working. Check your TwittrAPI balance at twittrapi.com.")
             else:
                 cause = ("TwitterAPI.io itself has been busy/down for the last 3 scans "
                          "(their side, you're not charged). Nothing to do — it should recover.")
