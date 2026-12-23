@@ -1,70 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126175430072012942": {
-   "author": "gzj12345678",
-   "source": "x",
-   "project": "orb",
-   "summary": "Complete testnet tasks to earn ORB Credits, share 20M ORB (2%) by point proportion; snapshot pre-mainnet.",
-   "date": "2026-11-27",
-   "voted": "down"
-  },
-  "x_2126326079040483653": {
-   "author": "cn_dgrid_ai",
-   "source": "x",
-   "project": "dgrid",
-   "summary": "Connect wallet to DGrid Staking page, stake to claim $DGAI airdrop (deadline 11/30 UTC).",
-   "date": "2026-11-27"
-  },
-  "x_2126286665522291178": {
-   "author": "card2dream",
-   "source": "x",
-   "project": "card2dream",
-   "summary": "Complete starter tasks (link account, first trade) to earn up to ₦10,000.",
-   "date": "2026-11-27"
-  },
-  "x_2126253975158882640": {
-   "author": "META_STARx",
-   "source": "x",
-   "project": "kucoin",
-   "summary": "KuCoin Learn & Earn: new users earn 2–12 VERITY (~$10–$63) via signup, KYC, quiz & trade.",
-   "date": "2026-11-27"
-  },
-  "x_2126228537594282144": {
-   "author": "iwk331",
-   "source": "x",
-   "project": "termix",
-   "summary": "Agent Trading Challenge: ≥20 USDT trade on 42 = 0.5 USDT + top-20 prizes (100–12 USDT+TP). Nov 27–Dec 10.",
-   "date": "2026-11-27"
-  },
-  "x_2126247272694620475": {
-   "author": "love_doge123",
-   "source": "x",
-   "project": "memebitcoin",
-   "summary": "Follow & login, open MBTC card pack free, share to earn 2nd pack, refer friends; earn points and card rewards.",
-   "date": "2026-11-27"
-  },
-  "x_2126295628904796280": {
-   "author": "francis_cgl",
-   "source": "x",
-   "project": "blofin",
-   "summary": "BloFin: instant VIP1 (30 spots) + up to $1,600 bonus via deposit & trade tiers by Dec 2.",
-   "date": "2026-11-27"
-  },
-  "x_2126236422554427486": {
-   "author": "pprgb888",
-   "source": "x",
-   "project": "termix",
-   "summary": "Agent Trading Challenge: ≥20 USDT trade on 42 = 0.5 USDT bonus + top-20 leaderboard prizes up to 100 USDT. Jan 27–Dec 10.",
-   "date": "2026-11-27"
-  },
-  "x_2126282388343067105": {
-   "author": "Fnyaobo",
-   "source": "x",
-   "project": "darkhorse",
-   "summary": "Complete DarkHorse Genesis tasks, become Knight, earn 1,000 Horseshoes + NFT for future token distribution.",
-   "date": "2026-11-27"
-  },
   "x_2126268213147406419": {
    "author": "VIP8888883",
    "source": "x",
@@ -2809,6 +2745,69 @@
    "project": "binance",
    "summary": "Binance Alpha airdrop: claim if you have 240+ Alpha Points, first-come-first-served, live now.",
    "date": "2026-12-23"
+  },
+  "x_2135676851985232152": {
+   "author": "BinanceWallet",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance Alpha: hold 240+ Alpha Points, claim 43 DGAI tokens, confirm within 24 hours.",
+   "date": "2026-12-23"
+  },
+  "x_2135670291141636260": {
+   "author": "ericapromo",
+   "source": "x",
+   "project": "weex",
+   "summary": "WEEX: 20% deposit bonus + volume rewards (100–10,000 USDT tiers) Dec 23, 2026–Jan 5, 2027.",
+   "date": "2026-12-23"
+  },
+  "x_2135669960957735422": {
+   "author": "oussou_eric",
+   "source": "x",
+   "project": "memebitcoin",
+   "summary": "MemeBitcoin: connect X, complete tasks, submit EVM address, mint SBT daily.",
+   "date": "2026-12-23"
+  },
+  "x_2135675546340094179": {
+   "author": "nastyapopik",
+   "source": "x",
+   "project": "crytexai",
+   "summary": "Crytex AI: $40 + 2,500 CTX welcome bonus, earn more via tasks.",
+   "date": "2026-12-23"
+  },
+  "x_2135680358645690521": {
+   "author": "0xryuhan",
+   "source": "x",
+   "project": "bitunix",
+   "summary": "Bitunix: up to 470 USDT rewards for KYC, deposit, trade, and referrals (Dec 21–31, 2026).",
+   "date": "2026-12-23"
+  },
+  "x_2135699502350684469": {
+   "author": "Nateworth1",
+   "source": "x",
+   "project": "xaman",
+   "summary": "Xaman: hold XRP on XRPL, connect wallet, verify eligibility, claim by ~28 days.",
+   "date": "2026-12-23"
+  },
+  "x_2135682498059436161": {
+   "author": "Huangty000",
+   "source": "x",
+   "project": "coinw",
+   "summary": "Refer friend who trades ≥20 USDT spot or ≥300 USDT futures, earn 100 USDT per referral.",
+   "date": "2026-12-23"
+  },
+  "x_2135685863367692381": {
+   "author": "shao_54544",
+   "source": "x",
+   "project": "gatebybit",
+   "summary": "Gate, Bybit: multiple live no-cost draws & tasks; quiz 10 USDT, unbox up to 100 USDT, community feedback 10 USDT.",
+   "date": "2026-12-23"
+  },
+  "x_2135680390841217271": {
+   "author": "mjhuo888",
+   "source": "x",
+   "project": "badger",
+   "summary": "BadgerRGB: hold BTC/Runes/Ordinals/BRC-20/RGBHorse NFTs, claim BADGER tokens (300–30,000 range) on official site.",
+   "date": "2026-12-23"
   }
  },
  "likes": [
@@ -2863,7 +2862,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 2.133775
+  "2026-12": 2.260693
  },
  "stats": {
   "2026-11-26": {
@@ -3056,11 +3055,11 @@
    "tweets": 0
   },
   "2026-12-23": {
-   "alerts": 9,
-   "scanned": 523,
-   "runs": 19,
-   "ai": 0.132847,
-   "tweets": 154
+   "alerts": 18,
+   "scanned": 695,
+   "runs": 20,
+   "ai": 0.259765,
+   "tweets": 284
   }
  },
  "history": [
@@ -3976,6 +3975,18 @@
   "biyapay.com": {
    "created": null,
    "checked": "2026-12-19"
+  },
+  "crytex.io": {
+   "created": null,
+   "checked": "2026-12-23"
+  },
+  "badgerbtc.com": {
+   "created": "2026-12-02",
+   "checked": "2026-12-23"
+  },
+  "cwexb.com": {
+   "created": "2026-09-29",
+   "checked": "2026-12-23"
   }
  },
  "commands_version": 7,
@@ -4019,8 +4030,8 @@
   "oussou_eric": {
    "up": 0,
    "down": 0,
-   "alerts": 2,
-   "last": "2026-12-15"
+   "alerts": 3,
+   "last": "2026-12-23"
   },
   "gate_launch": {
    "up": 0,
@@ -5423,8 +5434,8 @@
   "mjhuo888": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-16"
+   "alerts": 2,
+   "last": "2026-12-23"
   },
   "tarohtnih5": {
    "up": 0,
@@ -6133,6 +6144,48 @@
    "down": 0,
    "alerts": 1,
    "last": "2026-12-23"
+  },
+  "binancewallet": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "ericapromo": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "nastyapopik": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "0xryuhan": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "nateworth1": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "huangty000": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "shao_54544": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
   }
  },
  "watched": [],
@@ -6794,6 +6847,208 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2135694900129619999": {
+   "date": "2026-12-23",
+   "summary": "starting a new chapter with @oftfun, @oftcat & @OFTCATZH \n\nam officially joining the $OFT community ",
+   "reason": "Prize pool ($800 total) with vague tasks; no stated per-user reward or concrete steps.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$800.00",
+   "post": {
+    "id": "x_2135694900129619999",
+    "title": "starting a new chapter with @oftfun, @oftcat & @OFTCATZH \n\nam officially joining the $OFT community ",
+    "body": "starting a new chapter with @oftfun, @oftcat & @OFTCATZH \n\nam officially joining the $OFT community and looking forward to being part of this journey\n\nwhat caught my attention is the AI-powered approach to filtering crypto noise, the focus on self-custody and a community that makes it easier for newcomers to get started\n\nthere’s already a lot happening, with two ongoing campaigns offering a total prize pool of $800 USDT\n\nX creator winter campaign: \n\nan opportunity for creators to share their ideas, explore their creativity and stand out on X\n\nOFT Referral Contest: \n\nInvite friends to join the community and earn rewards along the way\n\nif ur interested in $OFT, this is a good time to explore the community and get involved\n\nif you're new too, come hang with us\nhttp://t.me/+2W05MgakuaFlYTBk",
+    "url": "https://x.com/tausif_khan099/status/2135694900129619999",
+    "permalink": "https://x.com/tausif_khan099/status/2135694900129619999",
+    "author": "tausif_khan099",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://t.me/+2W05MgakuaFlYTBk"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135671662683283478": {
+   "date": "2026-12-23",
+   "summary": "small account, fees eating every scalp, three apps open just to watch gold and btc at the same time.",
+   "reason": "No stated reward amount; vague references to 'welcome rewards' and deposit cashback without clarity on eligibility or exact payout.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$22,000.00",
+   "post": {
+    "id": "x_2135671662683283478",
+    "title": "small account, fees eating every scalp, three apps open just to watch gold and btc at the same time.",
+    "body": "small account, fees eating every scalp, three apps open just to watch gold and btc at the same time. \n\nthat was my setup for way too long lol\n\nbeen looking at @AlphaX_DEX because it puts crypto and tradfi in one usdt account, gold, silver, oil and us stocks included, with 0 trading fees and no kyc to get started. \n\nidle margin can earn up to 5% apy too, so money sitting in limit orders is at least doing something.\n\nnew users get a shot at 15,000+ usdt in welcome rewards, up to $400 in position vouchers, plus 105% deposit cashback up to $22,000 in vouchers. \n\ncopy trading is there if you would rather follow someone first, and leads can earn up to 32.5% profit share. \n\nfirst trade and weekly risk protection cover up to $100 each, which softens the early mistakes a bit.\n\nleverage goes up to 1000x on there. that number can wipe a position before you blink, so size like it matters, cuz it does.\n\nmy referral code: canglong\nsign up here if you want to try it: https://www.alphax.com/partner/canglong",
+    "url": "https://x.com/cangg_l/status/2135671662683283478",
+    "permalink": "https://x.com/cangg_l/status/2135671662683283478",
+    "author": "cangg_l",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.alphax.com/partner/canglong"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135686703868149775": {
+   "date": "2026-12-23",
+   "summary": "KIN ID: free mining of $KYN, airdrop planned Sept 2027; speculative, no current reward.",
+   "reason": "Free mining with airdrop promised Sept 2027; speculative farming with no current payout or eligible live distribution.",
+   "project": "kinidentity",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135686703868149775",
+    "title": "If you're into mining ⛏️ just like @SibleNetworkAI this one's something you can take serious till ne",
+    "body": "If you're into mining ⛏️ just like @SibleNetworkAI this one's something you can take serious till next year \n\n@KinIdentity \n\nKIN ID is building something bigger than just another mining app. The goal is to create a human layer where real people can prove they're unique, earn rewards and connect with applications.\n\nLooking at the roadmap, here's what's coming:\n\n• Free mining with $KYN and faster sessions with friends.\n\n• Proof of Human to verify unique individuals while protecting privacy.\n\n• Human checks before mining closes.\n\n• $KYN token launch and AIRDROP planned for September 2027.\n\n• Exchange listings planned for November 2027.\n\n• Opening the ecosystem to developers in 2028.\n\n• Expanding Kin ID across more platforms, with the long-term vision of becoming a global human identity layer by 2030.\n\n$KYN has a fixed supply of 1.5 billion tokens, and mining is planned to run until August 31, 2027.\n\ndownload the app:https://mykin.id/@namex and use my code ( namex ) to bonus point \n\n@SibleNetworkAI and @KinIdentity are the 2 mining apps I'm taking serious from now till next year \n\n#KinID #KYN",
+    "url": "https://x.com/namex_s/status/2135686703868149775",
+    "permalink": "https://x.com/namex_s/status/2135686703868149775",
+    "author": "namex_s",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://mykin.id/@namex"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135676808217714877": {
+   "date": "2026-12-23",
+   "summary": "stop scrolling. i have a mission for you this holiday week 🎄\n\ni did some research and found 21 rip-p",
+   "reason": "Mixed list; most items are raffles/lotteries (Topmarket, Dripshop), giveaways (OpenHype 250 winners), or incomplete (Courtyard cut off). No ",
+   "project": "",
+   "tier": "cash",
+   "amount": "$45,000.00",
+   "post": {
+    "id": "x_2135676808217714877",
+    "title": "stop scrolling. i have a mission for you this holiday week 🎄\n\ni did some research and found 21 rip-p",
+    "body": "stop scrolling. i have a mission for you this holiday week 🎄\n\ni did some research and found 21 rip-pack platforms and events worth checking out.\n\nsome offer free packs, welcome gifts, daily rewards, raffles, and even Christmas giveaways.\n\nbookmark this list and give these platforms a try over the weekend. i've included my referral links where available.\n\nif you find something good, let me know :\n\n1. @BinanceWallet\n>1.2% cashback + a welcome gift for new users.\nhttps://web3.binance.com/activity/gacha-referral?ref=M2YJXJK1\n2. @opensea\n>Good buyback opportunities and potential eligibility for the $SEA airdrop.\nhttps://opensea.io/r/khoa_twt?sv=i1p3l0je\n3. @openhypecom\n>I've already earned $7.1 for free here. Check my profile.\nThey also have a $2,500 Christmas giveaway for 250 winners.\nhttps://openhype.com/christmas-party\n\n4. @Topmarket\n>Regular free card raffles with prizes worth up to $220 and low entry costs.\n>Entry starts at 0.01 USDC.\nhttps://www.top.market/invite?code=DE8YR9KL\n5. @dripshop_live\n>Free pack when you sign up.\n>Currently running a $1 pack event with a chance to win up to $45K.\nhttps://short.dripshop.live/d/H08WYyPICE9fSapu\n6. @OripaOnChain\n>Giveaways on X, quests, and a reward shop.\nhttps://oripa.cards/invite/A24924B7F3\n\n7. @solflare\n>Just launched packs on its website. A big name worth checking out.\nhttps://solflare.com/l/packs\n8. @Courtyard_io\n>Complete daily tasks to earn free rewards and open packs.\nhttps://courtyard.io/rewards\n9. @packvaultcom\n>A very new platform. Join the waitlist for a chance to win $5K.\nhttps://www.packvault.com/r/NAXYh1F75G\n10. @GrailSwap\n>Christmas event with a raffle where you can win a $25 free pack.\nhttps://www.grailswap.io/xmas\n\n11. @BlockRips\n>Free pack gift + $5,000 in rewards.\nhttps://blockrips.com/r/khoatwt\n12. @packyrewards\n>Sign up to get 3 free packs. Turn on notifications and keep an eye out for promo codes.\nhttps://packy.gg/r/khoatwt\n13. @PackBricks\n>They have a $1,000 giveaway on X.\nhttps://packbricks.com/?ref=KHOATWT4HGS\n>Giveaway post:\nhttps://x.com/PackBricks/status/2134650428143116644\n\n14. @Collector_Crypt\n>Worth checking out their pack platform.\nhttps://gacha.collectorcrypt.com/referral/5TXXwWCMEnTwXQVkM1pbwK6yjx48N2cgmiG3pD3Pdd3B\n15. @nettyworthapp\n>Check out the giveaway on their pinned post.\nhttps://nettyworth.io/invite/fkPDbbk?utm_source=referral&utm_medium=invite&utm_content=fkPDbbk\n16. @deadstock_app\n>Open packs and climb the leaderboard for a chance to earn from a $1,300 reward pool.\nhttps://deadstock.gg/?rc=5WJNMZWSYA\n17. @Slabzapp\n>Rip a $10 pack to unlock the daily pack.\nhttps://slabz.com/ref/XJL8AG\n\n18. @thebyefun\n>Open packs and participate in the $BYE airdrop campaign. TGE hasn't happened yet.\nhttps://bye.fun/r/gT6Tz1\n19. @Beezie\n>Join the lab and enter weekly raffles for a chance to win free cards worth $300.\nhttps://beezie.com/r/khoatwt\n20. @speculate_today\n>A very new platform built on $HYPE.\n>Complete quests, claim daily rewards, and join the $2,000 USDC season pool.\nhttps://www.speculate.today/en?ref=khoatwt\n\n21. @casewhale_\n>A potential alpha. Sign up and turn on notifications for upcoming rewards.\nhttps://casewhale.com/?ref=KHOATWT\n\nthat's all 21 platforms i've found so far.\ni hope this list makes it easier for everyone to discover rip-pack platforms, free packs, and ongoing events without spending hours searching.\n\none small favor:\nplease like + RT this post so i can show these projects there's real interest and hopefully get them to sponsor a giveaway for the community.\nbookmark it, try a few platforms this weekend, and share your results below.\ni'll keep updating this list with more opportunities.\n\ngood luck and happy ripping! 🎁\n #RipPack #PackOpening #TradingCards",
+    "url": "https://x.com/khoa_twt/status/2135676808217714877",
+    "permalink": "https://x.com/khoa_twt/status/2135676808217714877",
+    "author": "khoa_twt",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://web3.binance.com/activity/gacha-referral?ref=M2YJXJK1",
+     "https://opensea.io/r/khoa_twt?sv=i1p3l0je",
+     "https://openhype.com/christmas-party",
+     "https://www.top.market/invite?code=DE8YR9KL",
+     "https://short.dripshop.live/d/H08WYyPICE9fSapu",
+     "https://oripa.cards/invite/A24924B7F3",
+     "https://solflare.com/l/packs",
+     "https://courtyard.io/rewards",
+     "https://www.packvault.com/r/NAXYh1F75G",
+     "https://www.grailswap.io/xmas",
+     "https://blockrips.com/r/khoatwt",
+     "https://packy.gg/r/khoatwt",
+     "https://packbricks.com/?ref=KHOATWT4HGS",
+     "https://x.com/PackBricks/status/2134650428143116644",
+     "https://gacha.collectorcrypt.com/referral/5TXXwWCMEnTwXQVkM1pbwK6yjx48N2cgmiG3pD3Pdd3B",
+     "https://nettyworth.io/invite/fkPDbbk?utm_source=referral&utm_medium=invite&utm_content=fkPDbbk",
+     "https://deadstock.gg/?rc=5WJNMZWSYA",
+     "https://slabz.com/ref/XJL8AG",
+     "https://bye.fun/r/gT6Tz1",
+     "https://beezie.com/r/khoatwt",
+     "https://www.speculate.today/en?ref=khoatwt",
+     "https://casewhale.com/?ref=KHOATWT"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135679467960021085": {
+   "date": "2026-12-23",
+   "summary": "刚进了OneKey圣诞空投的白名单，还抢到了一个179美元的Neo硬件钱包🎁\n\n他们在搞刮刮乐活动——看到有人抽中了Pro旗舰钱包、周边、毛巾、杯子。还剩2个邀请名额。\n\n在下面留下你的ID，可能会发",
+   "reason": "Vague engagement bait asking users to drop IDs for possible raffle draw; no concrete steps, no stated reward amount, unverified whitelist cl",
+   "project": "",
+   "tier": "cash",
+   "amount": "$179.00",
+   "post": {
+    "id": "x_2135679467960021085",
+    "title": "刚进了OneKey圣诞空投的白名单，还抢到了一个179美元的Neo硬件钱包🎁\n\n他们在搞刮刮乐活动——看到有人抽中了Pro旗舰钱包、周边、毛巾、杯子。还剩2个邀请名额。\n\n在下面留下你的ID，可能会发",
+    "body": "刚进了OneKey圣诞空投的白名单，还抢到了一个179美元的Neo硬件钱包🎁\n\n他们在搞刮刮乐活动——看到有人抽中了Pro旗舰钱包、周边、毛巾、杯子。还剩2个邀请名额。\n\n在下面留下你的ID，可能会发你一个。免费的早期机会不嫌多。",
+    "url": "https://x.com/BNiambi/status/2135679467960021085",
+    "permalink": "https://x.com/BNiambi/status/2135679467960021085",
+    "author": "BNiambi",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135699247844704526": {
+   "date": "2026-12-23",
+   "summary": "🎁 Bitget 新人福利来了！充值抽盲盒，最低拿 50 USDT！\n\n🔥 充值超过 200 USDT\n🎁 即可获得 3 次盲盒抽奖机会\n💰 最低奖励 50 USDT！\n\n注册还有额外福利：\n\n👑 赠",
+   "reason": "Deposit ≥200 USDT required to participate in blind-box draw; pay-to-enter raffle, not a stated per-user reward.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$200.00",
+   "post": {
+    "id": "x_2135699247844704526",
+    "title": "🎁 Bitget 新人福利来了！充值抽盲盒，最低拿 50 USDT！\n\n🔥 充值超过 200 USDT\n🎁 即可获得 3 次盲盒抽奖机会\n💰 最低奖励 50 USDT！\n\n注册还有额外福利：\n\n👑 赠",
+    "body": "🎁 Bitget 新人福利来了！充值抽盲盒，最低拿 50 USDT！\n\n🔥 充值超过 200 USDT\n🎁 即可获得 3 次盲盒抽奖机会\n💰 最低奖励 50 USDT！\n\n注册还有额外福利：\n\n👑 赠送 1个月 VIP\n💸 60% 自动返佣\n🎁 限量 Bitget 官方周边\n\n🔗 VIP 专属注册链接：\nhttps://partner.bitget.ninja/bg/jkhw4919\n\n🎟 VIP 邀请码：jkhw4919\n\n交易量大的朋友，还可咨询额外福利！\n\n📩 返佣及活动问题联系 TG：\nhttps://t.me/Msvip000\n\n#Bitget #比特币 #加密货币 #交易所",
+    "url": "https://x.com/VIP520_/status/2135699247844704526",
+    "permalink": "https://x.com/VIP520_/status/2135699247844704526",
+    "author": "VIP520_",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://partner.bitget.ninja/bg/jkhw4919",
+     "https://t.me/Msvip000"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135674840988242332": {
+   "date": "2026-12-23",
+   "summary": "币安「社区之声」第三期开启：写 2026 年终反馈，抽 100 人每人 10 USDT\n\n12月23日，币安华语启动「社区之声」第三期年终反馈特辑，门槛很低，聊聊今年使用币安的真实感受就能参与抽奖。\n",
+   "reason": "Raffle/lucky draw: 100 random winners out of participants, not a guaranteed per-user reward.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$10.00",
+   "post": {
+    "id": "x_2135674840988242332",
+    "title": "币安「社区之声」第三期开启：写 2026 年终反馈，抽 100 人每人 10 USDT\n\n12月23日，币安华语启动「社区之声」第三期年终反馈特辑，门槛很低，聊聊今年使用币安的真实感受就能参与抽奖。\n",
+    "body": "币安「社区之声」第三期开启：写 2026 年终反馈，抽 100 人每人 10 USDT\n\n12月23日，币安华语启动「社区之声」第三期年终反馈特辑，门槛很低，聊聊今年使用币安的真实感受就能参与抽奖。\n\n📅 时间：2026年12月23日 至 12月27日\n🎁 奖励：抽 100 位用户每人送 10 USDT；填合作社区参与码，还可为社区争取额外周边（抽 30 个社区，各 2 份）。\n\n📌 参与方式：\n1. 围绕产品体验、活动福利、社区服务、品牌周边 4 选 1，写 2026 年真实体验及对 2027 年的建议（认可、吐槽、创意均可）\n2. 在币安广场或 X 发原创，带话题 #社区之声第三期 #有咩说咩\n3. 在 @binancezh 活动帖表单提交链接即可，开奖由官方账号公布\n\n币安注册 https://binance.com/zh-CN/join?ref=TRUSTBNB\n邀请码：TRUSTBNB\n\n#币安 #币安活动 不构成投资建议",
+    "url": "https://x.com/PUU60K1V/status/2135674840988242332",
+    "permalink": "https://x.com/PUU60K1V/status/2135674840988242332",
+    "author": "PUU60K1V",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://binance.com/zh-CN/join?ref=TRUSTBNB"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135699447766245853": {
+   "date": "2026-12-23",
+   "summary": "Before you turn the page on 2026, revisit the moves that defined your year.\n\nComplete your Rewind, s",
+   "reason": "Raffle: 10 random winners out of posts, not a guaranteed per-user reward.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2135699447766245853",
+    "title": "Before you turn the page on 2026, revisit the moves that defined your year.\n\nComplete your Rewind, s",
+    "body": "Before you turn the page on 2026, revisit the moves that defined your year.\n\nComplete your Rewind, share your card and tag @OKX. The 10 best posts win 100 USDT each.\n\nStart here ↓",
+    "url": "https://x.com/okx/status/2135699447766245853",
+    "permalink": "https://x.com/okx/status/2135699447766245853",
+    "author": "okx",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -6828,7 +7083,7 @@
   "memebitcoin.org": {
    "status": "unclear",
    "evidence": "couldn't read memebitcoin.org's terms — check manually",
-   "checked": "2026-12-15"
+   "checked": "2026-12-23"
   },
   "flop.network": {
    "status": "unclear",
@@ -7367,8 +7622,8 @@
   },
   "weex.com": {
    "status": "unclear",
-   "evidence": "Excerpts show reward terms and conditions but contain no geographic restrictions or country eligibility information. (weex.com)",
-   "checked": "2026-12-17"
+   "evidence": "Site states 'WEEX services are not available in your region' but does not specifically name Nigeria or provide a restricted countries list. (weex.com)",
+   "checked": "2026-12-23"
   },
   "airdrops.io": {
    "status": "unclear",
@@ -7709,6 +7964,21 @@
    "status": "unclear",
    "evidence": "couldn't read onekey.so's terms — check manually",
    "checked": "2026-12-19"
+  },
+  "crytex.io": {
+   "status": "unclear",
+   "evidence": "No specific country restrictions mentioned; regulatory documentation incomplete and 'coming soon' (crytex.io)",
+   "checked": "2026-12-23"
+  },
+  "cwexb.com": {
+   "status": "unclear",
+   "evidence": "couldn't read cwexb.com's terms — check manually",
+   "checked": "2026-12-23"
+  },
+  "badgerbtc.com": {
+   "status": "unclear",
+   "evidence": "couldn't read badgerbtc.com's terms — check manually",
+   "checked": "2026-12-23"
   }
  },
  "force_catchup": false,
