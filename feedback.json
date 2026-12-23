@@ -1,62 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126275429069971840": {
-   "author": "ibtc2023",
-   "source": "x",
-   "project": "cerebreo",
-   "summary": "Connect EVM wallet, complete social tasks (X, Discord, Telegram), daily check-in; earn points toward $CRX airdrop.",
-   "date": "2026-11-27"
-  },
-  "x_2126297166247338194": {
-   "author": "crypto_pumpman",
-   "source": "x",
-   "project": "trustwallet",
-   "summary": "bStocks trading race on Trust Wallet: ≥$10k trades + top-300 rank to win from 100k USDC pool; leader gets 10k USDC.",
-   "date": "2026-11-27"
-  },
-  "x_2126357159340351909": {
-   "author": "DEXRiseIO",
-   "source": "x",
-   "project": "dexrise",
-   "summary": "Claim Airdrop #4 now if eligible; 100 new winners every 3 days.",
-   "date": "2026-11-27"
-  },
-  "x_2126365377961840759": {
-   "author": "Bitbase_Ex",
-   "source": "x",
-   "project": "bitbase",
-   "summary": "Claim 1 $HYPE airdrop instantly on Bitbase; earn up to 27 $HYPE in referral pool.",
-   "date": "2026-11-27"
-  },
-  "x_2126346786235416813": {
-   "author": "DOGEligible",
-   "source": "x",
-   "project": "cryptogirls",
-   "summary": "Up to $100 USDC welcome bonus on Web3 social platform after verification; free join.",
-   "date": "2026-11-27"
-  },
-  "x_2126369037278122363": {
-   "author": "lucky44889",
-   "source": "x",
-   "project": "eadx",
-   "summary": "$10 USDT signup bonus + $5 per referral on crypto exchange EADX; complete KYC.",
-   "date": "2026-11-27"
-  },
-  "x_2126361509525643385": {
-   "author": "Gee_Oh_Vaa",
-   "source": "x",
-   "project": "unnamed",
-   "summary": "Up to $100 USDC welcome bonus on social/content platform after verification; free join.",
-   "date": "2026-11-27"
-  },
-  "x_2126345911257498005": {
-   "author": "monirnexus",
-   "source": "x",
-   "project": "laserbeam",
-   "summary": "LaserBeam waitlist airdrop: enter email, verify, connect X, complete task.",
-   "date": "2026-11-27"
-  },
   "x_2126369308364398834": {
    "author": "Oxmaroon",
    "source": "x",
@@ -2807,6 +2751,62 @@
    "project": "denshin",
    "summary": "Denshin Resonance S3: 100 USDT prize pool for top 50 leaderboard; free 100-point Genesis bonus + permanent badge (no cost).",
    "date": "2026-12-23"
+  },
+  "x_2135744763735298062": {
+   "author": "Gate_Launch",
+   "source": "x",
+   "project": "gate",
+   "summary": "Gate.io futures: 10 USDT daily check-in bonus, 10 USDT per referral, $5k AAPLG pool for 10+ days + $1M volume.",
+   "date": "2026-12-23"
+  },
+  "x_2135754291378016639": {
+   "author": "BridgebyWekoya",
+   "source": "x",
+   "project": "bridge",
+   "summary": "[Nigeria] Bridge: sign up, receive ₦2,000 free in-app credit to use on AI models.",
+   "date": "2026-12-23"
+  },
+  "x_2135744282661101603": {
+   "author": "HIamNosa",
+   "source": "x",
+   "project": "dawn",
+   "summary": "DAWN: download validator, sign up with email, enter code amvrvj3v, earn points toward airdrop.",
+   "date": "2026-12-23"
+  },
+  "x_2135740138663878778": {
+   "author": "BadIdeasDAO",
+   "source": "x",
+   "project": "cryptocom",
+   "summary": "Crypto.com: up to €100 welcome bonus, sign up with referral code 4gsdbupt97.",
+   "date": "2026-12-23"
+  },
+  "x_2135735166215532610": {
+   "author": "LUMOSNET",
+   "source": "x",
+   "project": "openaisybilgrokbotqiniu",
+   "summary": "OpenAI Pro/Business $100–$500 API monthly credit; Sybil free API to Jan 2; Grok 2x weekly usage; Qiniu 100M Token daily.",
+   "date": "2026-12-23"
+  },
+  "x_2135750327194513712": {
+   "author": "sohag_rewards",
+   "source": "x",
+   "project": "vperp",
+   "summary": "VPERP: free testnet, connect wallet, claim testnet tokens, trade to earn airdrop eligibility.",
+   "date": "2026-12-23"
+  },
+  "x_2135741744830722197": {
+   "author": "EleNaincy65175",
+   "source": "x",
+   "project": "binancecard",
+   "summary": "Binance Card: 60% cashback (max 5 USDC) on first purchase + 5 USDC bonus for Christmas spending.",
+   "date": "2026-12-23"
+  },
+  "x_2135740536023892347": {
+   "author": "cryptoamanclub",
+   "source": "x",
+   "project": "coinbase",
+   "summary": "Coinbase: up to 155 USDC for perps onboarding, deposit, trading volume milestones, and referrals.",
+   "date": "2026-12-23"
   }
  },
  "likes": [
@@ -2861,7 +2861,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 2.314363
+  "2026-12": 2.357777
  },
  "stats": {
   "2026-11-26": {
@@ -3054,11 +3054,11 @@
    "tweets": 0
   },
   "2026-12-23": {
-   "alerts": 22,
-   "scanned": 837,
-   "runs": 27,
-   "ai": 0.313435,
-   "tweets": 384
+   "alerts": 30,
+   "scanned": 948,
+   "runs": 28,
+   "ai": 0.356849,
+   "tweets": 454
   }
  },
  "history": [
@@ -3990,6 +3990,30 @@
   "denshin.io": {
    "created": null,
    "checked": "2026-12-23"
+  },
+  "crypto.com": {
+   "created": "1993-05-06",
+   "checked": "2026-12-23"
+  },
+  "vperp-testnet.io": {
+   "created": null,
+   "checked": "2026-12-23"
+  },
+  "vperp.io": {
+   "created": null,
+   "checked": "2026-12-23"
+  },
+  "openai.com": {
+   "created": "2007-01-19",
+   "checked": "2026-12-23"
+  },
+  "sybil.com": {
+   "created": "1999-01-13",
+   "checked": "2026-12-23"
+  },
+  "teslanorth.com": {
+   "created": null,
+   "checked": "2026-12-23"
   }
  },
  "commands_version": 7,
@@ -4039,8 +4063,8 @@
   "gate_launch": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-27"
+   "alerts": 2,
+   "last": "2026-12-23"
   },
   "kar0_t": {
    "up": 0,
@@ -5467,8 +5491,8 @@
   "cryptoamanclub": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-16"
+   "alerts": 2,
+   "last": "2026-12-23"
   },
   "tt_btcs": {
    "up": 0,
@@ -6203,6 +6227,42 @@
    "last": "2026-12-23"
   },
   "jimduizhang1": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "bridgebywekoya": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "hiamnosa": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "badideasdao": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "lumosnet": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "sohag_rewards": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "elenaincy65175": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -7272,6 +7332,167 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2135730332527931902": {
+   "date": "2026-12-23",
+   "summary": "💜 I turned my contribution to PopDEX into $132 in rewards. And this is just Epoch 1!\n\nBeing an Ambas",
+   "reason": "Personal farming update; no link or steps to join the official Ambassador Program.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$124,000.00",
+   "post": {
+    "id": "x_2135730332527931902",
+    "title": "💜 I turned my contribution to PopDEX into $132 in rewards. And this is just Epoch 1!\n\nBeing an Ambas",
+    "body": "💜 I turned my contribution to PopDEX into $132 in rewards. And this is just Epoch 1!\n\nBeing an Ambassador isn't just about promoting a project. It's about contributing to an ecosystem and getting rewarded for the value you help create.\n\nHere's my experience with the PopDEX Ambassador Program.\n\n🏆 My Epoch 1 results\n\n• 266 Ambassador points earned.\n• $132 in rewards received.\n\nNot bad for an opportunity that combines activities I already enjoy: trading, creating content, and bringing new traders into the community.\n\n🚀 How does the Ambassador Program work?\n\nThere are 4 main ways to earn points:\n\n1️⃣ CONTENT\nCreate original and valuable content about PopDEX on X, mention @popdex_ and share your experience.\nQuote posts count, while regular reposts and replies don't.\n2️⃣ TRADING\nTrade perpetual contracts using your registered wallet.\nEligible personal trading volume earns Ambassador points.\n3️⃣ INVITES\nInvite friends and other traders to PopDEX.\nTheir eligible trading volume contributes to your Invite points.\n4️⃣ TASKS\nComplete official weekly tasks, such as campaign promotions, educational content, and community activities.\n\nThe more meaningful contributions you make, the more points you can accumulate.\n\n🔥 What else can you enjoy on @popdex_ ?\n\nThe platform currently offers several opportunities for traders:\n• MegaPop: Earn Pop Tickets through eligible trading and enter weekly USDT prize draws.\n• POP Into 2027 Trading Cup: A trading competition with a prize pool of up to $124,000 USDT, running until January 11, 2027.\n• Ambassador Program: Earn points, qualify for weekly ticket rewards, and compete for a share of the Epoch cash pool.\n• Variational Trader Benefits: Eligible traders can access exclusive fee discounts, additional MegaPop tickets, and a dedicated $10,000 USDT competition pool.\n\n💡 What I like about PopDEX is that there are multiple ways to participate. You don't have to be only a trader or only a content creator.\n\nYou can trade, create, invite, and contribute to the ecosystem.\n\nI earned 266 points and received $132 in Epoch 1. Now I'm looking forward to what comes next.\n\nTrade. Pop. Repeat. 💜\n\nStart trading on PopDEX:\nhttps://app.popdex.xyz/tools/app-launch?referralCode=POPDEXYZ\n\n#PopDEX #DeFi #PerpDEX #Trading",
+    "url": "https://x.com/gnaigdrop/status/2135730332527931902",
+    "permalink": "https://x.com/gnaigdrop/status/2135730332527931902",
+    "author": "gnaigdrop",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://app.popdex.xyz/tools/app-launch?referralCode=POPDEXYZ"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135753385022304623": {
+   "date": "2026-12-23",
+   "summary": "Your December food bill could be on us.\n\nSign up on Misan with the code CHOWDECK, spend up to $2,000",
+   "reason": "Prize/raffle draw (₦80k voucher to 1 or N random winners); no guaranteed per-user reward.",
+   "project": "",
+   "tier": "cash",
+   "amount": "₦80,000",
+   "post": {
+    "id": "x_2135753385022304623",
+    "title": "Your December food bill could be on us.\n\nSign up on Misan with the code CHOWDECK, spend up to $2,000",
+    "body": "Your December food bill could be on us.\n\nSign up on Misan with the code CHOWDECK, spend up to $2,000 this December and stand a chance to win an ₦80k Chowdeck voucher\n\nWith Misan, you can send, receive and spend money across Nigeria, the UK, Canada and 14+ African countries.\n\nDownload Misan today! Available on the App Store and Google Play, or tap the link in bio.\n\n#MisanByBamboo #Chowdeck #DettyDecember #DecemberRewards #FoodPlug",
+    "url": "https://x.com/misanbybamboo/status/2135753385022304623",
+    "permalink": "https://x.com/misanbybamboo/status/2135753385022304623",
+    "author": "misanbybamboo",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135747719230538203": {
+   "date": "2026-12-23",
+   "summary": "🚀 Experienced manual traders wanted\n\nSelected traders get 500 USDT in trading funds. Apply via Teleg",
+   "reason": "Vague offer; no clear reward amount, eligibility criteria, or how 500 USDT is distributed among selected traders.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$500.00",
+   "post": {
+    "id": "x_2135747719230538203",
+    "title": "🚀 Experienced manual traders wanted\n\nSelected traders get 500 USDT in trading funds. Apply via Teleg",
+    "body": "🚀 Experienced manual traders wanted\n\nSelected traders get 500 USDT in trading funds. Apply via Telegram @TradeWiz_MoonQ with your manual trading wallet address. Use that wallet on Terminal.\n\nLimited spots. First come, first served.\nhttps://terminal.tradewiz.ai\n#ManualTrading #Crypto\n\nhttps://terminal.tradewiz.ai",
+    "url": "https://x.com/TW_Terminal/status/2135747719230538203",
+    "permalink": "https://x.com/TW_Terminal/status/2135747719230538203",
+    "author": "TW_Terminal",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://terminal.tradewiz.ai",
+     "https://terminal.tradewiz.ai"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135747707356795336": {
+   "date": "2026-12-23",
+   "summary": "量子攻击那波喧嚣今天又热了一轮。Anthropic 悄悄公开了 crypto-notes 仓库，Claude 写了两百多份密码学笔记，里面专门有 Bitcoin 和 Zcash 的部分。市场凌晨跟着爆",
+   "reason": "Personal farming update and commentary; mentions Primus points but no stated payout rate or instant conversion to cash/tokens.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135747707356795336",
+    "title": "量子攻击那波喧嚣今天又热了一轮。Anthropic 悄悄公开了 crypto-notes 仓库，Claude 写了两百多份密码学笔记，里面专门有 Bitcoin 和 Zcash 的部分。市场凌晨跟着爆",
+    "body": "量子攻击那波喧嚣今天又热了一轮。Anthropic 悄悄公开了 crypto-notes 仓库，Claude 写了两百多份密码学笔记，里面专门有 Bitcoin 和 Zcash 的部分。市场凌晨跟着爆拉，但仔细看，那些更像未打磨的研究想法，不是已经在给 BTC/ZEC 做抗量子升级。喧嚣落幕之后，我还是更想把注意力放回真正在做事的项目上。\n\nPrimus 在 Kaito 上线了第四季 InfoFi，创作者那边一如既往火爆。很多人只盯着发帖，反而忽略了普通人更好上手的入口——他们的积分系统。\n\n我自己这几天一直在刷这个：\nhttps://points.primuslabs.xyz/?ref=kaito-z4kvwr&kaito_click_id=k4HX9QaDjx4hhcnzA4vN1_2p\n\n流程其实挺直接的。\n\n① 打开链接，用任意 EVM 钱包连上，然后装官方浏览器扩展。之后进 Tasks & Campaign，能验的任务基本都在里面。\n\n② 最近新上的 Veed 合作就在 Agentic Ara 的 Proof of Creation 里。点 Verify Now，登录 Veed 账号（没账号用 Google 快速注册也行），扩展会用 zkTLS 生成证明，只确认你有这个账号或做过相关创作，密码和原始数据都不会交出去。我这边首验直接 +10 XP，一分钟内搞定。Gas 在 Base 上，单次大概几分钱。\n\n③ 其他任务也差不多思路：X、GitHub、TikTok、Spotify、各种 AI 工具使用记录、交易 PnL 这些，有账号就验。首验分数最高，后面复验会递减。能做的先把首次过一遍就行。\n\n整个过程没有复杂操作，也不用发内容。刷完现有能做的，我已经能进排行榜中上游了。XP 目前是 Reputation Score，官方没直接承诺空投，但在 Kaito 活动里它是乘数，项目本身也已经融资、代币已命名。\n\n量子那些热闹就热闹吧，我更愿意把时间花在这种能实际验证真实行为、又尽量保护隐私的系统上。你们现在刷到多少了？有没有哪个任务特别顺手或者卡住的？",
+    "url": "https://x.com/kaisun55704098/status/2135747707356795336",
+    "permalink": "https://x.com/kaisun55704098/status/2135747707356795336",
+    "author": "kaisun55704098",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://points.primuslabs.xyz/?ref=kaito-z4kvwr&kaito_click_id=k4HX9QaDjx4hhcnzA4vN1_2p"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135738153604653352": {
+   "date": "2026-12-23",
+   "summary": "ethereum:0xda7ad9dea9397cffddae2f8a052b82f1484252b3 价格再次回到1.26U，之前还短暂突破了1.3U\n\n大家注意，S6的空投记得领取\n\n可以发现，积",
+   "reason": "Vague project reference (River token, S6/S7 season, Dec 25 reward); no clear reward amount, project name, or current live status.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$2.00",
+   "post": {
+    "id": "x_2135738153604653352",
+    "title": "ethereum:0xda7ad9dea9397cffddae2f8a052b82f1484252b3 价格再次回到1.26U，之前还短暂突破了1.3U\n\n大家注意，S6的空投记得领取\n\n可以发现，积",
+    "body": "ethereum:0xda7ad9dea9397cffddae2f8a052b82f1484252b3 价格再次回到1.26U，之前还短暂突破了1.3U\n\n大家注意，S6的空投记得领取\n\n可以发现，积分兑换代币一直有人在进行呢\n\n现在S7赛季，依然还可以嘴撸\n本赛季我已经15000积分了\n\nethereum:0xda7ad9dea9397cffddae2f8a052b82f1484252b3 还能回到2U的发行价了\n大家不要忘了：\n\n12.25的圣诞节奖励也快要发了\n大家注意官推\n\n@RiverdotInc \n@River4fun",
+    "url": "https://x.com/mackpeterm88538/status/2135738153604653352",
+    "permalink": "https://x.com/mackpeterm88538/status/2135738153604653352",
+    "author": "mackpeterm88538",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135760128620331228": {
+   "date": "2026-12-23",
+   "summary": "超级空投明星项目 链上美股 建议搞一些 xStocksFi 积分 链上美股是大趋势 目前管理10亿美金 预估明年下半年空投 \n\n积分查询；https://defi.xstocks.fi/points?",
+   "reason": "xStocks points farming with no stated payout rate; explicitly speculative (\"airdrop expected half 2026\") and reward amount/conversion unclea",
+   "project": "",
+   "tier": "cash",
+   "amount": "$800.00",
+   "post": {
+    "id": "x_2135760128620331228",
+    "title": "超级空投明星项目 链上美股 建议搞一些 xStocksFi 积分 链上美股是大趋势 目前管理10亿美金 预估明年下半年空投 \n\n积分查询；https://defi.xstocks.fi/points?",
+    "body": "超级空投明星项目 链上美股 建议搞一些 xStocksFi 积分 链上美股是大趋势 目前管理10亿美金 预估明年下半年空投 \n\n积分查询；https://defi.xstocks.fi/points?ref=U1F0JEDB\n\nxStocks 是目前规模最大的代币化股票/ETF网络之一，由瑞士公司 Backed Finance 开发，2025年6月正式上线（与 Kraken、Solana 等合作），2025年12月被 Kraken（Payward）收购后统一到其基础设施下。\n\n空投指南⬇️\n\n第一步，准备一个自托管钱包，Solana 上的 Phantom、Solflare 都行，积分页支持以太坊、Solana、Ink、TON、BSC 和 X Layer。\n\n第二步，在 Jupiter、Raydium 这类 DEX 或者 Solflare 钱包里，用 USDC 买一点流动性好的 xStocks，比如 SPYx、QQQx、NVDAx。\n\n第三步，打开官方积分页https://defi.xstocks.fi/points?ref=U1F0JEDB 连接这个钱包，签一条消息完成注册。注册只是签名，不花钱也不转币。\n\n第四步，把 xStocks 放在注册的钱包里拿着就行，积分每天自动累计。官方把持有定为「基础档」，拿去借贷平台做抵押是「更高档」，给 xStocks 池子做 LP 是「最高档」。\n\n第五步，每天上积分页转一下 Daily Spin，关联官方 Telegram 能拿永久加成，连续参与还有 xBoost 倍数，最高 2 倍。最新刷美股代币化积分空投xStocks项目。视频教程干货！全网最火美股代币化项目，建议都去刷积分，肯定是大毛。，每天签到给一分。我买了800u的标普500 SPYx 一天就获得了122xpoint积分。然后抵押供应spyx每天增长5倍积分！每天600积分！美股代币项目邀请链接https://defi.xstocks.fi/points?ref=U1F0JEDB 抵押spyx存款链接 https://kamino.com/borrow/reserve/5wJeMrUYECGq41fxRESKALVcHnNX26TAWy4W98yULsua/UvXjBuC7YZYaGB9Rn1PpBD1GySmjzunXgE8Zev9ua8d 并且我只是购买放在钱包里， 积分一直增长，买指数基本没有波动！不会亏损本金！零撸积分，积分以后换空投币，肯定大毛，预估一个账户赚几十万没有问题，因为美股代币化赛道肯定是增长赛道，大市值赛道，大毛赛道！，可以撸纳斯达克投资的xStocks空投的同时。 也是进行着价值投资。 可以代币化美股投资，肯定是大毛啊！！！ 先注册积分网站： 用我的链接可以多获得20%积分。 \n然后去购买xstocks的美股代币。 直接okx钱包搜索 SPYx 就行。 建议使用sol钱包地址，sol链的深度和种类好很多。",
+    "url": "https://x.com/longge93132020/status/2135760128620331228",
+    "permalink": "https://x.com/longge93132020/status/2135760128620331228",
+    "author": "longge93132020",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://defi.xstocks.fi/points?ref=U1F0JEDB",
+     "https://defi.xstocks.fi/points?ref=U1F0JEDB",
+     "https://defi.xstocks.fi/points?ref=U1F0JEDB",
+     "https://kamino.com/borrow/reserve/5wJeMrUYECGq41fxRESKALVcHnNX26TAWy4W98yULsua/UvXjBuC7YZYaGB9Rn1PpBD1GySmjzunXgE8Zev9ua8d"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135755527699525966": {
+   "date": "2026-12-23",
+   "summary": "个已经跑出 3 亿多美元成交量的 RWA 对冲策略，我自己也放了 2500U 进去，主要想看看能不能一边赚交易收益，一边把几个 Perp DEX 的积分也刷了\n\n说的是 @atoma_fi 的 RWA",
+   "reason": "Personal account activity and investment narrative; mentions ATOMA points and Perp DEX integration but no specific stated reward or live cas",
+   "project": "",
+   "tier": "cash",
+   "amount": "$301,700,000.00",
+   "post": {
+    "id": "x_2135755527699525966",
+    "title": "个已经跑出 3 亿多美元成交量的 RWA 对冲策略，我自己也放了 2500U 进去，主要想看看能不能一边赚交易收益，一边把几个 Perp DEX 的积分也刷了\n\n说的是 @atoma_fi 的 RWA",
+    "body": "个已经跑出 3 亿多美元成交量的 RWA 对冲策略，我自己也放了 2500U 进去，主要想看看能不能一边赚交易收益，一边把几个 Perp DEX 的积分也刷了\n\n说的是 @atoma_fi 的 RWA Vault，不用自己盯盘开单，资金会自动在不同交易所之间跑对冲套利\n\n入口放这，用邀请码 LOGIN 还能额外拿 15% ATOMA Points\n\n👉 https://app.atoma.fi/?ref=LOGIN\n\n这套策略主要做股票、指数和商品类的永续合约，比如 SP500、NASDAQ、黄金这些市场，不是单纯赌涨跌，而是在不同平台开多空对冲仓位，赚 Funding 和价差\n\n目前接入的主要平台有 @tradexyz、@Lighter_xyz、@RobinhoodCrypto 和 @entropyIO，交易的同时还能积累对应项目的积分\n\n我觉得这点挺适合撸毛党，以前想刷几个 Perp DEX，得自己找交易对、开仓、对冲、算手续费，现在把 USDC 放进 Vault，剩下的交给自动化策略去做\n\n刚看了下 RWA 的最新数据，确实有点东西\n\n30D APY 40.47%\n交易收益部分 10.20%\n积分估值部分 30.27%\n\n策略已经运行 165 天，累计成交量 $301.7M，Sharpe Ratio 10.12，历史最大回撤只有 -0.38%\n\n整个池子累计交易收益约 $22,227，加上约 $27,464 的积分估值，综合结果已经接近 $50,000\n\n当然 40.47% APY 包含积分估值，并不是全部能直接提现的 USDC，也不能保证以后一直有这么高\n\n再看看我自己的仓位\n\n投入 $2,504.58\n当前价值 $2,504.73\n交易 PnL +$0.15\n积分估值 +$6.86\n\n利润还不多，但我本来就打算长期观察这套策略，重点是资金在自动跑，自己不用为了刷分天天开几十笔单\n\n而且除了底层 Perp DEX 的积分，还能每周积累 ATOMA 自己的 Points，后面如果有 TGE 和空投，又是另一份值得期待的机会\n\n现在 RWA Vault 的 TVL 才 $81.2 万，单池容量上限 $200 万，还没到一半\n\n对平时就在刷 Perp DEX、研究 RWA 和撸空投的人来说，我觉得 ATOMA 值得早点研究，尤其是想把交易收益和积分 Farming 放在一起做的兄弟\n\n我另外还有 2500U 放在 Index，两个 Vault 一共 5000U，接下来继续看真实交易收益和积分能攒到多少",
+    "url": "https://x.com/fomonazlim/status/2135755527699525966",
+    "permalink": "https://x.com/fomonazlim/status/2135755527699525966",
+    "author": "fomonazlim",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://app.atoma.fi/?ref=LOGIN"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -8206,6 +8427,21 @@
   "denshin.io": {
    "status": "unclear",
    "evidence": "Eligibility section states age requirement and 'lawful in your jurisdiction' but does not name Nigeria or specify geographic restrictions. (denshin.io)",
+   "checked": "2026-12-23"
+  },
+  "crypto.com": {
+   "status": "unclear",
+   "evidence": "Excerpts discuss US availability and regulatory requirements but do not mention Nigeria specifically or provide global availability details. (crypto.com)",
+   "checked": "2026-12-23"
+  },
+  "openai.com": {
+   "status": "unclear",
+   "evidence": "Excerpts mention 'Supported countries' as a page title but don't show the actual list or Nigeria's status. (openai.com)",
+   "checked": "2026-12-23"
+  },
+  "vperp-testnet.io": {
+   "status": "unclear",
+   "evidence": "couldn't read vperp-testnet.io's terms — check manually",
    "checked": "2026-12-23"
   }
  },
