@@ -1,41 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126369308364398834": {
-   "author": "Oxmaroon",
-   "source": "x",
-   "project": "elyonnetwork",
-   "summary": "Elyon Network airdrop: connect wallet, complete quests, earn PTS.",
-   "date": "2026-11-27"
-  },
-  "x_2126365737581482205": {
-   "author": "Bitbase_cn",
-   "source": "x",
-   "project": "hype",
-   "summary": "[Chinese users] Login to claim 1 $HYPE; refer friends to earn up to 27 $HYPE + 1M Coinbase credits weekly.",
-   "date": "2026-11-27"
-  },
-  "x_2126362422277787793": {
-   "author": "Milania_Cult",
-   "source": "x",
-   "project": "zentra",
-   "summary": "Sign up with Google, create Zentra wallet, complete quests on Canton Network beta airdrop.",
-   "date": "2026-11-27"
-  },
-  "x_2126378191090786602": {
-   "author": "0xsagor7",
-   "source": "x",
-   "project": "wen",
-   "summary": "Download Wen, create wallet, enter code R6UDC3R, invite 1, trade $10, claim reward box up to $10.",
-   "date": "2026-11-27"
-  },
-  "x_2126381377750966281": {
-   "author": "0x_Antor",
-   "source": "x",
-   "project": "wenwallet",
-   "summary": "Wen Wallet: $1–$10 reward box. Sign up, enter code EL08T4V, trade $10.",
-   "date": "2026-11-27"
-  },
   "x_2126380086429708358": {
    "author": "AirdropNeuz",
    "source": "x",
@@ -2807,6 +2772,41 @@
    "project": "coinbase",
    "summary": "Coinbase: up to 155 USDC for perps onboarding, deposit, trading volume milestones, and referrals.",
    "date": "2026-12-23"
+  },
+  "x_2135789465285328908": {
+   "author": "baiyazhong",
+   "source": "x",
+   "project": "usd8",
+   "summary": "USD8: stake 100 sUSD8 (30d), post 7 weekly tweets, earn ≥10 USD8/week + pool share, weekly payouts.",
+   "date": "2026-12-23"
+  },
+  "x_2135775998667002217": {
+   "author": "PiMigrate",
+   "source": "x",
+   "project": "atoshi",
+   "summary": "Refer friends, earn 8% of their USDT purchase as instant reward.",
+   "date": "2026-12-23"
+  },
+  "x_2135777010844918207": {
+   "author": "md_muheb",
+   "source": "x",
+   "project": "redotpay",
+   "summary": "Sign up, receive $5 free crypto credit to spend.",
+   "date": "2026-12-23"
+  },
+  "x_2135786227898937678": {
+   "author": "jay_onair",
+   "source": "x",
+   "project": "lemfi",
+   "summary": "[US/UK/Canada/EU senders] Lemfi: code JAYONAIR gives $50 or £50 bonus on first transfer to Nigeria/Kenya.",
+   "date": "2026-12-23"
+  },
+  "x_2135775038360199530": {
+   "author": "TusharHQ",
+   "source": "x",
+   "project": "badger",
+   "summary": "BADGER airdrop live; hold/stake UnseenOrdo NFTs, verify eligibility, sign wallet to claim.",
+   "date": "2026-12-23"
   }
  },
  "likes": [
@@ -2861,7 +2861,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 2.36633
+  "2026-12": 2.398574
  },
  "stats": {
   "2026-11-26": {
@@ -3054,11 +3054,11 @@
    "tweets": 0
   },
   "2026-12-23": {
-   "alerts": 30,
-   "scanned": 952,
-   "runs": 31,
-   "ai": 0.365402,
-   "tweets": 458
+   "alerts": 35,
+   "scanned": 1044,
+   "runs": 32,
+   "ai": 0.397646,
+   "tweets": 509
   }
  },
  "history": [
@@ -4012,6 +4012,10 @@
    "checked": "2026-12-23"
   },
   "teslanorth.com": {
+   "created": null,
+   "checked": "2026-12-23"
+  },
+  "atoshi.org": {
    "created": null,
    "checked": "2026-12-23"
   }
@@ -5665,8 +5669,8 @@
   "baiyazhong": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-17"
+   "alerts": 2,
+   "last": "2026-12-23"
   },
   "8million_crypto": {
    "up": 0,
@@ -6263,6 +6267,30 @@
    "last": "2026-12-23"
   },
   "elenaincy65175": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "pimigrate": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "md_muheb": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "jay_onair": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-23"
+  },
+  "tusharhq": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -7493,6 +7521,189 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2135783575505321988": {
+   "date": "2026-12-23",
+   "summary": "⛏️ Kin Identity ($KYN) Mining App Is Now Live!\n\n@KinIdentity is building a blockchain based identity",
+   "reason": "Speculative points farming with no instant conversion or stated reward amount; airdrop potential only, TGE date unconfirmed.",
+   "project": "kinidentity",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135783575505321988",
+    "title": "⛏️ Kin Identity ($KYN) Mining App Is Now Live!\n\n@KinIdentity is building a blockchain based identity",
+    "body": "⛏️ Kin Identity ($KYN) Mining App Is Now Live!\n\n@KinIdentity is building a blockchain based identity layer to bring trust and real human identity into Web3\n\nThe mobile mining app is now available on Android and iOS, giving early users an opportunity to earn $KYN.\n\n🚀 How to Get Started:\n\n• Register using the link below\n• Receive the signup reward (subject to eligibility)\n• Start your mining session\n• Stay active and maintain your daily streak\n• Invite friends to explore the ecosystem\n\n🔗 Join here: https://mykin.id/@Robinhoodo\n(Login using X or Email)\n\n📅 Mining Ends: 31 August 2027\n🪂 Airdrop: Announced as confirmed\n🪙 TGE: Check the official roadmap for the latest date.\n\nEarly participation could be interesting as Kin Identity develops its Web3 identity ecosystem.",
+    "url": "https://x.com/Erikcrty/status/2135783575505321988",
+    "permalink": "https://x.com/Erikcrty/status/2135783575505321988",
+    "author": "Erikcrty",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://mykin.id/@Robinhoodo"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135787665622778315": {
+   "date": "2026-12-23",
+   "summary": "👑 OG CLUB GIVEAWAY — 500 WINNERS\n\nSeason 1 is live, and we are rewarding our early community.\n\n500 w",
+   "reason": "First 500 entries win; prize pool and raffle structure, not guaranteed per-user reward; withdrawable only at TGE.",
+   "project": "ogclub",
+   "tier": "cash",
+   "amount": "$50,000.00",
+   "post": {
+    "id": "x_2135787665622778315",
+    "title": "👑 OG CLUB GIVEAWAY — 500 WINNERS\n\nSeason 1 is live, and we are rewarding our early community.\n\n500 w",
+    "body": "👑 OG CLUB GIVEAWAY — 500 WINNERS\n\nSeason 1 is live, and we are rewarding our early community.\n\n500 winners will receive 50,000 $OGC each.\n\nHow to join:\n1️⃣ Open OG Club and spin\n2️⃣ Screenshot your spin prize\n3️⃣ Comment your screenshot below\n4️⃣ Like , Repost & Tag 3 friends\n\nThe first 500 valid entries will receive 50,000 $OGC each. Rewards will be credited to your wallet and withdrawable at TGE.\n\nOG Club is a Telegram Mini App where your account age gives you a rank — Newbie, Regular, Veteran, or OG. Check your rank, spin daily, complete tasks, invite friends, and earn $OGC points.\n\nSeason 1 is live. Be early Be OG.\n\n▶️ https://t.me/OGClubappbot\n\n#OGClub #Telegram #MiniApp #TON #Airdrop #Giveaway",
+    "url": "https://x.com/OGClubApp/status/2135787665622778315",
+    "permalink": "https://x.com/OGClubApp/status/2135787665622778315",
+    "author": "OGClubApp",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://t.me/OGClubappbot"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135778742417186943": {
+   "date": "2026-12-23",
+   "summary": "𝗞𝗜𝗡 𝗔𝗽𝗽 𝗜𝘀 𝗟𝗶𝘃𝗲 → 𝗦𝘁𝗮𝗿𝘁 𝗠𝗶𝗻𝗶𝗻𝗴 $𝗞𝗬𝗡 🪂\n\n→ Cost: FREE \n→ Airdrop Confirmed \n→ Welcome Bonus: 2 $KYN\n\n1",
+   "reason": "Speculative points farming with no instant conversion; airdrop confirmed but no token amount or claim date stated.",
+   "project": "kinidentity",
+   "tier": "cash",
+   "amount": "$2.00",
+   "post": {
+    "id": "x_2135778742417186943",
+    "title": "𝗞𝗜𝗡 𝗔𝗽𝗽 𝗜𝘀 𝗟𝗶𝘃𝗲 → 𝗦𝘁𝗮𝗿𝘁 𝗠𝗶𝗻𝗶𝗻𝗴 $𝗞𝗬𝗡 🪂\n\n→ Cost: FREE \n→ Airdrop Confirmed \n→ Welcome Bonus: 2 $KYN\n\n1",
+    "body": "𝗞𝗜𝗡 𝗔𝗽𝗽 𝗜𝘀 𝗟𝗶𝘃𝗲 → 𝗦𝘁𝗮𝗿𝘁 𝗠𝗶𝗻𝗶𝗻𝗴 $𝗞𝗬𝗡 🪂\n\n→ Cost: FREE \n→ Airdrop Confirmed \n→ Welcome Bonus: 2 $KYN\n\n1. Join: https://mykin.id/@ferru\n2. Create your Kin account.\n3. Download the app.\n4. Login with Gmail.\n5. Complete tasks.\n6. Start daily mining.\n\n$KYN",
+    "url": "https://x.com/ferruu082/status/2135778742417186943",
+    "permalink": "https://x.com/ferruu082/status/2135778742417186943",
+    "author": "ferruu082",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://mykin.id/@ferru"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135786257389060201": {
+   "date": "2026-12-23",
+   "summary": "Here’s the maths 🧮 Invite 10 friends who each trade ₦200,000 a month and you could earn about ₦6,000",
+   "reason": "Vague contingent referral earning (depends on friends' trading volume; no guaranteed amount per referral signup).",
+   "project": "exchangeindeed",
+   "tier": "cash",
+   "amount": "₦200,000",
+   "post": {
+    "id": "x_2135786257389060201",
+    "title": "Here’s the maths 🧮 Invite 10 friends who each trade ₦200,000 a month and you could earn about ₦6,000",
+    "body": "Here’s the maths 🧮 Invite 10 friends who each trade ₦200,000 a month and you could earn about ₦6,000 a month, for 12 months per friend. Get your link in the app → Refer & Earn.\n#USDTtoNaira #crypto #Abuja #naira #ExchangeIndeed\n📲 Search ExchangeIndeed",
+    "url": "https://x.com/exchangeindeed/status/2135786257389060201",
+    "permalink": "https://x.com/exchangeindeed/status/2135786257389060201",
+    "author": "exchangeindeed",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135779064556269627": {
+   "date": "2026-12-23",
+   "summary": "融资 1,200 万美元的链抽象稳定币项目 River（@RiverdotInc），年底三个节点全撞一起了：S6 空投领取、S7 兑换 12 月 31 日截止，零成本圣诞活动只剩最后两天。\n\n先核实官",
+   "reason": "River S6 airdrop claim is live but S7 conversion ends 31 Dec; Rivermas contest is raffle (30 winners from submissions, no guaranteed reward)",
+   "project": "river",
+   "tier": "cash",
+   "amount": "$500.00",
+   "post": {
+    "id": "x_2135779064556269627",
+    "title": "融资 1,200 万美元的链抽象稳定币项目 River（@RiverdotInc），年底三个节点全撞一起了：S6 空投领取、S7 兑换 12 月 31 日截止，零成本圣诞活动只剩最后两天。\n\n先核实官",
+    "body": "融资 1,200 万美元的链抽象稳定币项目 River（@RiverdotInc），年底三个节点全撞一起了：S6 空投领取、S7 兑换 12 月 31 日截止，零成本圣诞活动只剩最后两天。\n\n先核实官方信息：\n• 融资：2026 年 1 月官宣完成 1,200 万美元战略轮，TRON DAO、Maelstrom Fund、The Spartan Group 等参投。\n• 规则：动态季度空投正处 S7（10.1–12.31），S6 领取与 S7 Conversion 3.0 兑换窗口均于 12 月 31 日关闭（官方 S7 理想兑换率 0.01，实际按页面实时汇率为准）。\n\n现在按顺序做 3 件事：\n1️⃣ 查领 S6 空投：进官方入口 https://app.riverai.inc/airdrop 连接原登记钱包，核对可领 RiverPts 后 Claim（需少量链上 Gas）。\n2️⃣ 收尾 S7 奖励：已质押 $RIVER 或参与投票的记得领每周 RiverPts，打算兑换的在 12 月 31 日前看清页面汇率操作。\n3️⃣ 零成本冲 Rivermas（12 月 25 日截止）：绑定 @River4FUN，用图文或视频做 2026 圣诞贺卡，回复官方活动帖并附钱包地址（每号限 1 次，严禁 AI 水贴与多号），官方选 30 人送卫衣/礼盒或瓜分 $500 等值 $RIVER。\n\n⚠️ 提醒：圣诞活动仅选 30 人不保底；质押 $RIVER 或用 satUSD 非零成本，注意币价波动，且 BOB 链 satUSD 桥已于 12 月 15 日关闭勿误转。\n\n你的 S6 领完了吗，准备直接蹲 S8 吗？评论区聊聊。",
+    "url": "https://x.com/laoz1987/status/2135779064556269627",
+    "permalink": "https://x.com/laoz1987/status/2135779064556269627",
+    "author": "laoz1987",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://app.riverai.inc/airdrop"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135773238676300278": {
+   "date": "2026-12-23",
+   "summary": "刚宣布融资 1,500 万美元的抗量子永续 L1 项目 VPERP（@vperp_io），公开测试网已开放，零资金成本用测试币交互，可争取 2027 年 1 月主网封闭 Alpha 白名单优先审核。\n",
+   "reason": "Testnet task campaign with no stated reward, points, or confirmed airdrop/token rules; only vague 'white-list priority consideration'.",
+   "project": "vperp",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135773238676300278",
+    "title": "刚宣布融资 1,500 万美元的抗量子永续 L1 项目 VPERP（@vperp_io），公开测试网已开放，零资金成本用测试币交互，可争取 2027 年 1 月主网封闭 Alpha 白名单优先审核。\n",
+    "body": "刚宣布融资 1,500 万美元的抗量子永续 L1 项目 VPERP（@vperp_io），公开测试网已开放，零资金成本用测试币交互，可争取 2027 年 1 月主网封闭 Alpha 白名单优先审核。\n\n先核实官方信息：\n• 融资：12 月 22 日通过官推及 The Block 新闻稿公布完成 1,500 万美元融资，用于 L1 基建与主网流动性（官方仅披露来自私人及战略投资者，未公开具体机构名单与估值）。\n• 定位与数据：自建专有 L1 + Rust 引擎 VCore，订单簿、撮合与结算全链上运行，并把 NIST 抗量子签名做进创世底层，已入选 CertiK 抗量子追踪名单；12 月 18 日开测 4 天模拟成交破 1.6 亿美元，开测前已有 2,000+ 人排队候补。\n• 白名单规则：官推明确表示，封闭 Alpha 目标 2027 年 1 月上线，测试网认真交互的用户在审核白名单时会获优先考虑。\n\n零成本 4 步实操：\n1️⃣ 进入官方测试网 https://vperp-testnet.io/trade （或官网 https://vperp.io），右上角连钱包或邮箱登录；\n2️⃣ 领水龙头测试 USDC，在 Account 把测试币从 Spot 划转到 Perp；\n3️⃣ 真实跑通市价/限价下单、撤单、开平仓和止盈止损，尽量分散在多个 UTC 自然日（UTC+7 每天 07:00 刷新）活跃，别一天刷完；\n4️⃣ 右上角已上线 Feedback（小虫图标）和 Inbox（信封），遇到问题可顺手提真实反馈并留意站内信。\n\n⚠️ 提醒：官方尚未公布发币、积分或空投规则，测试网仅对应主网白名单优先审核，不等于必有空投；机构名单未披露，建议用常用测试钱包参与，切勿转入真实资金。\n\nPerp DEX 开始卷抗量子 L1，VPERP 这波零成本测试网你会提前占个位吗？",
+    "url": "https://x.com/laoz1987/status/2135773238676300278",
+    "permalink": "https://x.com/laoz1987/status/2135773238676300278",
+    "author": "laoz1987",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://vperp-testnet.io/trade",
+     "https://vperp.io），右上角连钱包或邮箱登录；"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135785580973977935": {
+   "date": "2026-12-23",
+   "summary": "刚撸了个新项目 Raiku，写了个教程分享一下。\n\n简单说就是花 0.9 个 SOL 占个位置，积分每天 40 分左右，没空投也基本不亏。项目背景不错，Pantera 投的，但风险我也写清楚了，不吹不",
+   "reason": "Personal farming update: author describes their own experience with Raiku (paid 0.9 SOL to join, earning ~40 points/day), not an official ca",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135785580973977935",
+    "title": "刚撸了个新项目 Raiku，写了个教程分享一下。\n\n简单说就是花 0.9 个 SOL 占个位置，积分每天 40 分左右，没空投也基本不亏。项目背景不错，Pantera 投的，但风险我也写清楚了，不吹不",
+    "body": "刚撸了个新项目 Raiku，写了个教程分享一下。\n\n简单说就是花 0.9 个 SOL 占个位置，积分每天 40 分左右，没空投也基本不亏。项目背景不错，Pantera 投的，但风险我也写清楚了，不吹不黑。\n\n想跟的看全文，不想跟的当看个热闹 👇 @raikucom https://x.com/i/article/2135784649427398656",
+    "url": "https://x.com/Axin_88/status/2135785580973977935",
+    "permalink": "https://x.com/Axin_88/status/2135785580973977935",
+    "author": "Axin_88",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://x.com/i/article/2135784649427398656"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135763106101862809": {
+   "date": "2026-12-23",
+   "summary": "Zero-cost identity verification app; earn Self Points with no stated redemption or airdrop plan yet announced.",
+   "reason": "Speculative points farming with no instant conversion or stated payout; official site confirms 'Self Points' plan not yet disclosed.",
+   "project": "self",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135763106101862809",
+    "title": "融资 900 万美元的零知识隐私身份平台 Self（@selfxyz），零资金成本就能用手机 App 攒 Self Points，最近又被中文撸毛圈翻了出来。\n\n先核实官方硬信息：\n• 融资：2025",
+    "body": "融资 900 万美元的零知识隐私身份平台 Self（@selfxyz），零资金成本就能用手机 App 攒 Self Points，最近又被中文撸毛圈翻了出来。\n\n先核实官方硬信息：\n• 融资：2025 年 11 月官宣完成 900 万美元种子轮，Greenfield Capital、软银旗下 SBI 基金、Verda Ventures 等参投；同一时间上线 Self Points。\n• 底子：Celo 核心贡献者团队发起，与 Google Cloud、Aave 等合作，官方 12 月 18 日称已有超 2,000 万名验证真人用户。\n• 积分：完成身份验证、设置 Self Pass 可得积分，之后在 Aave、Velodrome 等合作场景生成证明可继续加分。\n\n零成本实操：\n1）只从官方渠道下载 Self App（iOS / Android）；\n2）App 内点「+」添加证件，用 NFC 扫描护照或身份证芯片完成真人验证；\n3）进入「Earn Points」，添加备份或完成合作协议的证明请求，持续攒分；\n4）顺手登记 Crypto Privacy Agent 候补：https://self.xyz/cpa\n\n⚠️ 风险提醒：涉及护照证件，只在官方 App 内操作；一人一证，别借用他人证件。官方尚未公布积分兑换、代币或空投计划。\n\n你已经用 Self 验证过护照了吗？",
+    "url": "https://x.com/laoz1987/status/2135763106101862809",
+    "permalink": "https://x.com/laoz1987/status/2135763106101862809",
+    "author": "laoz1987",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://self.xyz/cpa"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -8186,8 +8397,8 @@
   },
   "url.hk": {
    "status": "unclear",
-   "evidence": "Only Mainland China restriction mentioned; Nigeria status not addressed in excerpts provided. (url.hk)",
-   "checked": "2026-12-16"
+   "evidence": "Only Mainland China restriction mentioned. Nigeria eligibility not addressed in excerpts. (url.hk)",
+   "checked": "2026-12-23"
   },
   "netlify.app": {
    "status": "unclear",
@@ -8212,7 +8423,7 @@
   "usd8.ai": {
    "status": "unclear",
    "evidence": "couldn't read usd8.ai's terms — check manually",
-   "checked": "2026-12-17"
+   "checked": "2026-12-23"
   },
   "million.com": {
    "status": "unclear",
@@ -8442,6 +8653,11 @@
   "vperp-testnet.io": {
    "status": "unclear",
    "evidence": "couldn't read vperp-testnet.io's terms — check manually",
+   "checked": "2026-12-23"
+  },
+  "atoshi.org": {
+   "status": "unclear",
+   "evidence": "couldn't read atoshi.org's terms — check manually",
    "checked": "2026-12-23"
   }
  },
