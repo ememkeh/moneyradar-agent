@@ -38,7 +38,7 @@ HEADERS = {
     "Accept-Language": "en-GB,en;q=0.9",
 }
 MAX_BYTES = 2_500_000      # promo pages are big (lots of terms text)
-TEXT_BUDGET = 9000         # characters of offer text sent to the AI per page
+TEXT_BUDGET = 16000        # characters of offer text sent to the AI per page
 FORGET_AFTER_DAYS = 30     # an offer gone from its page this long can alert again
 
 OFFER_WORDS = re.compile(
@@ -191,6 +191,12 @@ def extract_offers(page, text):
                 continue        # referrer-only reward — not something you can grab
             if _ended(o.get("ends", "")):
                 continue        # the AI sometimes keeps expired ones; drop them here
+            amount = re.findall(r"\d+(?:\.\d+)?", o.get("value") or "")
+            if not getattr(config, "REMIT_INCLUDE_FEE_WAIVERS", False) and not any(float(a) > 0 for a in amount):
+                continue        # fee waiver / better rate only — no money off
+            code = (o.get("code") or "").strip()
+            if code and code.lower() not in text.lower():
+                o["code"] = ""  # never pass on a code that isn't written on the page
             keep.append(o)
         return keep
     except Exception as e:
