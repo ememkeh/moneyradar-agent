@@ -1,55 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126658266042397130": {
-   "author": "0xLeonard_eth",
-   "source": "x",
-   "project": "spcxb",
-   "summary": "Recurring invest ≥75 USDC in bStock by 12/24 → first 5,000 earn 0.01 SPCXB; CT contest also live.",
-   "date": "2026-11-28"
-  },
-  "x_2126687476937035794": {
-   "author": "conso_zh",
-   "source": "x",
-   "project": "conso",
-   "summary": "Sign up Conso trading testnet, trade: up to 88 USDT first bonus + 888 USDT trading bonus.",
-   "date": "2026-11-28"
-  },
-  "x_2126686633680675153": {
-   "author": "Ouh_web1",
-   "source": "x",
-   "project": "polyester",
-   "summary": "Complete Polyester testnet checkpoints: $20 airdrop per period, login daily to claim.",
-   "date": "2026-11-28"
-  },
-  "x_2126679489333576126": {
-   "author": "TerraNewsEN",
-   "source": "x",
-   "project": "kcex",
-   "summary": "KCEX: $140 welcome bonus for new members, sign up and complete KYC.",
-   "date": "2026-11-28"
-  },
-  "x_2126670626639523888": {
-   "author": "chengzi909",
-   "source": "x",
-   "project": "bitfi",
-   "summary": "Bitfi $BFI airdrop: claim if you held bfUSD/bfBTC in Season 0 or joined public sale; window open until Jan 17 2027.",
-   "date": "2026-11-28"
-  },
-  "x_2126706387275387040": {
-   "author": "RWAI_Delivery",
-   "source": "x",
-   "project": "rwai",
-   "summary": "Connect wallet, complete daily on-chain entry, engage community, refer friends for airdrop.",
-   "date": "2026-11-28"
-  },
-  "x_2126705384371200312": {
-   "author": "Bagent_binance",
-   "source": "x",
-   "project": "bagent",
-   "summary": "Refer users to mint BAGENT NFTs; earn 1.5–5.5 USDT per valid referral (10 mints).",
-   "date": "2026-11-28"
-  },
   "x_2126720377661596112": {
    "author": "Rushindia1",
    "source": "x",
@@ -2807,6 +2758,55 @@
    "project": "alphax",
    "summary": "Bind phone (200 USDT), deposit (100 USDT), trade $25k volume (500 USDT) vouchers.",
    "date": "2026-12-24"
+  },
+  "x_2136077104735474163": {
+   "author": "Loxe_ITC",
+   "source": "x",
+   "project": "binance",
+   "summary": "New users: 60% cashback up to 5 USDC on first card transaction; existing users: 50% on subscriptions.",
+   "date": "2026-12-24"
+  },
+  "x_2136080245539107232": {
+   "author": "Airdrophunjo",
+   "source": "x",
+   "project": "bitunix",
+   "summary": "Bitunix Card: 8% cashback Dec 21–Jan 3; first users get up to 30 USDT, existing users up to 10 USDT.",
+   "date": "2026-12-24"
+  },
+  "x_2136056851498180958": {
+   "author": "BTC_Lab",
+   "source": "x",
+   "project": "badgerrgb",
+   "summary": "BadgerRGB: check BTC/cross-chain eligibility, claim share of 50M BADGER by Dec 27, TGE planned Dec.",
+   "date": "2026-12-24"
+  },
+  "x_2136063648410054984": {
+   "author": "shadowie4jj",
+   "source": "x",
+   "project": "kinidentity",
+   "summary": "Claim 2 $KYN welcome bonus, mine $KYN daily free, complete tasks.",
+   "date": "2026-12-24"
+  },
+  "x_2136067248616050882": {
+   "author": "Sa1ted___Fish",
+   "source": "x",
+   "project": "gcsa",
+   "summary": "GCSA: follow @GCSA_COM, like post, win share of 100 USDT pool (50 slots × 2 USDT), by Jan 1.",
+   "date": "2026-12-24"
+  },
+  "x_2136070501722108269": {
+   "author": "aaaliyu727475",
+   "source": "x",
+   "project": "myage",
+   "summary": "Refer friends in 72-hour event, earn up to 300 $AGE per referral.",
+   "date": "2026-12-24"
+  },
+  "x_2136049334407897158": {
+   "author": "ZezoZezo932103",
+   "source": "x",
+   "project": "dawninternet",
+   "summary": "Install Dawn validator, sign up, use code T7BE5IYC to boost $DAWN airdrop rewards.",
+   "date": "2026-12-24"
   }
  },
  "likes": [
@@ -2861,7 +2861,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 2.724857
+  "2026-12": 2.791509
  },
  "stats": {
   "2026-11-26": {
@@ -3061,11 +3061,11 @@
    "tweets": 622
   },
   "2026-12-24": {
-   "alerts": 29,
-   "scanned": 645,
-   "runs": 16,
-   "ai": 0.277435,
-   "tweets": 463
+   "alerts": 36,
+   "scanned": 798,
+   "runs": 17,
+   "ai": 0.344087,
+   "tweets": 571
   }
  },
  "history": [
@@ -5176,8 +5176,8 @@
   "airdrophunjo": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-15"
+   "alerts": 2,
+   "last": "2026-12-24"
   },
   "bfs20x": {
    "up": 0,
@@ -6166,8 +6166,8 @@
   "btc_lab": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-19"
+   "alerts": 2,
+   "last": "2026-12-24"
   },
   "xnr10569663": {
    "up": 0,
@@ -6500,6 +6500,36 @@
    "last": "2026-12-24"
   },
   "ericnblockchain": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "loxe_itc": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "shadowie4jj": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "sa1ted___fish": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "aaaliyu727475": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "zezozezo932103": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -9521,6 +9551,228 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2136068400007036990": {
+   "date": "2026-12-24",
+   "summary": "🎁 $150 No Deposit Bonus\n👉 Get your bonus: https://fxdailyinfo.com/150-forex-no-deposit-bonus-full-gu",
+   "reason": "Forex trading bonus; likely a pay-to-earn scheme or trading account signup with locked/margin capital.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$150.00",
+   "post": {
+    "id": "x_2136068400007036990",
+    "title": "🎁 $150 No Deposit Bonus\n👉 Get your bonus: https://fxdailyinfo.com/150-forex-no-deposit-bonus-full-gu",
+    "body": "🎁 $150 No Deposit Bonus\n👉 Get your bonus: https://fxdailyinfo.com/150-forex-no-deposit-bonus-full-guide-and-key-rules\nStart trading without making a deposit first.\n✅ Forex, Stocks & Crypto\n✅ Metals, Oil & Synthetics\nT&Cs apply. Trading involves risk.\n#Forex #NoDepositBonus #ForexBonus #Crypto",
+    "url": "https://x.com/FXairaOfficial/status/2136068400007036990",
+    "permalink": "https://x.com/FXairaOfficial/status/2136068400007036990",
+    "author": "FXairaOfficial",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://fxdailyinfo.com/150-forex-no-deposit-bonus-full-guide-and-key-rules"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136079067552284951": {
+   "date": "2026-12-24",
+   "summary": "What if Bitbase Points turn out to be an interesting early opportunity? 👀\n\nAfter watching what Hyper",
+   "reason": "Speculative points farming with no instant conversion rate or confirmed token mechanics; hypothetical FDV valuation only.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$4,200,000,000.00",
+   "post": {
+    "id": "x_2136079067552284951",
+    "title": "What if Bitbase Points turn out to be an interesting early opportunity? 👀\n\nAfter watching what Hyper",
+    "body": "What if Bitbase Points turn out to be an interesting early opportunity? 👀\n\nAfter watching what Hyperliquid achieved with its Points program, I’m paying much closer attention to @Bitbase_Global.\n\nThere’s an interesting similarity worth exploring.\n\nBitbase Points follows the same distribution structure as Hyperliquid’s first Points season: a fixed weekly pool, with daily allocations determined by each user’s share of eligible contributions.\n\nHere’s how the first season works:\n\n🔹 1M Points distributed every week\n🔹 26-week first season\n🔹 Season ends May 4, 2027\n\nBut the bigger question is: What could these Points potentially be worth?\n\nLet’s explore a hypothetical valuation using Hyperliquid as a benchmark.\n\nAround its launch, $HYPE reached an FDV of approximately $4.2B, with 31% of its total token supply allocated to the community.\n\nNow, let’s apply that same 31% community allocation to a hypothetical Bitbase scenario.\n\nMy assumptions:\n\n• Projected total Bitbase Points: ~32.5M\n• Assumed airdrop allocation: 31%\n• Hypothetical token FDV: $1B\n\nEstimated value per Bitbase Point:\n\n$1B × 31% ÷ 32.5M = ~$9.5 per Point\n\nOf course, this is only my personal valuation scenario, not a confirmed projection. Bitbase has not announced its token supply, airdrop allocation, or Points-to-token conversion mechanics.\n\nThere’s also another long-term comparison worth keeping in mind: BNB.\n\nBNB started at an ICO price of approximately $0.15 in 2017 and eventually reached an all-time high of around $1,370 in 2025.\n\nThat’s roughly a 9,100x increase.\n\nPast performance never guarantees future results, but BNB shows how a platform token can grow alongside the exchange ecosystem behind it.\n\nAnd that’s what makes Bitbase interesting to follow.\n\nBitbase plans to launch its own exchange token, with Bitbase Points forming the foundation of its future airdrop.\n\nI’m tracking my Points early and keeping an eye on how the ecosystem develops. The real opportunity, if any, will depend on what Bitbase delivers next.\n\n📊 Track your Points here:\nhttps://www.bitbase.com/points\n\n🚀 Join Bitbase:\nhttps://www.bitbase.com/en/accounts/invite/79DVES\n\n#Bitbase #BitbasePoints",
+    "url": "https://x.com/ruhul_amin01/status/2136079067552284951",
+    "permalink": "https://x.com/ruhul_amin01/status/2136079067552284951",
+    "author": "ruhul_amin01",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.bitbase.com/points",
+     "https://www.bitbase.com/en/accounts/invite/79DVES"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136062250784117095": {
+   "date": "2026-12-24",
+   "summary": "1M Points weekly over 26 weeks; no confirmed token value or conversion mechanics.",
+   "reason": "Speculative points program with no confirmed conversion rate, token supply, or airdrop allocation announced.",
+   "project": "bitbase",
+   "tier": "airdrop",
+   "amount": "$4,200,000,000.00",
+   "post": {
+    "id": "x_2136062250784117095",
+    "title": "Hyperliquid’s Points program offers an interesting reference for understanding @Bitbase_Global’s rew",
+    "body": "Hyperliquid’s Points program offers an interesting reference for understanding @Bitbase_Global’s reward model.\n\nBitbase Points features:\n\n• 1M Points distributed weekly\n• Daily allocations based on eligible contributions\n• A 26-week first season ending May 4, 2027\n• Automatic enrollment for existing users\n\nHyperliquid’s reported $4.2B launch FDV and 31% community allocation provide historical context, while BNB illustrates how exchange tokens have evolved over time.\n\nHowever, these examples cannot predict Bitbase’s future valuation. Its token supply, airdrop allocation, and Points conversion mechanism remain unconfirmed.\n\nThe actual value of Bitbase Points will depend on its officially announced tokenomics and distribution framework.\n\nPoints dashboard: https://www.bitbase.com/points\nJoin here https://www.bitbase.com/en/accounts/invite/79DVES\n\n#Bitbase #BitbasePoints #Sponsored",
+    "url": "https://x.com/CryptoWolfGL/status/2136062250784117095",
+    "permalink": "https://x.com/CryptoWolfGL/status/2136062250784117095",
+    "author": "CryptoWolfGL",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.bitbase.com/points",
+     "https://www.bitbase.com/en/accounts/invite/79DVES"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136056056761434328": {
+   "date": "2026-12-24",
+   "summary": "NYLUM Genesis NFT collection (2,222 limit) on Robinhood Chain; eligibility checker incomplete.",
+   "reason": "Project story and community background; no live airdrop task, claim steps, or distribution date stated.",
+   "project": "nylum",
+   "tier": "airdrop",
+   "amount": "$3,500,000.00",
+   "post": {
+    "id": "x_2136056056761434328",
+    "title": "Most people will notice NYLUM when the Genesis NFTs start getting minted. But the interesting part i",
+    "body": "Most people will notice NYLUM when the Genesis NFTs start getting minted. But the interesting part is what has been happening behind the scenes long before that. \n\nFive people started with an ambitious idea. Today, that idea has grown into a community of people who believe in a different future for AI.\n\nAnd the story behind @Nylum_xyz is worth paying attention to.\n\nAccording to the team, they've invested $3.5 million of their own capital into building NYLUM, entirely self-funded.\n\nTheir vision? A collective intelligence ecosystem built on Robinhood Chain, where specialized AI agents can research, analyze, exchange information and work together rather than operate in isolation.\n\nBut what makes this particularly interesting is the architecture behind it.\n\nNYLUM is designed around one core and six interconnected layers:\n\n→ Identity\n→ Intelligence\n→ Onchain\n→ Coordination\n→ Knowledge\n→ Economy\n\nThe Genesis collection, limited to 2,222 identities, is the entry point into this developing ecosystem. It's not simply about collecting another NFT; it's about becoming part of the foundation they're building.\n\nAnd there's another part of this story I find just as interesting.\n\nThe team didn't build NYLUM alone. The community helped bring the vision to life through collaborations, conversations, content and creative contributions.\n\nNow, both snapshots are complete, the eligibility checker is live, and the project is moving towards its Genesis mint.\n\nIf you've been following NYLUM, this is the time to check where you stand.\n\nVisit https://nylum.xyz and verify your wallet eligibility.\n\nOne thing I find interesting about this journey is that the biggest question isn't just what AI agents can do individually, but what becomes possible when they can work together.\n\nThat's the vision NYLUM is pursuing.\n\nFive people started it. Now the community is part of the story.\n\nONE SIGNAL. MANY INTELLIGENCES. \n\n #NYLUMcreators",
+    "url": "https://x.com/FELIXBONIFACE2/status/2136056056761434328",
+    "permalink": "https://x.com/FELIXBONIFACE2/status/2136056056761434328",
+    "author": "FELIXBONIFACE2",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://nylum.xyz"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136076379166810610": {
+   "date": "2026-12-24",
+   "summary": "HTX TradFi Newcomer Challenge (Dec 22–29): up to 20% taker fee reduction; up to 2,026 USDT daily prize pool.",
+   "reason": "Describes HTX trading features and TradFi Newcomer Challenge fee discounts; no specific cash reward amount stated, only vague daily prize po",
+   "project": "htx",
+   "tier": "cash",
+   "amount": "$3,000.00",
+   "post": {
+    "id": "x_2136076379166810610",
+    "title": "HTX Is Turning Multi-Asset Trading Into One Unified Market Connected to TRON Liquidity\n\nFor years, g",
+    "body": "HTX Is Turning Multi-Asset Trading Into One Unified Market Connected to TRON Liquidity\n\nFor years, global traders lived in split financial worlds.\n\nCrypto ran on one set of exchanges. US stocks, gold, silver, and oil sat behind separate brokerages, different settlement clocks, and fragmented margin accounts. Moving capital between them meant slow transfers and missed market shifts.\n\nHTX began as a global digital asset exchange built for crypto spot and derivatives trading. Today, it is evolving into a unified multi-market venue where crypto and traditional assets operate under one roof, backed by fast USDT liquidity across the TRON ecosystem.\n\nHere's how that shift is taking shape.\n\nHow HTX Bridges TradFi and Crypto Liquidity\n\n1. Bringing Traditional Markets Into a Crypto-Native Venue\n• HTX now offers TradFi futures across US stocks, gold, and silver alongside major digital assets, letting traders react to macro moves from one account.\n• Daily Top 10 Trading Opportunities track setups across AI stocks, Bitcoin, gold, and oil under one roof: multiple markets on one HTX.\n\n2. Lowering Friction for First-Time TradFi Traders\n• Through the TradFi Newcomer Challenge (December 22 to December 29, 2026), HTX offers maker fees as low as 0% and up to 20% off taker fees on US stocks, gold, and silver futures.\n• Eligible newcomers can also win up to 2,026 USDT daily, making cross-asset testing more accessible.\n\n3. Making Margin Liquidity More Capital-Efficient\n• The New Year Margin Loan Special (December 23, 2026 to January 6, 2027) offers five interest rebate tiers from 20% to 50% across eight eligible assets.\n• With average daily borrowing from 3,000 USDT and no participant limit, active traders lower financing costs during year-end positioning.\n\n4. Anchoring Cross-Market Capital in USDT and TRON Rails\n• Stablecoin settlement lets traders rotate from crypto pairs into gold, silver, or equity futures without waiting on legacy bank wires.\n• As TRON serves as a core global rail for fast, low-cost USDT movement, deep liquidity on HTX strengthens how smoothly value flows between on-chain wallets and active markets.\n\n5. Building Toward an On-Chain Future\n• As HTX noted simply in a recent update, the future is on-chain.\n• Pairing traditional asset exposure with 24/7 digital infrastructure trains users to expect continuous access and fewer barriers between asset classes.\n\nWhy This Matters\n\n🌐 One Account, Many Markets\nWhen equities, commodities, and crypto react to the same macro news, unified execution removes the delay of moving funds across separate institutions.\n\n⚡ Faster Capital Rotation\nCombining multi-asset markets with USDT liquidity and lower fee tiers lets capital move where opportunity appears instead of sitting idle in transit.\n\n🔗 Stronger Utility for TRON Rails\nEvery venue that expands stablecoin-settled markets increases real-world demand for TRON's settlement layer connecting wallets, DeFi, and global exchanges.\n\n🏗️ Practical Infrastructure Over Hype\nZero-percent maker tiers, structured margin rebates, and cross-asset coverage are quiet, durable building blocks for modern finance.\n\nFinancial boundaries fade not because of slogans, but because unified tools simply work better than fragmented ones.\n\nAs HTX grows from a crypto exchange into a multi-market liquidity hub, traditional assets and digital rails continue to converge — with TRON's stablecoin infrastructure keeping value moving underneath.\n\n@HTX_Global\n@justinsuntron\n#TRONEcoStar\n#TRON",
+    "url": "https://x.com/ebenezerox/status/2136076379166810610",
+    "permalink": "https://x.com/ebenezerox/status/2136076379166810610",
+    "author": "ebenezerox",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136058355844256042": {
+   "date": "2026-12-24",
+   "summary": "🚨 Binance Rewards Hub Alert! 🔥\n\n🎁 Grab a $1 NVDAB Token Voucher\n✅ If available, trade 100 USDC in St",
+   "reason": "Requires trading 100 USDC in risky Stock Options before claiming $1 voucher; pay-to-earn structure.",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2136058355844256042",
+    "title": "🚨 Binance Rewards Hub Alert! 🔥\n\n🎁 Grab a $1 NVDAB Token Voucher\n✅ If available, trade 100 USDC in St",
+    "body": "🚨 Binance Rewards Hub Alert! 🔥\n\n🎁 Grab a $1 NVDAB Token Voucher\n✅ If available, trade 100 USDC in Stock Options\n💰 Then claim your reward\n\n⏳ Limited rewards, first come, first served!\n⚠️ Options are high risk. NFA, DYOR\n\n#Binance #NVDAB #Crypto",
+    "url": "https://x.com/FutureFableEXE/status/2136058355844256042",
+    "permalink": "https://x.com/FutureFableEXE/status/2136058355844256042",
+    "author": "FutureFableEXE",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136085242423153091": {
+   "date": "2026-12-24",
+   "summary": "God did! Tiktok Pro did! \n\nTotal of $2300 redeemed from Tiktok Pro!🔥\nYou fit work 9-5 for Nigeria on",
+   "reason": "Vague offer: 'bonus 3200 up to 4500' after first trade is unclear; unclear if withdrawable without further purchase; personal testimonial st",
+   "project": "cardsale",
+   "tier": "cash",
+   "amount": "₦5,000",
+   "post": {
+    "id": "x_2136085242423153091",
+    "title": "God did! Tiktok Pro did! \n\nTotal of $2300 redeemed from Tiktok Pro!🔥\nYou fit work 9-5 for Nigeria on",
+    "body": "God did! Tiktok Pro did! \n\nTotal of $2300 redeemed from Tiktok Pro!🔥\nYou fit work 9-5 for Nigeria one full year make you no see $1k😭\n\nWell, Download the cardsale app and sign up with referral code YUAN600 to get bonus of 3200 up to 4500 ( withdrawable after your first trade ). \nIf you are done, comment screenshot and aza for 2k🎉\n\nAnd if you want to make your first trade, DM me for a coupon code to get 5000 naira bonus.\n\n - Santa Trippie 🎅🏼",
+    "url": "https://x.com/trippieeog/status/2136085242423153091",
+    "permalink": "https://x.com/trippieeog/status/2136085242423153091",
+    "author": "trippieeog",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136063260994736300": {
+   "date": "2026-12-24",
+   "summary": "币安冬日加码活动几点补充，运气好的话可以零手续费撸出所有奖励\n\n1️⃣ 怎么找到活动页面\n\n在币安APP首页搜寻「冬日加码」，就能够找到公告才对\n\n如果没有找到的话，那可能就表示跟我一样受到了地区限制",
+   "reason": "Personal strategy guide for Binance activity already live; describes how to optimize, not a campaign announcement with stated reward.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$1,000.00",
+   "post": {
+    "id": "x_2136063260994736300",
+    "title": "币安冬日加码活动几点补充，运气好的话可以零手续费撸出所有奖励\n\n1️⃣ 怎么找到活动页面\n\n在币安APP首页搜寻「冬日加码」，就能够找到公告才对\n\n如果没有找到的话，那可能就表示跟我一样受到了地区限制",
+    "body": "币安冬日加码活动几点补充，运气好的话可以零手续费撸出所有奖励\n\n1️⃣ 怎么找到活动页面\n\n在币安APP首页搜寻「冬日加码」，就能够找到公告才对\n\n如果没有找到的话，那可能就表示跟我一样受到了地区限制🥹 \n\n之前我看过两次类似活动，但有中国粉丝反应没找到，所以我猜测这次活动应该是中国KYC限定的，我这个台湾KYC看不到，看大伙们赚钱了👍 \n\n2️⃣ 怎么达成任务\n\n要先弄清楚的是，每人的任务跟交易量都是不同的，所以以自己的活动页面显示为主\n\n不过内容都大同小异，买入指定交易量以上的现货 / 合约就可以累积奖励\n\n3️⃣ 交易量怎么计算\n\n之前的同类型任务大多是买卖都计入，不过从最近1、2个月开始，这种拼多多形式的活动就只计算买入交易量了\n\n所以假设任务是买入1000U现货的话，就得实际买入1000U以上才行，买500卖500的话只会计入500的交易量\n\n并且稳定币交易对，以及某些零手续费交易对是不计入交易量的，不过有些特殊交易对又可以零手续费又可以计入交易量，可以看下面说明\n\n4️⃣ 如何零交易手续费完成任务\n\n虽然活动规则写0手续费交易对不计入交易量，但是有些交易对因为有挂单0手续费的活动，所以虽然是0手续费，但还是有计入交易量\n\n这不是Bug，而且这种做法也早就被证实过很多次可以获得活动奖励，我至少从去年就开始用这种方法节省手续费了\n\n某些客服可能会回答这不算交易量的错误答案，我只能说币安客服很多时候其实自己都搞不懂活动的规则😅 \n\n⚠️ 要注意下面的交易对只有挂单（Maker）才是0手续费，吃单则是按照一般费率计算。所以如果你被收了手续费，先检查看看交易对有没有选对，接下来检查是不是成交类型变成了Taker（吃单）\n\n🔸 现货：bStocks交易对、U现货交易对\n\n如果懒得换成U稳定币的话可以交易bStocks股票代币，如果觉得股票波动太大的话，选择BTC/U这个U稳定币的交易队则是流动性最好\n\n交易时开启最优价（BBO），选择同向价1就可以几乎保证挂单成交\n\n🔸 合约：USDC交易对（所有用户）、U稳定币交易对（仅限VIP1 ~ 9用户）\n\n下单时选择「只做Maker」就可以保证一定是挂单成交\n\n0手续费的只有交易手续费，实际操作还是会有交易价差的磨损，或者不小心吃到单被收了手续费，所以还是有成本的\n\n5️⃣ 无法领取奖励？\n\n之前的活动都是完成任务就可以直接获得奖励，但现在的拼多多模式都是要累积到指定金额才能够领取奖励\n\n例如完成任务A有3U奖励，但最低档位的领取门槛需要5U，所以就算完成了任务A也还差2U的金额，还得继续完成任务B、C累积奖励才可以\n\n6️⃣ 现货任务建议积极参与，合约任务则看自己\n\n现货任务要求的交易量通常比较少，所以就算扣除磨损，通常还是能够赚钱\n\n但是合约任务的交易量则高上许多，所以不开杠杆的话需要花很久的时间，但是开了杠杆的话，被夹一下的损失也会放大\n\n如果平常不熟悉合约交易的话，建议可以只做现货任务就好\n\n虽然我写了这么多，不过我自己是看不到这个活动的🤣 \n\n不过之前我也参加过两次这种拼多多形式的活动，而且都用我上面的方法顺利拿到奖励了，所以分享下我自己的操作经验\n\n最近撸毛不易，难得有奖励还不错的活动，祝大伙们都可以顺利撸出来👍\n\n@USD8infinity #USD8 #usd8infinity",
+    "url": "https://x.com/caringtank/status/2136063260994736300",
+    "permalink": "https://x.com/caringtank/status/2136063260994736300",
+    "author": "caringtank",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136066872831545826": {
+   "date": "2026-12-24",
+   "summary": "天天领币这个活动，最怕的不是没奖励。\n\n是奖励80U，磨损先干掉你几十U。\n\n现货就这么刷：BTC/U，限价单，标准单，同向价1，最优价挂单。买和卖都一样，图里红框就是设置，照着点。\n\n新手先拿100",
+   "reason": "Personal tips on how to game a Binance promotion by minimizing slippage; describes a live promotion but no fresh reward or current campaign ",
+   "project": "",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2136066872831545826",
+    "title": "天天领币这个活动，最怕的不是没奖励。\n\n是奖励80U，磨损先干掉你几十U。\n\n现货就这么刷：BTC/U，限价单，标准单，同向价1，最优价挂单。买和卖都一样，图里红框就是设置，照着点。\n\n新手先拿100",
+    "body": "天天领币这个活动，最怕的不是没奖励。\n\n是奖励80U，磨损先干掉你几十U。\n\n现货就这么刷：BTC/U，限价单，标准单，同向价1，最优价挂单。买和卖都一样，图里红框就是设置，照着点。\n\n新手先拿100U试，别一上来就梭哈刷量。挂单不成交很正常，你是在等对手方，价格跑远了就撤单重挂。\n\n有磨损正常，快进快出。行情波动大的时候就休息，别为了几十U把本金玩进去。\n\n合约那部分我不建议硬做。只做Maker是能0手续费，但125倍杠杆摆在那，零手续费不等于零风险。为拿满奖励去开合约，脑子清醒点。\n\n活动还剩13天，档位80、120、160。先看你分到什么任务，再算差多少。\n\n没号的可以用我的码 BS2027，手续费返20%：https://www.bsmkweb.net/register?ref=BS2027",
+    "url": "https://x.com/BS2027vip/status/2136066872831545826",
+    "permalink": "https://x.com/BS2027vip/status/2136066872831545826",
+    "author": "BS2027vip",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.bsmkweb.net/register?ref=BS2027"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136066513962664334": {
+   "date": "2026-12-24",
+   "summary": "一下午都在做任务，x也没刷，现在补上，兄弟们冲啊币安公告找到这个冬日加码进入，有现货任务的做现货交易，用btc-u交易兑，限价同向价刷磨损5刀奖励80刀🤤",
+   "reason": "Personal update about grinding a Binance task with no link to official promotion or current reward details stated in this post.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$80.00",
+   "post": {
+    "id": "x_2136066513962664334",
+    "title": "一下午都在做任务，x也没刷，现在补上，兄弟们冲啊币安公告找到这个冬日加码进入，有现货任务的做现货交易，用btc-u交易兑，限价同向价刷磨损5刀奖励80刀🤤",
+    "body": "一下午都在做任务，x也没刷，现在补上，兄弟们冲啊币安公告找到这个冬日加码进入，有现货任务的做现货交易，用btc-u交易兑，限价同向价刷磨损5刀奖励80刀🤤",
+    "url": "https://x.com/vie8023/status/2136066513962664334",
+    "permalink": "https://x.com/vie8023/status/2136066513962664334",
+    "author": "vie8023",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -10000,7 +10252,7 @@
   "mykin.id": {
    "status": "unclear",
    "evidence": "couldn't read mykin.id's terms — check manually",
-   "checked": "2026-12-16"
+   "checked": "2026-12-24"
   },
   "xcleardex.com": {
    "status": "unclear",
@@ -10019,8 +10271,8 @@
   },
   "bitunix.com": {
    "status": "unclear",
-   "evidence": "couldn't read bitunix.com's terms — check manually",
-   "checked": "2026-12-15"
+   "evidence": "Availability may vary depending on your region and local regulations. No explicit Nigeria support or restriction stated. (bitunix.com)",
+   "checked": "2026-12-24"
   },
   "mitxcqvwnhj.com": {
    "status": "unclear",
