@@ -1,48 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126546003482599807": {
-   "author": "income360pro",
-   "source": "x",
-   "project": "binance",
-   "summary": "$100–$19,800 USDC welcome bonus; deposit $101+, trade $3K+, claim from Rewards Hub.",
-   "date": "2026-11-28"
-  },
-  "x_2126557203754778779": {
-   "author": "mrptechofficial",
-   "source": "x",
-   "project": "phygitals",
-   "summary": "Up to $50 deposit-match welcome bonus; download app, fund, bonus matches 1:1 up to region cap.",
-   "date": "2026-11-28"
-  },
-  "x_2126548070494351407": {
-   "author": "heymhk",
-   "source": "x",
-   "project": "dappos",
-   "summary": "DAPPOS ($DOS) airdrop for xBubble users; connect wallet, check & claim boxes.",
-   "date": "2026-11-28"
-  },
-  "x_2126569310533607439": {
-   "author": "OkkTawhid",
-   "source": "x",
-   "project": "tonfish",
-   "summary": "$6–$100 $FISH per account; join FEED bot, check eligibility, claim, complete tasks & spins by Dec.",
-   "date": "2026-11-28"
-  },
-  "x_2126556449253830834": {
-   "author": "ChainLabs0",
-   "source": "x",
-   "project": "tonfish",
-   "summary": "$2–$10 $FISH per account; join, complete tasks, check in daily, connect TON wallet by Dec 31.",
-   "date": "2026-11-28"
-  },
-  "x_2126544865714716752": {
-   "author": "syncthedj",
-   "source": "x",
-   "project": "pexel",
-   "summary": "PEXEL Exchange: deposit $10 get $10 bonus, deposit $25 get $25 bonus (first 500 each).",
-   "date": "2026-11-28"
-  },
   "x_2126584739687805323": {
    "author": "YakusaHL",
    "source": "x",
@@ -2807,6 +2765,48 @@
    "project": "binance",
    "summary": "Binance, Bitget, Gate.io, OKX registration: referral codes give permanent fee discounts and signup bonuses in USDT.",
    "date": "2026-12-24"
+  },
+  "x_2135993430794793120": {
+   "author": "btcoindown",
+   "source": "x",
+   "project": "weex",
+   "summary": "WEEX: deposit 100+ USDT, trade spot, earn 10 USDT guaranteed.",
+   "date": "2026-12-24"
+  },
+  "x_2135971520229122156": {
+   "author": "DLungdiak",
+   "source": "x",
+   "project": "blofin",
+   "summary": "BloFin: $600 free position + 20% deposit bonus (max $500); sign up; Dec 15–27.",
+   "date": "2026-12-24"
+  },
+  "x_2135981921867813016": {
+   "author": "RhinoBitcoin",
+   "source": "x",
+   "project": "satsdrop",
+   "summary": "[US only] Play SatsDrop free, win up to 25,000 sats daily; 3 free drops, streak bonuses.",
+   "date": "2026-12-24"
+  },
+  "x_2135972559401496636": {
+   "author": "tonikt",
+   "source": "x",
+   "project": "coinw",
+   "summary": "$100 futures bonus for new users on CoinW; sign up, no KYC required.",
+   "date": "2026-12-24"
+  },
+  "x_2135994110997913887": {
+   "author": "wobupingyong",
+   "source": "x",
+   "project": "axisrobotics",
+   "summary": "Axis Robotics Season 2: complete virtual robotics tasks in browser, sign on Base, earn $AXIS tokens.",
+   "date": "2026-12-24"
+  },
+  "x_2135966910030451029": {
+   "author": "guiyuan313",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance winter bonus: spot trade BTC-USDT with limit orders, earn ~80 USDC for ~5 USDC fee.",
+   "date": "2026-12-24"
   }
  },
  "likes": [
@@ -2861,7 +2861,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 2.569848
+  "2026-12": 2.637793
  },
  "stats": {
   "2026-11-26": {
@@ -3061,11 +3061,11 @@
    "tweets": 622
   },
   "2026-12-24": {
-   "alerts": 13,
-   "scanned": 243,
-   "runs": 4,
-   "ai": 0.122426,
-   "tweets": 197
+   "alerts": 19,
+   "scanned": 385,
+   "runs": 5,
+   "ai": 0.190371,
+   "tweets": 294
   }
  },
  "history": [
@@ -4053,6 +4053,18 @@
   "gatesites.cc": {
    "created": null,
    "checked": "2026-12-24"
+  },
+  "rhinobitcoin.com": {
+   "created": "2021-07-19",
+   "checked": "2026-12-24"
+  },
+  "axisrobotics.ai": {
+   "created": "2025-12-09",
+   "checked": "2026-12-24"
+  },
+  "axisrobotics.ai，用邮箱、google、x": {
+   "created": null,
+   "checked": "2026-12-24"
   }
  },
  "commands_version": 7,
@@ -4606,8 +4618,8 @@
   "tonikt": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-28"
+   "alerts": 2,
+   "last": "2026-12-24"
   },
   "zcy202411": {
    "up": 0,
@@ -5164,8 +5176,8 @@
   "wobupingyong": {
    "up": 0,
    "down": 0,
-   "alerts": 2,
-   "last": "2026-12-23"
+   "alerts": 3,
+   "last": "2026-12-24"
   },
   "predmrktpicks": {
    "up": 0,
@@ -5686,8 +5698,8 @@
   "dlungdiak": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-16"
+   "alerts": 2,
+   "last": "2026-12-24"
   },
   "imfsy95231264": {
    "up": 0,
@@ -6410,6 +6422,24 @@
    "last": "2026-12-24"
   },
   "zhuanbidao": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "btcoindown": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "rhinobitcoin": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "guiyuan313": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -8703,6 +8733,381 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2135969575938248756": {
+   "date": "2026-12-24",
+   "summary": "Xmas gift offer came early \n\n@XOX is giving users an opportunity to earn a share of a prize pool of ",
+   "reason": "Prize pool split by participation; no guaranteed per-user reward stated.",
+   "project": "xox",
+   "tier": "cash",
+   "amount": "$1,000,000.00",
+   "post": {
+    "id": "x_2135969575938248756",
+    "title": "Xmas gift offer came early \n\n@XOX is giving users an opportunity to earn a share of a prize pool of ",
+    "body": "Xmas gift offer came early \n\n@XOX is giving users an opportunity to earn a share of a prize pool of up to 1,000,000 USDT through its XOX’MAS campaign.\n\ntwo sprints are live:\n\nVIP Level-Up Sprint\n Invitation Sprint\n\nhere's how to position yourself:\n\n- create a new account during the campaign period ( ref link in my cs)\n- participate in activities that help you level up your VIP status.\n- invite friends to join and participate in the invitation sprint.\n- take advantage of the 2× VIP XP perk to accelerate your progress.\n- explore the exclusive perks, including 10 USDT trial funds, 5 USDT trial vouchers and 20% bonus credit.\n\nthe best part? participation is automatic. no separate event registration required.\n\ncampaign runs from december 21 to january 31.\n\ndon't sleep on this one. invite your enemies and exes too. 😂\n\nmove. ascend. share. 🎄\n\nfor link to join & telegram community, check the comments section.",
+    "url": "https://x.com/ibrododo_/status/2135969575938248756",
+    "permalink": "https://x.com/ibrododo_/status/2135969575938248756",
+    "author": "ibrododo_",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135969343750250920": {
+   "date": "2026-12-24",
+   "summary": "🚨 BIG REWARDS ALERT! 🚨\n\n🔥 BloFin × Kelly Campaign is LIVE!\n\n💰 Up to $8,999 in rewards!\n🎁 Up to $3,00",
+   "reason": "Pool-based rewards ($8,999 total split among participants); no per-user guarantee; deposit bonus requires deposit.",
+   "project": "blofin",
+   "tier": "cash",
+   "amount": "$8,999.00",
+   "post": {
+    "id": "x_2135969343750250920",
+    "title": "🚨 BIG REWARDS ALERT! 🚨\n\n🔥 BloFin × Kelly Campaign is LIVE!\n\n💰 Up to $8,999 in rewards!\n🎁 Up to $3,00",
+    "body": "🚨 BIG REWARDS ALERT! 🚨\n\n🔥 BloFin × Kelly Campaign is LIVE!\n\n💰 Up to $8,999 in rewards!\n🎁 Up to $3,000 deposit bonus\n📈 Up to $5,999 trading bonus\n💸 Up to $1,000 cashback!\n\n📅 Dec 15–27 (UTC)\n\nDon't miss this opportunity! 👀👇\nhttps://partner.blofin.com/d/Kelly\n\n#BloFin #Crypto #Tradin",
+    "url": "https://x.com/kellyjinx61203/status/2135969343750250920",
+    "permalink": "https://x.com/kellyjinx61203/status/2135969343750250920",
+    "author": "kellyjinx61203",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://partner.blofin.com/d/Kelly"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135980617712222392": {
+   "date": "2026-12-24",
+   "summary": "🎁 Fermah Season 0 is LIVE!\n\nEarly access to Fermah Points on @ultramint_xyz , only on @base 👀\n\n◑ Sig",
+   "reason": "Points with no stated conversion rate or redemption details; speculative future token at V2 launch.",
+   "project": "fermah",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135980617712222392",
+    "title": "🎁 Fermah Season 0 is LIVE!\n\nEarly access to Fermah Points on @ultramint_xyz , only on @base 👀\n\n◑ Sig",
+    "body": "🎁 Fermah Season 0 is LIVE!\n\nEarly access to Fermah Points on @ultramint_xyz , only on @base 👀\n\n◑ Sign up with email\n◑ Go to Profile > Points\n◑ Complete tasks, trade & create markets to earn points\n\nI'm already signed up. Don't miss your chance! 👀\n\n➤ Join Link: \nhttps://ultramint.xyz/?invite=skcrypto24#k=2adf45c03a5c4ed0942bdc3db3f98ce8\n\nSource :- @fermah_xyz DYOR. NFA\n#Fermah #Base #Airdrop",
+    "url": "https://x.com/skcrypto24/status/2135980617712222392",
+    "permalink": "https://x.com/skcrypto24/status/2135980617712222392",
+    "author": "skcrypto24",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://ultramint.xyz/?invite=skcrypto24#k=2adf45c03a5c4ed0942bdc3db3f98ce8"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135981656779690039": {
+   "date": "2026-12-24",
+   "summary": "Free Looty points 👇\n\n@looty_fi (on-chain gacha, Solana). Points turn into keys at V2 launch.\n\n✅ Clai",
+   "reason": "Points claim with future token conversion unannounced; no instant redemption or stated rate.",
+   "project": "looty",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135981656779690039",
+    "title": "Free Looty points 👇\n\n@looty_fi (on-chain gacha, Solana). Points turn into keys at V2 launch.\n\n✅ Clai",
+    "body": "Free Looty points 👇\n\n@looty_fi (on-chain gacha, Solana). Points turn into keys at V2 launch.\n\n✅ Claim your username\n✅ Share it on X\n✅ Link Telegram\n✅ Optional: Secret Santa swaps till Dec 30\n\nPoints only, token not announced.\n\nClaiming? 👇\n\n#Airdrop #Solana",
+    "url": "https://x.com/AirdropNxt/status/2135981656779690039",
+    "permalink": "https://x.com/AirdropNxt/status/2135981656779690039",
+    "author": "AirdropNxt",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135981125273014637": {
+   "date": "2026-12-24",
+   "summary": "MEXC CHRISTMAS FORTUNE: A LOOK AT THE REWARDS AND HOW THE CAMPAIGN WORKS\n\nHoliday campaigns are beco",
+   "reason": "Analysis/recap of MEXC campaign with no live link or current signup steps; vouchers and position airdrops lack clear withdrawable amounts.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$27,000.00",
+   "post": {
+    "id": "x_2135981125273014637",
+    "title": "MEXC CHRISTMAS FORTUNE: A LOOK AT THE REWARDS AND HOW THE CAMPAIGN WORKS\n\nHoliday campaigns are beco",
+    "body": "MEXC CHRISTMAS FORTUNE: A LOOK AT THE REWARDS AND HOW THE CAMPAIGN WORKS\n\nHoliday campaigns are becoming an interesting way for crypto platforms to introduce users to their products. MEXC's Christmas Fortune campaign combines newcomer rewards with an exciting luxury giveaway.\n\nLet's break down what you need to understand. \n\n 1. New User Deposit Reward\n\nOne of the campaign's highlighted offers is a $5 voucher for eligible new users who meet the $100 deposit requirement.\n\nThis introduces users to the campaign's reward structure, but it's important to understand that a voucher is not the same as withdrawable cash.\n\n₿ 2. First Trade Reward\n\nThe campaign also advertises a $100 BTC Position Airdrop for eligible users completing the first-trade requirement.\n\nA position airdrop is different from receiving $100 worth of unrestricted BTC. Always check the reward conditions, eligible trading products and usage restrictions.\n\n 3. The $27,000 Rolex Giveaway\n\nAnother major highlight is the chance to win a Rolex Sea-Dweller valued at approximately $27,000.\n\nThis adds a luxury giveaway element to the campaign. However, winning is not guaranteed, and participants should review the official rules to understand the entry requirements and selection process.\n\n 4. What Should New Users Understand?\n\nBefore considering any exchange campaign, understand these points:\n\n• Check who qualifies as a new user.\n• Read the deposit and first-trade requirements.\n• Understand voucher and position airdrop restrictions.\n• Review giveaway eligibility and deadlines.\n• Remember that trading involves financial risk.\n\nA promotional reward should never be the only reason to make a financial decision.\n\n Explore MEXC Christmas Fortune\n\nThe campaign brings together newcomer incentives and a major luxury giveaway in one seasonal promotion.\n\nRead the official campaign details here:\n\nhttps://www.mexc.co/campaigns/AFChrismas\n\nUnderstand the rules, know the risks, and make informed decisions.\n\n#MEXC #ChristmasFortune",
+    "url": "https://x.com/oxbashir/status/2135981125273014637",
+    "permalink": "https://x.com/oxbashir/status/2135981125273014637",
+    "author": "oxbashir",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.mexc.co/campaigns/AFChrismas"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135978785660895357": {
+   "date": "2026-12-24",
+   "summary": "🎅 CHRISTMAS EVE DOUBLE-REWARD ALERT! 🎄✨\n\nTrading today & tomorrow (Dec 24–25) unlocks MAXIMUM value ",
+   "reason": "Vague volume-based airdrop with prize pool split and unclear exact rewards; no concrete live claim link.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$50,000.00",
+   "post": {
+    "id": "x_2135978785660895357",
+    "title": "🎅 CHRISTMAS EVE DOUBLE-REWARD ALERT! 🎄✨\n\nTrading today & tomorrow (Dec 24–25) unlocks MAXIMUM value ",
+    "body": "🎅 CHRISTMAS EVE DOUBLE-REWARD ALERT! 🎄✨\n\nTrading today & tomorrow (Dec 24–25) unlocks MAXIMUM value on Million:\n\n1️⃣ Every trade toward your 50,000 USDT volume goal gets you closer to our 10 USDT FTD Airdrop (First 80 spots FCFS!)\n2️⃣ Your Dec 24–25 futures volume ALSO counts toward the main site's 50,000 USDT Christmas Airdrop (Task 3) & 12 Days of Christmas (Task 2)!\n3️⃣ Join our Telegram today for a surprise Christmas Eve Flash Drop\n\nNew here? Deposit >50 USDT & start trading now\n\n#Christmas #Airdrop",
+    "url": "https://x.com/Million_Xchange/status/2135978785660895357",
+    "permalink": "https://x.com/Million_Xchange/status/2135978785660895357",
+    "author": "Million_Xchange",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135972627865059818": {
+   "date": "2026-12-24",
+   "summary": "🚨 SHARP UPDATE!!!\n\nYour Simple Guide to the $DAWN Airdrop 🪂\n\nThink of DAWN like $GRASS, but for shar",
+   "reason": "Points farming with no stated conversion rate or instant redemption; speculative airdrop with TGE pending.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$36,000,000.00",
+   "post": {
+    "id": "x_2135972627865059818",
+    "title": "🚨 SHARP UPDATE!!!\n\nYour Simple Guide to the $DAWN Airdrop 🪂\n\nThink of DAWN like $GRASS, but for shar",
+    "body": "🚨 SHARP UPDATE!!!\n\nYour Simple Guide to the $DAWN Airdrop 🪂\n\nThink of DAWN like $GRASS, but for sharing your internet connection.\n\n✅ TGE Near\n✅ Strong backing\n✅ Confirmed airdrop\n✅ Raised $36M\n✅ Cost = $0\n✅ Effort = Minimal\n\n🚀 How to Join in 3 Easy Steps\n\n1️⃣ Download Dawn Validator from the Chrome Web Store (use Mises or Kiwi browser on mobile).\n\n2️⃣ Sign up with your email address.\n\n3️⃣ Enter my referral code: j65yj239 🎁\n\n🎯 Bonus Tip\nTap \"Boost Rewards\" inside the app and follow them on X, Discord, etc. to earn extra points.\n\n⚡ That's it!\n\nSet it up → Keep it running → Earn points in the background.\n\n🕒 Early participation could mean a better position.\n\n💛 Joy is near!",
+    "url": "https://x.com/RadarAirdropsX/status/2135972627865059818",
+    "permalink": "https://x.com/RadarAirdropsX/status/2135972627865059818",
+    "author": "RadarAirdropsX",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135990809874862148": {
+   "date": "2026-12-24",
+   "summary": "Ink chain alpha: I've been looking into @ScrapCage, and this one is worth keeping on your radar.\n\nSc",
+   "reason": "Testnet farming commentary with speculative carry-over potential; no guarantee of mainnet rewards or clear live campaign.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135990809874862148",
+    "title": "Ink chain alpha: I've been looking into @ScrapCage, and this one is worth keeping on your radar.\n\nSc",
+    "body": "Ink chain alpha: I've been looking into @ScrapCage, and this one is worth keeping on your radar.\n\nScrapCage is still in testnet, meaning you can jump in, play for FREE, and earn SCRAPINK and MERITS. There's a good chance these rewards will carry over to mainnet, making this an interesting $0 farming opportunity.\n\nAnother thing worth noting: @inkonchain and a few Ink team members have already retweeted ScrapCage. That could bring some serious exposure around TGE.\n\nCurrent numbers are looking interesting:\n\n2.5K+ signups\n20K+ battles\n10.4K+ ETH* volume\n165K+ SCRAPINK earned\n\nThe gameplay is pretty simple: open packs, collect bots, and battle against other players.\n\nBeyond earning rewards, the testnet is a great chance to understand the mechanics, experiment with strategies, and get familiar with the game before mainnet.\n\nEven better, your referrals carry over to mainnet too.\n\nFree to play, something fun to do, and potentially something to benefit from later.\n\nDefinitely worth checking out.\n\nJoin now,\nhttps://scrapcage.com/?ref=shoshieth",
+    "url": "https://x.com/ShoshiEth/status/2135990809874862148",
+    "permalink": "https://x.com/ShoshiEth/status/2135990809874862148",
+    "author": "ShoshiEth",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://scrapcage.com/?ref=shoshieth"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135992442142789947": {
+   "date": "2026-12-24",
+   "summary": "[No KYC] AlphaX: up to 500 USDT position vouchers on deposit + trade.",
+   "reason": "Pay-to-earn: deposit required to unlock position vouchers; daily returns structure.",
+   "project": "alphax",
+   "tier": "cash",
+   "amount": "$188,800.00",
+   "post": {
+    "id": "x_2135992442142789947",
+    "title": "GM X Family ☀️\n\nJust got my official AlphaX affiliate link.\n\nAlphaX : → True 0 fees (0 Maker / 0 Tak",
+    "body": "GM X Family ☀️\n\nJust got my official AlphaX affiliate link.\n\nAlphaX : → True 0 fees (0 Maker / 0 Taker) across crypto & TradFi\n\n→ No KYC - signup through mail, permanently no-KYC\n\n→ Hybrid model - on-chain security + CEX-level speed\n\nSpecial campaign live for my community:\n→ 30-day VIP+3 trial\n\n→ Up to 500 USDT new-user Position Vouchers (register + phone + first deposit + first trade)\n\n→ 105% Deposit Cashback - up to 100,000 USDT in Position Vouchers\n\n→ 5% APR via Wealth Management\nTotal rewards up to 188,800 USDT.\n\nOpen to new + existing users.\nRuns till 21 Jan 2027 (UTC+8).\n\nRewards as Position Vouchers (trade with them, profits withdrawable). \nFull terms on page.\n\nMake sure you should go through my link to get those offers:\nhttps://www.alphax.com/en/activity/t/478?invite_code=Ashu",
+    "url": "https://x.com/web3_ashu/status/2135992442142789947",
+    "permalink": "https://x.com/web3_ashu/status/2135992442142789947",
+    "author": "web3_ashu",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.alphax.com/en/activity/t/478?invite_code=Ashu"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135989897425232106": {
+   "date": "2026-12-24",
+   "summary": "Bybit: 25,000 USDT leaderboard for top 200 inviters + up to 30% referral commission.",
+   "reason": "Leaderboard prize pool split among 200 winners; no guaranteed per-user reward.",
+   "project": "bybit",
+   "tier": "cash",
+   "amount": "$25,000.00",
+   "post": {
+    "id": "x_2135989897425232106",
+    "title": "Your friends are joining exchanges anyway this Christmas — the question is whether you get paid for ",
+    "body": "Your friends are joining exchanges anyway this Christmas — the question is whether you get paid for it. 🎄\n\n@Bybit_Official's Holiday Referral Rush puts 25,000 USDT on a leaderboard: the top 200 inviters split it, and 1st place alone takes 1,300 USDT. On top of that, the referral side can earn up to 30% commission, with up to $500 in rewards between you and a friend.\n\nReal conditions, no sugar-coating: register for the event first, and a friend only counts after KYC + a first trade of at least 50 USDT within 14 days + passing risk review. Top 200 is competitive — nothing is guaranteed. Runs till 10 Jan 2027.\n\nHow many friends could you actually bring in? 👇\n\n#Bybit #Crypto #USDT #Referral",
+    "url": "https://x.com/Hridoy93k/status/2135989897425232106",
+    "permalink": "https://x.com/Hridoy93k/status/2135989897425232106",
+    "author": "Hridoy93k",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135977254207262780": {
+   "date": "2026-12-24",
+   "summary": "[KYC-free] AlphaX: 15,000+ USDT rewards on signup, deposit, and trading.",
+   "reason": "Pay-to-earn: deposit + trade required; position vouchers conditional on deposit.",
+   "project": "alphax",
+   "tier": "cash",
+   "amount": "$22,000.00",
+   "post": {
+    "id": "x_2135977254207262780",
+    "title": "🔥 Looking for a better way to trade?\nI’ve been checking out AlphaX, and there are some serious perks",
+    "body": "🔥 Looking for a better way to trade?\nI’ve been checking out AlphaX, and there are some serious perks for traders 👇\n💰 15,000+ USDT Welcome Rewards\nA massive rewards pool for new users, with up to $400 in Position Vouchers.\n🔥 0-FEE TRADING\nTrade Crypto & TradFi with ZERO trading fees.\n📈 UP TO 5% APY\nYour idle funds, open limit orders & active trading margins can earn up to 5% APY automatically.\n⚡ UP TO 1000X LEVERAGE\nTrade Gold, Silver, Oil & US Stocks alongside crypto, all from ONE USDT account.\n🎁 105% DEPOSIT CASHBACK\nClaim up to $22,000 in cashback through Position Vouchers.\n👥 COPY TRADING\nFollow top traders or lead your own strategy and earn up to 32.5% profit share.\n🛡️ FIRST TRADE & WEEKLY RISK PROTECTION\nGet up to $100 in first-trade protection and up to $100 weekly loss coverage.\n🔥KYC-FREE\nEnjoy a seamless trading experience with no KYC required\n\n🎟️ My Referral Code: MOJTABA\n\n👉 Sign up here: https://www.alphax.com/partner/MOJTABA\n\nTrade more. Pay zero. Earn more. 🚀",
+    "url": "https://x.com/Mojtabaa09/status/2135977254207262780",
+    "permalink": "https://x.com/Mojtabaa09/status/2135977254207262780",
+    "author": "Mojtabaa09",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.alphax.com/partner/MOJTABA"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135965312050729293": {
+   "date": "2026-12-24",
+   "summary": "MiniPay card: cashback on X subscription payment ($0.14 received).",
+   "reason": "Personal user review; not an official campaign or sign-up offer with concrete steps.",
+   "project": "minipay",
+   "tier": "cash",
+   "amount": "₦9,900",
+   "post": {
+    "id": "x_2135965312050729293",
+    "title": "I value an online payment process that is easy to complete and simple to track. That was what I appr",
+    "body": "I value an online payment process that is easy to complete and simple to track. That was what I appreciated when I used my MiniPay virtual Visa card to renew my X subscription.\n\nI started by adding $14 to my MiniPay Card from my wallet. I then used the card for my X subscription payment. The transaction was completed successfully, and the charge came to $7.09, or ₦9,900, at an exchange rate of $1 to ₦1,396.\n\nThe payment was quick, and I did not face difficulties completing it. I could confirm the result without any extra steps in my MiniPay card activity. I like having a record I can check instead of being left unsure about whether a payment has gone through.\n\nI also received $0.14 in Gold Cashback. It was a welcome extra and a nice part of the experience. I know cashback amounts can vary depending on the transaction and applicable terms, but I was pleased to see the reward reflected in my transaction details.\n\nAnother thing I appreciated was being able to see the amount in dollars and its naira equivalent, alongside the exchange rate. It helped me understand the cost of the subscription. I did not notice any separate or unexpected charge beyond the amount displayed for this payment.\n\nI am sharing this because it was my experience, not because every payment method works the same for everyone. My MiniPay Card transaction was fast, easy to follow and came with cashback.\n\nFor anyone trying the card, my tip is to check the payment details in the app once the transaction is complete. It is reassuring to see the information clearly recorded.\n\n#MiniPay #MiniPayCard \n@minipay",
+    "url": "https://x.com/BensonExon/status/2135965312050729293",
+    "permalink": "https://x.com/BensonExon/status/2135965312050729293",
+    "author": "BensonExon",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135987784200737049": {
+   "date": "2026-12-24",
+   "summary": "平头哥的空投，有钱包就可以领\n直接领，不用交互，不用任务\n看看你有没有\n\n$badger #空投 #Airdrop #平头哥 #rgb #比特币生态 #btc #铭文",
+   "reason": "No concrete steps, eligibility criteria, or claim process stated; vague hype.",
+   "project": "badger",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135987784200737049",
+    "title": "平头哥的空投，有钱包就可以领\n直接领，不用交互，不用任务\n看看你有没有\n\n$badger #空投 #Airdrop #平头哥 #rgb #比特币生态 #btc #铭文",
+    "body": "平头哥的空投，有钱包就可以领\n直接领，不用交互，不用任务\n看看你有没有\n\n$badger #空投 #Airdrop #平头哥 #rgb #比特币生态 #btc #铭文",
+    "url": "https://x.com/H3nryK1ng/status/2135987784200737049",
+    "permalink": "https://x.com/H3nryK1ng/status/2135987784200737049",
+    "author": "H3nryK1ng",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135983562583380326": {
+   "date": "2026-12-24",
+   "summary": "币安「天天领币｜冬日加码」低磨损教程来了！\n\n目前累计领取 110.84 USDC，已提现 80 USDC，距离解锁下一档还差 9.16 USDC。\n\n给还不熟悉操作的小伙伴写个保姆级教程，现货和合约",
+   "reason": "Personal farming tutorial sharing strategy; lacks official campaign link or stated reward amount.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$110.84",
+   "post": {
+    "id": "x_2135983562583380326",
+    "title": "币安「天天领币｜冬日加码」低磨损教程来了！\n\n目前累计领取 110.84 USDC，已提现 80 USDC，距离解锁下一档还差 9.16 USDC。\n\n给还不熟悉操作的小伙伴写个保姆级教程，现货和合约",
+    "body": "币安「天天领币｜冬日加码」低磨损教程来了！\n\n目前累计领取 110.84 USDC，已提现 80 USDC，距离解锁下一档还差 9.16 USDC。\n\n给还不熟悉操作的小伙伴写个保姆级教程，现货和合约的玩法都整理好了，我个人只做现货。👇\n\n🟢 现货篇\n\n1️⃣ 交易对选择\n\n现货一定要选择 BTC/U这个交易对，注意别选错了。\n\n2️⃣ 如何挂单\n\n按照配图红框的位置设置。\n\n限价单 → 标准单 → 同向价1 → 最优价\n\n不熟悉的可以先用 100U 试试水，熟悉一下操作流程。\n\n3️⃣ 挂单不成交怎么办？\n\n有时候你会发现，挂了单却迟迟无法成交，这是正常现象。\n\n因为市场价格一直在波动，我们属于提供流动性的一方，需要等待对手方成交。\n\n如果价格已经偏离，就撤掉未成交的订单，重新选择最优价挂单。\n\n卖出同理。\n\n4️⃣ 关于磨损\n\n有点磨损很正常，没必要刻意追求零磨损，甚至想着每一笔都能刷赚。\n\n我的思路就是快进快出，控制好磨损，行情波动大的时候就先休息。\n\n🟡 合约篇\n\n1️⃣ 交易对选择\n\n合约选择 BTCUSDC 永续，注意和现货区分开。\n\n2️⃣ 如何实现零手续费\n\n下单方式选择「只做 Maker」，具体设置看配图红圈的位置。\n\n在享受 Maker 零费率的情况下，可以实现 0 交易手续费。\n\n3️⃣ 如何查看手续费\n\n打开合约历史成交记录，可以看到配图中的几笔交易，角色均为挂单，手续费均为 0 USDC。\n\n4️⃣ 关于合约风险\n\n累计合约买入超过 50 万 USDT，活动奖励为 58.88 USDC。\n\n不过合约这部分我个人不做，仅分享一下方法。零手续费不代表零风险，尤其是图中的 125 倍杠杆，个人觉得风险很大，因为我是赌🐶，没有耐心😅😅\n\n最后提醒一下，大家量力而行，没必要为了拿满奖励去硬做。\n\n撸毛的目的是赚钱，别最后羊毛没撸到，反而被羊把毛给撸了。",
+    "url": "https://x.com/jiuliu714/status/2135983562583380326",
+    "permalink": "https://x.com/jiuliu714/status/2135983562583380326",
+    "author": "jiuliu714",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135969611388792900": {
+   "date": "2026-12-24",
+   "summary": "AiDiglet: play Sol-based game, claim weekly rewards to wallet (amount unclear).",
+   "reason": "Vague claims of weekly rewards ('几千 U') with no stated amount per user; play-to-earn game with unclear payout mechanics and no concrete rewa",
+   "project": "aidiglet",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2135969611388792900",
+    "title": "现在那种纯点点点的挖矿早就过时了，撸半天最后全是空气。@AiDiglet 免费零撸不说，发真金白银，这项目按头撸\n\n每周几千 U 的奖励直接打到 Sol 钱包，Dungeon Cup、公会联赛、Bos",
+    "body": "现在那种纯点点点的挖矿早就过时了，撸半天最后全是空气。@AiDiglet 免费零撸不说，发真金白银，这项目按头撸\n\n每周几千 U 的奖励直接打到 Sol 钱包，Dungeon Cup、公会联赛、Boss 联赛都在持续发奖，不是大饼。\n\n玩法简单，击挖 solana:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump ，用来升级角色和装备，再去打 Boss、组公会冲榜，最后奖励提现。\n\n反正免费就能进场，挖就挖这种有实力的项目。兄弟们抓紧冲，赶紧先上去研究一下！\n\n入口链接：\nhttps://t.me/AiDigletBot?startapp=r_cmy147lg210qk123uikod5edv",
+    "url": "https://x.com/BTCfuyao/status/2135969611388792900",
+    "permalink": "https://x.com/BTCfuyao/status/2135969611388792900",
+    "author": "BTCfuyao",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://t.me/AiDigletBot?startapp=r_cmy147lg210qk123uikod5edv"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135973840698462667": {
+   "date": "2026-12-24",
+   "summary": "PopDEX: ambassador program, earn points via content/trading/referrals, share 10k USDT pool.",
+   "reason": "Ambassador program with prize-pool distribution (10,000 USDT pool split among 80+ users); reward per user is not stated/guaranteed, depends ",
+   "project": "popdex",
+   "tier": "cash",
+   "amount": "$10,000.00",
+   "post": {
+    "id": "x_2135973840698462667",
+    "title": "PopDEX 大使计划第 2 期正式上线！新大使现在即可加入 🚀\n第 1 期表现亮眼：超过 220 位大使共同参与，成功解锁完整的 10,000 USDT 奖池。预计超过 80 位符合条件的大使将在圣",
+    "body": "PopDEX 大使计划第 2 期正式上线！新大使现在即可加入 🚀\n第 1 期表现亮眼：超过 220 位大使共同参与，成功解锁完整的 10,000 USDT 奖池。预计超过 80 位符合条件的大使将在圣诞节前后收到奖励。\n第 2 期现已开启，持续至 1 月 24 日 00:00 UTC，另有独立的 10,000 USDT 奖池等待解锁。新大使现在就能申请加入！\n如何加入？\n根据官网申请页面的说明，主要流程如下（Stage 1 共 5 步，无需连接钱包或签名）：\n1. 填写你的 X 账号\n2. 填写你所在的社区/人群信息\n3. 粘贴你已注册的 PopDEX 钱包地址\n4. 创建并填写你的 推荐码（需先有一定交易量才能创建）\n5. 在 X 上 引用（Quote） 任意一条介绍 PopDEX 的官方帖，用自己的话介绍，并在帖子中带上推荐码，同时关注官方账号，然后把引用帖链接贴回申请表\n提交后会进入审核。审核期间及通过后 7 天内，还可完成可选的 Stage 2 提升项，帮助提高起始等级。\n通过后，你可以通过内容创作、交易、邀请、完成任务等方式赚取积分，参与每周票池与本期现金奖池分配，同时享受推荐返佣。\n想成为新一代 PopDEX 大使，现在就去申请吧！\n申请入口：https://popdex.org/ambassador\n#PopDEX #Ambassador #DeFi #Crypto",
+    "url": "https://x.com/Aifa1976/status/2135973840698462667",
+    "permalink": "https://x.com/Aifa1976/status/2135973840698462667",
+    "author": "Aifa1976",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://popdex.org/ambassador"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2135977897319911635": {
+   "date": "2026-12-24",
+   "summary": "Bybit Card: use for ChatGPT/Claude subs, earn 500 pts/$1 (10k pts = 20 USDT equiv).",
+   "reason": "Bybit Card cashback points (500 pts/$ = 20 USDT per 10k pts) require tier/VIP status and subscription service spending (user pays ChatGPT/Cl",
+   "project": "bybit",
+   "tier": "points",
+   "amount": "$480.00",
+   "post": {
+    "id": "x_2135977897319911635",
+    "title": "🚨 如果你每个月都在给 ChatGPT Plus 付 20 美元，其实有一张卡可以帮你把这 20 美元全部赚回来！\n\n更让我意外的是，Claude Pro 也能一起报销🤣\n\n我翻了一遍 Bybit C",
+    "body": "🚨 如果你每个月都在给 ChatGPT Plus 付 20 美元，其实有一张卡可以帮你把这 20 美元全部赚回来！\n\n更让我意外的是，Claude Pro 也能一起报销🤣\n\n我翻了一遍 Bybit Card 的官方返现规则，发现它专门为部分订阅服务提供了 100% 返还\n\n这意味着，如果你同时订阅了这两个 AI\n\nChatGPT Plus → $20/月\nClaude Pro → $20/月\n\n每个月返还价值 $40 的积分，一年下来相当于省下 $480！\n\n而且除了 AI 订阅，Netflix、Spotify、TradingView、Financial Times 等也在全额返还名单里\n\n🔥 如何参与？\n\n1️⃣ 打开 Bybit App，进入 Bybit Card 查看自己的返现等级\n\n2️⃣ 确认达到 Tier 3 或以上，或者拥有正式 VIP 身份\n\n3️⃣ 前往 ChatGPT 或 Claude 官网，将订阅付款方式更换为 Bybit Card\n\n4️⃣ 使用加密货币余额支付，等待 4 天，返还积分即可使用\n\n每消费 $1 返还 500 积分，按官方兑换比例计算，10,000 积分相当于 20 USDT\n\n仅限官网直接订阅，受地区及每月返现上限限制\n\n官方返还规则\nhttps://www.bybit.com/en/help-center/article/Introduction-to-Bybit-Card-Rewards\n\n如果你本来就在用这张卡，记得在下次自动续费之前检查一下自己的返现资格\n\n毕竟一年 $480，已经够再订两年 ChatGPT Plus 了🤣",
+    "url": "https://x.com/nmyx888/status/2135977897319911635",
+    "permalink": "https://x.com/nmyx888/status/2135977897319911635",
+    "author": "nmyx888",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.bybit.com/en/help-center/article/Introduction-to-Bybit-Card-Rewards"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -8802,7 +9207,7 @@
   "coinw.com": {
    "status": "unclear",
    "evidence": "couldn't read coinw.com's terms — check manually",
-   "checked": "2026-12-19"
+   "checked": "2026-12-24"
   },
   "dgrid.ai": {
    "status": "unclear",
@@ -8815,9 +9220,9 @@
    "checked": "2026-11-27"
   },
   "blofin.com": {
-   "status": "unclear",
-   "evidence": "couldn't read blofin.com's terms — check manually",
-   "checked": "2026-12-18"
+   "status": "no",
+   "evidence": "Restricted Location includes Marshall Island, Afghanistan, Angola, Belarus, Burundi, Cameroon, Central African Republic... and such other ju (blofin.com)",
+   "checked": "2026-12-24"
   },
   "dhorse.fun": {
    "status": "unclear",
@@ -9027,7 +9432,7 @@
   "weex.tech": {
    "status": "unclear",
    "evidence": "couldn't read weex.tech's terms — check manually",
-   "checked": "2026-12-16"
+   "checked": "2026-12-24"
   },
   "ethena.fi": {
    "status": "unclear",
@@ -9682,6 +10087,16 @@
   "qontra.trade": {
    "status": "unclear",
    "evidence": "We may exclude any country or region where this promotion is restricted. No specific country list provided. (qontra.trade)",
+   "checked": "2026-12-24"
+  },
+  "rhinobitcoin.com": {
+   "status": "unclear",
+   "evidence": "couldn't read rhinobitcoin.com's terms — check manually",
+   "checked": "2026-12-24"
+  },
+  "axisrobotics.ai": {
+   "status": "unclear",
+   "evidence": "Excerpts contain only technical UI strings and filter labels; no information about geographic availability or Nigeria eligibility. (axisrobotics.ai)",
    "checked": "2026-12-24"
   }
  },
