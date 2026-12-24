@@ -1,20 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126584739687805323": {
-   "author": "YakusaHL",
-   "source": "x",
-   "project": "canborsa",
-   "summary": "Refer friends to earn 50% trading commission (e.g., $200–$400 per 1M volume).",
-   "date": "2026-11-28"
-  },
-  "x_2126583198499197338": {
-   "author": "weizhenyu12",
-   "source": "x",
-   "project": "okx",
-   "summary": "Use code TMH2W6 for OKX VIP: unlock 400 USDT trading rewards + 40% USDG annual yield.",
-   "date": "2026-11-28"
-  },
   "x_2126614002424029542": {
    "author": "Egnay_iel",
    "source": "x",
@@ -2807,6 +2793,20 @@
    "project": "binance",
    "summary": "Binance winter bonus: spot trade BTC-USDT with limit orders, earn ~80 USDC for ~5 USDC fee.",
    "date": "2026-12-24"
+  },
+  "x_2136012313110905292": {
+   "author": "TattooChaos",
+   "source": "x",
+   "project": "kalshi",
+   "summary": "Kalshi: $50 trading bonus for new customers who deposit $25 using code CRYPTOCHAOS.",
+   "date": "2026-12-24"
+  },
+  "x_2135994957903110633": {
+   "author": "Mrsleek1",
+   "source": "x",
+   "project": "badger",
+   "summary": "Badger: free claim of $BADGER tokens, first come first served, zero wallet connection.",
+   "date": "2026-12-24"
   }
  },
  "likes": [
@@ -2861,7 +2861,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 2.637793
+  "2026-12": 2.670556
  },
  "stats": {
   "2026-11-26": {
@@ -3061,11 +3061,11 @@
    "tweets": 622
   },
   "2026-12-24": {
-   "alerts": 19,
-   "scanned": 392,
-   "runs": 8,
-   "ai": 0.190371,
-   "tweets": 301
+   "alerts": 21,
+   "scanned": 500,
+   "runs": 9,
+   "ai": 0.223134,
+   "tweets": 364
   }
  },
  "history": [
@@ -4064,6 +4064,10 @@
   },
   "axisrobotics.ai，用邮箱、google、x": {
    "created": null,
+   "checked": "2026-12-24"
+  },
+  "kalshi.com": {
+   "created": "2015-09-12",
    "checked": "2026-12-24"
   }
  },
@@ -5524,8 +5528,8 @@
   "mrsleek1": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-16"
+   "alerts": 2,
+   "last": "2026-12-24"
   },
   "yuanpin29599": {
    "up": 0,
@@ -6440,6 +6444,12 @@
    "last": "2026-12-24"
   },
   "guiyuan313": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "tattoochaos": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -9108,6 +9118,161 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2136023527136625124": {
+   "date": "2026-12-24",
+   "summary": "CONSO network live; download app, sign in, bind code, connect X, daily active mining.",
+   "reason": "Personal farming update with steps to join; no stated reward amount, and network launch does not confirm airdrop details or eligibility.",
+   "project": "conso",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136023527136625124",
+    "title": "🪂 CONSO Airdrop Update The network is officially LIVE!\n\nThis is a major milestone for the @conso_xyz",
+    "body": "🪂 CONSO Airdrop Update The network is officially LIVE!\n\nThis is a major milestone for the @conso_xyz community\n\nThe CONSO network officially launched on December 18th. Most impressively, it took only 3 hours, 31 minutes, and 28 seconds for the nodes to come online and successfully register their signatures\n\nThis marks another significant step forward for the ecosystem\n\nHow to Earn Point Step-by-Step Guide 👇\n\n🔗 Join Now : https://play.google.com/store/apps/details?id=conso.xyz\n1. Download Conso app \n2. Sign-In with Email or Google\n3. Bind Refer Code :- CONSO-XU9P0\n4. Connect X & Daily Active Mining\n5. Done\n\nAre you still running your CONSO node? Let us know in the comments👇\n\nFollow @Airdrop_Farming for more early crypto guides & updates 🔔\n\n#CONSO #Airdrop #Crypto #Web3 #NodeRunner #conso_xyz",
+    "url": "https://x.com/Airdrop_Farming/status/2136023527136625124",
+    "permalink": "https://x.com/Airdrop_Farming/status/2136023527136625124",
+    "author": "Airdrop_Farming",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://play.google.com/store/apps/details?id=conso.xyz"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136007678334001539": {
+   "date": "2026-12-24",
+   "summary": "vPerp testnet: connect wallet, claim free test USDC, trade, join mainnet waitlist.",
+   "reason": "Testnet campaign with no token announced and no stated reward; tasks on testnet do not constitute a live airdrop.",
+   "project": "vperp",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136007678334001539",
+    "title": "Post-quantum perp DEX testnet 👇\n\n@vperp_io has its own L1. Free test USDC from the faucet.\n\n✅ Connec",
+    "body": "Post-quantum perp DEX testnet 👇\n\n@vperp_io has its own L1. Free test USDC from the faucet.\n\n✅ Connect wallet, bind the code\n✅ Claim tUSDC\n✅ Limit order, open and close a trade\n✅ Join the mainnet waitlist\n\nNo token announced yet.\n\nTrying it? 👇\n\n#Airdrop #Testnet #PerpDEX",
+    "url": "https://x.com/AirdropNxt/status/2136007678334001539",
+    "permalink": "https://x.com/AirdropNxt/status/2136007678334001539",
+    "author": "AirdropNxt",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136021904339476565": {
+   "date": "2026-12-24",
+   "summary": "【#Gate】\n双旦嘉年华，奖池最高10万U，\n分享免费给1步，其实没啥用\n\n1、公告-活动页（图1）\n2、分享活动免费给1步（塞牙缝的）\n\n剩下的都是交易任务，合约交易，股票交易，最后按步数占比瓜分",
+   "reason": "Free share step yields <1 USD; bulk rewards from leaderboard pool split by trading steps (not guaranteed cash).",
+   "project": "gate",
+   "tier": "cash",
+   "amount": "$100,000.00",
+   "post": {
+    "id": "x_2136021904339476565",
+    "title": "【#Gate】\n双旦嘉年华，奖池最高10万U，\n分享免费给1步，其实没啥用\n\n1、公告-活动页（图1）\n2、分享活动免费给1步（塞牙缝的）\n\n剩下的都是交易任务，合约交易，股票交易，最后按步数占比瓜分",
+    "body": "【#Gate】\n双旦嘉年华，奖池最高10万U，\n分享免费给1步，其实没啥用\n\n1、公告-活动页（图1）\n2、分享活动免费给1步（塞牙缝的）\n\n剩下的都是交易任务，合约交易，股票交易，最后按步数占比瓜分\n免费送的这一步，瓜分奖励大概率低于1U，低于1U还不发哈哈哈\n\n专门刷肯定亏，配合其他活动做吧，交易量顺便计进去就行\n（没非高返用户就无视吧）\n\n活动到1月13日结束\n\n仅分享，非投资建议\n #撸毛",
+    "url": "https://x.com/kulalalaila/status/2136021904339476565",
+    "permalink": "https://x.com/kulalalaila/status/2136021904339476565",
+    "author": "kulalalaila",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136014240796303661": {
+   "date": "2026-12-24",
+   "summary": "融资 800 万美元的 AI Agent 隐私 L1 项目 Amadeus Protocol（@ama_protocol），圣诞档期把积分加成和 10 天日历全叠上了——明天（12 月 25 日）07",
+   "reason": "Points farming with no stated conversion rate; seasonal points unclear if redeemable, trading required for bonuses (deposit not kept).",
+   "project": "amadeus",
+   "tier": "cash",
+   "amount": "$10,000.00",
+   "post": {
+    "id": "x_2136014240796303661",
+    "title": "融资 800 万美元的 AI Agent 隐私 L1 项目 Amadeus Protocol（@ama_protocol），圣诞档期把积分加成和 10 天日历全叠上了——明天（12 月 25 日）07",
+    "body": "融资 800 万美元的 AI Agent 隐私 L1 项目 Amadeus Protocol（@ama_protocol），圣诞档期把积分加成和 10 天日历全叠上了——明天（12 月 25 日）07:00（UTC+7）圣诞日历首门开启，现在刚好进场卡位。\n\n先核实官方硬信息：\n• 融资：2026 年 12 月 9 日官宣完成 800 万美元 Pre-Seed + Seed 轮融资，由 Fundamental Labs、Figment Capital、Lyrik Ventures 支持，CodeCraft Capital 为重要股东。\n• 入口：AMA Hub（https://amahub.ama.one ）免邀请码、免候补名单，支持 Google 登录或 MetaMask、Phantom、Amadeus 钱包，非托管模式每笔交易自行签名。\n\n现在怎么参与最划算：\n1️⃣ 零成本路线（优先做）：\n• 明天 12 月 25 日 07:00（UTC+7）起至 1 月 3 日，连开 10 天圣诞日历，每天一扇门领礼物。\n• 顺手做每日签到与 X 任务攒 Season Points；同时可免费用 Wolfie 对话（节日每日免费额度翻倍至 40 条）及参与 Agentic Credit 模拟盘（12 月 31 日截止，零资金风险冲 $10,000 奖池）。\n\n2️⃣ 低门槛交易加成（至 1 月 3 日）：\n• 现货/跨链 Swap 自动享 2 倍积分，永续合约享 2.5 倍积分；每周交易满 $8 起即计入 Season Points。\n\n⚠️ 官方文档必看提醒：\n• Season Points 每周一结算，必须在 7 天内手动领取（过期失效），新号符合条件会获 0.03 AMA Gas 补助。\n• 交易非零成本：免费版现货手续费 0.40%，Hyperliquid 永续有 0.031% Builder Fee。\n• 官方明确说明积分无现金价值、不保证兑换代币，且 Prime Points 永不兑换为 $AMA；目前未公布空投比例与兑换细则，切勿重仓盲刷。\n\n你是打算只蹲 10 天圣诞日历零撸，还是顺手跑几笔 $8 以上的低磨损交易吃 2 倍加成？",
+    "url": "https://x.com/laoz1987/status/2136014240796303661",
+    "permalink": "https://x.com/laoz1987/status/2136014240796303661",
+    "author": "laoz1987",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://amahub.ama.one"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136000534620623138": {
+   "date": "2026-12-24",
+   "summary": "！\n\n🎁 开放借楼 & Dev对接：\n欢迎 #蓝V朋友 评论区占前排推广项目；项目方 dev 宣发合作请按首页联系方式私信对接。\n\n🌍 重大预告：\nAVE 社群满 4000+人，直接拿 #10万刀 #",
+   "reason": "Vague social engagement task with no stated reward or project name; looks like engagement bait.",
+   "project": "ave",
+   "tier": "airdrop",
+   "amount": "$100,000.00",
+   "post": {
+    "id": "x_2136000534620623138",
+    "title": "！\n\n🎁 开放借楼 & Dev对接：\n欢迎 #蓝V朋友 评论区占前排推广项目；项目方 dev 宣发合作请按首页联系方式私信对接。\n\n🌍 重大预告：\nAVE 社群满 4000+人，直接拿 #10万刀 #",
+    "body": "！\n\n🎁 开放借楼 & Dev对接：\n欢迎 #蓝V朋友 评论区占前排推广项目；项目方 dev 宣发合作请按首页联系方式私信对接。\n\n🌍 重大预告：\nAVE 社群满 4000+人，直接拿 #10万刀 #CTO 一个标的！ 群内首发！\n\n📌 任务3步：\n1️⃣ 点赞+关注+转发/引用；\n2️⃣ 点引用链接进 #AVE 群；\n3️⃣ 群内发“我来自##国家+截图”，截图和地址一起留评，@bot 自动采集！\n\n#空投 #CryptoMarket #山寨币 #Web3 #Binance",
+    "url": "https://x.com/tianyunzhanshen/status/2136000534620623138",
+    "permalink": "https://x.com/tianyunzhanshen/status/2136000534620623138",
+    "author": "tianyunzhanshen",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136020433447026875": {
+   "date": "2026-12-24",
+   "summary": "BlockApps 打造的贵金属 RWA 公链 STRATO（@strato_net）刚完成 TGE，老用户积分 1:1 兑币已经启动，现在还有 2 条真实能参与的挖矿路径，先把核实过的硬信息和规则理",
+   "reason": "Speculative points farming: old points convert 1:1 to $STRATO (past event), and staking/Launchpool are non-zero-cost with no stated per-user",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136020433447026875",
+    "title": "BlockApps 打造的贵金属 RWA 公链 STRATO（@strato_net）刚完成 TGE，老用户积分 1:1 兑币已经启动，现在还有 2 条真实能参与的挖矿路径，先把核实过的硬信息和规则理",
+    "body": "BlockApps 打造的贵金属 RWA 公链 STRATO（@strato_net）刚完成 TGE，老用户积分 1:1 兑币已经启动，现在还有 2 条真实能参与的挖矿路径，先把核实过的硬信息和规则理清楚。\n\n先看官方底子与分配：\n• 融资背景：开发公司 BlockApps（2016 年从 ConsenSys 分拆）于 2022 年 4 月披露完成 4,100 万美元融资，Liberty City Ventures 领投，ConsenSys、Morgan Creek Digital 等参投。\n• 代币盘子：$STRATO 总量固定 1 亿枚，TGE 初始流通约 21.7%（2,170 万枚）；社区合计占 55.2%（含 5% 空投全解锁、24% 生态奖励分 10 年释放），团队 14% 与投资人 30.3% 在 TGE 均为 0% 解锁。\n\n现在怎么参与（3 步实操）：\n1️⃣ 老积分查账：官推已公告，所有 STRATO Reward Points 与 CATA Points 按 1:1 自动转为 $STRATO，到账即全解锁、无锁仓，早年交互过的号先登录核对。\n2️⃣ 链上原生质押：打开官网 https://app.strato.nexus ，最低 1 枚原生 $STRATO 即可委托验证者（目前 18 个验证者，官推披露近 7 天动态 APY 约 17.55%），委托前先比对佣金比例。\n3️⃣ Gate Launchpool 第 391 期：12 月 23 日 11:00 至 2027 年 1 月 13 日 11:00（UTC+7），总奖池 143,670 枚 $STRATO（每小时发放、100% 解锁），支持 BTC、ETH、STRATO 三池。\n\n务必看清的风险提醒：\n• 质押和 Launchpool 均非零成本：链上解押需等 7 天，需承担新币价格波动风险；Gate 的 BTC/ETH 池要求近 60 天交易量满 6 万美元才有资格。\n• 官方文档明确说明：目前链上 Gas 仍以 0.01 USDST 结算，$STRATO 抵扣 Gas、借款费率折扣与治理仍在规划中。\n\n你手里有 STRATO 的老积分吗，打算直接质押吃年化还是先观望？评论区聊聊 👇",
+    "url": "https://x.com/laoz1987/status/2136020433447026875",
+    "permalink": "https://x.com/laoz1987/status/2136020433447026875",
+    "author": "laoz1987",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://app.strato.nexus"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136003074070057013": {
+   "date": "2026-12-24",
+   "summary": "老牌挂机项目 DAWN（@dawninternet）刚被列入 Coinbase 上币路线图，社区又热闹起来了——别光顾着激动，先把官方规则和两个积分坑看清。\n\n先核实硬信息：\n• 融资背景：母公司 A",
+   "reason": "No TGE date, no airdrop ratio, and official docs state Bytes have no cash value and do not promise airdrop; Coinbase listing is news, not a ",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136003074070057013",
+    "title": "老牌挂机项目 DAWN（@dawninternet）刚被列入 Coinbase 上币路线图，社区又热闹起来了——别光顾着激动，先把官方规则和两个积分坑看清。\n\n先核实硬信息：\n• 融资背景：母公司 A",
+    "body": "老牌挂机项目 DAWN（@dawninternet）刚被列入 Coinbase 上币路线图，社区又热闹起来了——别光顾着激动，先把官方规则和两个积分坑看清。\n\n先核实硬信息：\n• 融资背景：母公司 Andrena 与 DAWN 先后获 Dragonfly 领投 1,500 万美元 A 轮（2023 年）与 1,800 万美元 A 轮扩展（2024 年 8 月）、VanEck 旗下基金战略投资，以及 Polychain Capital 领投 1,300 万美元 B 轮（2025 年 12 月）。\n• 最新催化：@CoinbaseAssets 于 12 月 23 日 20:21（UTC+7）将 DAWN 加入上币路线图，并公布 Solana 合约地址。\n\n现在该怎么查、怎么做？官方把两套积分分开独立统计：\n1. 老挂机党（零资金成本）：DAWN Points 来自 DAWN Validator 浏览器插件节点，记得登录核对旧账号状态和积分记录。\n2. 资金交互党（非零成本）：DAWN Bytes 来自 USD.infra Vault（支持 Solana 与 Base），持仓或部署 USD.infra / sUSD.infra 计分。查询与入口：https://app.infrastructure.finance/portfolio\n\n两个官方文档明确写出的避坑点：\n• 同一笔资金只按当前场景计分，倍数不叠加；\n• 在 Pendle / Exponent 买 PT（本金代币）积分为 0x，Orca 集中流动性偏离默认区间超 8 ticks 也不计分。\n\n风险提醒：列入 Coinbase 路线图不等于确定上线时间；官方尚未公布 TGE 日期、空投比例，且文档明确声明 Bytes 无现金价值、不承诺必然发空投，Vault 涉及本金与流动性风险，且仅限合规非美国用户（禁止 VPN 绕过）。\n\n你当年挂的 DAWN 插件积分还在吗，还是已经进 USD.infra Vault 攒 Bytes 了？",
+    "url": "https://x.com/laoz1987/status/2136003074070057013",
+    "permalink": "https://x.com/laoz1987/status/2136003074070057013",
+    "author": "laoz1987",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://app.infrastructure.finance/portfolio"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -10097,6 +10262,11 @@
   "axisrobotics.ai": {
    "status": "unclear",
    "evidence": "Excerpts contain only technical UI strings and filter labels; no information about geographic availability or Nigeria eligibility. (axisrobotics.ai)",
+   "checked": "2026-12-24"
+  },
+  "kalshi.com": {
+   "status": "unclear",
+   "evidence": "couldn't read kalshi.com's terms — check manually",
    "checked": "2026-12-24"
   }
  },
