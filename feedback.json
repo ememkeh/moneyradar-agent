@@ -1,62 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126614002424029542": {
-   "author": "Egnay_iel",
-   "source": "x",
-   "project": "okx",
-   "summary": "Sign up via referral link, earn up to 100 USDT + trading fee rebate.",
-   "date": "2026-11-28"
-  },
-  "x_2126616408113266987": {
-   "author": "jul56502344",
-   "source": "x",
-   "project": "yenomarkets",
-   "summary": "YeNo (Solana): $2 sign-up bonus for new users who verify ID, deposit, and place first trade.",
-   "date": "2026-11-28"
-  },
-  "x_2126611140985999400": {
-   "author": "Mr_Morgancrypto",
-   "source": "x",
-   "project": "fish",
-   "summary": "$FISH airdrop: connect TON wallet, complete tasks, spin to earn; up to $120; claim by Dec 31.",
-   "date": "2026-11-28"
-  },
-  "x_2126604814662648165": {
-   "author": "GhostInBlock",
-   "source": "x",
-   "project": "",
-   "summary": "🚨 SCAM ALERT: Stay Away from @PEXELExchange!\n\nAn exchange asking users to deposit money to unlock fr",
-   "date": "2026-11-28"
-  },
-  "x_2126636967429316837": {
-   "author": "0xhualuo",
-   "source": "x",
-   "project": "dotfieldcashmerelabsplayjadecyberthrone",
-   "summary": "DOTFIELD (150 free slots), CashmereLabs Barn, PlayJadebound (1万 USDC pool), CyberThrone WL — hold/claim/post to qualify.",
-   "date": "2026-11-28"
-  },
-  "x_2126647310889390230": {
-   "author": "CheekyCrypto",
-   "source": "x",
-   "project": "okx",
-   "summary": "OKX referral: up to $10,000 welcome bonus, trading discounts. Sign up via link.",
-   "date": "2026-11-28"
-  },
-  "x_2126638754425381113": {
-   "author": "aling2000520",
-   "source": "x",
-   "project": "termix",
-   "summary": "Bind X/Discord, register agents, complete tasks → earn TP points; optional $1 USDC tasks yield bonus points.",
-   "date": "2026-11-28"
-  },
-  "x_2126635308624060748": {
-   "author": "djmllssnHQ",
-   "source": "x",
-   "project": "blistree",
-   "summary": "Blistree: 10 $BLIT welcome bonus, +0.2 $BLIT/hour mobile mining, daily rewards, free withdrawals.",
-   "date": "2026-11-28"
-  },
   "x_2126658266042397130": {
    "author": "0xLeonard_eth",
    "source": "x",
@@ -2807,6 +2751,62 @@
    "project": "badger",
    "summary": "Badger: free claim of $BADGER tokens, first come first served, zero wallet connection.",
    "date": "2026-12-24"
+  },
+  "x_2136024104243278194": {
+   "author": "Gate_Launch",
+   "source": "x",
+   "project": "gate",
+   "summary": "Complete lead trading tasks, earn up to 220 USDT welcome bonus.",
+   "date": "2026-12-24"
+  },
+  "x_2136036347093963099": {
+   "author": "HIBTchinese",
+   "source": "x",
+   "project": "hibt",
+   "summary": "Hibt: 2,300 USDT trading leaderboard + ¥1,500 JD e-card for invites; Dec 26–Jan.",
+   "date": "2026-12-24"
+  },
+  "x_2136041722950140152": {
+   "author": "WEEX_Official",
+   "source": "x",
+   "project": "weex",
+   "summary": "25 USDT trial fund on first WXT purchase, Dec 24–Jan 3.",
+   "date": "2026-12-24"
+  },
+  "x_2136040477170278492": {
+   "author": "BangBorscs",
+   "source": "x",
+   "project": "weex",
+   "summary": "Deposit 100–1500+ USDT, get 10–100 USDT bonus. Dec 24–Jan 24.",
+   "date": "2026-12-24"
+  },
+  "x_2136039880862183556": {
+   "author": "Alpha2757",
+   "source": "x",
+   "project": "orvethis",
+   "summary": "$5 signup bonus + $5 per referral, withdraw from $10.",
+   "date": "2026-12-24"
+  },
+  "x_2136039040537280908": {
+   "author": "Kaffchad",
+   "source": "x",
+   "project": "alphz",
+   "summary": "$5000 USDC prize pool across 3 tracks; new users earn $1500 (first 150, $50+ deposit).",
+   "date": "2026-12-24"
+  },
+  "x_2136032388706877631": {
+   "author": "Nicole_yang88",
+   "source": "x",
+   "project": "coinbase",
+   "summary": "Coinbase: 140 USDC sign-up bonus for new users via referral code.",
+   "date": "2026-12-24"
+  },
+  "x_2136045007622615269": {
+   "author": "ericnblockchain",
+   "source": "x",
+   "project": "alphax",
+   "summary": "Bind phone (200 USDT), deposit (100 USDT), trade $25k volume (500 USDT) vouchers.",
+   "date": "2026-12-24"
   }
  },
  "likes": [
@@ -2861,7 +2861,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 2.670556
+  "2026-12": 2.722456
  },
  "stats": {
   "2026-11-26": {
@@ -3061,11 +3061,11 @@
    "tweets": 622
   },
   "2026-12-24": {
-   "alerts": 21,
-   "scanned": 509,
-   "runs": 12,
-   "ai": 0.223134,
-   "tweets": 373
+   "alerts": 29,
+   "scanned": 634,
+   "runs": 13,
+   "ai": 0.275034,
+   "tweets": 452
   }
  },
  "history": [
@@ -4069,6 +4069,14 @@
   "kalshi.com": {
    "created": "2015-09-12",
    "checked": "2026-12-24"
+  },
+  "alphz.ai": {
+   "created": "2026-10-29",
+   "checked": "2026-12-24"
+  },
+  "hibt.com": {
+   "created": "2011-08-22",
+   "checked": "2026-12-24"
   }
  },
  "commands_version": 7,
@@ -4118,8 +4126,8 @@
   "gate_launch": {
    "up": 0,
    "down": 0,
-   "alerts": 2,
-   "last": "2026-12-23"
+   "alerts": 3,
+   "last": "2026-12-24"
   },
   "kar0_t": {
    "up": 0,
@@ -6450,6 +6458,48 @@
    "last": "2026-12-24"
   },
   "tattoochaos": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "hibtchinese": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "weex_official": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "bangborscs": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "alpha2757": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "kaffchad": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "nicole_yang88": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "ericnblockchain": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -9273,6 +9323,204 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2136028258617438516": {
+   "date": "2026-12-24",
+   "summary": "OKX Outcomes Season 4 is LIVE!\nA new season brings more opportunities to earn XP and compete for exc",
+   "reason": "Pool-based leaderboard with no guaranteed per-user reward; XP farming for future rewards, not instant.",
+   "project": "okx",
+   "tier": "cash",
+   "amount": "$300,000.00",
+   "post": {
+    "id": "x_2136028258617438516",
+    "title": "OKX Outcomes Season 4 is LIVE!\nA new season brings more opportunities to earn XP and compete for exc",
+    "body": "OKX Outcomes Season 4 is LIVE!\nA new season brings more opportunities to earn XP and compete for exciting rewards! 💚\n🎁 300,000 USDT Total Reward Pool\n🏆 Monthly Leaderboard: Up to $1,500 ⚡ Weekly Leaderboards: Multiple reward opportunities 📈 Earn XP through daily tasks and activities. 🎯 Predict real-world events using campaign XP. 👥 Invite friends and earn up to 300 XP per eligible referral (up to 5 monthly).\n🔥 Complete tasks, build your XP balance, participate in prediction markets and climb the leaderboard!\nDon't miss your chance to participate.\nExplore OKX Outcomes through Orbit.\nThanks @OKX for creating \nmore crypto opportunities! 💚\n@OKXSouthAsia @jamesokx\n\n#OKX #OKXOutcomes #CryptoRewards",
+    "url": "https://x.com/Raahibutt013/status/2136028258617438516",
+    "permalink": "https://x.com/Raahibutt013/status/2136028258617438516",
+    "author": "Raahibutt013",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136045985792938264": {
+   "date": "2026-12-24",
+   "summary": "🎉 STEPSOLE GIVEAWAY — WIN 1,000 SOLE 🎉\n(≈ $119 at today's in-game price)\n\nTo enter:\n1️⃣ Follow @step",
+   "reason": "Random winner giveaway (1 winner, not all users); raffle, not cash.",
+   "project": "stepsole",
+   "tier": "cash",
+   "amount": "$119.00",
+   "post": {
+    "id": "x_2136045985792938264",
+    "title": "🎉 STEPSOLE GIVEAWAY — WIN 1,000 SOLE 🎉\n(≈ $119 at today's in-game price)\n\nTo enter:\n1️⃣ Follow @step",
+    "body": "🎉 STEPSOLE GIVEAWAY — WIN 1,000 SOLE 🎉\n(≈ $119 at today's in-game price)\n\nTo enter:\n1️⃣ Follow @stepsolex\n2️⃣ Repost this post 🔁\n3️⃣ Comment your STEPSOLE username 👇\n\n🏆 1 random winner in 48 hours\n💸 Swap your SOLE to USD and cash out from $10\n\nNo account yet? Sign up free — 7-day Starter Walker + 10 SOLE welcome bonus\n👉 http://stepsole.net\n\n#STEPSOLE #MoveToEarn #Giveaway #Crypto #Solana",
+    "url": "https://x.com/stepsolex/status/2136045985792938264",
+    "permalink": "https://x.com/stepsolex/status/2136045985792938264",
+    "author": "stepsolex",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://stepsole.net"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136050262095937744": {
+   "date": "2026-12-24",
+   "summary": "IPX FAN SZN USDC claim is live 👀\n\n➜ Submit your FAN SZN email to check eligibility\n➜ KYC required to",
+   "reason": "USDC claim is live but $IPX token rewards unlock only at TGE (future, speculative); only eligibility check stated, not a live cash/airdrop w",
+   "project": "ipx",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136050262095937744",
+    "title": "IPX FAN SZN USDC claim is live 👀\n\n➜ Submit your FAN SZN email to check eligibility\n➜ KYC required to",
+    "body": "IPX FAN SZN USDC claim is live 👀\n\n➜ Submit your FAN SZN email to check eligibility\n➜ KYC required to send/withdraw USDC\n➜ $IPX token rewards will unlock at TGE\n\nDid you qualify for IPX?",
+    "url": "https://x.com/AirdropNeuz/status/2136050262095937744",
+    "permalink": "https://x.com/AirdropNeuz/status/2136050262095937744",
+    "author": "AirdropNeuz",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136052126912487633": {
+   "date": "2026-12-24",
+   "summary": "Deposit $100, trade, win share of $27K Rolex raffle; vouchers offered.",
+   "reason": "Deposit required; Rolex prize is a raffle, not a stated per-user reward.",
+   "project": "mexc",
+   "tier": "cash",
+   "amount": "$27,000.00",
+   "post": {
+    "id": "x_2136052126912487633",
+    "title": "CHRISTMAS IS GETTING MORE INTERESTING. WHAT IF YOUR NEXT MEXC ACTIVITY COULD UNLOCK A $27,000 REWARD",
+    "body": "CHRISTMAS IS GETTING MORE INTERESTING. WHAT IF YOUR NEXT MEXC ACTIVITY COULD UNLOCK A $27,000 REWARD OPPORTUNITY?\n\nThe holiday season is a time for opportunities, and MEXC is bringing something exciting to the table with its Christmas Fortune campaign.\n\nFor newcomers looking to explore the crypto ecosystem, this campaign offers a relatively accessible way to get involved while discovering the rewards available on MEXC.\n\nHere is what makes it worth your attention.\n\nDeposit $100 and receive a $5 Voucher, subject to the campaign requirements.\n\nComplete your first trade and qualify for a $100 BTC Position Airdrop.\n\nBut the biggest attraction is the opportunity to win a $27,000 Rolex Sea Dweller.\n\nThink about it. A campaign that combines newcomer rewards, Bitcoin exposure through a Position Airdrop, and the possibility of winning a luxury timepiece.\n\nThe participation process is straightforward, making it easier for eligible new users to understand the steps involved.\n\nHowever, rewards are subject to eligibility and campaign rules. The Rolex prize is not guaranteed, and crypto trading carries risk.\n\nMy advice is to understand the requirements, participate responsibly, and avoid making financial decisions purely for the sake of rewards.\n\nChristmas Fortune is an opportunity worth exploring.@MEXC_AfricaBU\n\nCHECK OUT THE CAMPAIGN:\nhttps://www.mexc.co/campaigns/AFChrismas\n\nNEW TO MEXC? CREATE YOUR ACCOUNT HERE:\nhttps://www.mexc.co/acquisition/custom-sign-up?shareCode=mexc-3Qktb\n\n#MEXC #ChristmasFortune #Bitcoin",
+    "url": "https://x.com/Jumane22/status/2136052126912487633",
+    "permalink": "https://x.com/Jumane22/status/2136052126912487633",
+    "author": "Jumane22",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.mexc.co/campaigns/AFChrismas",
+     "https://www.mexc.co/acquisition/custom-sign-up?shareCode=mexc-3Qktb"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136045598315000277": {
+   "date": "2026-12-24",
+   "summary": "2026/12/24 老登撸毛速报\n\n零成本：\n① 币安圣诞节邮局：转推并评论留下平安夜祝福，抽 15 人各送 50 USDT。\n② Gate Futures 合约问答二选一：关注、转发并评论 A/B",
+   "reason": "Mix of raffle/engagement contests and deposit-required campaigns; no guaranteed per-user cash reward.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$66,666.00",
+   "post": {
+    "id": "x_2136045598315000277",
+    "title": "2026/12/24 老登撸毛速报\n\n零成本：\n① 币安圣诞节邮局：转推并评论留下平安夜祝福，抽 15 人各送 50 USDT。\n② Gate Futures 合约问答二选一：关注、转发并评论 A/B",
+    "body": "2026/12/24 老登撸毛速报\n\n零成本：\n① 币安圣诞节邮局：转推并评论留下平安夜祝福，抽 15 人各送 50 USDT。\n② Gate Futures 合约问答二选一：关注、转发并评论 A/B，周五 18:00 抽 3 位送好礼。\n③ Bybit 圣诞盲盒第四弹：关注、转发 @3 位好友并评论安全答题，抽 1 位送圣诞盲盒。\n④ OKX 圣诞树手速挑战：RT+点赞并截图三个彩球锁定同一美股代币晒图，抽 5 人各送 20U。\n\n要放钱的：\nBIT 圣诞点灯嘉年华：开户入金 100 美元瓜分 3 万 U AAPL 奖池、\n币安钱包 RWA 理财季：申购 RWA 理财共享奖池、\nBitget Wallet 圣诞消费返现 10%：刷卡消费享额外 10% 返现，量力而行。\n\n要交易的（不算纯撸毛、收益不确定）：\nGate VIP 2026 合约精英挑战赛年终盛典：5 万 U 现金奖池加每日交易抽奖、Bitget 百亿交易巅峰赛：完成任务开盲盒瓜分 66,666 USDT 苹果股票。\n\n——其余详见评论区——\n\n#撸毛 #羊毛 #抽奖 #空投 #零成本",
+    "url": "https://x.com/shao_54544/status/2136045598315000277",
+    "permalink": "https://x.com/shao_54544/status/2136045598315000277",
+    "author": "shao_54544",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136033921574040037": {
+   "date": "2026-12-24",
+   "summary": "今天猎人老弟跟大家聊聊 USD8 里面容易被忽略的 Gram 成就奖励\n\n之前给大家讲过，不同锁仓期限对应的 Gram 积分倍率是不一样的，最长的 364 天可以达到 50 倍\n\n不过除了每天持仓产生",
+   "reason": "USD8 Gram points with no stated conversion rate or redemption details; speculative future use.",
+   "project": "usd8",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2136033921574040037",
+    "title": "今天猎人老弟跟大家聊聊 USD8 里面容易被忽略的 Gram 成就奖励\n\n之前给大家讲过，不同锁仓期限对应的 Gram 积分倍率是不一样的，最长的 364 天可以达到 50 倍\n\n不过除了每天持仓产生",
+    "body": "今天猎人老弟跟大家聊聊 USD8 里面容易被忽略的 Gram 成就奖励\n\n之前给大家讲过，不同锁仓期限对应的 Gram 积分倍率是不一样的，最长的 364 天可以达到 50 倍\n\n不过除了每天持仓产生的积分，@USD8infinity 还有一套成就任务系统，有些任务可能大家早就完成了，只是平时没有留意\n\n我给大家整理了几个比较容易被忽略的成就👇\n\n🔹 First Coin：首次铸造达到 100 美元，获得 5000 Gram\n\n🔹 Steady Hands：连续持有至少 100 USD8 或 sUSD8 满 7 天，获得 10000 Gram\n\n🔹 Oath of Time：完成首次锁仓，获得 10000 Gram\n\n🔹 Envoy：完成首次有效邀请，好友铸造达到 100 美元，获得 10000 Gram\n\n像我们这些已经参与内容挖矿的小伙伴，平时铸造、持有、锁仓这些操作，本身就可能满足部分成就任务的条件\n\n光是前三个成就全部完成，就能获得 25000 Gram，这还没算上每天持仓产生的积分\n\n另外还有一个叫 Annum 的特殊成就，在 364 天档锁仓达到至少 500 sUSD8，可以解锁特殊头像及对应的积分加成权益\n\n我个人还是挺喜欢这种成就系统的，除了资金量之外，它也记录了我们在 USD8 生态里面做过哪些事情\n\n至于 Gram 未来到底有什么用途，官方目前还没有公布明确的兑换规则，这里猎人老弟也不给大家画空投的大饼\n\n已经参与的小伙伴可以打开官网的 Gram 页面，找到 Achievements，看看自己已经解锁了哪些成就，说不定有之前没留意到的积分奖励\n\n咱们一起研究，一起建设 USD8 生态\nhttps://app.usd8.ai/gram?ref=S6DXTA\n\n@USD8infinity #USD8 #usd8infinity",
+    "url": "https://x.com/ZhanG_MemeCoin/status/2136033921574040037",
+    "permalink": "https://x.com/ZhanG_MemeCoin/status/2136033921574040037",
+    "author": "ZhanG_MemeCoin",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://app.usd8.ai/gram?ref=S6DXTA"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136031731040014753": {
+   "date": "2026-12-24",
+   "summary": "👁️ 币安冬日加码活动丨攻略视频 + 注意事项\n\n最早就是九六@jiuliu714 和我讲的，他发的推讲的很清楚了，还没做的可以先看。\n\n核心就是用 BTC/U 的挂单免手续费，然后买和卖，都通过「限",
+   "reason": "Personal farming guide & commentary; not an official campaign post with direct participation link or current status confirmation.",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$5,000.00",
+   "post": {
+    "id": "x_2136031731040014753",
+    "title": "👁️ 币安冬日加码活动丨攻略视频 + 注意事项\n\n最早就是九六@jiuliu714 和我讲的，他发的推讲的很清楚了，还没做的可以先看。\n\n核心就是用 BTC/U 的挂单免手续费，然后买和卖，都通过「限",
+    "body": "👁️ 币安冬日加码活动丨攻略视频 + 注意事项\n\n最早就是九六@jiuliu714 和我讲的，他发的推讲的很清楚了，还没做的可以先看。\n\n核心就是用 BTC/U 的挂单免手续费，然后买和卖，都通过「限价单-标准单-同向价1」，快速成交，但交易量只统计买单，实在还有疑问的，可以看下我补充的视频。\n\n这里只补充几点注意事项\n\n1、一定要小额先试试，确认订单里面的手续费是 0 才继续，不然吃单手续费还是挺高的，另外 VIP2-9 吃单也免手续费。\n\n2、理论是单笔越小，磨损越好控制，比如九六单笔2000U，刷 20wU 磨损才 5 ~ 10u，我自己单笔 5000U，刷完磨损了 17u，主要是遇到插针一笔就没了 10u。\n\n3、不要扛单，挂单本质就是提供流动性，如果遇到单边，马上撤单重新挂单，我一般默数 3s 不成交就重新挂单，别让撸毛变成了交易。\n\n4、每个人的任务是不一样的，有的是现货任务，有的是合约任务，有的是混合。比如我就是混合的，只有一个现货 20wu 任务拿 68.88u，其余都是合约任务，假设我不做合约任务的情况下，我实际到手的只有 50u，因为它是达标档位后提现的，不是说任务给多少就能提现多少。\n\n5、同等奖励金额下，合约的要求比现货大很多，如果不是本来就打算玩合约的，一定要谨慎考虑。\n\n6、最后也是最关键的一点，规则里有写 0 手续交易对是不算的，但 BTC/U 挂单属于特殊活动优惠，是否排除还无法确认，所以要有博弈的准备，奖励 48 小时后才到账。",
+    "url": "https://x.com/0xduyan/status/2136031731040014753",
+    "permalink": "https://x.com/0xduyan/status/2136031731040014753",
+    "author": "0xduyan",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136028023719948498": {
+   "date": "2026-12-24",
+   "summary": "币安这个单号60-80U的大毛还是值得研究的\n\n我看有人刷完20万现货的门槛提现成功了，这个任务并不是每个人都有\n你到你的主页看看，有第一张画圈的就是有，没有就是没有，那可能你的账户太不活跃了\n另外新",
+   "reason": "Personal account update and commentary; not an official campaign announcement with current status or direct access details.",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$80.00",
+   "post": {
+    "id": "x_2136028023719948498",
+    "title": "币安这个单号60-80U的大毛还是值得研究的\n\n我看有人刷完20万现货的门槛提现成功了，这个任务并不是每个人都有\n你到你的主页看看，有第一张画圈的就是有，没有就是没有，那可能你的账户太不活跃了\n另外新",
+    "body": "币安这个单号60-80U的大毛还是值得研究的\n\n我看有人刷完20万现货的门槛提现成功了，这个任务并不是每个人都有\n你到你的主页看看，有第一张画圈的就是有，没有就是没有，那可能你的账户太不活跃了\n另外新注册的号肯定是有的\n\n另外买20万的现货门槛的确是太高了，反正量力而行把\n另外不建议一点一点买，这样磨损太大了，能一把梭哈最好\n没钱梭哈那就完成基本的任务，不要头铁，因为很多交易所这种活动\n稍微操作不好就反撸了，也就是没挣到还亏了，所以一定要悠着点\n\n即使你挂限价单，买到了突然下跌就亏了，所以一定要一直盯着\n感谢这个活动就是给大户准备的，谁能为了70U拿20万去搞\n最后，能拉人头的就拉拉人头把，果然还是那句话\n越有钱的越有钱，越没钱的越没钱\n\n参与地址：https://www.bsmkweb.net/referral/snowball/2612R2?ref=GRO_100053026_1XHPP&utm_medium=web_share_copy",
+    "url": "https://x.com/q7176929/status/2136028023719948498",
+    "permalink": "https://x.com/q7176929/status/2136028023719948498",
+    "author": "q7176929",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.bsmkweb.net/referral/snowball/2612R2?ref=GRO_100053026_1XHPP&utm_medium=web_share_copy"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "tg_Bybit_Announcements/10311": {
+   "date": "2026-12-24",
+   "summary": "Week 4. More 8th anniversary rewards. 🧡",
+   "reason": "Vague announcement ('bonus points', 'up to 200k USDT pool') with no stated per-user reward, no concrete steps, no claim/distribution date.",
+   "project": "bybit",
+   "tier": "cash",
+   "amount": "$200,000.00",
+   "post": {
+    "id": "tg_Bybit_Announcements/10311",
+    "title": "Week 4. More 8th anniversary rewards. 🧡",
+    "body": "Week 4. More 8th anniversary rewards. 🧡\n\nUp to 200,000 USDT in this week’s Pieces of 8 pool. Trade using a Trading Bot to complete this week’s featured task and earn bonus points.\n\n#NewFinancialPlatform #Bybit",
+    "url": "https://t.me/Bybit_Announcements/10311",
+    "permalink": null,
+    "author": "Bybit_Announcements",
+    "source": "telegram",
+    "lang": null,
+    "links": null
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -9742,7 +9990,7 @@
   "web.app": {
    "status": "unclear",
    "evidence": "couldn't read web.app's terms — check manually",
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "looty.fi": {
    "status": "unclear",
@@ -10268,6 +10516,16 @@
    "status": "unclear",
    "evidence": "couldn't read kalshi.com's terms — check manually",
    "checked": "2026-12-24"
+  },
+  "hibt.com": {
+   "status": "unclear",
+   "evidence": "Excerpts contain only navigation menu and header items; no specific country eligibility or restrictions stated. (hibt.com)",
+   "checked": "2026-12-24"
+  },
+  "alphz.ai": {
+   "status": "unclear",
+   "evidence": "Excerpts show trading platform rules and mechanics but contain no information about geographic availability or Nigeria restrictions. (alphz.ai)",
+   "checked": "2026-12-24"
   }
  },
  "force_catchup": false,
@@ -10304,7 +10562,7 @@
    },
    "https://lemfi.com/en-us/promotions": {
     "checked": "2026-12-24",
-    "hash": "91f530875b224d54",
+    "hash": "9b15479df7a059cb",
     "status": "ok (0 offer(s))"
    },
    "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
@@ -10440,7 +10698,7 @@
     "last_seen": "2026-12-24"
    }
   },
-  "last_check": 1798088748,
+  "last_check": 1798110344,
   "seeded": true,
   "seed_count": 8
  }
