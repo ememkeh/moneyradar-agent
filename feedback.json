@@ -1,13 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126709430183956895": {
-   "author": "tonikt",
-   "source": "x",
-   "project": "bitbase",
-   "summary": "Deposit up to 1,200 USDT, trade, and earn up to 1,640 USDT in bonus rewards.",
-   "date": "2026-11-28"
-  },
   "x_2126720255032787329": {
    "author": "zcy202411",
    "source": "x",
@@ -2807,6 +2800,13 @@
    "project": "denet",
    "summary": "DeNet Watcher Node: sign up via link, verify data on decentralized network to earn $WN and claim welcome bonus.",
    "date": "2026-12-24"
+  },
+  "x_2136131093875007504": {
+   "author": "kucoincom",
+   "source": "x",
+   "project": "kucoin",
+   "summary": "KuCoin: sign up, trade ≥200 USDT, claim 100 USDT reward.",
+   "date": "2026-12-24"
   }
  },
  "likes": [
@@ -2861,7 +2861,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 2.829573
+  "2026-12": 2.834393
  },
  "stats": {
   "2026-11-26": {
@@ -3061,11 +3061,11 @@
    "tweets": 622
   },
   "2026-12-24": {
-   "alerts": 38,
-   "scanned": 935,
-   "runs": 23,
-   "ai": 0.382151,
-   "tweets": 662
+   "alerts": 39,
+   "scanned": 939,
+   "runs": 24,
+   "ai": 0.386971,
+   "tweets": 666
   }
  },
  "history": [
@@ -4088,8 +4088,8 @@
   "kucoincom": {
    "up": 0,
    "down": 0,
-   "alerts": 7,
-   "last": "2026-12-17"
+   "alerts": 8,
+   "last": "2026-12-24"
   },
   "zoomexofficial": {
    "up": 0,
@@ -9953,8 +9953,8 @@
  "elig_cache": {
   "kucoin.com": {
    "status": "unclear",
-   "evidence": "Excerpts show KYC process and Indian user guide, but no explicit mention of Nigeria support or restrictions. (kucoin.com)",
-   "checked": "2026-12-16"
+   "evidence": "Excerpts show KuCoin requires KYC verification but contain no specific information about Nigeria's eligibility or restrictions. (kucoin.com)",
+   "checked": "2026-12-24"
   },
   "zoomex.com": {
    "status": "unclear",
