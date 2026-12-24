@@ -1,55 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126720255032787329": {
-   "author": "zcy202411",
-   "source": "x",
-   "project": "binance",
-   "summary": "Sign up Binance, complete tasks, earn USDC bonus; also OKX up to 100 USDT.",
-   "date": "2026-11-28"
-  },
-  "x_2126707063153680465": {
-   "author": "DeeNFTist",
-   "source": "x",
-   "project": "",
-   "summary": "SCAM ALERT! SCAM ALERT! 🚨\n\nThe PEXEL Exchange Airdrop is raising serious red flags.\n\nDO NOT DEPOSIT ",
-   "date": "2026-11-28"
-  },
-  "x_2126750914975596691": {
-   "author": "CryptoLakhan",
-   "source": "x",
-   "project": "archprime",
-   "summary": "Arch Prime airdrop live; connect X account, complete tasks, earn daily Arch Points; TGE confirmed.",
-   "date": "2026-11-28"
-  },
-  "x_2126751644360569211": {
-   "author": "bashorunedward",
-   "source": "x",
-   "project": "wen",
-   "summary": "$1–$10 instant reward: sign up, create wallet, bind referral code DGEAXRD, complete invite, reach $10 trading volume.",
-   "date": "2026-11-28"
-  },
-  "x_2126781560913318295": {
-   "author": "HusherExchange",
-   "source": "x",
-   "project": "husher",
-   "summary": "Cashback points on every Husher exchange trade, redeemable for USDT anytime.",
-   "date": "2026-11-28"
-  },
-  "x_2126776032103436697": {
-   "author": "fomonazlim",
-   "source": "x",
-   "project": "entropy",
-   "summary": "Trade perpetuals at Entropy: meet volume tiers ($10K–$100M) to earn $10–$2,500 cash instantly, no token TGE needed.",
-   "date": "2026-11-28"
-  },
-  "x_2126760352125947965": {
-   "author": "Dhrubo830",
-   "source": "x",
-   "project": "",
-   "summary": "🚨 Scam alert: PEXEL Exchange \"Free USDT Bonus\"\n\nThe offer says you can claim up to $35 USDT. The cat",
-   "date": "2026-11-28"
-  },
   "x_2126863559519011056": {
    "author": "GateUS_Official",
    "source": "x",
@@ -2807,6 +2758,55 @@
    "project": "kucoin",
    "summary": "KuCoin: sign up, trade ≥200 USDT, claim 100 USDT reward.",
    "date": "2026-12-24"
+  },
+  "x_2136129271211213221": {
+   "author": "GateUS_Official",
+   "source": "x",
+   "project": "gateus",
+   "summary": "Gate US: $10–$100 trading vouchers + $25 per referral; deposit USD wire, trade, refer. Live until Jan 24, 2027.",
+   "date": "2026-12-24"
+  },
+  "x_2136131058483474819": {
+   "author": "uu_wallet",
+   "source": "x",
+   "project": "uuwallet",
+   "summary": "UU Wallet: $10–$50 vouchers; activate virtual or physical card, claim from Activities Centre. Dec 25–31.",
+   "date": "2026-12-24"
+  },
+  "x_2136131376944422970": {
+   "author": "0xAriif",
+   "source": "x",
+   "project": "alphax",
+   "summary": "AlphaX new users: 15,000+ USDT welcome pool, up to $400 position vouchers, 0 trading fees, 5% APY on idle funds.",
+   "date": "2026-12-24"
+  },
+  "x_2136142238845432156": {
+   "author": "kobak",
+   "source": "x",
+   "project": "goroamless",
+   "summary": "GoRoamless referral code BALAZSLUD: $10 bonus on wallet top-up for eSIM.",
+   "date": "2026-12-24"
+  },
+  "x_2136136063881969899": {
+   "author": "ezra_hq",
+   "source": "x",
+   "project": "alphax",
+   "summary": "AlphaX fiat on-ramp: deposit ≥$50 USDT, get up to $25 provider fees covered; $500+ deposits unlock $500 voucher.",
+   "date": "2026-12-24"
+  },
+  "x_2136121033380028621": {
+   "author": "Monochrome_CN",
+   "source": "x",
+   "project": "moyu",
+   "summary": "Moyu: referral gives friend up to 1,335 USDT bonus; referrer earns 20% of trading fees + raffle ticket.",
+   "date": "2026-12-24"
+  },
+  "x_2136130151347818729": {
+   "author": "H3nryK1ng",
+   "source": "x",
+   "project": "pingtougebadger",
+   "summary": "PingTouGe $BADGER: 50M tokens airdrop live; check eligibility (BTC/Ordinals held or Solana/BSC loss >$50), claim at badgerbtc.com. ~3 days left.",
+   "date": "2026-12-24"
   }
  },
  "likes": [
@@ -2861,7 +2861,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 2.834393
+  "2026-12": 2.883613
  },
  "stats": {
   "2026-11-26": {
@@ -3061,11 +3061,11 @@
    "tweets": 622
   },
   "2026-12-24": {
-   "alerts": 39,
-   "scanned": 939,
-   "runs": 24,
-   "ai": 0.386971,
-   "tweets": 666
+   "alerts": 46,
+   "scanned": 1058,
+   "runs": 25,
+   "ai": 0.436191,
+   "tweets": 740
   }
  },
  "history": [
@@ -4081,6 +4081,10 @@
   "denet.app": {
    "created": "2022-04-29",
    "checked": "2026-12-24"
+  },
+  "goroamless.com": {
+   "created": "2023-10-23",
+   "checked": "2026-12-24"
   }
  },
  "commands_version": 7,
@@ -4682,8 +4686,8 @@
   "gateus_official": {
    "up": 0,
    "down": 0,
-   "alerts": 2,
-   "last": "2026-12-15"
+   "alerts": 3,
+   "last": "2026-12-24"
   },
   "zmo_intl": {
    "up": 0,
@@ -6540,6 +6544,42 @@
    "last": "2026-12-24"
   },
   "mrstanlight": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "uu_wallet": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "0xariif": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "kobak": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "ezra_hq": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "monochrome_cn": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "h3nryk1ng": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -9945,6 +9985,187 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2136120095999238412": {
+   "date": "2026-12-24",
+   "summary": "Monochrome referral: up to 20% trading fee share + draw from 50k USDT pool; winners are random.",
+   "reason": "Prize pool (50k USDT) distributed to random winners from referrals; not a stated per-user reward.",
+   "project": "monochrome",
+   "tier": "cash",
+   "amount": "$50,000.00",
+   "post": {
+    "id": "x_2136120095999238412",
+    "title": "Some gifts keep giving 🎁\n\nInvite your friends to Monochrome this holiday season and earn up to 20% o",
+    "body": "Some gifts keep giving 🎁\n\nInvite your friends to Monochrome this holiday season and earn up to 20% of their net trading fees.\n\nYour friends unlock up to 1,335 USDT in new user rewards, and every friend who joins and completes KYC gets you a draw from our 50,000 USDT prize pool.",
+    "url": "https://x.com/Monochrome_EN/status/2136120095999238412",
+    "permalink": "https://x.com/Monochrome_EN/status/2136120095999238412",
+    "author": "Monochrome_EN",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136126713385931175": {
+   "date": "2026-12-24",
+   "summary": "AlphaX Futures: up to 100 USDT; complete tasks, deposit, trade; exact steps unclear.",
+   "reason": "Vague offer: 'complete simple tasks, deposit, and trade' with no stated concrete steps or exact reward breakdown.",
+   "project": "alphax",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2136126713385931175",
+    "title": "🚀 AlphaX Futures Bonus – Earn Up to 100 USDT!\n\nComplete simple tasks, deposit, and trade to unlock u",
+    "body": "🚀 AlphaX Futures Bonus – Earn Up to 100 USDT!\n\nComplete simple tasks, deposit, and trade to unlock up to 100 USDT in Futures Bonuses!\n\n🎁 Don't miss out!\n\n🔗 Join here: https://www.alphax.com/partner/KABIRALPHA\n\n🎟️ Referral Code: KABIRALPHA\n\n#AlphaX #Crypto #Trading",
+    "url": "https://x.com/Kabiralpha01/status/2136126713385931175",
+    "permalink": "https://x.com/Kabiralpha01/status/2136126713385931175",
+    "author": "Kabiralpha01",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.alphax.com/partner/KABIRALPHA"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136138669396496829": {
+   "date": "2026-12-24",
+   "summary": "Zirox Exchange: $40–$100 futures bonus, 5× leverage, KYC only; high-risk trading offer.",
+   "reason": "No-deposit bonus but requires KYC and leveraged futures trading (high-risk gambling); vague reward range ($40–$100) and project credibility ",
+   "project": "zirox",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2136138669396496829",
+    "title": "New Future Bonus Exchange \n\nFree 40$ to 100$ 5X leverage \n\nNo deposit Required only kyc verified. \n\n",
+    "body": "New Future Bonus Exchange \n\nFree 40$ to 100$ 5X leverage \n\nNo deposit Required only kyc verified. \n\nLink : https://zirox.exchange/#/register?ref=ZXAFE811\n\nFollow @xkapsfeeds\n#Airdrop #Airdrops #newcrypto\n#xkapsfeeds",
+    "url": "https://x.com/xkapsfeeds/status/2136138669396496829",
+    "permalink": "https://x.com/xkapsfeeds/status/2136138669396496829",
+    "author": "xkapsfeeds",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://zirox.exchange/#/register?ref=ZXAFE811"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136110779539583459": {
+   "date": "2026-12-24",
+   "summary": "MEXC Stock Futures newcomer campaign: up to $100 position airdrops, $5M pool, eligibility required.",
+   "reason": "$5M pool is split among many; no guaranteed per-user reward stated, eligibility requirements unclear.",
+   "project": "mexc",
+   "tier": "cash",
+   "amount": "$5,000,000.00",
+   "post": {
+    "id": "x_2136110779539583459",
+    "title": "📈 NEW TO STOCK FUTURES? MEXC HAS A $5M OPPORTUNITY WORTH EXPLORING.\n\nGetting started with traditiona",
+    "body": "📈 NEW TO STOCK FUTURES? MEXC HAS A $5M OPPORTUNITY WORTH EXPLORING.\n\nGetting started with traditional financial markets can feel complicated, especially for people coming from the crypto space.\n\nThat's why the latest @MEXC Stock Newcomer Gift campaign caught my attention.\n\nHere's what makes it interesting:\n\n🎁 $5,000,000 Giveaway – A major reward pool for eligible participants.\n\n💰 Up to $100 Position Airdrops – An opportunity for newcomers to receive position airdrops.\n\n🎯 Simple Missions – Beginner-friendly tasks designed to help new users explore Stock Futures.\n\nWhat I particularly like is the opportunity to introduce crypto users to another side of trading without making the learning process unnecessarily complicated.\n\nHowever, rewards come with eligibility requirements, so always check the campaign rules before participating.\n\nIf you've been curious about Stock Futures, this could be an opportunity to learn something new.\n\nExplore the campaign here 👇\nhttps://www.mexc.co/campaigns/stock-newcomer-gift",
+    "url": "https://x.com/sirkparaka/status/2136110779539583459",
+    "permalink": "https://x.com/sirkparaka/status/2136110779539583459",
+    "author": "sirkparaka",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.mexc.co/campaigns/stock-newcomer-gift"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136142138681237868": {
+   "date": "2026-12-24",
+   "summary": "MEXC TCG Chase: NFT card draw (up to $1,000 value) for new users; deposit $100, trade $1,000 Futures minimum.",
+   "reason": "Prize pool ($1,000 card) draws from limited tiers; no guaranteed per-user reward, deposit + trade requirements, regional restrictions.",
+   "project": "mexc",
+   "tier": "cash",
+   "amount": "$1,000.00",
+   "post": {
+    "id": "x_2136142138681237868",
+    "title": "Calling all card collectors. 🃏\n\nThe chase for a $1,000 NFT trading card starts today.\n\nMEXC TCG Chas",
+    "body": "Calling all card collectors. 🃏\n\nThe chase for a $1,000 NFT trading card starts today.\n\nMEXC TCG Chase: How It Works 🃏\n\nMEXC TCG Chase is an event where eligible new users can complete missions to earn draw chances, use those chances to draw collectible NFT cards, and potentially receive a prize.\n\nHere’s a step-by-step breakdown of how it works.\n\n1. Check if you’re eligible\n\nThe event is for new users from selected regions. For this event, “new” means you have never deposited or traded Futures before registering.\nVisit the event page, select Register Now, and complete KYC before the event ends.\n\n2. Follow the four steps\n\nThe process is straightforward:\nRegister on the TCG Chase event page.\nComplete eligible missions to earn draw chances and use them.\nIf you receive a prize, submit the prize form before the event ends.\nReceive your NFT in your wallet within 14 calendar days after the event ends.\n\n3. How do draw chances work?\n\nThere are two missions:\nFirst Futures Trade Challenge: At least $100 in net deposits plus a first Futures trade of at least $1,000 earns 1 draw chance.\nReferral Rewards: Earn 1 draw chance for each invited friend who reaches at least $100 in net deposits and maintains it for at least 24 hours.\n\n4. Understand the card tiers\n\nThe event features five card tiers with the following estimated values:\nTier\nEstimated value (USDT)\nS ~1,000\nA ~400\nB ~150\nC ~50\nD ~20\n\nEstimated values for reference. NFT prices may fluctuate.\n\nImportant: Prizes are limited and distributed on a first-come, first-served basis. Once all prizes have been drawn, subsequent draws award no prize.\n\n5. What happens if you win?\n\nYou must submit the prize form before the event ends. It requires your MEXC UID and a self-custody BNB Smart Chain (BEP-20) wallet address. Don’t use an exchange deposit address. Only one submission is allowed per account.\n\n6. Check the conditions\n\nThe event runs from December 21 to December 28, 2026. Check the event page for the exact start and end times.\nParticipation is limited to eligible regions. MEXC does not serve US users, and all rewards are subject to MEXC’s risk review.\n\nRead the full event details before participating:\nhttps://www.mexc.com/campaigns/TCG-Chase\n\n@MEXC #MEXCSquad",
+    "url": "https://x.com/rushh_sol/status/2136142138681237868",
+    "permalink": "https://x.com/rushh_sol/status/2136142138681237868",
+    "author": "rushh_sol",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.mexc.com/campaigns/TCG-Chase"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136122518272421996": {
+   "date": "2026-12-24",
+   "summary": "12月24日 交易所活动速览｜平安夜版\n\n一句话：币安天天领币已经被刷到提前结束，今天真正值得花时间的只有 Bybit 八周年第四周，其他大多是顺手项。\n\n🔥今天值得做\n【Bybit 八周年·第四周】",
+   "reason": "Review of multiple exchange activities; most lack named rewards or are low-value farming; Bybit task rewards unclear.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2136122518272421996",
+    "title": "12月24日 交易所活动速览｜平安夜版\n\n一句话：币安天天领币已经被刷到提前结束，今天真正值得花时间的只有 Bybit 八周年第四周，其他大多是顺手项。\n\n🔥今天值得做\n【Bybit 八周年·第四周】",
+    "body": "12月24日 交易所活动速览｜平安夜版\n\n一句话：币安天天领币已经被刷到提前结束，今天真正值得花时间的只有 Bybit 八周年第四周，其他大多是顺手项。\n\n🔥今天值得做\n【Bybit 八周年·第四周】\n任务做满正好 8 分，够瓜分门槛；成本大约 0.5U，预估能拿 5U 上下。\n⚠️机器人任务千万别选定投，有人刚跑完定投就被风控。建议先做机器人这一项试水，确认账号没被标记再做剩下的。截止 12 月 31 日下午。\n\n🆕今天新上\nGate ETF「苹」安加码礼：首次交易 ETF 满 100U，送 10U 手续费返现券，只给前 1000 人，没兴趣可跳过\nGate 双旦嘉年华：分享送 1 步，最后到手多半不到 1U，跟别的活动叠着做就行\n\n需要真交易、不算零撸的（有兴趣自己搜标题）：\nGate：Web3 Meme 跨年狂欢派对、Web3 新年闪兑寻宝季、Web3 跨年合约巅峰赛、闪存合约夺宝季、A股港股合约挑战、VIP 合约精英挑战赛、CFD 零费率体验礼、年终冲刺美股交易挑战赛\nBinance：Alpha 交易竞赛 APR、Simple Earn RVN 理财\n\n🎁还在跑的零撸/低成本\nBinance：2026 年度回顾（分享后解锁专属任务，打不开多刷几次）｜每日一词新一期（累计答对 5 题）｜钱包 RWA 理财（到明年 1 月）\nOKX：预言家年度预测王（零撸，和月榜分开算）｜预言家零撸预测第三期已结束，月榜 7 天后收官\nBybit：拼图活动，每天交易 5U 签到即可，其余项不建议\nGate：开首张 Gate Card 送 2U 现金券（不用消费，不能提现）｜疯狂星期三驯鹿派礼（USDC 已刷不了，只剩有磨损的交易任务）｜2026 年度账单分享抽奖｜C2C 冬日星夜礼遇，学习送一次抽奖\nBitget：链上交易赛 143 期 BSC，报名送 5U 手续费返还券｜AI 体验双重礼，用满 7 次日报和选股器，得 5U 抵扣券 + 5U 英伟达真金\n\n具体活动在各家 App 公告里搜名字就能找到。\n\n仅分享，非投资建议\n#撸毛 #Bybit #Gate #币安",
+    "url": "https://x.com/wnglu2432/status/2136122518272421996",
+    "permalink": "https://x.com/wnglu2432/status/2136122518272421996",
+    "author": "wnglu2432",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136118404637687896": {
+   "date": "2026-12-24",
+   "summary": "这个平台又出新的打新项目了\n\n@BunkerPQC 是一个后量子时代的启动平台\n\n@SolRocketPad 平台之前打新的项目都还可以\n\n预售模式，有白名单",
+   "reason": "Vague mention of a presale launchpad with whitelist; no concrete steps, reward amounts, or live dates stated.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136118404637687896",
+    "title": "这个平台又出新的打新项目了\n\n@BunkerPQC 是一个后量子时代的启动平台\n\n@SolRocketPad 平台之前打新的项目都还可以\n\n预售模式，有白名单",
+    "body": "这个平台又出新的打新项目了\n\n@BunkerPQC 是一个后量子时代的启动平台\n\n@SolRocketPad 平台之前打新的项目都还可以\n\n预售模式，有白名单",
+    "url": "https://x.com/yujuhao/status/2136118404637687896",
+    "permalink": "https://x.com/yujuhao/status/2136118404637687896",
+    "author": "yujuhao",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136144889679319381": {
+   "date": "2026-12-24",
+   "summary": "币圈晚安｜从交易到日常消费，聊聊币安欧易与U卡\n晚上好，今天聊点和日常生活更接近的内容。\n👑 币安注册：https://www.binance.com/zh-CN/join?ref=D8866\n🌟 币",
+   "reason": "Educational content about U cards and stablecoins; referral links shown but no stated signup or referral reward amount.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$1,440.00",
+   "post": {
+    "id": "x_2136144889679319381",
+    "title": "币圈晚安｜从交易到日常消费，聊聊币安欧易与U卡\n晚上好，今天聊点和日常生活更接近的内容。\n👑 币安注册：https://www.binance.com/zh-CN/join?ref=D8866\n🌟 币",
+    "body": "币圈晚安｜从交易到日常消费，聊聊币安欧易与U卡\n晚上好，今天聊点和日常生活更接近的内容。\n👑 币安注册：https://www.binance.com/zh-CN/join?ref=D8866\n🌟 币安备用：https://www.bsmkweb.net/join?ref=D8866\n🔶 欧易OKX注册：https://www.mitxcqvwnhj.com/join/D8866\n⚡ 邀请码：D8866\n💰 20%手续费优惠｜自动返佣\n\n很多人接触稳定币，最初可能只是为了了解加密资产交易。后来随着支付产品的发展，大家开始关注稳定币是否能在一些正常的日常消费中发挥作用。\n\n比如订阅海外软件、购买网络服务、出国旅游、跨境购物，发现有些服务需要使用支持国际支付的银行卡，这时候就会有人关注U卡。\n\n欧易OKX推出的OKX Card，在开放地区属于与OKX Pay支付账户连接的银行卡产品。根据地区安排，卡片可以通过相应卡组织的支付网络，用于接受该类卡片的商户消费。\n\n举个简单的使用场景：你订阅一个支持国际银行卡付款的AI产品，符合资格的用户可以使用自己的卡片进行支付，相应消费金额按照产品的结算机制从可用账户资金中扣除。\n\n当然，AI产品是否接受某张卡、是否支持所在地区、是否允许持续订阅，需要同时遵守商户自己的付款政策。不能因为拥有U卡，就认为所有海外服务一定能够付款成功。\n\n🟡 关于资金准备，通常需要通过合规渠道获得支付账户支持的稳定币。如果资金在币安 Binance或者欧易账户中，可以查看支付产品的资金转入方式，确认网络、资产类型、充值地址以及是否存在最低金额要求。\n\n部分卡片直接连接支付账户余额，不一定需要像传统预付卡一样单独充值。把不同产品的资金结构分清楚，就可以少做无意义的操作。\n\n消费之前也可以留意兑换比例、支付金额、交易限额和资金扣除记录。遇到支付失败，先查看原因，不要连续尝试多次或者随意把资金转到别人提供的地址。\n\n海外旅行是另外一个有意思的场景。符合资格的Binance Pay用户能够在日本部分PayPay商户付款，在越南也有与当地扫码网络结合的游客支付服务。欧易支付钱包对符合资格的账户支持越南VietQR和柬埔寨KHQR等支付网络，可以用于相应商家的扫码付款。\n\n出国前准备一两种备用支付工具，不要把所有消费需求都押在某一个应用上。\n\n🌟 回到交易平台本身，币安与欧易都是全球头部加密资产交易平台，拥有较大的交易规模，在市场深度、流动性、交易系统和账户风险控制方面有一定积累。\n\n一些小平台即使提供高额奖励，也未必具有足够的持续经营能力，用户可能面对提现困难、交易滑点较高甚至平台倒闭等风险。大平台没有绝对安全的保证，支付余额、交易资金和长期储备资金可以根据不同用途分别管理。\n\n符合所在地要求的朋友，在注册过程中准备个人邮箱即可开始相关流程。欧易支持QQ邮箱等邮箱类型，后续根据真实居住地区使用身份证、护照或其他被接受的证件完成身份认证。\n\n中国大陆居民应了解当地监管限制。苹果手机用户需要区分商店地区的应用供应，日本、台湾、新加坡、韩国等Apple ID并不代表自动拥有对应地区的金融服务资格。下载International Binance时也要留意，不要与美国版http://Binance.US混淆。\n\n交易手续费也值得关注。假如你每个月产生600U符合条件的手续费，按照20%测算，可以节省120U，一年就是1440U。如果本来就有正常交易需求，这些节省能够减少一部分长期成本。\n\n我不会为了返佣让大家刻意增加交易频率。日常消费需要多少资金，就按照自己的实际需要安排，交易和消费是不同的事情。\n\n🔶 如果你有交易团队、量化策略、社群运营经验或者较大的正常交易规模，可以找我聊聊40%高返佣合作和助力人模式。具体资格、费率及考核安排需要提前了解。\n\n平台产品的发展还涉及传统金融市场。币安向符合资格的用户提供美股、港股证券服务、股票代币和部分股票相关合约。欧易也有部分股票永续产品。股票持有、链上代币以及杠杆合约的权益和风险有明显区别。\n\n返佣这份事情我已经做了五年，积累了一些长期客户和大户。无论是账户注册还是产品使用，始终希望大家有疑问的时候能够找到人，慢慢把问题弄懂。\n\n有时候做交易的人会把注意力全部放在市场里，反而忘了生活本身。银行卡怎么使用、旅行怎么付款、软件怎么续订，这些看起来平常的事情，也是我们关注金融工具的原因之一。\n\n夜已经深了，今天就聊到这里。希望大家合理安排资产，也认真享受生活，不被每一次行情波动左右心情。\n\n🔔 注册、U卡、支付功能、手续费或者团队合作的问题，私信、留言、站内信、Telegram电报都可以联系我，长期在线。\n\n各位晚安，早点休息。",
+    "url": "https://x.com/AntonioDutraa/status/2136144889679319381",
+    "permalink": "https://x.com/AntonioDutraa/status/2136144889679319381",
+    "author": "AntonioDutraa",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.binance.com/zh-CN/join?ref=D8866",
+     "https://www.bsmkweb.net/join?ref=D8866",
+     "https://www.mitxcqvwnhj.com/join/D8866",
+     "http://Binance.US混淆。"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -10479,7 +10700,7 @@
   "alphax.com": {
    "status": "unclear",
    "evidence": "couldn't read alphax.com's terms — check manually",
-   "checked": "2026-12-15"
+   "checked": "2026-12-24"
   },
   "ave.ai": {
    "status": "unclear",
@@ -10955,6 +11176,11 @@
    "status": "unclear",
    "evidence": "couldn't read denet.app's terms — check manually",
    "checked": "2026-12-24"
+  },
+  "goroamless.com": {
+   "status": "unclear",
+   "evidence": "Works in 200+ countries/180+ destinations listed; Nigeria not explicitly mentioned in supported or restricted lists (goroamless.com)",
+   "checked": "2026-12-24"
   }
  },
  "force_catchup": false,
@@ -10992,12 +11218,12 @@
    "https://lemfi.com/en-us/promotions": {
     "checked": "2026-12-24",
     "hash": "9b15479df7a059cb",
-    "status": "ok (0 offer(s))"
+    "status": "ok (no change)"
    },
    "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
     "checked": "2026-12-24",
-    "hash": "9193c529be4901ca",
-    "status": "ok (no change)"
+    "hash": "5a925e34959fb924",
+    "status": "ok (0 offer(s))"
    },
    "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes": {
     "checked": "2026-12-24",
@@ -11127,7 +11353,7 @@
     "last_seen": "2026-12-24"
    }
   },
-  "last_check": 1798110344,
+  "last_check": 1798131953,
   "seeded": true,
   "seed_count": 8
  }
