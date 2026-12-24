@@ -1,20 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126720377661596112": {
-   "author": "Rushindia1",
-   "source": "x",
-   "project": "worktoearn",
-   "summary": "Complete tasks, earn points; 1 Point = 1 TRX, withdraw with 2+ points.",
-   "date": "2026-11-28"
-  },
-  "x_2126700019721916850": {
-   "author": "chefcryptoz",
-   "source": "x",
-   "project": "bybit",
-   "summary": "Sign up and take quiz to claim 1 USDT bonus + up to 5000 in rewards.",
-   "date": "2026-11-28"
-  },
   "x_2126709430183956895": {
    "author": "tonikt",
    "source": "x",
@@ -2807,6 +2793,20 @@
    "project": "dawninternet",
    "summary": "Install Dawn validator, sign up, use code T7BE5IYC to boost $DAWN airdrop rewards.",
    "date": "2026-12-24"
+  },
+  "x_2136107209042121212": {
+   "author": "Airdropalertcom",
+   "source": "x",
+   "project": "bitgeteu",
+   "summary": "[EEA only, excl. Malta] Bitget EU: €5 USDC for first 20,000 on waitlist, no deposit needed.",
+   "date": "2026-12-24"
+  },
+  "x_2136096005841907869": {
+   "author": "Mrstanlight",
+   "source": "x",
+   "project": "denet",
+   "summary": "DeNet Watcher Node: sign up via link, verify data on decentralized network to earn $WN and claim welcome bonus.",
+   "date": "2026-12-24"
   }
  },
  "likes": [
@@ -2861,7 +2861,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 2.791509
+  "2026-12": 2.829573
  },
  "stats": {
   "2026-11-26": {
@@ -3061,11 +3061,11 @@
    "tweets": 622
   },
   "2026-12-24": {
-   "alerts": 36,
-   "scanned": 803,
-   "runs": 20,
-   "ai": 0.344087,
-   "tweets": 576
+   "alerts": 38,
+   "scanned": 932,
+   "runs": 21,
+   "ai": 0.382151,
+   "tweets": 659
   }
  },
  "history": [
@@ -4076,6 +4076,10 @@
   },
   "hibt.com": {
    "created": "2011-08-22",
+   "checked": "2026-12-24"
+  },
+  "denet.app": {
+   "created": "2022-04-29",
    "checked": "2026-12-24"
   }
  },
@@ -5626,8 +5630,8 @@
   "airdropalertcom": {
    "up": 0,
    "down": 0,
-   "alerts": 2,
-   "last": "2026-12-17"
+   "alerts": 3,
+   "last": "2026-12-24"
   },
   "agrup99": {
    "up": 0,
@@ -6530,6 +6534,12 @@
    "last": "2026-12-24"
   },
   "zezozezo932103": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "mrstanlight": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -9773,6 +9783,168 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2136099602998644980": {
+   "date": "2026-12-24",
+   "summary": "begins. Watcher Node is becoming a standalone app, marking a major step toward the TGE and the first",
+   "reason": "Vague announcement about future TGE and airdrop with no live tasks, steps, or eligibility details.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136099602998644980",
+    "title": "begins. Watcher Node is becoming a standalone app, marking a major step toward the TGE and the first",
+    "body": "begins. Watcher Node is becoming a standalone app, marking a major step toward the TGE and the first Airdrop, while DeNet Storage remains focused on securing your data.",
+    "url": "https://x.com/emotunghen4063/status/2136099602998644980",
+    "permalink": "https://x.com/emotunghen4063/status/2136099602998644980",
+    "author": "emotunghen4063",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136100297483182220": {
+   "date": "2026-12-24",
+   "summary": "You Can Still Farm RISEx Points 🚀\n\nIf you think you're late, you're making a big mistake.\n\nPeople wh",
+   "reason": "Speculative points farming with no instant conversion; stated value ($8.7–$13 per point) is an estimate, not a live redemption rate. User mu",
+   "project": "",
+   "tier": "cash",
+   "amount": "$130,000.00",
+   "post": {
+    "id": "x_2136100297483182220",
+    "title": "You Can Still Farm RISEx Points 🚀\n\nIf you think you're late, you're making a big mistake.\n\nPeople wh",
+    "body": "You Can Still Farm RISEx Points 🚀\n\nIf you think you're late, you're making a big mistake.\n\nPeople who missed Variational are regretting it today. \nThose who miss RISEx today might regret it later.\n\n@risextrade is a fully onchain perpetuals exchange built on RISE Chain, offering fast trading, flexible collateral, portfolio margin, and AutoYield. Its vision is to expand into global markets, including stocks, forex, and commodities.\n\nEthereum founder Vitalik Buterin and Polygon founder Sandeep Nailwal are among the notable investors backing RISEx and RISE Chain.\n\nI believe that after Variational's TGE and Airdrop, many traders with larger portfolios could move to RISEx for trading and points farming.\n\nSeason 1 Points Program is Live:\n\n• Total duration: TBA\n• Weekly points distribution: 200K\n• Weeks completed: 22 ✅\n\nExpected Points Value:\n\n1 Point = $8.7–$13\n100 Points = $870–$1,300\n1,000 Points = $8,700–$13,000\n10,000 Points = $87,000–$130,000\n\nIf you're planning to farm RISEx Points, this could be a good time to start while competition is relatively low.\n\nYou may be able to farm a good amount of points with a smaller trading budget.\n\nSteps 👇\n\nUse my referral link for a points boost and fee discount.\n\n→ Visit: https://www.rise.trade/invite/guruji\n→ Connect your wallet\n→ Deposit funds\n→ Start trading to earn weekly points\n\nSome Tips:\n\n• Avoid wash trading\n• Hold trades for longer periods\n• Generate more trading volume\n• Use limit orders to save on fees\n\n▶️ Check my YouTube channel for a step-by-step video guide on the RISEx points farming strategy.\n\n#RISEx #RISExPoints #PerpDEX",
+    "url": "https://x.com/CryptoGurujiOG/status/2136100297483182220",
+    "permalink": "https://x.com/CryptoGurujiOG/status/2136100297483182220",
+    "author": "CryptoGurujiOG",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.rise.trade/invite/guruji"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136090767688921409": {
+   "date": "2026-12-24",
+   "summary": "INK USERS CLAIM YOUR FREE 10 To 500 RANDOM POINTS DAILY 🪂\n\nHow to get started Step-by-Step Guide 👇\n\n",
+   "reason": "Points with no instant conversion; speculative TGE in Q1 2027.",
+   "project": "kraken",
+   "tier": "cash",
+   "amount": "$500.00",
+   "post": {
+    "id": "x_2136090767688921409",
+    "title": "INK USERS CLAIM YOUR FREE 10 To 500 RANDOM POINTS DAILY 🪂\n\nHow to get started Step-by-Step Guide 👇\n\n",
+    "body": "INK USERS CLAIM YOUR FREE 10 To 500 RANDOM POINTS DAILY 🪂\n\nHow to get started Step-by-Step Guide 👇\n\n🔗 Join here: https://pro.kraken.com/app/promos/overview\n1: Create an account \n2: Use referral code: krakenprops\n3: Get 500 $INK Points FREE \n4: Maintain your daily streak\n5: Claim free Ink Points every day\n \nMore ways to earn: 1,000 points for trading 5 days in a row 500 points for trading on mobile 2x points on maker orders\n\n📸 Snapshot: Not taken yet $INK \n🗓️ TGE: Planned for Q1 2027\n\nDon't forget your daily check-in\n\nFollow @Airdrop_Farming for more early crypto guides & updates 🔔\n\n#INK #KrakenPro #Airdrop #Crypto #Web3",
+    "url": "https://x.com/Airdrop_Farming/status/2136090767688921409",
+    "permalink": "https://x.com/Airdrop_Farming/status/2136090767688921409",
+    "author": "Airdrop_Farming",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://pro.kraken.com/app/promos/overview"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136089619787837660": {
+   "date": "2026-12-24",
+   "summary": "$MONA Phase 2 airdrop is live: 100,000,000 MONA shared by points. Check your wallet and join 🐱👇\nhttp",
+   "reason": "Points-based airdrop with no stated amount per user; proportional distribution by points, not live eligibility confirmation.",
+   "project": "mona",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136089619787837660",
+    "title": "$MONA Phase 2 airdrop is live: 100,000,000 MONA shared by points. Check your wallet and join 🐱👇\nhttp",
+    "body": "$MONA Phase 2 airdrop is live: 100,000,000 MONA shared by points. Check your wallet and join 🐱👇\nhttps://monacoin.world/phase2?ref=NAUTBQ",
+    "url": "https://x.com/bencopygas/status/2136089619787837660",
+    "permalink": "https://x.com/bencopygas/status/2136089619787837660",
+    "author": "bencopygas",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://monacoin.world/phase2?ref=NAUTBQ"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136110501965009232": {
+   "date": "2026-12-24",
+   "summary": "Kraken Pro: sign up with code, claim 500 Ink Points daily, conversion rate and TGE details TBD.",
+   "reason": "Speculative points farming with no instant conversion or stated token distribution date.",
+   "project": "kraken",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136110501965009232",
+    "title": "海妖 $INK 预计 2027 年 Q1 发币，满打满算不到 3 个月了。\n\n废话不多说，直接抄作业，看看怎么参与积分活动。\n\n一、$INK 有什么看点？\n\n• 总量 10 亿枚：50% 分配给生态（",
+    "body": "海妖 $INK 预计 2027 年 Q1 发币，满打满算不到 3 个月了。\n\n废话不多说，直接抄作业，看看怎么参与积分活动。\n\n一、$INK 有什么看点？\n\n• 总量 10 亿枚：50% 分配给生态（含空投）、37% 网络、10% 团队、3% 公售。\n• VC 参与情况：目前披露的分配方案中没有单独列出 VC 配额。\n• 平台背书：Kraken 生态项目，平台资源和用户基础是主要看点。\n\n二、零成本领积分，3 步搞定\n\n1️⃣ 下载 Kraken Pro\n\n苹果用户使用外区 Apple ID 下载，安卓用户通过 Google Play 下载，注意一定要认准 Pro 版本。\n\n2️⃣ 注册并完成 KYC\n\n填写邀请码：lt8py\n\n按照平台要求提交身份资料，姓名、地址及证件信息保持一致，具体以实际审核结果为准。\n\n3️⃣ 进入 Rewards → Ink Points\n\n先领取初始的 500 积分，之后每天早上 8 点签到，截图显示单次领取约 40 分。\n\n三、想多拿积分怎么办？\n\n除了每日签到，还可以关注平台后续公布的积分任务，通过正常交易等活动积累积分。\n\n也可以关注 Lighter 这类积分项目，合理安排自己的参与时间和资金。\n\n⚠️ 提醒一句：Kraken 反女巫机制比较严格，不要暴力多号刷分，更不要为了积分盲目交易。\n\n能免费参与就先占个位，别等发币了才想起来！\n\n（发币时间、空投资格及积分兑换规则均以官方后续公告为准。）\n 🔗https://proinvite.kraken.com/rrru/lt8py",
+    "url": "https://x.com/Lt8py/status/2136110501965009232",
+    "permalink": "https://x.com/Lt8py/status/2136110501965009232",
+    "author": "Lt8py",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://proinvite.kraken.com/rrru/lt8py"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136105984561135908": {
+   "date": "2026-12-24",
+   "summary": "D3 Frontier: sign up, earn 10k points + 250/day via checkin; conversion and airdrop details TBD.",
+   "reason": "Speculative points farming with no stated conversion rate or withdrawability; airdrop potential unconfirmed.",
+   "project": "d3frontier",
+   "tier": "cash",
+   "amount": "$55,000,000.00",
+   "post": {
+    "id": "x_2136105984561135908",
+    "title": "撸毛已死？\n人还在江湖，还有机会\n\n🔥 Paradigm 领投，累计融资3000万美元，又发现一个可以零成本参与的 Web3 项目！\n\nD3 Frontier，主打 DomainFi（域名金融化），将",
+    "body": "撸毛已死？\n人还在江湖，还有机会\n\n🔥 Paradigm 领投，累计融资3000万美元，又发现一个可以零成本参与的 Web3 项目！\n\nD3 Frontier，主打 DomainFi（域名金融化），将传统互联网域名与区块链结合，探索数字域名的 RWA 市场。\n\n💰 融资背景：\n▪️ 种子轮：500万美元\n▪️ A轮：2500万美元\n投资阵容：\n• Paradigm\n• Coinbase Ventures\n• Shima Capital\n• Polygon 联合创始人\n• HubSpot 创始人\n• Namecheap CEO\n目前项目 TVL 已达约5500万美元。\n\n🎁 如何白撸？\n① 打开官网\n② 注册账号\n③ 免费领取10,000积分\n④ 关注后续积分活动\nhttps://frontier.d3.com/r/pw1xbvzstsu5f\n不需要充值，也能免费参与。\n每天签到给 250 积分，12 天都签满会额外再给 1000 积分，总共可以获得 4000 积分\n个人比较关注这种有顶级资本支持、有实际应用场景，又有零成本参与入口的项目。\n先占个位置，保持关注。\n\n#D3 #Doma #DomainFi #RWA #Web3 #Airdrop",
+    "url": "https://x.com/Fnyaobo/status/2136105984561135908",
+    "permalink": "https://x.com/Fnyaobo/status/2136105984561135908",
+    "author": "Fnyaobo",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://frontier.d3.com/r/pw1xbvzstsu5f"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136095802468499724": {
+   "date": "2026-12-24",
+   "summary": "币圈晚安｜注册币安欧易之前，新手先把这几件事弄明白\n晚上好，今天想跟刚入圈的朋友聊几句。\n👑 币安注册：https://www.binance.com/zh-CN/join?ref=D8866\n🌟 币",
+   "reason": "Educational guide with referral link; no specific reward amount, bonus terms or live offer stated.",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$720.00",
+   "post": {
+    "id": "x_2136095802468499724",
+    "title": "币圈晚安｜注册币安欧易之前，新手先把这几件事弄明白\n晚上好，今天想跟刚入圈的朋友聊几句。\n👑 币安注册：https://www.binance.com/zh-CN/join?ref=D8866\n🌟 币",
+    "body": "币圈晚安｜注册币安欧易之前，新手先把这几件事弄明白\n晚上好，今天想跟刚入圈的朋友聊几句。\n👑 币安注册：https://www.binance.com/zh-CN/join?ref=D8866\n🌟 币安备用：https://www.bsmkweb.net/join?ref=D8866\n🔶 欧易OKX注册：https://www.mitxcqvwnhj.com/join/D8866\n⚡ 邀请码：D8866\n💰 20%手续费优惠｜自动返佣\n\n刚接触加密资产市场的时候，很多东西看起来都很复杂。注册账户、下载软件、身份认证、钱包地址、充值网络，再加上一大堆英文缩写，很容易让新手不知道应该从哪里开始。\n\n其实没必要一次把所有东西都学会。先弄清楚平台是不是适合自己，了解当地的监管要求，再慢慢熟悉账户功能就可以了。注册账户不等于马上需要充值，更没有必要刚注册就开始交易合约。\n\n币安 Binance和欧易OKX是许多用户重点关注的两大头部交易平台。它们拥有相对丰富的交易产品、较大的市场规模，以及用于交易撮合、账户保护和风险控制的技术体系。选择平台时，不能只盯着注册奖励，交易深度、流动性和提现能力同样重要。\n\n一些规模较小、经营情况不透明的平台可能存在流动性不足、突然关闭业务或者提现困难的风险。不能因为别人说某个平台活动力度大，就把自己的资产全部转进去。头部平台也不意味着没有风险，账户安全和资金管理仍然要自己负责。\n\n🌟 注册流程大致可以这样理解：先使用自己的邮箱建立账户，再设置独立密码，并完成平台要求的身份认证。欧易的邮箱注册支持QQ邮箱等常见个人邮箱。身份认证通常涉及身份证、护照或其他被接受的身份证明，具体材料与真实居住地区有关。\n\n不要随便填写一个并非自己居住的国家。中国大陆居民需要了解当地对虚拟货币相关业务的监管限制，不要借用别人的身份信息，也不要为了开通某项功能虚构住址。\n\n苹果手机用户可以关注自己的Apple ID地区对应的应用供应情况。日本、台湾、新加坡、韩国等地区均有不同的应用获取安排，但能下载App不代表能使用全部交易服务。尤其要区分国际版Binance与面向美国用户的http://Binance.US。\n\n账户注册成功之后，记得顺手设置通行密钥、双重身份验证、反钓鱼码等能够使用的安全功能。密码、短信验证码以及验证器密钥不要发给任何人，包括给你提供注册指导的人。\n\n另外，注册时别忘了了解手续费优惠。一个邀请码可能只需要几秒钟填写，但如果账户长期有正常交易，符合条件的自动返佣能够持续减少交易成本。\n\n假设你每个月产生300U符合条件的手续费，按20%计算，一个月节省60U，一年就是720U。金额不大，但省下来的钱完全可以留作正常生活开支，没有必要为了追求更多返佣而增加交易。\n\n⚡ 如果你是做社群运营、团队管理、交易策略或者量化程序的，也欢迎和我交流40%高返佣合作及助力人模式。合作之前需要根据平台资格、交易品种以及团队规模确定合理安排。\n\n现在交易平台的产品范围也越来越丰富。币安符合资格的用户能够了解美股、港股的券商交易和股票代币服务，部分美股及港股相关合约产品也为符合条件的交易者提供了不同的价格风险敞口。欧易同样有部分股票永续合约业务。股票、代币和合约的法律权益及风险各不相同，不懂的时候先了解产品说明。\n\n除了投资和交易，稳定币也开始进入一些日常支付场景。欧易U卡连接符合条件的支付账户，可以用于支持相应卡组织的海外购物、订阅AI服务及日常消费。使用币安或欧易获得稳定币后，需要确认卡片支持的币种、网络及充值方式，再进行资金转入。\n\n出国旅游也可以提前了解扫码支付。Binance Pay支持符合资格的游客在日本、越南部分商户付款，欧易支付钱包则在支持的市场接入了越南VietQR、柬埔寨KHQR等支付网络。并不是所有地方和账户都能使用，出发前提前准备更稳妥。\n\n🌻 我做返佣服务五年了，接触过不少老客户和交易量较大的朋友。一直坚持的原则就是不催促注册、不鼓励冲动交易，尽量把账户操作和费用规则讲清楚。\n\n慢慢熟悉市场，慢慢积累经验，比什么都急着尝试要舒服得多。特别是刚开始接触这个行业的人，不需要因为身边有人赚钱就给自己那么大的压力。\n\n今晚先好好睡觉，明天有时间再研究。学习可以循序渐进，生活也不能只有行情。\n\n🔔 有下载、注册、安全设置、返佣或产品使用方面的疑问，给我发私信、留言、站内信或者Telegram电报消息都可以。我会长期保持联系。\n\n晚安，新朋友和老朋友都一样，愿大家少走弯路，平安顺利。",
+    "url": "https://x.com/mseandelaney66/status/2136095802468499724",
+    "permalink": "https://x.com/mseandelaney66/status/2136095802468499724",
+    "author": "mseandelaney66",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.binance.com/zh-CN/join?ref=D8866",
+     "https://www.bsmkweb.net/join?ref=D8866",
+     "https://www.mitxcqvwnhj.com/join/D8866",
+     "http://Binance.US。"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -10445,9 +10617,9 @@
    "checked": "2026-12-16"
   },
   "airdropalert.com": {
-   "status": "unclear",
-   "evidence": "No mention of Nigeria, geographic restrictions, or global availability in provided excerpts. (airdropalert.com)",
-   "checked": "2026-12-16"
+   "status": "no",
+   "evidence": "Participation open to EEA residents only, excluding Malta. Nigeria not listed as eligible jurisdiction. (airdropalert.com)",
+   "checked": "2026-12-24"
   },
   "awarizon.com": {
    "status": "unclear",
@@ -10777,6 +10949,11 @@
   "alphz.ai": {
    "status": "unclear",
    "evidence": "Excerpts show trading platform rules and mechanics but contain no information about geographic availability or Nigeria restrictions. (alphz.ai)",
+   "checked": "2026-12-24"
+  },
+  "denet.app": {
+   "status": "unclear",
+   "evidence": "couldn't read denet.app's terms — check manually",
    "checked": "2026-12-24"
   }
  },
