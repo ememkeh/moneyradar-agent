@@ -1,27 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126892520802324647": {
-   "author": "yibulishou",
-   "source": "x",
-   "project": "entropyio",
-   "summary": "Trade on Hyperliquid via Entropy; earn $10–$2,500 based on volume tiers, 14-day hold or instant.",
-   "date": "2026-11-29"
-  },
-  "x_2126872260841459893": {
-   "author": "Hbcrypto21",
-   "source": "x",
-   "project": "binancecard",
-   "summary": "$5 instant cashback after $10 spend on eligible merchants (Foodpanda, KFC, petrol, shopping).",
-   "date": "2026-11-29"
-  },
-  "x_2126877243439997077": {
-   "author": "rontee20",
-   "source": "x",
-   "project": "feed",
-   "summary": "FEED (TON FISH) airdrop live until Dec 31: daily spins, check-ins, missions earn points for $FISH allocation.",
-   "date": "2026-11-29"
-  },
   "x_2126866446890209413": {
    "author": "JPBTC777",
    "source": "x",
@@ -2804,6 +2783,27 @@
    "project": "btse",
    "summary": "BTSE: two free spins each for new and existing users; create/login, KYC, register, task, spin.",
    "date": "2026-12-24"
+  },
+  "x_2136200481592734153": {
+   "author": "justwaddle_",
+   "source": "x",
+   "project": "waddle",
+   "summary": "Waddle: follow, like, repost, join Telegram, submit Solana wallet; earn 5,000 $WADDLE.",
+   "date": "2026-12-24"
+  },
+  "x_2136197725922181132": {
+   "author": "vaultaclan",
+   "source": "x",
+   "project": "gatesquare",
+   "summary": "Gate Square: up to 50 USDT for publishing your first post, new users only, until Dec 31 2026.",
+   "date": "2026-12-24"
+  },
+  "x_2136198693933977980": {
+   "author": "Praise0G",
+   "source": "x",
+   "project": "sancus",
+   "summary": "[Nigeria] Sancus: refer friends; 50+ points convert to ₦1,500+, withdraw to wallet anytime.",
+   "date": "2026-12-24"
   }
  },
  "likes": [
@@ -2858,7 +2858,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 2.937441
+  "2026-12": 2.960277
  },
  "stats": {
   "2026-11-26": {
@@ -3058,11 +3058,11 @@
    "tweets": 622
   },
   "2026-12-24": {
-   "alerts": 54,
-   "scanned": 1194,
-   "runs": 32,
-   "ai": 0.490019,
-   "tweets": 831
+   "alerts": 57,
+   "scanned": 1293,
+   "runs": 33,
+   "ai": 0.512855,
+   "tweets": 885
   }
  },
  "history": [
@@ -4089,6 +4089,10 @@
   },
   "btse.com": {
    "created": "2002-03-29",
+   "checked": "2026-12-24"
+  },
+  "eqn.news": {
+   "created": "2026-10-22",
    "checked": "2026-12-24"
   }
  },
@@ -6627,6 +6631,24 @@
    "last": "2026-12-24"
   },
   "earningalert24": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "justwaddle_": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "vaultaclan": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-24"
+  },
+  "praise0g": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -10301,6 +10323,98 @@
    },
    "in_digest": true,
    "rescued": false
+  },
+  "x_2136182370730479631": {
+   "date": "2026-12-24",
+   "summary": "New launches drop daily. Are you positioned for the next one?\n\nClaim up to $100 deposit bonus if eli",
+   "reason": "Deposit bonus requires user to deposit their own money; this is a trading bonus contingent on user capital, not a pure cash offer.",
+   "project": "pumpfun",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2136182370730479631",
+    "title": "New launches drop daily. Are you positioned for the next one?\n\nClaim up to $100 deposit bonus if eli",
+    "body": "New launches drop daily. Are you positioned for the next one?\n\nClaim up to $100 deposit bonus if eligible!\n• Join: https://pump.fun/u/OGPeach\n• Code: OGPeach\n\n#PumpFun #Crypto #Solana #Trading",
+    "url": "https://x.com/Honeybunn030/status/2136182370730479631",
+    "permalink": "https://x.com/Honeybunn030/status/2136182370730479631",
+    "author": "Honeybunn030",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://pump.fun/u/OGPeach"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136200879548076065": {
+   "date": "2026-12-24",
+   "summary": "🚀 Don't miss out on MyAge! 🔥\n\nJoin early, register for FREE, complete tasks, and earn AGE.\n\nThe next",
+   "reason": "Vague hype with no named reward amount, concrete tasks, or distribution details; 'earn AGE' is speculative.",
+   "project": "myage",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136200879548076065",
+    "title": "🚀 Don't miss out on MyAge! 🔥\n\nJoin early, register for FREE, complete tasks, and earn AGE.\n\nThe next",
+    "body": "🚀 Don't miss out on MyAge! 🔥\n\nJoin early, register for FREE, complete tasks, and earn AGE.\n\nThe next opportunity could be closer than you think! 👀\n\n👇 Join now: https://t.me/MyAgeApp?startapp=r6888237982\n\n#MyAge #AGE #Airdrop #Crypto",
+    "url": "https://x.com/TrustWeb3X1/status/2136200879548076065",
+    "permalink": "https://x.com/TrustWeb3X1/status/2136200879548076065",
+    "author": "TrustWeb3X1",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://t.me/MyAgeApp?startapp=r6888237982"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136184885438234887": {
+   "date": "2026-12-24",
+   "summary": "Airdrop: 🔥Kin ID Mining🔥\nReward Pool: 💵1 $KYN 💵\nReferral: Yes\nRate: ⭐️⭐️⭐️⭐️ (4/5)\n\nHow to Join 👇\n💎V",
+   "reason": "Pool-based airdrop with no stated per-user reward; vague mining mechanics and unclear claim process.",
+   "project": "kinid",
+   "tier": "cash",
+   "amount": "$1.00",
+   "post": {
+    "id": "x_2136184885438234887",
+    "title": "Airdrop: 🔥Kin ID Mining🔥\nReward Pool: 💵1 $KYN 💵\nReferral: Yes\nRate: ⭐️⭐️⭐️⭐️ (4/5)\n\nHow to Join 👇\n💎V",
+    "body": "Airdrop: 🔥Kin ID Mining🔥\nReward Pool: 💵1 $KYN 💵\nReferral: Yes\nRate: ⭐️⭐️⭐️⭐️ (4/5)\n\nHow to Join 👇\n💎Visit the KIN webpage and claim your username.\n💎Complete social tasks\n💎Mine KYN daily and invite your friends for KYN boost.\n\n🌐 Claim Now 👉 https://freecoins24.io/airdrops/kin-network/",
+    "url": "https://x.com/freecoins24/status/2136184885438234887",
+    "permalink": "https://x.com/freecoins24/status/2136184885438234887",
+    "author": "freecoins24",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://freecoins24.io/airdrops/kin-network/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136188510092791821": {
+   "date": "2026-12-24",
+   "summary": "Seven Doors round two is open on Robinhood Chain until Mon, Dec 28, 12:00 PM PT. Every round-one win",
+   "reason": "Raffle/lottery draw (winners drawn); users must hold 0.04774 ETH to claim; not a guaranteed per-user reward.",
+   "project": "",
+   "tier": "cash",
+   "amount": "0.04774 ETH",
+   "post": {
+    "id": "x_2136188510092791821",
+    "title": "Seven Doors round two is open on Robinhood Chain until Mon, Dec 28, 12:00 PM PT. Every round-one win",
+    "body": "Seven Doors round two is open on Robinhood Chain until Mon, Dec 28, 12:00 PM PT. Every round-one winner is back in, plus newly drawn wallets. Spots go first come, first served. Paste your wallet on the claim page to check. 0.04774 ETH + gas: https://tigerwillca.github.io/claim/",
+    "url": "https://x.com/tigerwillca2/status/2136188510092791821",
+    "permalink": "https://x.com/tigerwillca2/status/2136188510092791821",
+    "author": "tigerwillca2",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://tigerwillca.github.io/claim/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -11325,6 +11439,11 @@
   "btse.com": {
    "status": "unclear",
    "evidence": "couldn't read btse.com's terms — check manually",
+   "checked": "2026-12-24"
+  },
+  "eqn.news": {
+   "status": "unclear",
+   "evidence": "Users in UK and restricted regions may be unable to access services; details in User Agreement not provided here. (eqn.news)",
    "checked": "2026-12-24"
   }
  },
