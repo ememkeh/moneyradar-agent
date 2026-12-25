@@ -1,27 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126929202033430951": {
-   "author": "wavist_io",
-   "source": "x",
-   "project": "wavist",
-   "summary": "Listen to K-pop MVs, post with #WAVISTSupporters for 0.05 USDT/day + weekly top 10 rewards. Pool: 100 USDT, ends Dec 7.",
-   "date": "2026-11-29"
-  },
-  "x_2126925358876536979": {
-   "author": "ENI_CN",
-   "source": "x",
-   "project": "eni",
-   "summary": "ENI airdrop system live; claim allocations, exchange, and redeem via official platform.",
-   "date": "2026-11-29"
-  },
-  "x_2126917219732844717": {
-   "author": "Web300fa",
-   "source": "x",
-   "project": "binance",
-   "summary": "Binance U airdrop: 1.5M USDT over 4 weeks (Nov 27–Dec 25), hold/trade U for multiplier bonus.",
-   "date": "2026-11-29"
-  },
   "x_2126919295129305512": {
    "author": "gm_advice",
    "source": "x",
@@ -2804,6 +2783,27 @@
    "project": "btcc",
    "summary": "BTCC: $40 bonus + 20% cashback on first 200 USDT+ deposit; sign up, deposit, trade.",
    "date": "2026-12-25"
+  },
+  "x_2136339840375661036": {
+   "author": "PUU60K1V",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance spot trading contest #19: trade BTC/USDC or LINEA/USDT ≥500 USD Dec 23–30, share 200k USDC; top 1,000 tiered rewards.",
+   "date": "2026-12-25"
+  },
+  "x_2136342346392318455": {
+   "author": "linkex2027",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance 2026 Year in Review: free 200 USDC finance voucher, no deposit; earn daily interest, withdraw anytime.",
+   "date": "2026-12-25"
+  },
+  "x_2136329118002380988": {
+   "author": "thorrlts",
+   "source": "x",
+   "project": "greycirc",
+   "summary": "Meme on Ink, follow/join TG, earn $CIRC points airdrop live now.",
+   "date": "2026-12-25"
   }
  },
  "likes": [
@@ -2858,7 +2858,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.000628
+  "2026-12": 3.047117
  },
  "stats": {
   "2026-11-26": {
@@ -3065,11 +3065,11 @@
    "tweets": 890
   },
   "2026-12-25": {
-   "alerts": 1,
-   "scanned": 152,
-   "runs": 4,
-   "ai": 0.040351,
-   "tweets": 107
+   "alerts": 4,
+   "scanned": 281,
+   "runs": 5,
+   "ai": 0.08684,
+   "tweets": 191
   }
  },
  "history": [
@@ -4101,6 +4101,10 @@
   "eqn.news": {
    "created": "2026-10-22",
    "checked": "2026-12-24"
+  },
+  "greycirc.com": {
+   "created": "2026-10-19",
+   "checked": "2026-12-25"
   }
  },
  "commands_version": 7,
@@ -5416,8 +5420,8 @@
   "linkex2027": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-15"
+   "alerts": 2,
+   "last": "2026-12-25"
   },
   "airdrops_io": {
    "up": 0,
@@ -6660,6 +6664,18 @@
    "down": 0,
    "alerts": 1,
    "last": "2026-12-24"
+  },
+  "puu60k1v": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-25"
+  },
+  "thorrlts": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-25"
   }
  },
  "watched": [],
@@ -10604,6 +10620,280 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2136355307567907076": {
+   "date": "2026-12-25",
+   "summary": "🎁 Double the Christmas Joy: Invite friends to @Million_Xchange and you BOTH get USDT!\n\nNot sure what",
+   "reason": "Referral reward depends on referred friend depositing and trading; user must pay money to unlock earning.",
+   "project": "millionxchange",
+   "tier": "cash",
+   "amount": "$100,000.00",
+   "post": {
+    "id": "x_2136355307567907076",
+    "title": "🎁 Double the Christmas Joy: Invite friends to @Million_Xchange and you BOTH get USDT!\n\nNot sure what",
+    "body": "🎁 Double the Christmas Joy: Invite friends to @Million_Xchange and you BOTH get USDT!\n\nNot sure what to gift your crypto buddies this holiday season? Invite them to join the Million Christmas Carnival! With Task 4 (Christmas Invite Gift), everyone wins:\n\nFor every friend who completes the tasks: You get 20 USDT, and your friend gets 10 USDT (in Futures Insurance Coupons).\n\nRewarded for up to 10 valid friends = an easy 200 USDT max reward.\n\nVery doable requirements for your friends:\n\nSign up via your invitation link during the campaign.\nMake a first net deposit of ≥ 200 USDT and hold it for at least 3 days.\nReach a cumulative Futures trading volume of ≥ 100,000 USDT.\n\nPro tip: The prize pool for Task 4 is 10,000 USDT, distributed first-come, first-served based on when friends finish the tasks until the pool runs out. Send your link to the squad now before slots fill up!\n\n👉 Sign up with my link to claim your 10 USDT: https://www.million.com/en-ww/n/register?inviteCode=IT8990\n\n🔗 Join now: https://www.million.com/en-ww/n/active/landing/26",
+    "url": "https://x.com/TDH8383/status/2136355307567907076",
+    "permalink": "https://x.com/TDH8383/status/2136355307567907076",
+    "author": "TDH8383",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.million.com/en-ww/n/register?inviteCode=IT8990",
+     "https://www.million.com/en-ww/n/active/landing/26"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136334383888113872": {
+   "date": "2026-12-25",
+   "summary": "🚨 BIG REWARDS ALERT! 🚨\n\n🔥 BloFin × Kelly Campaign is LIVE!\n\n💰 Up to $8,999 in rewards!\n🎁 Up to $3,00",
+   "reason": "Deposit and trading bonuses are promotional; no stated fixed reward per user, vague reward pool structure.",
+   "project": "blofin",
+   "tier": "cash",
+   "amount": "$8,999.00",
+   "post": {
+    "id": "x_2136334383888113872",
+    "title": "🚨 BIG REWARDS ALERT! 🚨\n\n🔥 BloFin × Kelly Campaign is LIVE!\n\n💰 Up to $8,999 in rewards!\n🎁 Up to $3,00",
+    "body": "🚨 BIG REWARDS ALERT! 🚨\n\n🔥 BloFin × Kelly Campaign is LIVE!\n\n💰 Up to $8,999 in rewards!\n🎁 Up to $3,000 deposit bonus\n📈 Up to $5,999 trading bonus\n💸 Up to $1,000 cashback!\n\n📅 Dec 15–27 (UTC)\n\nDon't miss this opportunity! 👀👇\nhttps://partner.blofin.com/d/Kelly\n\n#BloFin #Crypto #Tradin",
+    "url": "https://x.com/kellyjinx61203/status/2136334383888113872",
+    "permalink": "https://x.com/kellyjinx61203/status/2136334383888113872",
+    "author": "kellyjinx61203",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://partner.blofin.com/d/Kelly"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136341169772896740": {
+   "date": "2026-12-25",
+   "summary": "🎄 MERRY CHRISTMAS, TRADERS!\n\nSanta came early with 1,000 USDT in community rewards and spots are sti",
+   "reason": "Pool distributed to random winners and FCFS slots; deposit and trading volume required; not a guaranteed per-user reward.",
+   "project": "millionexchange",
+   "tier": "cash",
+   "amount": "$50,000.00",
+   "post": {
+    "id": "x_2136341169772896740",
+    "title": "🎄 MERRY CHRISTMAS, TRADERS!\n\nSanta came early with 1,000 USDT in community rewards and spots are sti",
+    "body": "🎄 MERRY CHRISTMAS, TRADERS!\n\nSanta came early with 1,000 USDT in community rewards and spots are still up for grabs!\n\nHaven't entered yet? Takes 60 seconds:\n\n🎁 200 USDT Social Pool (40 Winners × 5 USDT):\n• Follow @MillionExchange\n• Join TG & submit UID https://forms.gle/LX99jF1urxFbP5zf9\n\n💵 10 USDT Trader Airdrop (80 FTD Slots FCFS):\n• Deposit >50 USDT + hit 50,000 USDT futures volume\n• Last day to stack Dec 24–25 volume for the main 50,000 USDT Site Airdrop!\n\n#Giveaway",
+    "url": "https://x.com/Million_Xchange/status/2136341169772896740",
+    "permalink": "https://x.com/Million_Xchange/status/2136341169772896740",
+    "author": "Million_Xchange",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://forms.gle/LX99jF1urxFbP5zf9"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136336933882413369": {
+   "date": "2026-12-25",
+   "summary": "Everything on Ink, in one place. Cinema belongs here too.\n\nCINENOTE turns one screening into one las",
+   "reason": "No concrete airdrop tasks or token named; only mentions eligibility checker and NFT reservation, no reward or distribution details.",
+   "project": "cinenote",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136336933882413369",
+    "title": "Everything on Ink, in one place. Cinema belongs here too.\n\nCINENOTE turns one screening into one las",
+    "body": "Everything on Ink, in one place. Cinema belongs here too.\n\nCINENOTE turns one screening into one lasting note. Eligibility checker is live, reserve your seat.\n\nComing to @opensea on @inkonchain.\n\nhttps://www.cinenote.de",
+    "url": "https://x.com/cinenoteink/status/2136336933882413369",
+    "permalink": "https://x.com/cinenoteink/status/2136336933882413369",
+    "author": "cinenoteink",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.cinenote.de"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136356275659407780": {
+   "date": "2026-12-25",
+   "summary": "🚨 THE FIRST COMMUNITY CAMPAIGN BEGINS 🚨\nFor the first time ever, members of the CJC Race community w",
+   "reason": "Vague giveaway; no stated eligibility criteria, no details on how to qualify; only 'rules will be announced shortly'.",
+   "project": "cjcrace",
+   "tier": "cash",
+   "amount": "$1,800.00",
+   "post": {
+    "id": "x_2136356275659407780",
+    "title": "🚨 THE FIRST COMMUNITY CAMPAIGN BEGINS 🚨\nFor the first time ever, members of the CJC Race community w",
+    "body": "🚨 THE FIRST COMMUNITY CAMPAIGN BEGINS 🚨\nFor the first time ever, members of the CJC Race community will have the opportunity to receive a Full Version Prime Pack completely FREE, valued at USDT 1,800.\n\n🎁 Phase 1: 【20 Prime Packs Up For Grabs】\n\nEach Prime Pack includes:\n\n✅ 360 Days CJC Race\n✅ 360 Days Tycoon Club Membership\n✅ 12 NFTs (4 Horses, 4 Jockeys, 4 Items)\n\nThis is not a random giveaway.\nThis is not first come, first served.\n\nWe are looking for community members who can help expand the reach of CJC Race and introduce the game to new audiences around the world.\n\nThe campaign rules will be announced shortly.\nThis is only Phase 1.\n\nMore opportunities will follow in the coming months.\n\n#CJCRace #CLIMAX #CXC #CommunityCampaign #PrimePack #GameFi",
+    "url": "https://x.com/cjcrace/status/2136356275659407780",
+    "permalink": "https://x.com/cjcrace/status/2136356275659407780",
+    "author": "cjcrace",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136356448263344613": {
+   "date": "2026-12-25",
+   "summary": "Looty Christmas event: social tasks earn points, Dec 17–31; points convert to tokens at mainnet launch (not yet live).",
+   "reason": "Speculative points farming with unclear token distribution; no instant conversion or stated reward per user.",
+   "project": "looty",
+   "tier": "cash",
+   "amount": "$10,000.00",
+   "post": {
+    "id": "x_2136356448263344613",
+    "title": "Solana 上的 Looty 正在做圣诞 Secret Santa 活动，官方任务页写得很清楚：12 月 17 日到 31 日，奖池标注的是 10000 美元以上 USDC，单份最高 67 美元。另",
+    "body": "Solana 上的 Looty 正在做圣诞 Secret Santa 活动，官方任务页写得很清楚：12 月 17 日到 31 日，奖池标注的是 10000 美元以上 USDC，单份最高 67 美元。另外 12 月 25 日当天开礼物，积分直接双倍 🎁\n\n先说一下不需要投入本金的部分，适合想先把基础积分做起来的朋友。\n\n🪂 社交任务积分\n\n• 认领用户名并绑定 X：+100 分\n• 分享认领推文：+50 分\n• 绑定 Telegram：+25 分\n\n这部分只需要一个 Solana 钱包，打开官方认领页签名，认领一个 4 到 16 位的用户名，然后去 Bounties 页面绑定 X 和 Telegram 就行。认领成功之后，100 分是当场入账的，可以在任务页核对。\n\n🔗 认领入口：https://looty.fi/claim-username\n\n接下来说说抽礼物这部分，参与之前最好先了解清楚规则。\n\nSecret Santa 的玩法是把资产换成钥匙，再用钥匙开礼物。换钥匙这一步，用的是钱包里官方认可的白名单代币或者旧 NFT，另外还要留一点 SOL 当作网络费。\n\n📊 开盒积分\n\n• 每消耗 1 把钥匙开一次礼物，得 1 分\n• 12 月 25 日当天，积分翻倍\n\n也就是说，如果打算开盒，把时间放在 25 号会更划算一些。中奖记录可以在 My Winnings 里面领取，没用完的钥匙可以留到主平台上线。\n\n⚠️ 这里有一点要特别提醒。换钥匙本质上是用自己的资产去换抽奖机会，官方 FAQ 里也写了，大部分开盒结果落在 Common 区间，低于投入的价值，90% 指的是所有开盒的平均水平。所以这部分存在明显的损耗风险，不适合当成保本奖励来看。\n\n关于积分和代币，目前官方说的是，积分会在主平台上线时按单一榜单换算成钥匙，$LOOT 的具体分配方案还没有公布，合约也还在外部审计中。\n\n想先不投入本金做社交任务的朋友，可以从上面的认领页开始 🚀\n\n#积分活动 #圣诞活动 #Solana #社交任务",
+    "url": "https://x.com/wobupingyong/status/2136356448263344613",
+    "permalink": "https://x.com/wobupingyong/status/2136356448263344613",
+    "author": "wobupingyong",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://looty.fi/claim-username"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136349136366756240": {
+   "date": "2026-12-25",
+   "summary": "RGB Stone: bind Solana/EVM addresses for possible expansion airdrop; unclear eligibility and reward.",
+   "reason": "Speculative airdrop with no concrete steps or stated reward; vague 'possible airdrop' hint.",
+   "project": "rgbstone",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136349136366756240",
+    "title": "持有石头质押的的可以去填一下这个 @RGB_Stone\n \n可能会有空投，我看这个玩法可能是要扩到 Solana 和以EVM链上的新项目了\n\n里面让你填写Solana 和 EVM 地址去绑定\n\n能绑定",
+    "body": "持有石头质押的的可以去填一下这个 @RGB_Stone\n \n可能会有空投，我看这个玩法可能是要扩到 Solana 和以EVM链上的新项目了\n\n里面让你填写Solana 和 EVM 地址去绑定\n\n能绑定的都去绑吧！！说不定福利还有呢\n\n链接入口：https://rgbstone.com/#multi-chain\n项目只做分享，不做投资建议",
+    "url": "https://x.com/wen394428142129/status/2136349136366756240",
+    "permalink": "https://x.com/wen394428142129/status/2136349136366756240",
+    "author": "wen394428142129",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://rgbstone.com/#multi-chain"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136345777106739440": {
+   "date": "2026-12-25",
+   "summary": "Four.meme Christmas event with LOOP whitelist; no clear steps or reward details stated.",
+   "reason": "Vague announcement with no concrete steps, eligibility criteria, or stated reward amount.",
+   "project": "four",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136345777106739440",
+    "title": "这次 http://Four.meme 圣诞活动，感觉是认真想大干一场了\n\n联合 LOOP 做白名单，不是单纯发空投，而是明确说要找「真正在 BNB Chain 上建设、持续参与的人」\n\n回归初心，大",
+    "body": "这次 http://Four.meme 圣诞活动，感觉是认真想大干一场了\n\n联合 LOOP 做白名单，不是单纯发空投，而是明确说要找「真正在 BNB Chain 上建设、持续参与的人」\n\n回归初心，大力支持社区，这种姿态还是值得期待\n\n可以关注 @Four_FORM_ @looplabsmeme @BNBCHAIN 获取更多相关资讯\n\n圣诞快乐，祝 http://Four.meme 这次能真正把生态做大做强",
+    "url": "https://x.com/102BTC/status/2136345777106739440",
+    "permalink": "https://x.com/102BTC/status/2136345777106739440",
+    "author": "102BTC",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://Four.meme",
+     "http://Four.meme"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136344826568425601": {
+   "date": "2026-12-25",
+   "summary": "Vision Makers (VM AI Hub): Telegram minigame, train agent, daily sign-in for points; VMKS airdrop unclear and unguaranteed.",
+   "reason": "Speculative points farming; official states points 'intend to influence' but do not guarantee airdrop or value.",
+   "project": "visionmakers",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136344826568425601",
+    "title": "又一个Web3零撸项目，还是Telegram小程序，0元起步，这种我一般先占个坑再说。\n\n项目叫Vision Makers，VM AI Hub，玩法就是在小程序里训练你的Agent、做任务、每日签到攒",
+    "body": "又一个Web3零撸项目，还是Telegram小程序，0元起步，这种我一般先占个坑再说。\n\n项目叫Vision Makers，VM AI Hub，玩法就是在小程序里训练你的Agent、做任务、每日签到攒积分，28天一季，积分据说影响以后\nVMKS空投分配。质押\nACN能拿积分倍率，那是付费玩法，零撸党直接跳过。\nhttps://visionmakers.io/vm-ai-hub\n3句话说在前面，别上头：\n①官方原话是积分“意在影响”空投，不保证分配，更不保证值钱。\n②现在根本没有VMKS合约，网上任何VMKS代币和领取页全是假的，点进去就是给骗子送钱包。\n③只花时间不花钱，花钱的零撸叫付费打工。\n\nWeb3项目千千万，能活到发币的没几个。先占坑、别掏钱、等它证明自己。先收藏，有空点两下就行。",
+    "url": "https://x.com/Yage_ai/status/2136344826568425601",
+    "permalink": "https://x.com/Yage_ai/status/2136344826568425601",
+    "author": "Yage_ai",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://visionmakers.io/vm-ai-hub"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136329639949742378": {
+   "date": "2026-12-25",
+   "summary": "BTC airdrop claim open until Dec 27, 8am Beijing time; check eligibility on badgerbtc.com; exact amounts vary by criteria.",
+   "reason": "Speculative points farming with no instant conversion; exact airdrop amount unclear; claim window closing but offer already live for time.",
+   "project": "badger",
+   "tier": "cash",
+   "amount": "$50.00",
+   "post": {
+    "id": "x_2136329639949742378",
+    "title": "平头哥的空投奖励还在继续，不过余量不多了。\n\n投票昨晚就结束了。平头哥拿下了黑马的首发位置，下一步是预售，不过具体哪天开，官方后来又说还没定。交易也还没开。能先做的，还是去官网看看自己有没有空投。\n\n",
+    "body": "平头哥的空投奖励还在继续，不过余量不多了。\n\n投票昨晚就结束了。平头哥拿下了黑马的首发位置，下一步是预售，不过具体哪天开，官方后来又说还没定。交易也还没开。能先做的，还是去官网看看自己有没有空投。\n\n我刚刷了一下领取页。5000 万枚的池子，已经领走差不多 3882 万，还剩 1117 万出头，大概两成二。来查过的有一万四千五百多个地址。截止是北京时间 12 月 27 号早上 8 点。先到先得，池子空了就没了。\n\n今天新加的是 Honey Badgers 这个 NFT 的持有人。社区里有人问为什么没算上他们，官方今天补上了。一个 NFT 给 1000 枚，一个地址最多 6000 枚。快照已经做完了，现在再去买，补不上。查的时候还是把 BTC 地址贴进去，不用连钱包。\n\n原来能领的那些还在。快照时地址里 BTC 超过 20 美元，能拿 300 到 5000 枚。手里有 DOG、ORDI 这些符文和 BRC-20，或者 Runestone、NodeMonkes 这些铭文，还能再加点。质押过 RGBStone、UNSEEN 的也算。这一块一个地址最多 1.2 万枚。别用交易所地址，币最后就打到你查的那个地址上。\n\n还有一块是给亏过的人的。在 BSC、Robinhood 或者 Solana 上已经卖掉，净亏超过 50 美元，可以再领一点，加起来最多 6000 枚。没卖掉的浮亏不算。这一步要签个名，只是证明钱包是你的，不转账，也不授权。\n\n领的时候看清楚。现在就拿，只给两成，另外八成烧掉。愿意等 30 天、一天天解锁的，才能拿满。我要是领到了，会等那 30 天。\n\n马蹄铁有 300 个以上的，另外还有 3000 万枚。这个不跟官网抢，等黑马那边开放了再领。投没投票都算，看的是手里有没有马蹄铁。\n\n池子剩得不多了，离截止也就一天多。有地址的先去看一眼，没有就算了。\n\n从这儿进：\nhttps://badgerbtc.com/claim/?ref=1761C10E\n\n#BADGER #平头哥 #Bitcoin #RGB #DarkHorse",
+    "url": "https://x.com/leonnian66/status/2136329639949742378",
+    "permalink": "https://x.com/leonnian66/status/2136329639949742378",
+    "author": "leonnian66",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://badgerbtc.com/claim/?ref=1761C10E"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136321141388275874": {
+   "date": "2026-12-25",
+   "summary": "KYN points mining on mykin.id: earn 0.2–0.3 KYN/hour with daily check-ins until Aug 2027; claim eligibility & price unknown.",
+   "reason": "Speculative points farming with no instant conversion; mining continues to 2027 with TGE target date but no payout guarantee; amount earned ",
+   "project": "kin",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136321141388275874",
+    "title": "随手截个图，KYN 挂到第 3 天了，目前 14.3060 个，速率 0.3/小时，这轮还剩 4 小时 48 分。反正也不用守着，点一下开始就能关掉，等冷却过了再回来续上。想一起挂的从这里进：http",
+    "body": "随手截个图，KYN 挂到第 3 天了，目前 14.3060 个，速率 0.3/小时，这轮还剩 4 小时 48 分。反正也不用守着，点一下开始就能关掉，等冷却过了再回来续上。想一起挂的从这里进：https://mykin.id/@sanfeng\n \n把 KYN 这项目翻了一遍，说下到底是干嘛的。\n \n它是 Kin Identity 做的，开发方叫 Tools for Humankind LLC。想解决的事比较具体：现在网上机器人太多，AI 生成的内容和真人快分不清，这套东西是做“一人一号”的真人身份层，靠真人关系去验，不是让你交身份证或者扫脸。登录直接用 Google、Apple、X 或 Telegram 授权，不用另记密码。官方自己写得很死：KYN 不是钱，不是证券，不是投资品，App 里也买不到，没人保证它以后值多少。\n \n挖矿这块，官方基础速率是 0.2 KYN/小时，每 6 小时一个会话。我这边显示 0.3，多出来的是连续天数加成，连着回来天数越多加成越高。所以截图里连续 3 天不是白标的。会话是在服务器上跑，不在手机本地，不耗电不发热，点完把 App 关了就行，到点再回来点一下。\n \n代币总量固定 15 亿，70% 给挖矿和社区奖励，团队只占 2.5%。路线图拉得很长：挖矿计划到 2027 年 8 月 31 日，之后做余额快照；2027 年 9 月 30 日计划 TGE 和空投，把 App 里攒的 KYN 迁到它自己的 Layer 1 链上；交易所上市目标是 2027 年 11 月 1 日起。但官方也写明了，这些日期是开发目标，不是保证兑现的承诺。截图里路线图卡片显示“1 月 → 2027 年 9 月”，对得上。\n \n当然账也得算明白：现在攒的只是 App 内余额，链还没上、没价格，提不了现也交易不了；挖了也不等于躺拿空投，官方要求满足验证条件才给领，细则后面才公布。主网迁移和上币更是排到了 2027 年，中间规则怎么变谁都不敢打包票。\n \n但反过来想，这玩意最大的吸引力就是你几乎没有成本：不掏钱、不买矿机、不占手机性能，服务器挂着，每天到点点一下，最多损失几秒钟。总供应 15 亿，70% 划给社区和挖矿，现在基础速率才 0.2，越早进连续加成越高，真到 2027 年 9 月迁移那步，手里有早期记录的和临时进来的肯定不是一回事。说白了就是拿零花钱都算不上的时间成本，换一张真人身份网络的早期门票。最坏就是白挂一场，反正没投一分钱",
+    "url": "https://x.com/ZYong62/status/2136321141388275874",
+    "permalink": "https://x.com/ZYong62/status/2136321141388275874",
+    "author": "ZYong62",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://mykin.id/@sanfeng"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136326953028428236": {
+   "date": "2026-12-25",
+   "summary": "Var airdrop claims Jan 20; sign agreement by Jan 7; no steps or reward amount stated.",
+   "reason": "Vague airdrop announcement with no concrete steps, project details, or eligibility criteria; only dates given.",
+   "project": "variational",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136326953028428236",
+    "title": "Var 空投🪂终于要来了！@variational_io 虽然积分不多，但这是空投寒冬唯一的光☀️\n\n1月20号，大的就来了！1月7号前一定要签署合同哦！\n\n下图有时间线，建议收藏❤️",
+    "body": "Var 空投🪂终于要来了！@variational_io 虽然积分不多，但这是空投寒冬唯一的光☀️\n\n1月20号，大的就来了！1月7号前一定要签署合同哦！\n\n下图有时间线，建议收藏❤️",
+    "url": "https://x.com/lubi366/status/2136326953028428236",
+    "permalink": "https://x.com/lubi366/status/2136326953028428236",
+    "author": "lubi366",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -10668,7 +10958,7 @@
   "binance.com": {
    "status": "unclear",
    "evidence": "couldn't read binance.com's terms — check manually",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   "mec.me": {
    "status": "unclear",
@@ -11634,6 +11924,11 @@
    "status": "unclear",
    "evidence": "Users in UK and restricted regions may be unable to access services; details in User Agreement not provided here. (eqn.news)",
    "checked": "2026-12-24"
+  },
+  "greycirc.com": {
+   "status": "unclear",
+   "evidence": "couldn't read greycirc.com's terms — check manually",
+   "checked": "2026-12-25"
   }
  },
  "force_catchup": false,
