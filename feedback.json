@@ -3066,10 +3066,10 @@
   },
   "2026-12-25": {
    "alerts": 1,
-   "scanned": 148,
-   "runs": 2,
+   "scanned": 150,
+   "runs": 3,
    "ai": 0.040351,
-   "tweets": 103
+   "tweets": 105
   }
  },
  "history": [
