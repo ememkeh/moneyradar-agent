@@ -3065,8 +3065,8 @@
   },
   "2026-12-25": {
    "alerts": 30,
-   "scanned": 1223,
-   "runs": 28,
+   "scanned": 1263,
+   "runs": 29,
    "ai": 0.355304,
    "tweets": 806
   }
@@ -11837,7 +11837,7 @@
      "https://monacoin.world/phase2?ref=PNPZ3S"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136446549077135848": {
@@ -11860,7 +11860,7 @@
      "https://app.xox.exchange/en/referral/FPGXCN"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136467637664170097": {
@@ -11883,7 +11883,7 @@
      "https://mykin.id/@masumonchain"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136477065167983028": {
@@ -11907,7 +11907,7 @@
      "https://cheekycrypto.medium.com/eu-viewers-crypto-disclaimer-35c4bd0bf00b"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136465738567176673": {
@@ -11930,7 +11930,7 @@
      "https://pump.fun/u/OGPeach"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136465393489510452": {
@@ -11953,7 +11953,7 @@
      "https://t.me/MyAgeApp?startapp=r921814529"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136450180291657805": {
@@ -11976,7 +11976,7 @@
      "https://raffle.memebitcoin.org/alliance?r=farbg3k7"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136473258492874847": {
@@ -12000,7 +12000,7 @@
      "https://vperp.io/waitlist"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136468120265208264": {
@@ -12028,7 +12028,7 @@
      "https://app.nado.xyz?join=w8e00m3"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136471465180721206": {
@@ -12051,7 +12051,7 @@
      "https://testnet.x1ecochain.com/"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136469820304462175": {
@@ -12074,7 +12074,7 @@
      "https://www.mexc.co/campaigns/AllTradFi-MegaCashReward-PHASE-9"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136468446321996273": {
@@ -12097,7 +12097,7 @@
      "https://mykin.id/@mackpeterm"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136447559023677826": {
@@ -12118,7 +12118,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136469543262490635": {
@@ -12141,7 +12141,7 @@
      "https://t.me/BTCxrw"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136466586810962273": {
@@ -12164,12 +12164,12 @@
      "https://popdex.xyz/docs/product-docs/rewards/megapop"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-12-24",
+ "digest_sent": "2026-12-25",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
@@ -13234,7 +13234,7 @@
   }
  },
  "force_catchup": false,
- "x_fail_streak": 2,
+ "x_fail_streak": 3,
  "remit": {
   "pages": {
    "https://www.riamoneytransfer.com/en-us/promo/": {
