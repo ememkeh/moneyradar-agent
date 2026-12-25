@@ -1,48 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2127052930813677810": {
-   "author": "qscopeai",
-   "source": "x",
-   "project": "qscope",
-   "summary": "Complete tasks on Telegram bot; earn up to 730 $SCOPE (~$22) + $2–$5 per referral.",
-   "date": "2026-11-29"
-  },
-  "x_2127071195036311635": {
-   "author": "jochef1995",
-   "source": "x",
-   "project": "gmgnai",
-   "summary": "Futures launch event (by 12/9 21:00 UTC): existing users get 50 USDC bonus; trade ≥1000 USDC daily to enter product raffle.",
-   "date": "2026-11-29"
-  },
-  "x_2127076019140182238": {
-   "author": "cryptobullart",
-   "source": "x",
-   "project": "sweep",
-   "summary": "Join Sweep Finance, complete tasks, earn share of 27% SWEEP airdrop allocation; zero cost.",
-   "date": "2026-11-29"
-  },
-  "x_2127069594057900376": {
-   "author": "Leonardoasd26",
-   "source": "x",
-   "project": "ammora",
-   "summary": "Connect wallet, complete Season 2 missions, claim 300 tAMM welcome reward on Ammora.",
-   "date": "2026-11-29"
-  },
-  "x_2127059630568432088": {
-   "author": "RobinJa14978932",
-   "source": "x",
-   "project": "42space",
-   "summary": "Trade ≥20 USDC on 42 by 12/10, earn 0.5 USDC minimum + top 20 earn up to 100 USDC + tokens.",
-   "date": "2026-11-29"
-  },
-  "x_2127066531196543008": {
-   "author": "SharkyWeb3",
-   "source": "x",
-   "project": "blofin",
-   "summary": "10% deposit bonus up to $1,000 + volume rewards scaling to $1,125 USDT on BloFin futures.",
-   "date": "2026-11-29"
-  },
   "x_2127070078743220255": {
    "author": "initialcontact",
    "source": "x",
@@ -2803,6 +2761,48 @@
    "project": "turboflow",
    "summary": "TurboFlow: trade to earn up to 1,400 USDT cashback, 50% cost refund, or 400 USDT daily prize; ends Dec 28.",
    "date": "2026-12-25"
+  },
+  "x_2136451065000104043": {
+   "author": "Sy__creative",
+   "source": "x",
+   "project": "mexc",
+   "summary": "MEXC Christmas Fortune: deposit $100 for $5 voucher; complete first trade for $100 BTC position draw.",
+   "date": "2026-12-25"
+  },
+  "x_2136457173454778407": {
+   "author": "EarningRashu",
+   "source": "x",
+   "project": "bybit",
+   "summary": "Bybit: sign up, deposit, trade TradFi to earn up to $100 + $5,030 rewards.",
+   "date": "2026-12-25"
+  },
+  "x_2136462863971614900": {
+   "author": "_TonyTA",
+   "source": "x",
+   "project": "blofin",
+   "summary": "BloFin: up to $8,999 (deposit + trading bonus + cashback) Dec 16–27; deposit and trade to unlock.",
+   "date": "2026-12-25"
+  },
+  "x_2136456972182618280": {
+   "author": "0xShellyy",
+   "source": "x",
+   "project": "blofin",
+   "summary": "BloFin: $25–$1,000 futures bonus (100–10K USDT deposit) Dec 15–27; first 300 users.",
+   "date": "2026-12-25"
+  },
+  "x_2136448807852544510": {
+   "author": "MobiousAirdrops",
+   "source": "x",
+   "project": "orvethis",
+   "summary": "Orvethis: $5 welcome bonus + $1 per referral; verify email and complete tasks.",
+   "date": "2026-12-25"
+  },
+  "x_2136470743613645034": {
+   "author": "MaoHeShui_Web3",
+   "source": "x",
+   "project": "okx",
+   "summary": "OKX Year Prediction King: spend XP (no real money) to predict; top 5,000 share 100k USDT pool.",
+   "date": "2026-12-25"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.239171
+  "2026-12": 3.315581
  },
  "stats": {
   "2026-11-26": {
@@ -3064,11 +3064,11 @@
    "tweets": 890
   },
   "2026-12-25": {
-   "alerts": 24,
-   "scanned": 718,
-   "runs": 20,
-   "ai": 0.278894,
-   "tweets": 501
+   "alerts": 30,
+   "scanned": 847,
+   "runs": 21,
+   "ai": 0.355304,
+   "tweets": 590
   }
  },
  "history": [
@@ -5821,8 +5821,8 @@
   "earningrashu": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-17"
+   "alerts": 2,
+   "last": "2026-12-25"
   },
   "vip520_": {
    "up": 0,
@@ -6785,6 +6785,36 @@
    "last": "2026-12-25"
   },
   "faminoncrypto": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-25"
+  },
+  "sy__creative": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-25"
+  },
+  "_tonyta": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-25"
+  },
+  "0xshellyy": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-25"
+  },
+  "mobiousairdrops": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-25"
+  },
+  "maoheshui_web3": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -11832,6 +11862,310 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2136467637664170097": {
+   "date": "2026-12-25",
+   "summary": "Free $KYN mining with referral rewards; TGE planned Sept 30, 2027.",
+   "reason": "Speculative points farming with no instant conversion; TGE and airdrop planned for Sept 2027, not live now.",
+   "project": "kinidentity",
+   "tier": "cash",
+   "amount": "$2.00",
+   "post": {
+    "id": "x_2136467637664170097",
+    "title": "New Opportunity: Kin Identity ($KYN) \n\n@KinIdentity is building a human verification network where p",
+    "body": "New Opportunity: Kin Identity ($KYN) \n\n@KinIdentity is building a human verification network where people can prove they're real without sharing sensitive personal information.\n\nThe Kin ID app is now LIVE, and free $KYN mining has started!\n\nWhat can you earn?\n\n- 2 $KYN welcome bonus\n- 1 $KYN when someone joins using your invite\n- 0.5 $KYN welcome bonus for your invited friend\n- Extra rewards from active referrals\n- Daily mining rewards\n- Streak bonuses and additional tasks\n\njoin : https://mykin.id/@masumonchain\n\nUse : masumonchain\n\nHow to get started:\n\n1. Open my referral link.\n2. Reserve your username or sign in.\n3. Download the Kin ID app.\n4. Complete the onboarding process.\n5. Start your 6-hour mining sessions.\n6. Keep your daily streak active to increase your mining speed.\n\nA few important details:\n\n- Free to join and mine.\n- Available on Android and iOS.\n- No selfie or government ID required.\n- Total $KYN supply: 1.5 billion.\n- 70% allocated to mining and community rewards.\n\nMining is planned until August 31, 2027. The TGE and airdrop are currently planned for September 30, 2027. Dates may change, and exchange listings aren't guaranteed.\n\nDon't miss the early opportunity. 👀",
+    "url": "https://x.com/MasumOnchain/status/2136467637664170097",
+    "permalink": "https://x.com/MasumOnchain/status/2136467637664170097",
+    "author": "MasumOnchain",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://mykin.id/@masumonchain"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136477065167983028": {
+   "date": "2026-12-25",
+   "summary": "Up to 30,000 USDT deposit bonus on Bitget; requires deposit and trading volume.",
+   "reason": "Deposit bonus requires meeting trading volume; user's money is at risk in trading.",
+   "project": "bitget",
+   "tier": "cash",
+   "amount": "$30,000.00",
+   "post": {
+    "id": "x_2136477065167983028",
+    "title": "🚨Bitget Offer Alert! 🚨\n\nWant to earn a massive deposit bonus? Bitget is offering up to 30,000 USDT i",
+    "body": "🚨Bitget Offer Alert! 🚨\n\nWant to earn a massive deposit bonus? Bitget is offering up to 30,000 USDT in rewards. 💸💸💸\n\n👌Just sign up via the link, make your net deposit, and meet the trading volume requirements to qualify for your tier.\n\n👉 Get started here: https://partner.bitget.com/bg/CheekyCrypto30k\n\n📌 UK viewers: Promotional crypto offers are restricted in your region, so these links are disabled.\n\n🔔 EU Viewers: Crypto Disclaimer 🔔Please read before clicking Exchange Links: https://cheekycrypto.medium.com/eu-viewers-crypto-disclaimer-35c4bd0bf00b \n\n⚠️ Crypto trading involves risks. Do your own research before using any exchange. #Bitget #CryptoBonus #USDT #Trading #AD",
+    "url": "https://x.com/CheekyCrypto/status/2136477065167983028",
+    "permalink": "https://x.com/CheekyCrypto/status/2136477065167983028",
+    "author": "CheekyCrypto",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://partner.bitget.com/bg/CheekyCrypto30k",
+     "https://cheekycrypto.medium.com/eu-viewers-crypto-disclaimer-35c4bd0bf00b"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136465738567176673": {
+   "date": "2026-12-25",
+   "summary": "Up to $100 deposit bonus on PumpFun if eligible.",
+   "reason": "Deposit bonus on a meme-coin platform; user's money is at trading risk.",
+   "project": "pumpfun",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2136465738567176673",
+    "title": "Pump fun is where the trenches meet opportunity.\n\nClaim up to $100 deposit bonus if eligible on Pump",
+    "body": "Pump fun is where the trenches meet opportunity.\n\nClaim up to $100 deposit bonus if eligible on Pump fun!\n• Join: https://pump.fun/u/OGPeach\n• Code: OGPeach\n\n#PumpFun #SolanaMemecoins #Crypto #Trading",
+    "url": "https://x.com/Honeybunn030/status/2136465738567176673",
+    "permalink": "https://x.com/Honeybunn030/status/2136465738567176673",
+    "author": "Honeybunn030",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://pump.fun/u/OGPeach"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136465393489510452": {
+   "date": "2026-12-25",
+   "summary": "myAGE: earn $AGE tokens by checking Telegram age and completing tasks; no reward stated.",
+   "reason": "No concrete steps or reward amount stated; vague hype with generic task language.",
+   "project": "myage",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136465393489510452",
+    "title": "🪂 Telegram Airdrop Season Is Back? 👀\n🚀 Meet $myAGE ($AGE)!\n✅ Check your Telegram account age 🎁 Earn ",
+    "body": "🪂 Telegram Airdrop Season Is Back? 👀\n🚀 Meet $myAGE ($AGE)!\n✅ Check your Telegram account age 🎁 Earn $AGE tokens 📋 Complete tasks for more rewards.\n🔗 Join: https://t.me/MyAgeApp?startapp=r921814529\nWho's farming $AGE? 👇\n#AGE #Airdrop #TelegramAirdrop #Crypto #Web3",
+    "url": "https://x.com/MahehReignz/status/2136465393489510452",
+    "permalink": "https://x.com/MahehReignz/status/2136465393489510452",
+    "author": "MahehReignz",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://t.me/MyAgeApp?startapp=r921814529"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136450180291657805": {
+   "date": "2026-12-25",
+   "summary": "Mbtc: connect X, complete tasks, play game for token; raffle-based, no stated per-user reward.",
+   "reason": "Raffle/game-based with no guaranteed reward per user; unclear if airdrop is live or eligibility date.",
+   "project": "memebitcoin",
+   "tier": "airdrop",
+   "amount": "1096361BTC",
+   "post": {
+    "id": "x_2136450180291657805",
+    "title": "*⚫Mbtc airdrop requested listing on coinmarketcap* \n\n *✅start here 👇* \n\nhttps://raffle.memebitcoin.o",
+    "body": "*⚫Mbtc airdrop requested listing on coinmarketcap* \n\n *✅start here 👇* \n\nhttps://raffle.memebitcoin.org/alliance?r=farbg3k7\n\n *✅Connect X* \n *✅Complete all tasks and earn cards.* \n *✅Unlock cards to earn Mbtc token* \n *✅You can play game to either earn more or loose all..*\n\n@1096361BTC",
+    "url": "https://x.com/frosh066/status/2136450180291657805",
+    "permalink": "https://x.com/frosh066/status/2136450180291657805",
+    "author": "frosh066",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://raffle.memebitcoin.org/alliance?r=farbg3k7"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136473258492874847": {
+   "date": "2026-12-25",
+   "summary": "vPerp testnet: claim free tUSDC, test trade, share feedback; no airdrop confirmed.",
+   "reason": "Testnet feedback task with no confirmed airdrop; whitelist priority is conditional and unconfirmed.",
+   "project": "vperp",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136473258492874847",
+    "title": "@vperp_io testnet is live. Claim free tUSDC, test a trade and share feedback. No deposit needed. Act",
+    "body": "@vperp_io testnet is live. Claim free tUSDC, test a trade and share feedback. No deposit needed. Active testers may get mainnet whitelist priority; no airdrop is confirmed.\nTestnet: https://vperp-testnet.io/join/APXAT\nWaitlist: https://vperp.io/waitlist",
+    "url": "https://x.com/avataraSol/status/2136473258492874847",
+    "permalink": "https://x.com/avataraSol/status/2136473258492874847",
+    "author": "avataraSol",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://vperp-testnet.io/join/APXAT",
+     "https://vperp.io/waitlist"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136468120265208264": {
+   "date": "2026-12-25",
+   "summary": "If you're exploring @inkonchain, there's something worth understanding before the $INK TGE.\n\nDon't f",
+   "reason": "Speculative points farming with no instant conversion or stated reward; unclear if Kraken Pro Ink Points are redeemable now.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136468120265208264",
+    "title": "If you're exploring @inkonchain, there's something worth understanding before the $INK TGE.\n\nDon't f",
+    "body": "If you're exploring @inkonchain, there's something worth understanding before the $INK TGE.\n\nDon't focus on just one platform.\n\nInk is building an entire financial ecosystem, and there are several ways to become an active participant.\n\nWith the official token preview targeting Q1 2027, I spent some time looking at the different points and reward opportunities.\n\nHere's how I'd approach the ecosystem.\n\n1️⃣ KRAKEN PRO: INK POINTS\n\nThis is one of the most important participation routes.\n\nKraken Pro awards Ink Points based on eligible platform activity:\n\n• Trading\n• Holding assets\n• Staking\n• Platform engagement\n• Eligible promotional boosts\n\nPoints are updated daily, and the Boosts section is worth checking regularly.\n\nImportant: API activity is excluded.\n\nThese are Kraken Pro loyalty points, not automatically redeemable $INK tokens.\n\n2️⃣ TYDRO: LENDING AND BORROWING\n\n@tydrohq is a non-custodial lending protocol on Ink powered by Aave.\n\nYou can participate by:\n\n• Supplying supported assets.\n• Borrowing against eligible collateral.\n• Monitoring the protocol's Ink Points incentives.\n\nTydro currently displays Ink Points for supplying and borrowing.\n\nBut remember, borrowing introduces liquidation risk, and supply rates can change. Don't deposit funds you cannot afford to risk just to chase points.\n\n3️⃣ NADO: TRADING ACTIVITY\n\n@NadoHQ is another interesting part of the ecosystem.\n\nIt combines spot trading, perpetuals and money markets through a unified margin system.\n\nIts own points programme recognizes meaningful participation, including:\n\n• Trading activity.\n• Nado Liquidity Provider participation.\n• Referrals that bring genuine users.\n\nNado Points are a separate reward system. Don't assume they convert directly into $INK.\n\n4️⃣ INKQUESTS: DAILY ECOSYSTEM ACTIVITY\n\nThis is probably one of the easiest places to start without immediately committing significant capital.\n\nVisit @inkquests and explore:\n\n• Daily quests.\n• Social quests.\n• Partner quests.\n• Weekly missions.\n• Daily check-ins.\n• On-chain activities such as swaps, bridges and mints when required.\n\nComplete eligible tasks, collect XP and follow the leaderboard.\n\nNew partner quests are regularly added, so checking the platform consistently makes sense.\n\n5️⃣ EXPLORE THE REST OF INK\n\nDon't limit your participation to just points.\n\nExplore applications such as:\n\n• Uniswap for decentralized swaps.\n• xStocks for tokenized equities and ETFs.\n• Tydro for lending.\n• Nado for trading.\n• Other applications listed in the official Ink ecosystem directory.\n\nUse products because they offer something useful, not simply to manufacture transaction volume.\n\nNOW, WHAT ABOUT THE $INK AIRDROP?\n\nHere's what is officially known.\n\n• Planned TGE: Q1 2027.\n• Fixed token supply: 1 billion INK.\n• 50% allocated to the ecosystem.\n• 37% allocated to the network.\n• 10% allocated to the team.\n• 3% reserved for a public sale.\n\nKraken has also announced that $INK will be part of Kraken Drops, with distribution intended for eligible active Kraken clients and ecosystem participants.\n\nBut there's something important:\nThe exact airdrop eligibility formula, allocation per user and conversion of individual points into INK have not been published.\n\nSo don't believe anyone promising a guaranteed allocation based on a particular points balance.\n\nMY STRATEGY\n\nIf I were exploring Ink, I'd approach it like this:\n\n1. Keep my Kraken Pro account active and monitor Ink Points.\n2. Explore Nado and understand its separate points programme.\n3. Use Tydro only when its lending risks and rates make sense.\n4. Complete InkQuests consistently.\n5. Explore useful applications across the network.\n6. Keep records of activity and follow official announcements.\n\nThe biggest mistake would be chasing every points programme without understanding what you're actually doing.\n\nInk is trying to connect centralized exchange infrastructure with an expanding on-chain financial ecosystem.\n\nThat's what makes this worth following.\n\nDon't just farm points. Understand the ecosystem you're participating in.\n\nOfficial starting points:\n\n🔗 https://inkonchain.com/\n🔗 https://inkonchain.com/2027preview\n🔗 https://inkquests.xyz/\n🔗 https://proinvite.kraken.com/9f1e/0hjal0kh\n🔗 https://app.tydro.com/\n🔗 https://app.nado.xyz?join=w8e00m3\n\n@inkonchain @NadoHQ @tydrohq @inkquests @KrakenPro\n\n#Ink #INK #DeFi #Airdrop",
+    "url": "https://x.com/SirJeetnot/status/2136468120265208264",
+    "permalink": "https://x.com/SirJeetnot/status/2136468120265208264",
+    "author": "SirJeetnot",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://inkonchain.com/",
+     "https://inkonchain.com/2027preview",
+     "https://inkquests.xyz/",
+     "https://proinvite.kraken.com/9f1e/0hjal0kh",
+     "https://app.tydro.com/",
+     "https://app.nado.xyz?join=w8e00m3"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136471465180721206": {
+   "date": "2026-12-25",
+   "summary": "X1 EcoChain: eligibility checker & claim coming Q1 2027; testnet snapshot done Dec 25.",
+   "reason": "Eligibility checker and claim not live yet; snapshot completed but official checker still pending.",
+   "project": "x1ecochain",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136471465180721206",
+    "title": "X1 EcoChain snapshot is DONE! 👀\n\nNow everyone's waiting for the eligibility checker.\n\nThe final snap",
+    "body": "X1 EcoChain snapshot is DONE! 👀\n\nNow everyone's waiting for the eligibility checker.\n\nThe final snapshot was taken on December 25, 2026, at 12:00 UTC, marking the end of The Last Epoch — the final incentivized testnet phase.\n\nHere's the latest update:\n\n➖ Final testnet snapshot completed.\n➖ Pre-snapshot activity will be used for eligibility assessment.\n➖ ECO Points, quests and node participation are part of the recorded activity.\n➖ Eligibility calculation is still ongoing.\n➖ Official checker and claim are NOT live yet.\n\nOther eligibility path:\nX1 has also promoted airdrop eligibility for Multichain Score holders through Nomis / Proof of Activity.\n\n📅 TGE + Mainnet: Q1 2027\n\n🔗 Testnet: https://testnet.x1ecochain.com/\n\n⚠️ Don't trust random eligibility checkers or unofficial claim links. Wait for the official announcement from @X1_EcoChain .",
+    "url": "https://x.com/heymhk/status/2136471465180721206",
+    "permalink": "https://x.com/heymhk/status/2136471465180721206",
+    "author": "heymhk",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://testnet.x1ecochain.com/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136469820304462175": {
+   "date": "2026-12-25",
+   "summary": "MEXC Mega Cash Reward 9.0: affiliate commissions on TradFi futures & referral bonuses; KOL commentary.",
+   "reason": "KOL analysis of an affiliate campaign structure with no stated live offer link or direct signup details for end users.",
+   "project": "mexc",
+   "tier": "cash",
+   "amount": "$1,000,000.00",
+   "post": {
+    "id": "x_2136469820304462175",
+    "title": "MEXC MEGA CASH REWARD 9.0: Two Ways for Affiliates to Earn From TradFi Futures\n\nNot all TradFi Futur",
+    "body": "MEXC MEGA CASH REWARD 9.0: Two Ways for Affiliates to Earn From TradFi Futures\n\nNot all TradFi Futures volume pays affiliates the same, and that’s the first thing I’d check in @MEXC’s Mega Cash Reward 9.0.\n\nFor selected affiliates, referred trading volume earns:\n\n(1) Stock Futures: 0.010%\n(2) Other eligible TradFi Futures: 0.001%\n(3) Forex: excluded\n\nOn 1M USDT of eligible volume, that’s 100 USDT from Stock Futures versus 10 USDT from other eligible markets. A 10x gap shows where the campaign is putting its weight.\n\nThere is also a second route: bringing in qualified new traders.\n\n(1) 10 USDT when a referral makes their first-ever Stock Futures trade.\n(2) Another 10 USDT if they reach 200,000 USDT in cumulative eligible Stock Futures volume during the campaign.\n\nTo me, this is the smarter part of the design. The first reward recognizes getting someone started, while the second depends on much deeper activity. A signup alone isn’t the goal.\n\nKnow the limits before doing your math:\n\n✓ Runs for five consecutive weeks.\n✓ First-trade rewards: maximum 100 qualified users per affiliate each week.\n✓ Trading volume cash rewards: capped at 5,000 USDT per KOL each week.\n✓ Regular trading fees still apply.\n\nMY TAKEAWAY: audience fit matters. An affiliate whose community already follows stock markets may find this far more relevant than one chasing referral numbers alone.\n\nThese are MEXC’s campaign terms, so check eligibility and full conditions before participating. Rewards aren’t guaranteed income, and futures trading carries significant risk.\n\nCampaign details:\n\nhttps://www.mexc.co/campaigns/AllTradFi-MegaCashReward-PHASE-9",
+    "url": "https://x.com/Nfulanii/status/2136469820304462175",
+    "permalink": "https://x.com/Nfulanii/status/2136469820304462175",
+    "author": "Nfulanii",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.mexc.co/campaigns/AllTradFi-MegaCashReward-PHASE-9"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136468446321996273": {
+   "date": "2026-12-25",
+   "summary": "KinNet: free identity-based phone mining until Aug 31, 2027; TGE Sept 1. Referral link included.",
+   "reason": "Speculative points farming with no stated reward amount or instant conversion; vague 'mining' mechanics and future TGE with no concrete step",
+   "project": "kinnet",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136468446321996273",
+    "title": "手机挖矿的金标项目继续来撸\n\n@KinIdentity 已经上线GOOGLE 以及IOS系统了\n\n名字叫做：\nKIN NET\n\n主要是做身份证明的内容，每个真实身份都可以免费挖矿，估计后期会查身份很严",
+    "body": "手机挖矿的金标项目继续来撸\n\n@KinIdentity 已经上线GOOGLE 以及IOS系统了\n\n名字叫做：\nKIN NET\n\n主要是做身份证明的内容，每个真实身份都可以免费挖矿，估计后期会查身份很严格\n\n27年8.31结束挖矿\n9.1准备tge\n\n目前马上就要上测试网了\n大家可以持续关注\n也可以找一些不同的手机，挖矿起来\n这样比较安全\n\n大家方便走个连接，这样你我都可以获得奖励\n\n用废旧手机挖一挖，埋伏一手，毕竟是金标项目呢\nhttps://mykin.id/@mackpeterm",
+    "url": "https://x.com/mackpeterm88538/status/2136468446321996273",
+    "permalink": "https://x.com/mackpeterm88538/status/2136468446321996273",
+    "author": "mackpeterm88538",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://mykin.id/@mackpeterm"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136447559023677826": {
+   "date": "2026-12-25",
+   "summary": "白嫖党注意，ZCode 这波直接开大放血。\n\n平台这次豪掷 1 亿免费 GLM-5.4 token，每个账号每周都能去抢一次，属于实打实的零撸红利。\n\n第一批车已经定在今晚 21 点准时开抢，限量先到",
+   "reason": "Vague hype with no concrete steps, eligibility criteria, or how to claim; resembles speculative farming.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136447559023677826",
+    "title": "白嫖党注意，ZCode 这波直接开大放血。\n\n平台这次豪掷 1 亿免费 GLM-5.4 token，每个账号每周都能去抢一次，属于实打实的零撸红利。\n\n第一批车已经定在今晚 21 点准时开抢，限量先到",
+    "body": "白嫖党注意，ZCode 这波直接开大放血。\n\n平台这次豪掷 1 亿免费 GLM-5.4 token，每个账号每周都能去抢一次，属于实打实的零撸红利。\n\n第一批车已经定在今晚 21 点准时开抢，限量先到先得，手慢真就只能看别人吃肉了。\n\n1/\n\n想稳稳薅到这波羊毛，千万别用网页端瞎撞。\n\n先提前把客户端更新到最新版本，登录账号把弹窗杂项处理干净，免得到点卡在加载界面。\n\n2/\n\n到点后直接进入 App 内置专区参与领取，切记领完别急着关，得手动切到 Global Building 模块并把模型勾选切换过去。\n\n3/\n\n平台对防刷机制卡得挺死，单号限领一次且有严格的频次限制，别信外面那些批量脚本的歪路子，容易连号一起扬了。\n\n入口和防反撸细节放评论区第一条 👇\n\n你们实测更新客户端后，点进去的加载延迟高不高？",
+    "url": "https://x.com/herokeroro/status/2136447559023677826",
+    "permalink": "https://x.com/herokeroro/status/2136447559023677826",
+    "author": "herokeroro",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136469543262490635": {
+   "date": "2026-12-25",
+   "summary": "💰 今天返佣到账 649 USDT！\n\n手续费也是一笔不小的开支，能省下来的就别白白浪费！\n\n🎁 评论区抽取 10 位幸运粉丝，每人送 50 USDT！\n\n参与方式：\n✅ 评论区留下 UID\n✅ 点赞",
+   "reason": "Raffle/lucky draw (10 random winners) is not a guaranteed cash reward; KOL personal farming update without official campaign link.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$649.00",
+   "post": {
+    "id": "x_2136469543262490635",
+    "title": "💰 今天返佣到账 649 USDT！\n\n手续费也是一笔不小的开支，能省下来的就别白白浪费！\n\n🎁 评论区抽取 10 位幸运粉丝，每人送 50 USDT！\n\n参与方式：\n✅ 评论区留下 UID\n✅ 点赞",
+    "body": "💰 今天返佣到账 649 USDT！\n\n手续费也是一笔不小的开支，能省下来的就别白白浪费！\n\n🎁 评论区抽取 10 位幸运粉丝，每人送 50 USDT！\n\n参与方式：\n✅ 评论区留下 UID\n✅ 点赞 + 关注我\n⚠️ 评论、关注缺一不可，才算有效参与！\n\n🔥 交易所返佣福利：\n\nGate：最高 80% 手续费返佣\nBitget：最高 60% 手续费返佣\n邀请码：XIAORENW\n\n还没开通返佣的朋友，可以通过我的专属渠道注册，注册完成记得把 UID 发给我，我帮你申请开通对应返佣！\n\n📩 电报联系：https://t.me/BTCxrw\n\n别让手续费白白磨损，能省一点是一点！",
+    "url": "https://x.com/p600kk/status/2136469543262490635",
+    "permalink": "https://x.com/p600kk/status/2136469543262490635",
+    "author": "p600kk",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://t.me/BTCxrw"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136466586810962273": {
+   "date": "2026-12-25",
+   "summary": "Weekly lottery: trade to earn Pop Tickets; matching Bitcoin block hash digits wins variable USDT prizes.",
+   "reason": "Lottery/raffle with no guaranteed reward per user; ticket matching is probabilistic, not a fixed payout.",
+   "project": "popdex",
+   "tier": "points",
+   "amount": "",
+   "post": {
+    "id": "x_2136466586810962273",
+    "title": "@popdex_ 的 MegaPop 和常见的积分不太一样。\n\n根据官方文档，平台会把净交易手续费的 40% 放进 MegaPop 奖池（另外 60% 支持推荐、联盟和生态活动）。符合条件的交易会自动",
+    "body": "@popdex_ 的 MegaPop 和常见的积分不太一样。\n\n根据官方文档，平台会把净交易手续费的 40% 放进 MegaPop 奖池（另外 60% 支持推荐、联盟和生态活动）。符合条件的交易会自动生成 Pop Ticket，每张票有一个 6 位数。每周一用比特币区块哈希生成 Pop Hash 开奖，票上的数字和 Pop Hash 匹配位数越多，对应的奖励档次越高，奖励是直接的 USDT。\n\n和积分的区别是：积分通常是平台内部的分数，用来排名或者以后兑换；MegaPop 的票是进入每周抽奖的凭证，中奖后拿到的是可以领取的 USDT。票本身没有现金价值，只有中奖后才变成实际奖励。结果可以自己去链上核对。\n\n我的观察是，这种设计把交易产生的一部分手续费直接返还给有真实交易活动的人，而不是先攒一个分数再等以后的事。当然中不中奖是概率问题，不是保证收益。\n\n具体规则以官方文档为准：https://popdex.xyz/docs/product-docs/rewards/megapop",
+    "url": "https://x.com/CGX0122/status/2136466586810962273",
+    "permalink": "https://x.com/CGX0122/status/2136466586810962273",
+    "author": "CGX0122",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://popdex.xyz/docs/product-docs/rewards/megapop"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -12100,8 +12434,8 @@
   },
   "bybit.com": {
    "status": "unclear",
-   "evidence": "Heading 'Restricted Countries' shown but no list provided in excerpts. (bybit.com)",
-   "checked": "2026-12-17"
+   "evidence": "couldn't read bybit.com's terms — check manually",
+   "checked": "2026-12-25"
   },
   "bitbase.com": {
    "status": "unclear",
@@ -12891,6 +13225,11 @@
   "mg668vip.net": {
    "status": "unclear",
    "evidence": "Excerpts contain promotion rules but no information about geographic eligibility or Nigeria restrictions. (mg668vip.net)",
+   "checked": "2026-12-25"
+  },
+  "mexc.co": {
+   "status": "yes",
+   "evidence": "This event is open exclusively to users in Africa. (mexc.co)",
    "checked": "2026-12-25"
   }
  },
