@@ -1,13 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126866446890209413": {
-   "author": "JPBTC777",
-   "source": "x",
-   "project": "extended",
-   "summary": "$XTEN airdrop live: sign terms by 16:30 Beijing time today, 3B total, 30% to points holders, TGE tomorrow.",
-   "date": "2026-11-29"
-  },
   "x_2126929202033430951": {
    "author": "wavist_io",
    "source": "x",
@@ -2804,6 +2797,13 @@
    "project": "sancus",
    "summary": "[Nigeria] Sancus: refer friends; 50+ points convert to ₦1,500+, withdraw to wallet anytime.",
    "date": "2026-12-24"
+  },
+  "x_2136207547413811419": {
+   "author": "FlexCandle",
+   "source": "x",
+   "project": "btcc",
+   "summary": "BTCC: $40 bonus + 20% cashback on first 200 USDT+ deposit; sign up, deposit, trade.",
+   "date": "2026-12-25"
   }
  },
  "likes": [
@@ -2858,7 +2858,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 2.960277
+  "2026-12": 3.000628
  },
  "stats": {
   "2026-11-26": {
@@ -3063,6 +3063,13 @@
    "runs": 34,
    "ai": 0.512855,
    "tweets": 890
+  },
+  "2026-12-25": {
+   "alerts": 1,
+   "scanned": 145,
+   "runs": 1,
+   "ai": 0.040351,
+   "tweets": 100
   }
  },
  "history": [
@@ -5103,8 +5110,8 @@
   "flexcandle": {
    "up": 0,
    "down": 0,
-   "alerts": 2,
-   "last": "2026-12-18"
+   "alerts": 3,
+   "last": "2026-12-25"
   },
   "luckyjudy666": {
    "up": 0,
@@ -10373,6 +10380,230 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2136297412713132520": {
+   "date": "2026-12-25",
+   "summary": "CRYTEX AI AirDrop Launch 16 Days Ago\n\nTotal Supply 1 Billion\n\nHow to Participate\nCreate an account u",
+   "reason": "Spin-to-earn and staking mechanics with no stated reward amount or token distribution clarity.",
+   "project": "crytexai",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136297412713132520",
+    "title": "CRYTEX AI AirDrop Launch 16 Days Ago\n\nTotal Supply 1 Billion\n\nHow to Participate\nCreate an account u",
+    "body": "CRYTEX AI AirDrop Launch 16 Days Ago\n\nTotal Supply 1 Billion\n\nHow to Participate\nCreate an account using this link ⬇️\nhttps://crytex.io/r/XW9BMF8\n\nVerify your account\nTap earn & tap spin twice every 6 hours\nTap stake & claim your staking rewards every 6 hours\n@CrytexAI",
+    "url": "https://x.com/True_Love1704/status/2136297412713132520",
+    "permalink": "https://x.com/True_Love1704/status/2136297412713132520",
+    "author": "True_Love1704",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://crytex.io/r/XW9BMF8"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136297034957357268": {
+   "date": "2026-12-25",
+   "summary": "CRYTEX AI AirDrop Launch 16 Days Ago\n\nTotal Supply 1 Billion\n\nHow to Participate\nCreate an account u",
+   "reason": "Spin-to-earn and staking mechanics with no stated reward amount or token distribution clarity.",
+   "project": "crytexai",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136297034957357268",
+    "title": "CRYTEX AI AirDrop Launch 16 Days Ago\n\nTotal Supply 1 Billion\n\nHow to Participate\nCreate an account u",
+    "body": "CRYTEX AI AirDrop Launch 16 Days Ago\n\nTotal Supply 1 Billion\n\nHow to Participate\nCreate an account using this link ⬇️\nhttps://crytex.io/r/XW9BMF8\n\nVerify your account\nTap earn & tap spin twice every 6 hours\nTap stake & claim your staking rewards every 6 hours",
+    "url": "https://x.com/True_Love1704/status/2136297034957357268",
+    "permalink": "https://x.com/True_Love1704/status/2136297034957357268",
+    "author": "True_Love1704",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://crytex.io/r/XW9BMF8"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136255494549385534": {
+   "date": "2026-12-25",
+   "summary": "Merry Christmas, Rollers🎄🌑\n\n$MRC claim is live ❗️",
+   "reason": "Vague claim announcement with no project name, link, or eligibility details.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136255494549385534",
+    "title": "Merry Christmas, Rollers🎄🌑\n\n$MRC claim is live ❗️",
+    "body": "Merry Christmas, Rollers🎄🌑\n\n$MRC claim is live ❗️",
+    "url": "https://x.com/moonroll/status/2136255494549385534",
+    "permalink": "https://x.com/moonroll/status/2136255494549385534",
+    "author": "moonroll",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136246016848597444": {
+   "date": "2026-12-25",
+   "summary": "Anything is possible in a quantum world 🌊\n\nQuantum Shark is opening the gates. Whitelist claim is li",
+   "reason": "Vague hype post with no concrete steps, reward amount, or official claim link.",
+   "project": "quantumshark",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136246016848597444",
+    "title": "Anything is possible in a quantum world 🌊\n\nQuantum Shark is opening the gates. Whitelist claim is li",
+    "body": "Anything is possible in a quantum world 🌊\n\nQuantum Shark is opening the gates. Whitelist claim is live, don't sleep on this one.\n\n@Qsharkworld",
+    "url": "https://x.com/ledger_mind/status/2136246016848597444",
+    "permalink": "https://x.com/ledger_mind/status/2136246016848597444",
+    "author": "ledger_mind",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136324590280540650": {
+   "date": "2026-12-25",
+   "summary": "One screening. One note. One record of attention.\n\nCINENOTE eligibility checker is live. Check your ",
+   "reason": "Eligibility checker open but no reward amount or token distribution details stated.",
+   "project": "cinenote",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136324590280540650",
+    "title": "One screening. One note. One record of attention.\n\nCINENOTE eligibility checker is live. Check your ",
+    "body": "One screening. One note. One record of attention.\n\nCINENOTE eligibility checker is live. Check your wallet, follow @cinenoteink, reserve your seat.\n\n@inkonchain @opensea @hookitfun\n\nhttps://www.cinenote.de",
+    "url": "https://x.com/cinenoteink/status/2136324590280540650",
+    "permalink": "https://x.com/cinenoteink/status/2136324590280540650",
+    "author": "cinenoteink",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.cinenote.de"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136243037655155134": {
+   "date": "2026-12-25",
+   "summary": "Epoch 1 of @popdex_'s Ambassadorship Program just ended 2 days ago and Epoch 2 is live already.\n\nGue",
+   "reason": "Ambassador program with prize pool split among many; only some tiers eligible for cash; requires $10K volume and signup code first.",
+   "project": "popdex",
+   "tier": "cash",
+   "amount": "$10,000.00",
+   "post": {
+    "id": "x_2136243037655155134",
+    "title": "Epoch 1 of @popdex_'s Ambassadorship Program just ended 2 days ago and Epoch 2 is live already.\n\nGue",
+    "body": "Epoch 1 of @popdex_'s Ambassadorship Program just ended 2 days ago and Epoch 2 is live already.\n\nGuess who got promoted to V2? 🥺🥺\n\nIn Epoch 1, I earned tickets and some rebates from trading, no cash cos I was V1.\n\nMore than 220 ambassadors helped unlock the full 10,000 USDT prize pool. \n\nBut only about 80 were eligible for the cash rewards. That is V2-V4 ambassadors.\n\nThat's by the way...\n\nEpoch 2 is now live and YOU can join now. This Epoch runs until Jan 24 at 00:00 UTC and has a separate 10,000 USDT prize pool to unlock.\n\nHow to Apply:\n\n- Head to this website: https://popdex.org/ambassador/apply\n- Input your X handle\n- Also select your preferred socials where your audience are (YouTube, Telegram, X etc)\n- Input your Pop DEX wallet address\n- Input your referral code.\n\nNB: You need to sign up (use code MIKAEL) and make at least $10K volume before you can be able to generate your referral code.\n\nGoodluck, I want to see you on the inside.",
+    "url": "https://x.com/0xmichaelcrypt/status/2136243037655155134",
+    "permalink": "https://x.com/0xmichaelcrypt/status/2136243037655155134",
+    "author": "0xmichaelcrypt",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://popdex.org/ambassador/apply"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136214752854770038": {
+   "date": "2026-12-25",
+   "summary": "💰1$ - 2$ Per Account Check📣\n💸Bitget New Learn And Earn✅\n\n➡️ Go To Learn Earn : OPEN PAGE\n\n®️Complete",
+   "reason": "Vague Learn & Earn with no stated reward amount or clear steps; answer key suggests quiz completion but no payout specified.",
+   "project": "bitget",
+   "tier": "cash",
+   "amount": "$2.00",
+   "post": {
+    "id": "x_2136214752854770038",
+    "title": "💰1$ - 2$ Per Account Check📣\n💸Bitget New Learn And Earn✅\n\n➡️ Go To Learn Earn : OPEN PAGE\n\n®️Complete",
+    "body": "💰1$ - 2$ Per Account Check📣\n💸Bitget New Learn And Earn✅\n\n➡️ Go To Learn Earn : OPEN PAGE\n\n®️Complete All Task Claim Done\n \n🔈Answer :- 3,1, 2,3,4🌷🎁",
+    "url": "https://x.com/thomass_100/status/2136214752854770038",
+    "permalink": "https://x.com/thomass_100/status/2136214752854770038",
+    "author": "thomass_100",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136310977247510568": {
+   "date": "2026-12-25",
+   "summary": "💰 28.80% APR. Just a 3-day term.\n\nHave some USDT you won’t need for the next few days? This limited-",
+   "reason": "High APR deposit offer (28.80% for 3 days) requires locking capital; yields interest, not stated cash bonus; resembles deposit-lock scheme.",
+   "project": "astralx",
+   "tier": "cash",
+   "amount": "$5,000.00",
+   "post": {
+    "id": "x_2136310977247510568",
+    "title": "💰 28.80% APR. Just a 3-day term.\n\nHave some USDT you won’t need for the next few days? This limited-",
+    "body": "💰 28.80% APR. Just a 3-day term.\n\nHave some USDT you won’t need for the next few days? This limited-time AstralX Earn offer is worth a look.\n\n⏰ Subscriptions open November 27 at 12:00 (UTC+8)\n👉 https://astralx.com/en/wealth\n\n📈 APR: 28.80%\n📅 Term: 3 days\n💵 Subscription amount: 2,000–5,000 USDT\n⌛ Subscription window: Just 12 hours\n📌 Interest starts accruing the day after you subscribe.\n\nLimited availability, first come, first served.\n\nThinking of joining? Set a reminder and we’ll see you at noon! 💚\n\n28.80% is an annualized rate, not your actual return over three days. Product terms apply.\n\n#AstralX #USDT #AstralXEarn",
+    "url": "https://x.com/astralxcom/status/2136310977247510568",
+    "permalink": "https://x.com/astralxcom/status/2136310977247510568",
+    "author": "astralxcom",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://astralx.com/en/wealth"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136225985066352909": {
+   "date": "2026-12-25",
+   "summary": "🎄 A ROLEX FOR CHRISTMAS? \nREAD THIS BEFORE YOU CHASE IT.\n\nA $27,000 Rolex Sea-Dweller will probably ",
+   "reason": "MEXC Christmas campaign review; mentions $5 voucher and $100 BTC airdrop but cautionary tone, unclear terms, Rolex raffle is not guaranteed ",
+   "project": "mexc",
+   "tier": "cash",
+   "amount": "$27,000.00",
+   "post": {
+    "id": "x_2136225985066352909",
+    "title": "🎄 A ROLEX FOR CHRISTMAS? \nREAD THIS BEFORE YOU CHASE IT.\n\nA $27,000 Rolex Sea-Dweller will probably ",
+    "body": "🎄 A ROLEX FOR CHRISTMAS? \nREAD THIS BEFORE YOU CHASE IT.\n\nA $27,000 Rolex Sea-Dweller will probably get most of the attention in @MEXC’s Christmas Fortune campaign.\n\nBut the smaller missions are where I’d look first, especially if you’re new to the platform.\n\nBased on the campaign details:\n\n✓ A $100 deposit gets you a $5 voucher\n✓ Completing your first trade qualifies you for a $100 BTC Position Airdrop\n✓ There’s also a chance to win that Sea-Dweller\n\nThe missions sound easy to follow, even without much trading experience. Still, “easy to join” and “risk-free” are very different things.\n\nBefore putting money in, read the full terms. Check who’s eligible, the deadlines, what counts as a qualifying trade and how each reward can actually be used. A voucher or position airdrop may come with conditions that make it different from cash in your wallet.\n\nAnd the Rolex? Treat it as a possible bonus, not a reason to trade more than you planned.\n\nIf the requirements already fit how you intended to use MEXC, the campaign is worth a look. If they don’t, it’s perfectly fine to skip it. A Christmas reward shouldn’t set your risk level.\n\nNot financial advice. Trade responsibly.\n\nhttps://www.mexc.co/campaigns/AFChrismas",
+    "url": "https://x.com/Nfulanii/status/2136225985066352909",
+    "permalink": "https://x.com/Nfulanii/status/2136225985066352909",
+    "author": "Nfulanii",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.mexc.co/campaigns/AFChrismas"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136295890415652926": {
+   "date": "2026-12-25",
+   "summary": "Another round of U airdrop campaign🚀\n\nHold U on Binance and earn up to 2.0x the base APR.\n\n🔸 Hold U ",
+   "reason": "APR rewards for holding, not a fixed cash amount or airdrop with concrete tasks; speculative yield farming.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136295890415652926",
+    "title": "Another round of U airdrop campaign🚀\n\nHold U on Binance and earn up to 2.0x the base APR.\n\n🔸 Hold U ",
+    "body": "Another round of U airdrop campaign🚀\n\nHold U on Binance and earn up to 2.0x the base APR.\n\n🔸 Hold U → Earn the base APR\n🔸 Grow your U holdings → Get 1.5x\n🔸 Trade U pairs → Get 1.5x\n🔸 Grow + Trade → Get 2.0x\n\nLearn more 👉 https://www.binance.com/en/support/announcement/detail/c79d1adac88846b9b9c01f90d6288127",
+    "url": "https://x.com/binance/status/2136295890415652926",
+    "permalink": "https://x.com/binance/status/2136295890415652926",
+    "author": "binance",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.binance.com/en/support/announcement/detail/c79d1adac88846b9b9c01f90d6288127"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -11247,7 +11478,7 @@
   "btcc.com": {
    "status": "unclear",
    "evidence": "couldn't read btcc.com's terms — check manually",
-   "checked": "2026-12-18"
+   "checked": "2026-12-25"
   },
   "remitano.net": {
    "status": "yes",
@@ -11410,45 +11641,45 @@
  "remit": {
   "pages": {
    "https://www.riamoneytransfer.com/en-us/promo/": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "status": "HTTP 403"
    },
    "https://www.riamoneytransfer.com/en-gb/promo/": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "status": "HTTP 403"
    },
    "https://www.worldremit.com/en/promo-codes": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "hash": "9bd537b8c93a5f91",
     "status": "ok (no change)"
    },
    "https://www.worldremit.com/en-us/faq/refer-a-friend": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "hash": "6cac28a783c66d58",
     "status": "ok (no change)"
    },
    "https://www.worldremit.com/en-gb/faq/refer-a-friend": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "hash": "546dd87d48ef395a",
     "status": "ok (no change)"
    },
    "https://www.xe.com/en-gb/promo/": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "hash": "f2da5303873939e9",
     "status": "ok (no change)"
    },
    "https://lemfi.com/en-us/promotions": {
-    "checked": "2026-12-24",
-    "hash": "9b15479df7a059cb",
-    "status": "ok (no change)"
-   },
-   "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
-    "checked": "2026-12-24",
-    "hash": "5a925e34959fb924",
+    "checked": "2026-12-25",
+    "hash": "e5ec6c530e9fb63a",
     "status": "ok (0 offer(s))"
    },
+   "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
+    "checked": "2026-12-25",
+    "hash": "5a925e34959fb924",
+    "status": "ok (no change)"
+   },
    "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes": {
-    "checked": "2026-12-24",
+    "checked": "2026-12-25",
     "hash": "45ade6bfa7ac6cbc",
     "status": "ok (no change)"
    }
@@ -11467,7 +11698,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
    },
    "worldremit|$15|15 reward voucher on first transfer": {
     "code": "",
@@ -11482,7 +11713,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
    },
    "worldremit|$30|30 reward voucher on first transfer": {
     "code": "",
@@ -11497,7 +11728,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
    },
    "worldremit|$25|25 reward voucher on first transfer": {
     "code": "",
@@ -11512,7 +11743,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
    },
    "worldremit|£10|10 reward when referred friend sends": {
     "code": "",
@@ -11527,7 +11758,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-gb/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
    },
    "xe|welcome|£30$30": {
     "code": "WELCOME",
@@ -11542,7 +11773,7 @@
     "kind": "official",
     "url": "https://www.xe.com/en-gb/promo/",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
    },
    "xe|ready30|£30$30": {
     "code": "READY30",
@@ -11557,7 +11788,7 @@
     "kind": "official",
     "url": "https://www.xe.com/en-gb/promo/",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
    },
    "taptap send|finder10|£10": {
     "code": "FINDER10",
@@ -11572,10 +11803,10 @@
     "kind": "deal site",
     "url": "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24"
+    "last_seen": "2026-12-25"
    }
   },
-  "last_check": 1798131953,
+  "last_check": 1798175145,
   "seeded": true,
   "seed_count": 8
  }
