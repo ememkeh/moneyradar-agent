@@ -6658,48 +6658,6 @@
  "watched": [],
  "unwatched": [],
  "near_misses": {
-  "tg_Bybit_Announcements/10297": {
-   "date": "2026-12-21",
-   "summary": "Refer friends to Bybit; top 200 share 25,000 USDT pool (amount per user unstated).",
-   "reason": "Prize pool split among top 200 winners is a leaderboard/raffle, not a stated per-user reward.",
-   "project": "bybit",
-   "tier": "airdrop",
-   "amount": "$25,000.00",
-   "post": {
-    "id": "tg_Bybit_Announcements/10297",
-    "title": "More Friends, Bigger Holiday Rewards!",
-    "body": "More Friends, Bigger Holiday Rewards!\n\nThis festive season, invite your friends to Bybit and compete for your share of 25,000 USDT in airdrops!\n\nTop 200 share the prize pool.",
-    "url": "https://t.me/Bybit_Announcements/10297",
-    "permalink": null,
-    "author": "Bybit_Announcements",
-    "source": "telegram",
-    "lang": null,
-    "links": null
-   },
-   "in_digest": true,
-   "rescued": false
-  },
-  "tg_Bybit_Announcements/10299": {
-   "date": "2026-12-21",
-   "summary": "Hold USD1 on Bybit, share 500k USD1 pool, up to 8% APR; no lock-up.",
-   "reason": "Prize pool shared among participants, not a stated per-user reward; resembles disliked airdrop-style distribution.",
-   "project": "bybit",
-   "tier": "cash",
-   "amount": "$1.00",
-   "post": {
-    "id": "tg_Bybit_Announcements/10299",
-    "title": "Hold USD1. Earn Daily Rewards. 💰",
-    "body": "Hold USD1. Earn Daily Rewards. 💰\n\nUSD1 Hold & Earn is back! Share a 500,000 USD1 reward pool and earn up to 8% APR simply by holding USD1 in eligible Bybit accounts.\n\n- No subscription\n- No lock-up\n- Minimum holding: 1 USD1\n- Identity Verification Lv.1 required",
-    "url": "https://t.me/Bybit_Announcements/10299",
-    "permalink": null,
-    "author": "Bybit_Announcements",
-    "source": "telegram",
-    "lang": null,
-    "links": null
-   },
-   "in_digest": true,
-   "rescued": false
-  },
   "x_2135635738352079202": {
    "date": "2026-12-23",
    "summary": "Go to join \n🚀 Join Crytex AI - Crypto Airdrop 2027\n\n- $40 Welcome Bonus\n- 2,500 $CTX Bonus\n- Earn ev",
