@@ -1,48 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2126983040437981231": {
-   "author": "Cryptobkjack",
-   "source": "x",
-   "project": "avici",
-   "summary": "Verify account to get $8 welcome bonus; use crypto Visa card globally with low fees.",
-   "date": "2026-11-29"
-  },
-  "x_2126990067239633121": {
-   "author": "LiLiHadid",
-   "source": "x",
-   "project": "axisrobotics",
-   "summary": "Open portal, connect wallet, lock $AXIS tokens to qualify for $AXIS airdrop reward.",
-   "date": "2026-11-29"
-  },
-  "x_2127020558155968669": {
-   "author": "AntNestWars",
-   "source": "x",
-   "project": "antcolonywars",
-   "summary": "Hold .ai Agent ID, login to get 1 free hatch + 100–2,000 $ANT tokens instantly to wallet; also 10% referral cashback.",
-   "date": "2026-11-29"
-  },
-  "x_2127001262797283645": {
-   "author": "RyeWhisky0_0",
-   "source": "x",
-   "project": "grvt",
-   "summary": "GRVT airdrop batch unlock Nov 30 00:00 UTC+8; claim manually at Reward Portal within 30 days or forfeit.",
-   "date": "2026-11-29"
-  },
-  "x_2127007155597332952": {
-   "author": "0xhualuo",
-   "source": "x",
-   "project": "plunderport",
-   "summary": "Free Plunderport mint 3 tiers (whitelist 22:00, FCFS 23:00, public 00:00), Robinhood chain, gas only. TRIFORGE free mint, .ai holders, gas only.",
-   "date": "2026-11-29"
-  },
-  "x_2127027767665480085": {
-   "author": "atoma_fi",
-   "source": "x",
-   "project": "atoma",
-   "summary": "21,305 $XTEN airdrop claim live for Atoma depositors until Dec 29; claim on Portfolio, Arc network.",
-   "date": "2026-11-29"
-  },
   "x_2127052227323855071": {
    "author": "sancus_africa",
    "source": "x",
@@ -2804,6 +2762,48 @@
    "project": "moonroll",
    "summary": "Moon Roll (MRC): S1 airdrop live until Jun 23; 115M to past players by points, 35M in final 4 weeks; 8-week vesting.",
    "date": "2026-12-25"
+  },
+  "x_2136397790645285158": {
+   "author": "MGBX_Global",
+   "source": "x",
+   "project": "mgbx",
+   "summary": "MGBX: 50% loss rebate up to 100 USDT on first QQQUSDT trade; first-come-first-served, Dec 25–Jan 3.",
+   "date": "2026-12-25"
+  },
+  "x_2136416764720263433": {
+   "author": "GateFutures",
+   "source": "x",
+   "project": "gate",
+   "summary": "Gate CandyDrop 4 pools: stake/trade for $STAR/$CLO/$GEN/$XTEN, up to $620 total per user.",
+   "date": "2026-12-25"
+  },
+  "x_2136414742067794262": {
+   "author": "zaber_trades",
+   "source": "x",
+   "project": "alphax",
+   "summary": "AlphaX DEX: 10 USDT signup + 20 USDT deposit bonus + 100 USDT vouchers + referral up to $600 per friend.",
+   "date": "2026-12-25"
+  },
+  "x_2136414810883477777": {
+   "author": "0_0Markhor",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance Card: 50% cashback up to 5 USDC on first transaction; first 100k users, opt-in required.",
+   "date": "2026-12-25"
+  },
+  "x_2136406570405642290": {
+   "author": "Bit_space77",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance Card: 60% cashback up to 5 USDC on first transaction; first 100k users, opt-in required.",
+   "date": "2026-12-25"
+  },
+  "x_2136405377642320141": {
+   "author": "shao_54544",
+   "source": "x",
+   "project": "bybitgatebitget",
+   "summary": "Bybit Christmas blind boxes (free draw); Gate Card $8 USDT cashback (new user, $120 spend); Bitget Wallet 10% cashback.",
+   "date": "2026-12-25"
   }
  },
  "likes": [
@@ -2858,7 +2858,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.12816
+  "2026-12": 3.201281
  },
  "stats": {
   "2026-11-26": {
@@ -3065,11 +3065,11 @@
    "tweets": 890
   },
   "2026-12-25": {
-   "alerts": 15,
-   "scanned": 426,
-   "runs": 12,
-   "ai": 0.167883,
-   "tweets": 293
+   "alerts": 21,
+   "scanned": 580,
+   "runs": 13,
+   "ai": 0.241004,
+   "tweets": 404
   }
  },
  "history": [
@@ -4125,6 +4125,10 @@
   "bnb.fm": {
    "created": "2026-11-09",
    "checked": "2026-12-25"
+  },
+  "mg668vip.net": {
+   "created": "2026-01-12",
+   "checked": "2026-12-25"
   }
  },
  "commands_version": 7,
@@ -4150,8 +4154,8 @@
   "gatefutures": {
    "up": 0,
    "down": 0,
-   "alerts": 4,
-   "last": "2026-12-23"
+   "alerts": 5,
+   "last": "2026-12-25"
   },
   "singo_io": {
    "up": 0,
@@ -6322,8 +6326,8 @@
   "shao_54544": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-23"
+   "alerts": 2,
+   "last": "2026-12-25"
   },
   "maha_bnb": {
    "up": 0,
@@ -6752,6 +6756,30 @@
    "last": "2026-12-25"
   },
   "0xcryptouni": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-25"
+  },
+  "mgbx_global": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-25"
+  },
+  "zaber_trades": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-25"
+  },
+  "0_0markhor": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-25"
+  },
+  "bit_space77": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -11204,6 +11232,488 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2136401537161437261": {
+   "date": "2026-12-25",
+   "summary": "don't sleep on these ambassador programs 👀\n\n1. solana university ambassador program\n-> task: run cam",
+   "reason": "Ambassador programs require ongoing work commitment; no fixed cash reward stated for most; personal outreach post, not official campaign wit",
+   "project": "",
+   "tier": "cash",
+   "amount": "$3.00",
+   "post": {
+    "id": "x_2136401537161437261",
+    "title": "don't sleep on these ambassador programs 👀\n\n1. solana university ambassador program\n-> task: run cam",
+    "body": "don't sleep on these ambassador programs 👀\n\n1. solana university ambassador program\n-> task: run campus workshops, host build nights, organize demo day\n-> reward: semester stipend in usdc, event funding + merch\n-> deadline: applications close jan 8, 2027\n-> apply: https://solana.com/university\n\n2. startale campus ambassador program\n-> task: introduce startale app, share on campus, invite friends\n-> reward: $3 in usdsc for every friend who makes a first purchase, no cap\n-> deadline: dec 31, 2026, 23:59 utc\n-> apply: https://startaleapp.typeform.com/ambassador\n\n3. botanika ambassador program\n-> task: post about botanika, support discord + telegram, welcome newcomers\n-> reward: not stated\n-> deadline: rolling\n-> apply: https://docs.google.com/forms/d/e/1FAIpQLSf37k3-kFkbJN3UVGlqMeRajU7kWGRBpDD8-02RdQkUo9LQuQ/viewform\n\n4. based ambassador program (base)\n-> task: bring communities onchain, mentor builders, relay feedback\n-> reward: not stated\n-> deadline: not stated\n-> apply: https://docs.google.com/forms/d/e/1FAIpQLSdzoT_xIb3iRyceucho1VUm0g61L1A216_ecgLXN9qrzyjDIA/viewform\n\n5. injective ambassador program\n-> task: write threads, produce videos, host meetups\n-> reward: inj rewards based on the impact of your work\n-> deadline: rolling\n-> apply: https://zealy.io/cw/injectivemissions/questboard\n\n6. shopinx ambassador program\n-> task: share gobenefits, grow the community\n-> reward: weekly usdt rewards based on what you contribute\n-> deadline: not stated\n-> apply: https://docs.google.com/forms/d/e/1FAIpQLSf1W16rSBB3R3LW-C21MLs9RsVqMVcDqCoFmqIaXfnewN9dtw/viewform\n\nwhich one are u applying to first?",
+    "url": "https://x.com/Cryptosohail/status/2136401537161437261",
+    "permalink": "https://x.com/Cryptosohail/status/2136401537161437261",
+    "author": "Cryptosohail",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://solana.com/university",
+     "https://startaleapp.typeform.com/ambassador",
+     "https://docs.google.com/forms/d/e/1FAIpQLSf37k3-kFkbJN3UVGlqMeRajU7kWGRBpDD8-02RdQkUo9LQuQ/viewform",
+     "https://docs.google.com/forms/d/e/1FAIpQLSdzoT_xIb3iRyceucho1VUm0g61L1A216_ecgLXN9qrzyjDIA/viewform",
+     "https://zealy.io/cw/injectivemissions/questboard",
+     "https://docs.google.com/forms/d/e/1FAIpQLSf1W16rSBB3R3LW-C21MLs9RsVqMVcDqCoFmqIaXfnewN9dtw/viewform"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136388123688943621": {
+   "date": "2026-12-25",
+   "summary": "XOX DEX: up to 10 USDT trial fund + bonus credit (non-withdrawable), prize pool up to 1M USDT for trading volume.",
+   "reason": "Trial funds and bonuses are non-withdrawable, not directly usable as cash; requires deposit and trading volume; prize pool split by leaderbo",
+   "project": "xoxdex",
+   "tier": "cash",
+   "amount": "$10,000,000.00",
+   "post": {
+    "id": "x_2136388123688943621",
+    "title": "dear santa, i hope you’re taking notes because @XOX_DEX has been doing the most this christmas🎄\n\n5 e",
+    "body": "dear santa, i hope you’re taking notes because @XOX_DEX has been doing the most this christmas🎄\n\n5 exclusive perks, 2 trading sprints and a dynamic prize pool that could reach 1,000,000 USDT. that’s quite a christmas package!\n\nlet’s unwrap what’s inside:\n\n >> 10 USDT Trial Fund: available to the first 1,000 eligible signups between dec 21–26. from dec 27, eligibility requires a first deposit above 10 USDT. can be used alone or with personal funds to offset eligible losses or fees.\n\n >> 5 USDT Trial Coupon: covers the full 5 USDT trial position margin. cannot be combined with personal funds or withdrawn directly.\n\n >> 20% Bonus Credit: deposit at least 1,000 USDT to receive 20% extra margin, capped at 5,000 USDT. not directly withdrawable.\n\n >> 150% Fee Rewind: eligible VIP upgrades get qualifying fee differences recalculated using their final verified VIP rate, with payments made in stages.\n\n >> 2x VIP XP: earn 2 VIP XP per USD of eligible executed trading volume. valid XP earned stays yours permanently.\n\nbut santa didn’t stop there.\n\n VIP Level-Up Sprint: starts with a 10,000 USDT base prize pool, unlocking another 1,000 USDT for every 10M USDT in eligible trading volume, up to 1M USDT.\n\n Invitation Sprint: invite friends, but signups alone don’t earn points. referrals must meet active trading day, valid trade and eligible volume requirements, subject to review.\n\n📅 dec 21, 2026 – jan 31, 2027 (UTC+0).\n\nthe best part? eligible new accounts created during the campaign period are automatically included. no separate event registration needed.\n\nif you’ve been meaning to explore XOX, here’s your christmas invitation. just make sure you read the reward conditions and trade responsibly.\n\n✔️join the community: https://t.me/xoxdex\n\n✔️get started: https://app.xox.exchange/en/referral/SUD7O5",
+    "url": "https://x.com/serrlavida/status/2136388123688943621",
+    "permalink": "https://x.com/serrlavida/status/2136388123688943621",
+    "author": "serrlavida",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://t.me/xoxdex",
+     "https://app.xox.exchange/en/referral/SUD7O5"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136402623859212745": {
+   "date": "2026-12-25",
+   "summary": "STEPSOLE: walk for SOLE tokens, swap to USD; 10 SOLE welcome bonus, $10 min cashout.",
+   "reason": "Move-to-earn with vague earning: SOLE token swap to USD described but no concrete payout or immediate conversion rate stated; speculative.",
+   "project": "stepsole",
+   "tier": "cash",
+   "amount": "$10.00",
+   "post": {
+    "id": "x_2136402623859212745",
+    "title": "Shoes on. Phone in pocket. Get paid to walk. 👟💸\n\nYou already walk every day.\nYour phone already coun",
+    "body": "Shoes on. Phone in pocket. Get paid to walk. 👟💸\n\nYou already walk every day.\nYour phone already counts every step.\nThe only difference: on STEPSOLE, every km earns you SOLE.\n\nHow it works:\n🚶 Walk, jog or run outside\n📍 GPS verifies every kilometer — no fake moves\n🪙 Earn SOLE for every km\n💱 Swap SOLE to USD\n💸 Cash out in SOL, USDT or USDC from $10\n\n🎁 New here? Start FREE:\n→ 7-day Starter Walker\n→ +10 SOLE welcome bonus\n→ no card, no deposit\n\nUpgrade your sneaker to earn more — from 13 up to 330 SOLE per km.\n\nSame walk. New reward.\n👉 http://stepsole.net\n\n#STEPSOLE #MoveToEarn #WalkToEarn #Crypto #Solana #Fitness",
+    "url": "https://x.com/stepsolex/status/2136402623859212745",
+    "permalink": "https://x.com/stepsolex/status/2136402623859212745",
+    "author": "stepsolex",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://stepsole.net"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136399127197942239": {
+   "date": "2026-12-25",
+   "summary": "Bitunix: up to 400 USDT futures bonus + 30% fee discount for first month on deposit.",
+   "reason": "Up to 400 USDT is deposit/trading bonus contingent on user deposit; non-withdrawable bonus credit tied to trading, not guaranteed cash per u",
+   "project": "bitunix",
+   "tier": "cash",
+   "amount": "$400.00",
+   "post": {
+    "id": "x_2136399127197942239",
+    "title": "NEW BITUNIX BONUS FOR MY FOLLOWERS. ONLY THE FIRST 100 NEW USERS CAN CLAIM IT.\n\nUp to 400 USDT as a ",
+    "body": "NEW BITUNIX BONUS FOR MY FOLLOWERS. ONLY THE FIRST 100 NEW USERS CAN CLAIM IT.\n\nUp to 400 USDT as a futures bonus for your deposit and trading.\nYour first month has 30% off trading fees.\n\nThe full table is in the picture.\n\nMy partner link:\nhttps://www.bitunix.com/activity/basic/leverage?vipCode=9gf8",
+    "url": "https://x.com/Mr_LeverageX/status/2136399127197942239",
+    "permalink": "https://x.com/Mr_LeverageX/status/2136399127197942239",
+    "author": "Mr_LeverageX",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.bitunix.com/activity/basic/leverage?vipCode=9gf8"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136389119081107672": {
+   "date": "2026-12-25",
+   "summary": "BingX Christmas: sign-up airdrop + mystery boxes + 10M USDT leaderboard pool, Dec 2–Jan 5.",
+   "reason": "10M USDT pool is split by leaderboard, not guaranteed per user; mystery boxes and lotteries; sign-up reward unclear; no fixed cash reward st",
+   "project": "bingx",
+   "tier": "cash",
+   "amount": "$10,000,000.00",
+   "post": {
+    "id": "x_2136389119081107672",
+    "title": "🎄 December on BingX: Christmas Wish Season\nLight up the Christmas tree and share a $10 million prize",
+    "body": "🎄 December on BingX: Christmas Wish Season\nLight up the Christmas tree and share a $10 million prize pool!\n\n📅 Dec 2, 2026, 10:00–Jan 5, 2027, 23:59 (UTC+8)\n🌟 Four Event Highlights\n\n1️⃣ Sign Up & Claim Free Rewards\nRegister for a free airdrop and a limited-edition Christmas avatar frame!\n2️⃣ Collect Stars & Open Mystery Boxes\nComplete tasks to light up the Christmas tree and open mystery boxes—every box wins, plus a chance at an extra 2,027 USDT in Trial Fund!\n3️⃣ Four Trading Rounds, Two Leaderboards\nStarting Dec 9, compete across four rounds with stackable leaderboard rewards. Round champions can win up to 100,000 USDT!\n4️⃣ Christmas Airdrop & New Year Wishes\nComplete tasks on Dec 25 for a Christmas airdrop, then make a New Year wish from Jan 1 for another!\n\n🎁 Exclusive Partner Bonuses\n• KOL Bonus: Invite followers to register and complete tasks for extra draw chances!\n• Posting Rewards: Post and earn rewards worth up to $700!\n\nAll materials are ready grab them and start sharing 👇\n\n🔗 Event: https://bingx.pro/activity/Christmas2026?ch=bingx_partner&ref=BRYSON",
+    "url": "https://x.com/bryson_shitiru/status/2136389119081107672",
+    "permalink": "https://x.com/bryson_shitiru/status/2136389119081107672",
+    "author": "bryson_shitiru",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://bingx.pro/activity/Christmas2026?ch=bingx_partner&ref=BRYSON"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136404383076430330": {
+   "date": "2026-12-25",
+   "summary": "AMAHub: daily 5,000 POINTS gift claimable, no conversion or redemption stated.",
+   "reason": "5,000 POINTS claimed but no conversion rate or redemption value stated; speculative airdrop potential, not instant cash or confirmed payout.",
+   "project": "amahub",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136404383076430330",
+    "title": "🎄 AMAHub Christmas Gift is here!\n\nJust claimed 5,000 POINTS from my daily gift! 🎁\n\nClaim yours: http",
+    "body": "🎄 AMAHub Christmas Gift is here!\n\nJust claimed 5,000 POINTS from my daily gift! 🎁\n\nClaim yours: https://amahub.ama.one/airdrop?ref=SAM5QAQG\n\nMerry Christmas, @ama_protocol family! 🚀\n\nWho knows what surprise is waiting for you? 👀\n\nMerry Christmas, @ama_protocol family!",
+    "url": "https://x.com/nafizweb3/status/2136404383076430330",
+    "permalink": "https://x.com/nafizweb3/status/2136404383076430330",
+    "author": "nafizweb3",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://amahub.ama.one/airdrop?ref=SAM5QAQG"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136412444474180089": {
+   "date": "2026-12-25",
+   "summary": "Grey Circ airdrop claimed live on Ink but no details on tasks or rewards.",
+   "reason": "No concrete steps, reward amount, or eligibility criteria stated; vague mention only.",
+   "project": "greycirc",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136412444474180089",
+    "title": "Grey Circ airdrop is live, memes on Ink! #GreyCirc https://x.com/GreyCircc/status/213606693394237487",
+    "body": "Grey Circ airdrop is live, memes on Ink! #GreyCirc https://x.com/GreyCircc/status/2136066933942374877",
+    "url": "https://x.com/revivercutflaky/status/2136412444474180089",
+    "permalink": "https://x.com/revivercutflaky/status/2136412444474180089",
+    "author": "revivercutflaky",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://x.com/GreyCircc/status/2136066933942374877"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136412338869895336": {
+   "date": "2026-12-25",
+   "summary": "Grey Circ airdrop claimed live on Ink but no details on tasks or rewards.",
+   "reason": "No concrete steps, reward amount, or eligibility criteria stated; vague mention only.",
+   "project": "greycirc",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136412338869895336",
+    "title": "Grey Circ airdrop is live, memes on Ink! #GreyCirc https://x.com/GreyCircc/status/213606693394237487",
+    "body": "Grey Circ airdrop is live, memes on Ink! #GreyCirc https://x.com/GreyCircc/status/2136066933942374877",
+    "url": "https://x.com/syrupvestgoofy/status/2136412338869895336",
+    "permalink": "https://x.com/syrupvestgoofy/status/2136412338869895336",
+    "author": "syrupvestgoofy",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://x.com/GreyCircc/status/2136066933942374877"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136412300479541652": {
+   "date": "2026-12-25",
+   "summary": "Grey Circ airdrop claimed live on Ink but no details on tasks or rewards.",
+   "reason": "No concrete steps, reward amount, or eligibility criteria stated; vague mention only.",
+   "project": "greycirc",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136412300479541652",
+    "title": "Grey Circ airdrop is live, memes on Ink! #GreyCirc https://x.com/GreyCircc/status/213606693394237487",
+    "body": "Grey Circ airdrop is live, memes on Ink! #GreyCirc https://x.com/GreyCircc/status/2136066933942374877",
+    "url": "https://x.com/marrychimpxotp/status/2136412300479541652",
+    "permalink": "https://x.com/marrychimpxotp/status/2136412300479541652",
+    "author": "marrychimpxotp",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://x.com/GreyCircc/status/2136066933942374877"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136412328342294723": {
+   "date": "2026-12-25",
+   "summary": "Grey Circ airdrop claimed live on Ink but no details on tasks or rewards.",
+   "reason": "No concrete steps, reward amount, or eligibility criteria stated; vague mention only.",
+   "project": "greycirc",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136412328342294723",
+    "title": "Grey Circ airdrop is live, memes on Ink! #GreyCirc https://x.com/GreyCircc/status/213606693394237487",
+    "body": "Grey Circ airdrop is live, memes on Ink! #GreyCirc https://x.com/GreyCircc/status/2136066933942374877",
+    "url": "https://x.com/quirkclinghamd/status/2136412328342294723",
+    "permalink": "https://x.com/quirkclinghamd/status/2136412328342294723",
+    "author": "quirkclinghamd",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://x.com/GreyCircc/status/2136066933942374877"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136411910979662315": {
+   "date": "2026-12-25",
+   "summary": "Grey Circ airdrop claimed live on Ink but no details on tasks or rewards.",
+   "reason": "No concrete steps, reward amount, or eligibility criteria stated; vague mention only.",
+   "project": "greycirc",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136411910979662315",
+    "title": "Grey Circ airdrop is live, memes on Ink! #GreyCirc https://x.com/GreyCircc/status/213606693394237487",
+    "body": "Grey Circ airdrop is live, memes on Ink! #GreyCirc https://x.com/GreyCircc/status/2136066933942374877",
+    "url": "https://x.com/pleataxispmh7x/status/2136411910979662315",
+    "permalink": "https://x.com/pleataxispmh7x/status/2136411910979662315",
+    "author": "pleataxispmh7x",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://x.com/GreyCircc/status/2136066933942374877"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136411839961690260": {
+   "date": "2026-12-25",
+   "summary": "Grey Circ airdrop claimed live on Ink but no details on tasks or rewards.",
+   "reason": "No concrete steps, reward amount, or eligibility criteria stated; vague mention only.",
+   "project": "greycirc",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136411839961690260",
+    "title": "Grey Circ airdrop is live, memes on Ink! #GreyCirc https://x.com/GreyCircc/status/213606693394237487",
+    "body": "Grey Circ airdrop is live, memes on Ink! #GreyCirc https://x.com/GreyCircc/status/2136066933942374877",
+    "url": "https://x.com/juristherbwnx9/status/2136411839961690260",
+    "permalink": "https://x.com/juristherbwnx9/status/2136411839961690260",
+    "author": "juristherbwnx9",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://x.com/GreyCircc/status/2136066933942374877"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136411839202574500": {
+   "date": "2026-12-25",
+   "summary": "Grey Circ airdrop claimed live on Ink but no details on tasks or rewards.",
+   "reason": "No concrete steps, reward amount, or eligibility criteria stated; vague mention only.",
+   "project": "greycirc",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136411839202574500",
+    "title": "Grey Circ airdrop is live, memes on Ink! #GreyCirc https://x.com/GreyCircc/status/213606693394237487",
+    "body": "Grey Circ airdrop is live, memes on Ink! #GreyCirc https://x.com/GreyCircc/status/2136066933942374877",
+    "url": "https://x.com/pantshatredrisk/status/2136411839202574500",
+    "permalink": "https://x.com/pantshatredrisk/status/2136411839202574500",
+    "author": "pantshatredrisk",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://x.com/GreyCircc/status/2136066933942374877"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136411803085361299": {
+   "date": "2026-12-25",
+   "summary": "Grey Circ airdrop claimed live on Ink but no details on tasks or rewards.",
+   "reason": "No concrete steps, reward amount, or eligibility criteria stated; vague mention only.",
+   "project": "greycirc",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136411803085361299",
+    "title": "Grey Circ airdrop is live, memes on Ink! #GreyCirc https://x.com/GreyCircc/status/213606693394237487",
+    "body": "Grey Circ airdrop is live, memes on Ink! #GreyCirc https://x.com/GreyCircc/status/2136066933942374877",
+    "url": "https://x.com/rebuffroamerpod/status/2136411803085361299",
+    "permalink": "https://x.com/rebuffroamerpod/status/2136411803085361299",
+    "author": "rebuffroamerpod",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://x.com/GreyCircc/status/2136066933942374877"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136411879518208470": {
+   "date": "2026-12-25",
+   "summary": "Grey Circ airdrop claimed live on Ink but no details on tasks or rewards.",
+   "reason": "No concrete steps, reward amount, or eligibility criteria stated; vague mention only.",
+   "project": "greycirc",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136411879518208470",
+    "title": "Grey Circ airdrop is live, memes on Ink! #GreyCirc https://x.com/GreyCircc/status/213606693394237487",
+    "body": "Grey Circ airdrop is live, memes on Ink! #GreyCirc https://x.com/GreyCircc/status/2136066933942374877",
+    "url": "https://x.com/blabbergennsqd/status/2136411879518208470",
+    "permalink": "https://x.com/blabbergennsqd/status/2136411879518208470",
+    "author": "blabbergennsqd",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://x.com/GreyCircc/status/2136066933942374877"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136403903147102652": {
+   "date": "2026-12-25",
+   "summary": "🔥 THE ORANGE-PILL CHALLENGE! \n\nChristmas is about sharing, and what better gift than bringing a love",
+   "reason": "Prize pool (first 5 of many replies get 10k sats); not guaranteed cash per eligible user.",
+   "project": "",
+   "tier": "cash",
+   "amount": "10,000 sats",
+   "post": {
+    "id": "x_2136403903147102652",
+    "title": "🔥 THE ORANGE-PILL CHALLENGE! \n\nChristmas is about sharing, and what better gift than bringing a love",
+    "body": "🔥 THE ORANGE-PILL CHALLENGE! \n\nChristmas is about sharing, and what better gift than bringing a loved one into Bitcoin? \n\n💡 How to play today: \n1️⃣ Tag a loved one (friend, family, or partner) who has never used Bitcoin before and needs to get orange-pilled! \n\n2️⃣ Share these simple steps to help them get set up: \n\n📲 How to set up a Lightning Address in under 60 seconds: \n• Download a Lightning wallet like Wallet of Satoshi, Blink, Bitnob, or dial Machankura (if on feature phone). \n\n• Open the app and head to Receive. \n\n• Copy your unique Lightning Address (it looks just like an email address, e.g., you@walletofsatoshi.com or you@blink.sv). \n\n3️⃣ Reply to this comment with their Lightning Address! \n\n🎁 PRIZE: The first 5 replies with a valid Lightning Address win 10,000 Sats each! \n\n⚡ Let's orange-pill Africa today! 🌍🚀",
+    "url": "https://x.com/afribitcoiners/status/2136403903147102652",
+    "permalink": "https://x.com/afribitcoiners/status/2136403903147102652",
+    "author": "afribitcoiners",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136412055783493922": {
+   "date": "2026-12-25",
+   "summary": "6 个项目刚融了 4270 万美金，测试网、积分、白名单全开着，现在进去就是最早那批人，收藏了挨个摸 #空投 🍿\n\n1. @vperp_io 融了 15M，测试网已经开了，活跃用户给白名单，这个先占上",
+   "reason": "Vague points/whitelist farming hype with no stated reward amounts, distribution date, or concrete eligibility proof; speculative airdrop pot",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136412055783493922",
+    "title": "6 个项目刚融了 4270 万美金，测试网、积分、白名单全开着，现在进去就是最早那批人，收藏了挨个摸 #空投 🍿\n\n1. @vperp_io 融了 15M，测试网已经开了，活跃用户给白名单，这个先占上",
+    "body": "6 个项目刚融了 4270 万美金，测试网、积分、白名单全开着，现在进去就是最早那批人，收藏了挨个摸 #空投 🍿\n\n1. @vperp_io 融了 15M，测试网已经开了，活跃用户给白名单，这个先占上\n2. @ama_protocol 融了 8M，积分第二季有节日加成，过了节就没了，要刷就这几天刷 #测试网\n3. @proto_xyz 融了 5M，Multicoin 和 Coinbase 投的，waitlist 开着，先排个队\n4. @Cancore 融了 7.2M，$CNRX 创世池 50M 已经定了，池子摆在那就看谁先去分\n5. @forestroadvault 融了 5M，积分 app 上线了，进去先把分攒着\n6. @QMSNetwork 融了 2.5M，DWF 投的，Testnet 2 在跑 #撸毛\n\n我先去刷 ama 的节日加成，vperp 的白名单顺手也占了。你们先摸哪个，刷到了什么记得回来喊一声",
+    "url": "https://x.com/Now_10087/status/2136412055783493922",
+    "permalink": "https://x.com/Now_10087/status/2136412055783493922",
+    "author": "Now_10087",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136408883031666857": {
+   "date": "2026-12-25",
+   "summary": "X1 EcoChain testnet snapshot at 20:00 Beijing time; testnet rewards not guaranteed.",
+   "reason": "Testnet snapshot alert with no stated token reward or airdrop terms; task-based testnet interaction with unclear distribution.",
+   "project": "x1ecochain",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136408883031666857",
+    "title": "X1 EcoChain 最终测试网今晚 20:00（北京时间）快照，剩不到一个半小时。\n\n刷到一半的赶紧把剩余任务清完，别卡在最后一步；想零成本顺手补的，官网或 Arkada 连测试网钱包、绑 X 跟",
+    "body": "X1 EcoChain 最终测试网今晚 20:00（北京时间）快照，剩不到一个半小时。\n\n刷到一半的赶紧把剩余任务清完，别卡在最后一步；想零成本顺手补的，官网或 Arkada 连测试网钱包、绑 X 跟着做就行，官方 22 号说已有 2.3 万多人进场。\n\n测试网不保空投收益，用单独的撸毛钱包，别拿主钱包乱连。",
+    "url": "https://x.com/MaoHeShui_Web3/status/2136408883031666857",
+    "permalink": "https://x.com/MaoHeShui_Web3/status/2136408883031666857",
+    "author": "MaoHeShui_Web3",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136393900516601986": {
+   "date": "2026-12-25",
+   "summary": "Variational 终于公布 TGE 时间了，定在 2027 年 1 月 20 日。\n\n这次空投分配总供应量的 32%，积分持有者可以参与领取，而且 TGE 时 100% 解锁。哪怕只有 1 分也",
+   "reason": "Speculative points farming with no instant conversion; TGE is 2027, not a live distribution.",
+   "project": "variational",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136393900516601986",
+    "title": "Variational 终于公布 TGE 时间了，定在 2027 年 1 月 20 日。\n\n这次空投分配总供应量的 32%，积分持有者可以参与领取，而且 TGE 时 100% 解锁。哪怕只有 1 分也",
+    "body": "Variational 终于公布 TGE 时间了，定在 2027 年 1 月 20 日。\n\n这次空投分配总供应量的 32%，积分持有者可以参与领取，而且 TGE 时 100% 解锁。哪怕只有 1 分也有资格。\n\n几个时间点记一下：\n1 月 7 日前完成空投登记\n1 月 15 日公布最终积分分配\n1 月 20 日正式 TGE\n之前有参与积分活动的别忘了去登记，别辛苦刷了这么久，最后因为漏掉登记错过领取。\n\n链接：https://omni.variational.io/perpetual/BTC\n\n#Variational #VAR",
+    "url": "https://x.com/Care9902/status/2136393900516601986",
+    "permalink": "https://x.com/Care9902/status/2136393900516601986",
+    "author": "Care9902",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://omni.variational.io/perpetual/BTC"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136391174344573403": {
+   "date": "2026-12-25",
+   "summary": "Gate 新一期储备金公布了，整体储备金覆盖率 114%，不过老黑看完这组数据，比较感兴趣的还是大饼这一栏。\n\nBTC 用户资产较上期增长了 20.46%，一期下来多了两成，这个增幅其实挺夸张的。\n\n",
+   "reason": "News/analysis of reserve fund + mention of Launchpool (stake BTC/ETH, earn airdrop) but no concrete steps, reward amount, or live date state",
+   "project": "gate",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136391174344573403",
+    "title": "Gate 新一期储备金公布了，整体储备金覆盖率 114%，不过老黑看完这组数据，比较感兴趣的还是大饼这一栏。\n\nBTC 用户资产较上期增长了 20.46%，一期下来多了两成，这个增幅其实挺夸张的。\n\n",
+    "body": "Gate 新一期储备金公布了，整体储备金覆盖率 114%，不过老黑看完这组数据，比较感兴趣的还是大饼这一栏。\n\nBTC 用户资产较上期增长了 20.46%，一期下来多了两成，这个增幅其实挺夸张的。\n\n尤其是现在，大家对于把大饼放在哪儿这件事，远比前几年谨慎得多。毕竟山寨亏了还能安慰自己看走眼了，囤了几年的大饼要是出了问题，那是真睡不着觉😂\n\n所以老黑一直觉得，交易所定期公布储备金这件事，还是很有必要的。用户资产在增长，平台有没有足够的储备去覆盖，这两组数据得放在一起看。\n\n另外，手里有大饼又不想来回折腾的，可以关注下 Gate 第 391 期 Launchpool，项目是 Strato（$STRATO），支持质押 BTC、ETH、STRATO 领空投。\n\n对于长期囤币的人来说，这类活动我个人还挺喜欢的，本身就没打算卖的币，放着还能顺手多撸一份新币，积少成多嘛。\n\n储备金公告👇\nhttps://www.gate.com/announcements/article/103490\n\nLaunchpool 活动👇\nhttps://www.gate.com/launchpool/563?detail_button=1\n\n#Gate #Launchpool #广告",
+    "url": "https://x.com/yle43036/status/2136391174344573403",
+    "permalink": "https://x.com/yle43036/status/2136391174344573403",
+    "author": "yle43036",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.gate.com/announcements/article/103490",
+     "https://www.gate.com/launchpool/563?detail_button=1"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "tg_Bybit_Announcements/10314": {
+   "date": "2026-12-25",
+   "summary": "Bybit Card cashback + welcome rewards + raffle pool (80k USDT); reward amounts unclear.",
+   "reason": "Prize pool and raffle (iPhone, PS5, GTA 6) with no stated per-user reward; welcome bonus amount not specified.",
+   "project": "bybit",
+   "tier": "cash",
+   "amount": "$80,000.00",
+   "post": {
+    "id": "tg_Bybit_Announcements/10314",
+    "title": "Unwrap more from every move this holiday. 🎁",
+    "body": "Unwrap more from every move this holiday. 🎁\n\nExtra Bybit Card cashback.\nWelcome rewards for new users.\nA chance to win an iPhone, PS5, GTA 6 and more.\n\nAll from an 80,000 USDT reward pool.",
+    "url": "https://t.me/Bybit_Announcements/10314",
+    "permalink": null,
+    "author": "Bybit_Announcements",
+    "source": "telegram",
+    "lang": null,
+    "links": null
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -12259,6 +12769,11 @@
    "status": "unclear",
    "evidence": "couldn't read app-variationals.xyz's terms — check manually",
    "checked": "2026-12-25"
+  },
+  "mg668vip.net": {
+   "status": "unclear",
+   "evidence": "Excerpts contain promotion rules but no information about geographic eligibility or Nigeria restrictions. (mg668vip.net)",
+   "checked": "2026-12-25"
   }
  },
  "force_catchup": false,
@@ -12295,7 +12810,7 @@
    },
    "https://lemfi.com/en-us/promotions": {
     "checked": "2026-12-25",
-    "hash": "e5ec6c530e9fb63a",
+    "hash": "c28c35c63c6832ab",
     "status": "ok (0 offer(s))"
    },
    "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
@@ -12431,7 +12946,7 @@
     "last_seen": "2026-12-25"
    }
   },
-  "last_check": 1798175145,
+  "last_check": 1798196769,
   "seeded": true,
   "seed_count": 8
  }
