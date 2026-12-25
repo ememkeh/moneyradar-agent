@@ -1,28 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2127052227323855071": {
-   "author": "sancus_africa",
-   "source": "x",
-   "project": "sancus",
-   "summary": "[Nigeria] Refer a friend via your code; earn 1500 Naira per referral signup instantly.",
-   "date": "2026-11-29",
-   "voted": "up"
-  },
-  "x_2127030274336977282": {
-   "author": "joee1hek",
-   "source": "x",
-   "project": "mbitcoin",
-   "summary": "$MBTC airdrop: visit site, follow, connect X, join crack events, claim and open packs, free.",
-   "date": "2026-11-29"
-  },
-  "x_2127064702647742653": {
-   "author": "krakenfx",
-   "source": "x",
-   "project": "kraken",
-   "summary": "Deposit ≥$1,000 fiat & trade on Kraken; unlock up to $100 BTC bonus. 48h left.",
-   "date": "2026-11-29"
-  },
   "x_2127052930813677810": {
    "author": "qscopeai",
    "source": "x",
@@ -2804,6 +2782,27 @@
    "project": "bybitgatebitget",
    "summary": "Bybit Christmas blind boxes (free draw); Gate Card $8 USDT cashback (new user, $120 spend); Bitget Wallet 10% cashback.",
    "date": "2026-12-25"
+  },
+  "x_2136442288780042246": {
+   "author": "faminoncrypto",
+   "source": "x",
+   "project": "lootyfi",
+   "summary": "Looty_fi: $200K airdrop, free mystery box $10–$20; bind wallet, connect X/Telegram, complete tasks.",
+   "date": "2026-12-25"
+  },
+  "x_2136439401261515136": {
+   "author": "Gate_Launch",
+   "source": "x",
+   "project": "convert",
+   "summary": "Convert: 2 USDT first trade, up to 20 USDT daily check-in bonus, 5 winners draw 80 USDT each. Limited pool.",
+   "date": "2026-12-25"
+  },
+  "x_2136447470930391077": {
+   "author": "niutq0",
+   "source": "x",
+   "project": "turboflow",
+   "summary": "TurboFlow: trade to earn up to 1,400 USDT cashback, 50% cost refund, or 400 USDT daily prize; ends Dec 28.",
+   "date": "2026-12-25"
   }
  },
  "likes": [
@@ -2858,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.201281
+  "2026-12": 3.239171
  },
  "stats": {
   "2026-11-26": {
@@ -3065,11 +3064,11 @@
    "tweets": 890
   },
   "2026-12-25": {
-   "alerts": 21,
-   "scanned": 584,
-   "runs": 16,
-   "ai": 0.241004,
-   "tweets": 408
+   "alerts": 24,
+   "scanned": 710,
+   "runs": 17,
+   "ai": 0.278894,
+   "tweets": 493
   }
  },
  "history": [
@@ -4178,8 +4177,8 @@
   "gate_launch": {
    "up": 0,
    "down": 0,
-   "alerts": 3,
-   "last": "2026-12-24"
+   "alerts": 4,
+   "last": "2026-12-25"
   },
   "kar0_t": {
    "up": 0,
@@ -6260,8 +6259,8 @@
   "niutq0": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-23"
+   "alerts": 2,
+   "last": "2026-12-25"
   },
   "mej50749": {
    "up": 0,
@@ -6780,6 +6779,12 @@
    "last": "2026-12-25"
   },
   "bit_space77": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-25"
+  },
+  "faminoncrypto": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -11714,6 +11719,119 @@
    },
    "in_digest": false,
    "rescued": false
+  },
+  "x_2136436618047508794": {
+   "date": "2026-12-25",
+   "summary": "$5 bonus + $1 per referral; verify email and complete unspecified tasks.",
+   "reason": "Unknown project 'orvethis' with vague tasks; link-only claim; unverified app.",
+   "project": "orvethis",
+   "tier": "cash",
+   "amount": "$5.00",
+   "post": {
+    "id": "x_2136436618047508794",
+    "title": "🎄 $5 Christmas Bonus is LIVE!\n\nClaim here 👇\nhttps://orvethis.web.app/?ref=H5hbKo2i2\n\n🎁 $5 Welcome Bo",
+    "body": "🎄 $5 Christmas Bonus is LIVE!\n\nClaim here 👇\nhttps://orvethis.web.app/?ref=H5hbKo2i2\n\n🎁 $5 Welcome Bonus\n💸 Earn $1 per eligible referral\n✅ Verify your email & complete the tasks\n\nLet’s start 2027 with more green candles! 🚀\n\n#Crypto #Airdrop #Christmas #NewYear2027",
+    "url": "https://x.com/MobiousAirdrops/status/2136436618047508794",
+    "permalink": "https://x.com/MobiousAirdrops/status/2136436618047508794",
+    "author": "MobiousAirdrops",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://orvethis.web.app/?ref=H5hbKo2i2"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136423222979481743": {
+   "date": "2026-12-25",
+   "summary": "Zulti: $10 referral bonus, $37 minimum withdrawal to Solana; daily streaks and tasks earn rewards.",
+   "reason": "Personal farming update and referral commentary; no official campaign link or current active offer details.",
+   "project": "zulti",
+   "tier": "cash",
+   "amount": "$37.00",
+   "post": {
+    "id": "x_2136423222979481743",
+    "title": "I've been keeping up with my Zulti activities, and one thing I've learned is that you can't afford t",
+    "body": "I've been keeping up with my Zulti activities, and one thing I've learned is that you can't afford to miss your daily streak. I'm still working towards my next withdrawal, and I want to see how far I can go by January. \n\nFor those who are yet to try it, Zulti is a task-based micro-earning platform where you complete simple activities and earn small rewards.\n\n$10 sign-up bonus through a referral link.\nMinimum withdrawal: $37\nPayment: Solana\n\nThings you can do on Zulti:\n- Maintain your daily streak and spin.\n- Use your gems to enter draws.\n- Join clan groups.\n- Invite friends and earn referral rewards.\n- Upgrade your level and stay active.\n\nI've been sharing my progress here, and I'll keep updating you guys as I go. Small small, it adds up! \n\nLink in the comment 👇",
+    "url": "https://x.com/raycrypto_01/status/2136423222979481743",
+    "permalink": "https://x.com/raycrypto_01/status/2136423222979481743",
+    "author": "raycrypto_01",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136428466606370824": {
+   "date": "2026-12-25",
+   "summary": "Qontra: skill-based trading tournament; $200 USDT pool + 500 free tickets; top 3 earn prizes; Dec 28.",
+   "reason": "Qontra is a competitive leaderboard / tournament with prize pool ($200 USDT total); rewards not guaranteed per user, top finishers only.",
+   "project": "qontra",
+   "tier": "cash",
+   "amount": "$200.00",
+   "post": {
+    "id": "x_2136428466606370824",
+    "title": "🚀 I’m joining Qontra — skill-based trading tournaments on live markets!\n\nWant to test your trading s",
+    "body": "🚀 I’m joining Qontra — skill-based trading tournaments on live markets!\n\nWant to test your trading skills and compete globally? 👀\n\n🔥 What Qontra offers:\n\n📊 Trading tournaments on Crypto, Forex & Commodities.\n⚖️ Same starting bankroll for every trader.\n🏆 Global leaderboard and QTR rating.\n🎟️ 500 FREE launch tickets.\n💰 $200 USDT launch prize pool.\n🎁 Additional $40 in tournament tickets.\n🆓 Free weekly Community Cup — no deposit or card required.\n\nHow to join:\n1️⃣ Open the official Qontra website.\n2️⃣ Join the free waitlist using your email.\n3️⃣ Share your referral link with friends.\n4️⃣ Each referral moves you up 5 positions (up to 20 referrals).\n5️⃣ Check your email on December 27 to claim your ticket.\n6️⃣ Use your ticket before the launch tournament.\n\n📅 Launch: December 28, 2026\n⏰ Time: 6 PM UTC\n\n🏅 Launch prizes:\n🥇 1st: $100 USDT + $25 ticket\n🥈 2nd: $60 USDT + $10 ticket\n🥉 3rd: $40 USDT + $5 ticket\n\n🎯 Even if you’re outside the top 500, you can still claim a free place in the weekly Community Cup.\n\n🔗 Join using my referral link:\nhttps://qontra.trade/?ref=CFQ9SVYL\n\nDYOR. Rewards are competitive, not guaranteed.\n\n#Qontra #Crypto #Trading #Airdrop #FreeToPlay #Web3",
+    "url": "https://x.com/naviali386/status/2136428466606370824",
+    "permalink": "https://x.com/naviali386/status/2136428466606370824",
+    "author": "naviali386",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://qontra.trade/?ref=CFQ9SVYL"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136441553732432267": {
+   "date": "2026-12-25",
+   "summary": "MONA Phase 2: 100M MONA shared by points; check wallet and claim.",
+   "reason": "Airdrop claim/check-only post with no concrete tasks; resembles disliked 'check address, claim' pattern.",
+   "project": "mona",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2136441553732432267",
+    "title": "$MONA Phase 2 airdrop is live: 100,000,000 MONA shared by points. Check your wallet and join 🐱👇\nhttp",
+    "body": "$MONA Phase 2 airdrop is live: 100,000,000 MONA shared by points. Check your wallet and join 🐱👇\nhttps://monacoin.world/phase2?ref=PNPZ3S",
+    "url": "https://x.com/hikam12543051/status/2136441553732432267",
+    "permalink": "https://x.com/hikam12543051/status/2136441553732432267",
+    "author": "hikam12543051",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://monacoin.world/phase2?ref=PNPZ3S"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136446549077135848": {
+   "date": "2026-12-25",
+   "summary": "Most exchange campaigns hand out tiny coupons and call it a day.\n\n@XOX_DEX is actually stacking real",
+   "reason": "Trial funds and VIP XP are not withdrawable cash; bonus credit requires 1000+ USDT deposit (pay-to-earn).",
+   "project": "",
+   "tier": "cash",
+   "amount": "$5,000.00",
+   "post": {
+    "id": "x_2136446549077135848",
+    "title": "Most exchange campaigns hand out tiny coupons and call it a day.\n\n@XOX_DEX is actually stacking real",
+    "body": "Most exchange campaigns hand out tiny coupons and call it a day.\n\n@XOX_DEX is actually stacking real utility for XOX'MAS:\n\n- 10 USDT Trial Fund to test live trades without risking your own balance first\n\n- 5 USDT Trial Coupon + 1,000 VIP XP on your first trade\n\n- 20% Bonus Credit on deposits of 1,000+ USDT (up to 5,000 USDT extra margin)\n\n- Up to 150% Fee Rewind on eligible VIP upgrades\n\n- 2x VIP XP that stays permanently for lower lifetime fees\n\nIf you want to test the order-book perps flow or try Demo Mode before going live, start here:\nhttps://app.xox.exchange/en/referral/FPGXCN",
+    "url": "https://x.com/Saimpk12/status/2136446549077135848",
+    "permalink": "https://x.com/Saimpk12/status/2136446549077135848",
+    "author": "Saimpk12",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://app.xox.exchange/en/referral/FPGXCN"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false
   }
  },
  "rescue_queue": [],
@@ -12188,7 +12306,7 @@
   "looty.fi": {
    "status": "unclear",
    "evidence": "couldn't read looty.fi's terms — check manually",
-   "checked": "2026-12-16"
+   "checked": "2026-12-25"
   },
   "mykin.id": {
    "status": "unclear",
