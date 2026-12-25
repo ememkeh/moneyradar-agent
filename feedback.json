@@ -2858,7 +2858,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.125724
+  "2026-12": 3.12816
  },
  "stats": {
   "2026-11-26": {
@@ -3066,10 +3066,10 @@
   },
   "2026-12-25": {
    "alerts": 15,
-   "scanned": 421,
-   "runs": 10,
-   "ai": 0.165447,
-   "tweets": 288
+   "scanned": 423,
+   "runs": 11,
+   "ai": 0.167883,
+   "tweets": 290
   }
  },
  "history": [
@@ -11179,6 +11179,27 @@
     "author": "tv72019740",
     "source": "x",
     "lang": "ko",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false
+  },
+  "x_2136401567662186786": {
+   "date": "2026-12-25",
+   "summary": "Unwrap more from every move this holiday. 🎁\n\nExtra Bybit Card cashback.\nWelcome rewards for new user",
+   "reason": "Prize pool / raffle draw, not a stated per-user reward; cashback and welcome rewards lack specific amounts.",
+   "project": "bybit",
+   "tier": "cash",
+   "amount": "$80,000.00",
+   "post": {
+    "id": "x_2136401567662186786",
+    "title": "Unwrap more from every move this holiday. 🎁\n\nExtra Bybit Card cashback.\nWelcome rewards for new user",
+    "body": "Unwrap more from every move this holiday. 🎁\n\nExtra Bybit Card cashback.\nWelcome rewards for new users.\nA chance to win an iPhone, PS5, GTA 6 and more.\n\nAll from an 80,000 USDT reward pool.",
+    "url": "https://x.com/Bybit_Official/status/2136401567662186786",
+    "permalink": "https://x.com/Bybit_Official/status/2136401567662186786",
+    "author": "Bybit_Official",
+    "source": "x",
+    "lang": null,
     "links": []
    },
    "in_digest": false,
