@@ -7,7 +7,8 @@ What it does each run:
 2. Filters posts: cash offers need an opportunity keyword + category + amount ≥ ₦500 / $1 / ₩1500;
    task airdrops and convertible points campaigns pass without a stated amount
    (rejects betting/gambling/gift-card/scam content regardless)
-3. Skips posts already alerted on (dedupe via seen_posts.json)
+3. Skips posts already alerted on (dedupe via seen_posts.json). Posts the AI couldn't
+   check (credits empty, outage) wait in feedback.json and are checked next run
 4. Skips a second alert from the same X author on the same day (X only — exchange
    Telegram channels often post several real campaigns a day)
 5. Runs a Claude Haiku check that confirms the post is real and live, picks the tier
@@ -26,8 +27,9 @@ import config
 
 # How far back to remember alerted campaigns. A repost of the same campaign
 # (same reward + tasks) inside this window is skipped; a NEW campaign from the
-# same project always alerts. (Override by adding PROJECT_DEDUPE_DAYS to config.py)
-PROJECT_DEDUPE_DAYS = getattr(config, "PROJECT_DEDUPE_DAYS", 7)
+# same project always alerts. (Set PROJECT_DEDUPE_DAYS in config.py)
+PROJECT_DEDUPE_DAYS = getattr(config, "PROJECT_DEDUPE_DAYS", 30)
+MAX_COMPARED = 15   # earlier alerts shown to the AI when it looks for a repeat
 from x_scanner import scan_x
 import x_scanner
 from telegram_scanner import scan_telegram_channels
@@ -37,6 +39,7 @@ import feedback
 import link_check
 import eligibility
 import remit_promos
+import telegram_alert
 from telegram_alert import send_alert, send_summary, send_text
 import ai_verify
 
@@ -70,14 +73,29 @@ class SeenPosts:
 
 # Alerted campaigns are stored inside seen_posts.json as text entries:
 #   "alert|<project>|<YYYY-MM-DD>|<english summary>"
-def _recent_campaigns(seen_ids, project, days):
+def _same_project(a, b):
+    """The AI names one project in slightly different ways: "variational" and
+    "variationals", "binance" and "binancecard". Treat those as related."""
+    return a == b or (min(len(a), len(b)) >= 4 and (a.startswith(b) or b.startswith(a)))
+
+
+def _words(text):
+    return set(re.findall(r"[^\W_]{2,}", (text or "").lower()))
+
+
+def _recent_campaigns(seen_ids, project, days, summary=""):
+    """Earlier alerts for this project (and its close variants) as "[date] summary".
+    Busy projects have dozens, so the ones most like the new post are picked —
+    not just the newest, which is how older repeats used to slip through."""
     cutoff = (date.today() - timedelta(days=days - 1)).isoformat()
-    summaries = []
-    for key in seen_ids.keys_starting(f"alert|{project}|"):
+    new, rows = _words(summary), []
+    for key in seen_ids.keys_starting("alert|"):
         parts = key.split("|", 3)
-        if len(parts) == 4 and parts[2] >= cutoff:
-            summaries.append(parts[3])
-    return summaries
+        if len(parts) == 4 and parts[2] >= cutoff and _same_project(project, parts[1]):
+            old = _words(parts[3])
+            rows.append((len(new & old) / (len(new | old) or 1), parts[2], parts[3]))
+    rows.sort(reverse=True)
+    return [f"[{d}] {s}" for _, d, s in sorted(rows[:MAX_COMPARED], key=lambda r: r[1])]
 
 
 # ── FREE COPY-PASTE CHECK (runs before Claude, costs nothing) ──
@@ -189,7 +207,11 @@ def save_seen_posts(seen_ids):
     # Keep the file from growing forever – drop oldest when over the cap.
     ids_list = seen_ids.as_list()
     if len(ids_list) > MAX_SEEN_POSTS_STORED:
-        ids_list = ids_list[-MAX_SEEN_POSTS_STORED:]
+        # past alerts stay for the whole repeat-check window, whatever the volume
+        cutoff = (date.today() - timedelta(days=PROJECT_DEDUPE_DAYS)).isoformat()
+        cut = len(ids_list) - MAX_SEEN_POSTS_STORED
+        keep = [k for k in ids_list[:cut] if k.startswith("alert|") and k.split("|", 3)[2] >= cutoff]
+        ids_list = keep + ids_list[cut:]
     with open(SEEN_POSTS_FILE, "w") as f:
         json.dump(ids_list, f)
 
@@ -228,6 +250,12 @@ def run_scan():
               f"{getattr(config, 'QUIET_END', 6)}:00.")
         return
 
+    # alerts Telegram wouldn't take last time go first
+    if fb["unsent"]:
+        waiting = len(fb["unsent"])
+        fb["unsent"] = telegram_alert.resend(fb["unsent"])
+        print(f"📨 {waiting - len(fb['unsent'])}/{waiting} unsent alert(s) from last run delivered")
+
     # 🔁 near-misses you rescued from the digest → send them as full alerts
     for key in list(fb["rescue_queue"]):
         nm = fb["near_misses"].get(key)
@@ -256,11 +284,13 @@ def run_scan():
     # missed between runs and nothing old is re-paid for. Capped at 24h back.
     #   lastrun  = any run (fast lane accounts read since then)
     #   lastfull = last full keyword sweep
+    #   lastkw   = last sweep where the keyword searches really worked
     now_ts = int(_time.time())
     def _last(prefix):
         vals = [int(k.split("|")[1]) for k in seen_ids.keys_starting(prefix) if k.split("|")[1].isdigit()]
         return max(vals) if vals else None
     last_any, last_full = _last("lastrun|"), _last("lastfull|")
+    last_kw = _last("lastkw|") or last_full
     full_every = getattr(config, "FULL_SWEEP_EVERY_MINUTES", 120) * 60
     # 10-min slack so GitHub's cron delays don't push a sweep back a whole slot
     full_sweep = last_full is None or now_ts - last_full >= full_every - 600
@@ -271,10 +301,12 @@ def run_scan():
     if forced:
         # /catchup: full sweep of the last 6h, whatever the bookmarks say
         print("🔁 /catchup requested — full sweep of the last 6 hours")
-        last_full = last_any = now_ts - 6 * 3600 + 1200
+        last_full = last_any = last_kw = now_ts - 6 * 3600 + 1200
         full_sweep = True
         fb["force_catchup"] = False
-    since_full = max(last_full - 1200, now_ts - 8 * 3600) if last_full else (
+    # keywords are read from the last sweep that worked, so a spell of failed
+    # searches is caught up (max 8h back) instead of leaving a hole
+    since_full = max(min(last_full, last_kw) - 1200, now_ts - 8 * 3600) if last_full else (
         max(last_any - 1200, now_ts - 8 * 3600) if last_any else None)
     since_any = max(last_any - 600, now_ts - 8 * 3600) if last_any else since_full
     print("🔎 FULL SWEEP (keywords + accounts + Telegram)" if full_sweep else "⚡ FAST LANE (watched + official accounts only)")
@@ -290,7 +322,11 @@ def run_scan():
         msg = (("☀️ morning catch-up" if _local_now().hour < 10 else "🔄 catch-up")
                + f" — scanning the last ~{gap_hours:.0f}h of posts")
         print(msg)
-        send_text(msg)
+        # once per gap: during an outage every run is a catch-up run, and this
+        # used to message you every 30 minutes
+        if forced or now_ts - fb["health"].get("catchup_msg", 0) >= 6 * 3600:
+            fb["health"]["catchup_msg"] = now_ts
+            send_text(msg)
 
     for msg in feedback.update_watchlist(fb):
         print(f"[sources] {msg}")
@@ -301,7 +337,7 @@ def run_scan():
         for p in x_posts:
             p["fast"] = True
 
-    # X down? (every search failed — usually TwitterAPI.io credits ran out)
+    # X down? (every search failed — usually the X data credits ran out)
     xs = x_scanner.X_STATUS
     x_down = xs["requests"] > 0 and xs["errors"] >= xs["requests"]
     if x_down:
@@ -346,22 +382,30 @@ def run_scan():
             print(f"✅ TRANSFER PROMO: {o['app']} — {o.get('offer')} ({o.get('code') or 'no code'})")
             send_text(remit_promos.alert_text(o))
             new_alerts += 1
-    held_back = []
     today_str = date.today().isoformat()
 
     ai_verify.set_feedback_examples(feedback.liked_examples(fb), feedback.disliked_examples(fb))
 
     # ── PHASE 1: free checks (no AI) ──
     candidates = []
-    for post in all_posts:
-        if post["id"] in seen_ids:
-            continue  # already handled
-
-        seen_ids.add(post["id"])  # mark as seen regardless of pass/fail — don't re-evaluate it next run
-
-        result = evaluate_post(post["title"], post["body"])
-        if not result["passes"]:
-            continue  # silently skip — no need to log every non-match
+    # posts from earlier runs that the AI couldn't check yet go first
+    held = feedback.take_held(fb, getattr(config, "HELD_MAX_POSTS", 200),
+                              getattr(config, "HELD_MAX_HOURS", 48))
+    held_info = {h["post"]["id"]: h for h in held}
+    if held:
+        print(f"⏯️  {len(held)} post(s) waiting for the AI check from earlier runs")
+    for post in [h["post"] for h in held] + all_posts:
+        waiting = held_info.get(post["id"])
+        if waiting is not None and waiting["post"] is post:
+            seen_ids.add(post["id"])
+            result = {"passes": True, "tier_hint": waiting["tier_hint"], "matched_amount": waiting["amount"]}
+        else:
+            if post["id"] in seen_ids:
+                continue  # already handled
+            seen_ids.add(post["id"])  # mark as seen regardless of pass/fail — don't re-evaluate it next run
+            result = evaluate_post(post["title"], post["body"])
+            if not result["passes"]:
+                continue  # silently skip — no need to log every non-match
 
         # Same-day author dedupe — X only. Checked here, but only recorded
         # after the AI approves, so a rejected post doesn't block that
@@ -397,13 +441,28 @@ def run_scan():
         print(f"🤖 AI checking {len(candidates)} post(s) in batches of {ai_verify.BATCH_SIZE}")
     verdicts = classify_many([(p["title"], p["body"], r["tier_hint"]) for p, r, _, _ in candidates])
 
+    def _hold(post, result, tried=False):
+        """Keep the post for the next run. Gives up on one the AI can't read 3 times."""
+        info = held_info.get(post["id"], {})
+        tries = info.get("tries", 0) + (1 if tried else 0)
+        if tries >= 3:
+            feedback.add_near_miss(fb, post["id"][-40:], post,
+                                   {"reason": "the AI couldn't read this post", "tier_guess": result.get("tier_hint")},
+                                   result["matched_amount"])
+            return
+        feedback.hold(fb, post, result, info.get("since"), tries)
+
     # ── PHASE 3a: keep AI-approved posts, run the link check, score them ──
     approved = []
     for (post, result, author_key, norm), verdict in zip(candidates, verdicts):
         if not verdict["verified"]:
             if ai_verify.AI_DOWN["reason"]:
                 # Not a real rejection — hold it so it's checked again once AI is back
-                held_back.append(post["id"])
+                _hold(post, result)
+                continue
+            if verdict.get("retry"):
+                print(f"⏳ HELD (AI hiccup, will check again next run): {post['title'][:60]}")
+                _hold(post, result, tried=True)
                 continue
             if verdict.get("close"):
                 feedback.add_near_miss(fb, post["id"][-40:], post, verdict, result["matched_amount"])
@@ -436,8 +495,12 @@ def run_scan():
         # Same-campaign dedupe: 10 KOLs shilling one campaign = 1 alert,
         # but a NEW campaign from the same project still alerts.
         if project:
-            previous = _recent_campaigns(seen_ids, project, PROJECT_DEDUPE_DAYS)
-            if previous and is_same_campaign(project, verdict["summary_en"], post["body"], previous):
+            previous = _recent_campaigns(seen_ids, project, PROJECT_DEDUPE_DAYS, verdict["summary_en"])
+            same = bool(previous) and is_same_campaign(project, verdict["summary_en"], post["body"], previous)
+            if ai_verify.AI_DOWN["reason"]:
+                _hold(post, result)   # the AI stopped halfway — check it again next run
+                continue
+            if same:
                 print(f"🔁 SKIPPED (same '{project}' campaign already alerted): {post['title'][:60]}")
                 _record_text(seen_ids, norm)   # confirmed repeat — catch its copies for free next time
                 continue
@@ -478,6 +541,13 @@ def run_scan():
             print(f"🇳🇬 {elig['line']}")
             if elig["status"] == "no" and getattr(config, "HIDE_NOT_ELIGIBLE", False):
                 print(f"🚫 HIDDEN (not available in Nigeria): {post['title'][:60]}")
+                # shown in the evening digest instead, so you can still rescue it
+                why = elig["line"].split("—", 1)[-1].strip()
+                feedback.add_near_miss(fb, post["id"][-40:], post, {
+                    "summary_en": verdict["summary_en"], "project": project, "tier_guess": verdict["tier"],
+                    "reason": f"Not open to Nigeria: {why}", "hidden": True}, result["matched_amount"])
+                if author_key:
+                    seen_ids._ids.pop(author_key, None)   # no alert went out for this author
                 continue
 
         fb_key = post["id"][-40:]
@@ -491,22 +561,42 @@ def run_scan():
     # ── spend this run ──
     ai_cost = ai_verify.usage_cost()
     month_cost = feedback.add_spend(fb, ai_cost)
-    x_cost = len(x_posts) * 0.00015   # TwitterAPI.io ≈ $0.15 per 1,000 tweets
+    x_cost = len(x_posts) * 0.00015   # about $0.15 per 1,000 tweets
     spend_line = (f"Cost this scan: AI {ai_verify.USAGE['calls']} call(s) ~${ai_cost:.3f} "
                   f"(this month ~${month_cost:.2f}) · X {len(x_posts)} tweets ~${x_cost:.3f}")
     print(spend_line)
     feedback.record_run(fb, new_alerts, len(all_posts), ai_cost, len(x_posts))
+
+    # ── health, shown in /stats and used for the warnings below ──
+    ai_down, health = ai_verify.AI_DOWN["reason"], fb["health"]
+    ai_was_down = str(health.get("ai", "")).startswith("DOWN")
+    if ai_down:
+        health["ai"] = "DOWN"
+    elif ai_verify.USAGE["calls"]:
+        health["ai"] = "working"
+        if ai_was_down:
+            n = len(held)
+            send_text("The AI check is working again."
+                      + (f" I went through the {n} post(s) that were waiting." if n else ""))
+    acc_errors = xs["errors"] - xs["kw_errors"]
+    if xs["requests"] > xs["kw_requests"]:
+        health["accounts"] = "failing" if acc_errors else "working"
+    kw_ok = True
+    if full_sweep and xs["kw_requests"]:
+        answered = xs["kw_requests"] - xs["kw_errors"]
+        kw_ok = xs["kw_errors"] < xs["kw_requests"] * 0.5
+        health["keywords"] = f"{answered} of {xs['kw_requests']} answered in the last full scan"
+        health["kw_fail_streak"] = 0 if kw_ok else health.get("kw_fail_streak", 0) + 1
+    if fb["held"]:
+        print(f"⏸️  {len(fb['held'])} post(s) waiting for the AI check")
+    fb["unsent"] = (fb["unsent"] + telegram_alert.UNSENT)[-30:]
     feedback.save(fb)
 
-    if ai_verify.AI_DOWN["reason"]:
-        # AI was down: forget held-back posts and keep the old "last run" time,
-        # so the first run after you top up re-reads them (up to 24h back).
-        for pid in held_back:
-            seen_ids._ids.pop(pid, None)
-        print(f"⏸️  AI unavailable — {len(held_back)} post(s) held for the next run")
-    elif x_down:
+    # Posts the AI couldn't check are saved in fb["held"], so the bookmarks can
+    # move on even while it's down (no paying to read the same tweets again).
+    if x_down:
         # X was down: keep the old bookmarks, so once credits are topped up
-        # the next run catches up on what was missed (up to 24h back).
+        # the next run catches up on what was missed (up to 8h back).
         print("⏸️  X down — not moving the 'last scanned' bookmark forward")
     else:
         for k in seen_ids.keys_starting("lastrun|"):
@@ -516,6 +606,9 @@ def run_scan():
             for k in seen_ids.keys_starting("lastfull|"):
                 seen_ids._ids.pop(k, None)
             seen_ids.add(f"lastfull|{now_ts}")
+            for k in seen_ids.keys_starting("lastkw|"):
+                seen_ids._ids.pop(k, None)
+            seen_ids.add(f"lastkw|{now_ts if kw_ok else (last_kw or now_ts)}")
     save_seen_posts(seen_ids)
     if full_sweep:
         # one summary per full sweep — fast-lane runs only send the alerts themselves
@@ -538,21 +631,39 @@ def run_scan():
 
     # AI down (credits empty / bad key): one Telegram warning per day, no spam
     # Warn only when it matters: a credits/key problem right away, but a
-    # "TwitterAPI busy" hiccup only if it lasts 3 runs (~1.5h) in a row.
+    # "X search busy" hiccup only if it lasts 3 runs (~1.5h) in a row.
     if x_down and (xs["credit_problem"] or fb.get("x_fail_streak", 0) >= 3):
         warn_key = f"xdown_warned_{date.today().isoformat()}"
         if warn_key not in seen_ids:
             if xs["credit_problem"]:
-                cause = ("Most likely your TwitterAPI.io credits ran out or the key stopped "
+                cause = ("Most likely your TwittrAPI credits ran out or the key stopped "
                          "working. Check your TwittrAPI balance at twittrapi.com.")
             else:
-                cause = ("TwitterAPI.io itself has been busy/down for the last 3 scans "
+                cause = ("The X data provider has been busy/down for the last 3 scans "
                          "(their side, you're not charged). Nothing to do — it should recover.")
             send_text(
                 "⚠️ MoneyRadar can't search X right now — every X search failed.\n\n"
                 f"Reason: {xs['last_error'][:200]}\n\n"
                 f"{cause} The bot catches up on the last few hours "
                 "automatically once it works again. (Telegram channels are still scanned.)"
+            )
+            seen_ids.add(warn_key)
+            save_seen_posts(seen_ids)
+
+    # Keyword searches limited (the backup ran out, or most went unanswered):
+    # account alerts still come, but new offers get missed. One warning a day.
+    elif xs["backup_problem"] or fb["health"].get("kw_fail_streak", 0) >= 2:
+        warn_key = f"kwdown_warned_{date.today().isoformat()}"
+        if warn_key not in seen_ids:
+            detail = (f"Blipbird, the backup, refused the searches ({xs['backup_problem']}). Its credit has "
+                      "probably run out. You can check it at blipbird.com."
+                      if xs["backup_problem"] else
+                      "The X data provider was too busy to answer most of them. You're not charged for those.")
+            send_text(
+                "MoneyRadar is missing most X keyword searches, so new offers from accounts it "
+                "doesn't follow may not reach you.\n\n"
+                f"Last full scan: {fb['health'].get('keywords', 'most failed')}.\n{detail}\n\n"
+                "Exchange accounts, Telegram channels and transfer promos are still checked."
             )
             seen_ids.add(warn_key)
             save_seen_posts(seen_ids)
@@ -564,7 +675,9 @@ def run_scan():
                 "⚠️ MoneyRadar paused alerts — the Claude AI check isn't working.\n\n"
                 f"Reason: {ai_verify.AI_DOWN['reason'][:200]}\n\n"
                 "Most likely the Anthropic credits ran out. Top up at "
-                "platform.claude.com → Billing. Alerts resume on the next run after that."
+                "platform.claude.com → Billing. Alerts resume on the next run after that.\n\n"
+                f"{len(fb['held'])} post(s) are waiting and will be checked then "
+                f"(they're kept for {getattr(config, 'HELD_MAX_HOURS', 48)} hours)."
             )
             seen_ids.add(warn_key)
             save_seen_posts(seen_ids)

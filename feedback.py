@@ -61,6 +61,9 @@ def load():
     data.setdefault("digest_sent", "")   # date of the last near-miss digest
     data.setdefault("digest_now", False) # /nearmiss asked for one at the next run
     data.setdefault("elig_cache", {})    # per-site Nigeria eligibility answers
+    data.setdefault("held", [])          # posts waiting for the AI check to come back
+    data.setdefault("unsent", [])        # alerts Telegram wouldn't take last run
+    data.setdefault("health", {})        # how the last scans went (shown in /stats)
     return data
 
 
@@ -140,14 +143,39 @@ def add_near_miss(data, key, post, verdict, matched_amount):
                                           "author", "source", "lang", "links")},
         "in_digest": False,
         "rescued": False,
+        "hidden": bool(verdict.get("hidden")),
     }
 
 
 def digest_items(data):
-    """Near-misses not yet shown in a digest, newest first."""
+    """Near-misses not yet shown in a digest: real offers that were hidden as not
+    open to Nigeria first, then the rest, newest first."""
     items = [(k, v) for k, v in data["near_misses"].items()
-             if not v.get("in_digest") and not v.get("rescued")]
-    return items[-DIGEST_MAX_ITEMS:][::-1]
+             if not v.get("in_digest") and not v.get("rescued")][::-1]
+    items.sort(key=lambda kv: 0 if kv[1].get("hidden") else 1)
+    return items[:DIGEST_MAX_ITEMS]
+
+
+# ── POSTS WAITING FOR THE AI CHECK ──
+def hold(data, post, result, since=None, tries=0):
+    """Keep a post that couldn't be checked, so the next run checks it."""
+    import time
+    data["held"].append({
+        "since": int(since or time.time()), "tries": tries,
+        "tier_hint": result.get("tier_hint"), "amount": result.get("matched_amount"),
+        "post": {**{k: post.get(k) for k in ("id", "title", "url", "permalink", "author",
+                                             "source", "lang", "watched", "fast", "created_at")},
+                 "body": (post.get("body") or "")[:2500], "links": (post.get("links") or [])[:8]},
+    })
+
+
+def take_held(data, max_posts=200, max_hours=48):
+    """Empty the waiting list and return what's still fresh, oldest first."""
+    import time
+    cutoff = time.time() - max_hours * 3600
+    items = [h for h in data["held"] if h.get("since", 0) >= cutoff][-max_posts:]
+    data["held"] = []
+    return items
 
 
 def build_digest(data):
@@ -265,14 +293,14 @@ def _undo(data):
     kind = last.get("kind")
     if kind == "like" and data["likes"]:
         data["likes"].pop()
-        return "undone: last 👍"
+        return "undone: your last GOOD alert tap"
     if kind == "dislike":
         if data["dislikes"]:
             data["dislikes"].pop()
         a = last.get("author")
         if a and data["bad_authors"].get(a, 0) > 0:
             data["bad_authors"][a] -= 1
-        return "undone: last 👎"
+        return "undone: your last BAD alert tap"
     if kind == "mute":
         p = last.get("project")
         if p in data["muted"]:
@@ -331,8 +359,22 @@ def _stats_text(data):
         f"Good alerts: {len(data['likes'])} · Bad alerts: {len(data['dislikes'])} · "
         f"Muted projects: {len(data['muted'])} · "
         f"Blocked authors: {sum(1 for c in data['bad_authors'].values() if c >= BAD_AUTHOR_THRESHOLD)}\n"
-        f"Status: {'PAUSED' if data['paused'] else 'RUNNING'}"
+        f"Status: {'PAUSED' if data['paused'] else 'RUNNING'}\n"
+        + _health_text(data)
     )
+
+
+def _health_text(data):
+    h = data.get("health") or {}
+    lines = []
+    if h.get("ai"):
+        waiting = len(data.get("held", []))
+        lines.append(f"AI check: {h['ai']}" + (f" ({waiting} post(s) waiting)" if waiting else ""))
+    if h.get("keywords"):
+        lines.append(f"X keyword searches: {h['keywords']}")
+    if h.get("accounts"):
+        lines.append(f"X account searches: {h['accounts']}")
+    return "\n".join(lines)
 
 
 def _clean_name(s):
@@ -392,7 +434,7 @@ def _run_command(data, text):
     if cmd == "sources":
         if not data["watched"]:
             return ("no accounts watched yet. accounts get added automatically after "
-                    f"{WATCH_AFTER_LIKES} 👍 on their alerts, or use /watch @name.")
+                    f"{WATCH_AFTER_LIKES} Good alert taps on their alerts, or use /watch @name.")
         rows = []
         for a in data["watched"]:
             h = data["author_hits"].get(a, {})

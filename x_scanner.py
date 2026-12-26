@@ -1,10 +1,11 @@
 """
 MoneyRadar Agent – X (Twitter) scanner
-Uses TwitterAPI.io – a third-party paid data provider, NOT the official X API.
+Uses TwittrAPI (main) and Blipbird (backup) – third-party paid data providers,
+NOT the official X API.
 
 Why a third-party provider: X's official API costs ~$0.005 per read with no
-subscription tier under $200/month for meaningful access. TwitterAPI.io charges
-about $0.15 per 1,000 tweets returned.
+subscription tier under $200/month for meaningful access. These charge roughly
+$0.15 per 1,000 tweets returned.
 
 Cost at the current setup (every 2 hours = 12 runs/day, ~20 tweets per query):
   12 English + 6 Chinese + 3 Korean = 21 queries/run
@@ -45,8 +46,9 @@ X_MAX_PAGES = getattr(config, "X_MAX_PAGES", 3)
 
 
 # How the last scan_x() call went — main.py uses this to notice when X is down
-# (e.g. TwitterAPI.io credits ran out) instead of silently scanning nothing.
-X_STATUS = {"requests": 0, "errors": 0, "last_error": "", "credit_problem": False, "backup_used": 0, "backup_ok": 0}
+# (e.g. the X data credits ran out) instead of silently scanning nothing.
+X_STATUS = {"requests": 0, "errors": 0, "last_error": "", "credit_problem": False, "backup_used": 0, "backup_ok": 0,
+            "backup_problem": "", "kw_requests": 0, "kw_errors": 0}
 
 
 def _query_sets():
@@ -67,7 +69,7 @@ def _watched_queries(accounts, per_query=10):
 def scan_x(since_timestamp=None, watched=None, keywords=True, accounts_since=None, official=None,
            max_pages=None):
     """
-    Returns a list of normalized post dicts from X via TwitterAPI.io, or an
+    Returns a list of normalized post dicts from X, or an
     empty list if X_ENABLED is False or no API key is configured.
       keywords=False   -> fast lane: skip the keyword searches
       watched/official -> accounts read directly (since accounts_since)
@@ -82,7 +84,8 @@ def scan_x(since_timestamp=None, watched=None, keywords=True, accounts_since=Non
         print("[x_scanner] Set TWITTERAPI_IO_KEY as a GitHub Actions secret to activate X scanning.")
         return []
 
-    X_STATUS.update(requests=0, errors=0, last_error="", credit_problem=False, backup_used=0, backup_ok=0)
+    X_STATUS.update(requests=0, errors=0, last_error="", credit_problem=False, backup_used=0, backup_ok=0,
+                    backup_problem="", kw_requests=0, kw_errors=0)
     blip_key = os.getenv("BLIPBIRD_KEY", "").strip()
     pages_cap = int(max_pages or X_MAX_PAGES)
     headers = {"X-API-Key": api_key}
@@ -117,6 +120,8 @@ def scan_x(since_timestamp=None, watched=None, keywords=True, accounts_since=Non
 
             cursor = ""
             on_backup = False   # once a query moves to the backup, its next pages stay there
+            if lang:            # keyword search (account searches have no language)
+                X_STATUS["kw_requests"] += 1
             for page in range(pages_cap):
                 if page > 0:
                     time.sleep(1)
@@ -128,7 +133,7 @@ def scan_x(since_timestamp=None, watched=None, keywords=True, accounts_since=Non
                 }
                 X_STATUS["requests"] += 1
                 try:
-                    # TwitterAPI.io sometimes answers "busy, retry in a few
+                    # the provider sometimes answers "busy, retry in a few
                     # seconds" (429/5xx, not charged) — try up to 3 times
                     tries = 0 if on_backup else (2 if blip_key else 3)
                     resp = None
@@ -142,12 +147,12 @@ def scan_x(since_timestamp=None, watched=None, keywords=True, accounts_since=Non
                             continue
                         if resp.status_code in (409, 429) or resp.status_code >= 500:
                             if attempt < tries - 1:
-                                print(f"[x_scanner] TwitterAPI busy (HTTP {resp.status_code}) — retrying")
+                                print(f"[x_scanner] X search busy (HTTP {resp.status_code}) — retrying")
                                 time.sleep(4 * (attempt + 1))
                                 continue
                         break
                     busy = resp is None or resp.status_code in (409, 429) or resp.status_code >= 500
-                    if blip_key and busy and (on_backup or page == 0):
+                    if blip_key and busy and (on_backup or page == 0) and not X_STATUS["backup_problem"]:
                         # main provider busy → same search on the backup
                         if not on_backup:
                             print(f"[x_scanner] busy — using backup (Blipbird) for '{query[:40]}'")
@@ -165,6 +170,9 @@ def scan_x(since_timestamp=None, watched=None, keywords=True, accounts_since=Non
                         else:
                             print(f"[x_scanner] backup failed too: HTTP {resp.status_code} {resp.text[:120]}")
                             if resp.status_code in (401, 402, 403):
+                                # out of credit / bad key: don't ask it again this run,
+                                # and let main.py tell the owner once a day
+                                X_STATUS["backup_problem"] = f"HTTP {resp.status_code}: {resp.text[:120]}"
                                 print("[x_scanner] Blipbird key/credit problem — check blipbird.com")
                     elif resp is None:
                         raise requests.ConnectionError("no reply")
@@ -173,17 +181,20 @@ def scan_x(since_timestamp=None, watched=None, keywords=True, accounts_since=Non
                     if resp.status_code >= 400:
                         X_STATUS["errors"] += 1
                         X_STATUS["last_error"] = f"HTTP {resp.status_code}: {resp.text[:160]}"
+                        X_STATUS["kw_errors"] += 1 if (lang and page == 0) else 0
                         print(f"[x_scanner] Failed to search '{query[:50]}': {X_STATUS['last_error']}")
                         break
                     data = resp.json()
                 except requests.RequestException as e:
                     X_STATUS["errors"] += 1
                     X_STATUS["last_error"] = str(e)[:160]
+                    X_STATUS["kw_errors"] += 1 if (lang and page == 0) else 0
                     print(f"[x_scanner] Failed to search '{query[:50]}': {e}")
                     break
                 except ValueError as e:
                     X_STATUS["errors"] += 1
                     X_STATUS["last_error"] = f"bad reply: {e}"
+                    X_STATUS["kw_errors"] += 1 if (lang and page == 0) else 0
                     print(f"[x_scanner] Bad JSON for '{query[:50]}': {e}")
                     break
 

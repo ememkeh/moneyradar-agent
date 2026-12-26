@@ -221,9 +221,10 @@ def _fail_result(tier_hint, why):
     """What to return when the AI check can't run."""
     if AI_DOWN["reason"]:
         return {"verified": False, "tier": tier_hint, "reason": "AI unavailable (credits/key) — held back", "summary_en": "", "project": ""}
-    if tier_hint in (None, "cash"):
-        return {"verified": True, "tier": "cash", "reason": why, "summary_en": "", "project": ""}
-    return {"verified": False, "tier": tier_hint, "reason": why, "summary_en": "", "project": ""}
+    # A hiccup (timeout, overload, unreadable reply): never alert unchecked and
+    # never throw the post away. main.py keeps it and checks it again next run.
+    return {"verified": False, "tier": tier_hint or "none", "reason": why, "summary_en": "",
+            "project": "", "retry": True}
 
 
 def _clean_verdict(verdict, tier_hint):
@@ -373,18 +374,36 @@ def classify_opportunity(title, body, tier_hint=None):
 
     except Exception as e:
         print(f"[ai_verify] AI check failed: {e}")
-        return _fail_result(tier_hint, "AI check failed — passed through" if tier_hint in (None, "cash") else "AI check failed — dropped")
+        return _fail_result(tier_hint, "AI check failed — will be checked again next run")
 
 
 SAME_CAMPAIGN_PROMPT = """You compare a new earning-opportunity post against alerts \
-already sent for the same project. Decide if the new post is the SAME campaign \
-(same reward and same tasks/steps — just reposted, reworded, or shared by a \
-different person, or a minor reminder/update about it) or a NEW campaign \
-(different reward, different tasks, a new season/round/phase, a new claim \
-opening, a new product or new referral program).
+already sent for the same project (each with its date). The owner wants ONE alert \
+per campaign.
+
+SAME — the owner has already been told about this offer:
+- same reward and tasks, just reposted, reworded, translated or shared by another person
+- another person quoting a different part of the same offer or welcome package \
+(e.g. "60% cashback up to 5 USDC" and "50% cashback up to 5 USDC" on the same card; \
+"up to $8,999" and "$25–$1,000 bonus" in the same dated promotion)
+- a standing signup, welcome or referral offer posted again later, even if the \
+poster states a slightly different maximum
+- a reminder, extension or minor update
+
+NEW — something the owner has not been told about: a new season/round/phase, a new \
+claim opening, a different product, a clearly different reward for different tasks, \
+or a new referral program.
+
+If you can't tell and an earlier alert is from today or yesterday, answer SAME.
 
 Respond with ONLY a JSON object:
 {"same": true or false, "reason": "one short sentence"}"""
+
+
+def _exact_repeat(new_summary, previous_summaries):
+    """Fallback when the AI can't compare. Earlier alerts look like "[date] summary"."""
+    new = new_summary.strip().lower()
+    return new in [re.sub(r"^\[\d{4}-\d\d-\d\d\] ", "", s).strip().lower() for s in previous_summaries]
 
 
 def is_same_campaign(project, new_summary, new_text, previous_summaries):
@@ -399,9 +418,9 @@ def is_same_campaign(project, new_summary, new_text, previous_summaries):
 
     api_key = os.environ.get("ANTHROPIC_API_KEY")
     if not api_key:
-        return new_summary.strip().lower() in [s.strip().lower() for s in previous_summaries]
+        return _exact_repeat(new_summary, previous_summaries)
 
-    prev = "\n".join(f"- {s}" for s in previous_summaries[-10:])
+    prev = "\n".join(f"- {s}" for s in previous_summaries)
     content = (
         f"Project: {project}\n\n"
         f"Alerts already sent:\n{prev}\n\n"
@@ -435,7 +454,7 @@ def is_same_campaign(project, new_summary, new_text, previous_summaries):
         return same
     except Exception as e:
         print(f"[ai_verify] campaign check failed: {e}")
-        return new_summary.strip().lower() in [s.strip().lower() for s in previous_summaries]
+        return _exact_repeat(new_summary, previous_summaries)
 
 
 ELIGIBILITY_PROMPT = """You read excerpts from a platform's terms, FAQ or country pages \

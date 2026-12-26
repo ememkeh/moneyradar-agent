@@ -246,6 +246,9 @@ SCAN_FREQUENCY_HOURS = 2
 
 # ── DEDUPE ──
 # Posts already alerted on are stored here so you don't get repeat pings.
+# One alert per campaign: a repost inside this many days is skipped. A new
+# campaign from the same project still alerts.
+PROJECT_DEDUPE_DAYS = 30
 SEEN_POSTS_FILE = "seen_posts.json"
 MAX_SEEN_POSTS_STORED = 20000  # oldest entries drop off after this many (~6 days at current volume)
 
@@ -258,7 +261,7 @@ X_ENABLED = True
 # The scanner only reads tweets posted since the last successful run, so most
 # queries need 1 page. Busy queries used to lose everything past the first 20
 # — that's how offers like the Blockchain.com $5 TRX bonus slipped through.
-# Higher = fewer misses, more TwitterAPI.io credits.
+# Higher = fewer misses, more X data credits.
 X_MAX_PAGES = 3
 
 # ── ⚡ FAST LANE ──
@@ -301,9 +304,17 @@ DIGEST_HOUR = 20        # 8 pm your local time (first run at/after this hour)
 # Every alert gets a line: NIGERIA ELIGIBILITY: YES / NO / UNCLEAR, with the
 # reason (e.g. quoted from the platform's terms). Opportunities from anywhere
 # in the world are still sent — this just tells you if Nigerians can join.
-# HIDE_NOT_ELIGIBLE = True drops alerts that clearly say Nigeria is excluded.
+# HIDE_NOT_ELIGIBLE = True keeps offers Nigerians clearly can't join out of your
+# alerts. They go to the evening near-miss digest instead, with the reason, so
+# you can still tap Rescue. UK/US transfer promos are never hidden.
 ELIGIBILITY_CHECK = True
-HIDE_NOT_ELIGIBLE = False
+HIDE_NOT_ELIGIBLE = True
+
+# ── POSTS WAITING FOR THE AI CHECK ──
+# When the AI check is down (credits empty, outage) posts that need checking
+# wait here and are checked as soon as it's back, so nothing is lost.
+HELD_MAX_POSTS = 200     # oldest drop off after this many
+HELD_MAX_HOURS = 48      # older than this = probably over, dropped
 
 # ── LINK SAFETY CHECK ──
 # Every alert shows a 🛡️ line per link (✅ official/established, 🟡 very new,

@@ -58,6 +58,29 @@ LABEL = {
 }
 
 
+# "[US only]", "[India]", "[MENA & South Asia]" at the start of the AI summary =
+# the offer is limited to those places
+_BRACKET = re.compile(r"^\s*\[([^\]]{2,60})\]")
+_OPEN_TO_US = re.compile(r"nigeria|africa|global|worldwide|international|all countries", re.I)
+_REGION = re.compile(
+    r"\b(us|usa|u\.s\.|uk|eu|eea|europe|america|canada|australia|new zealand|india|pakistan|bangladesh|"
+    r"korea|japan|china|taiwan|hong kong|singapore|malaysia|indonesia|philippines|vietnam|thailand|"
+    r"turkey|türkiye|russia|cis|ukraine|mena|uae|gcc|middle east|south asia|southeast asia|sea|asia|"
+    r"latam|latin america|brazil|mexico|argentina|colombia|germany|france|spain|italy|poland|"
+    r"ghana|kenya|south africa|uganda|tanzania|egypt|morocco)\b", re.I)
+
+
+def region_limit(summary):
+    """The stated region when an offer is limited to places without Nigeria, else ''."""
+    m = _BRACKET.match(summary or "")
+    if not m:
+        return ""
+    region = m.group(1)
+    if "south africa" in region.lower() and not re.search(r"nigeria|global|worldwide", region, re.I):
+        return region
+    return region if _REGION.search(region) and not _OPEN_TO_US.search(region) else ""
+
+
 def _text(html):
     html = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", html)
     html = re.sub(r"(?s)<[^>]+>", " ", html)
@@ -118,6 +141,10 @@ def check(post, cache):
     body = f"{post.get('title', '')} {post.get('body', '')} {post.get('summary_en', '')}"
     if NIGERIA_IN_POST.search(body):
         return _result("yes", "the offer itself mentions Nigeria / naira")
+
+    limited = region_limit(post.get("summary_en"))
+    if limited:
+        return _result("no", f"the offer is limited to: {limited}")
 
     urls = (post.get("link_report") or {}).get("urls") or []
     if not urls:

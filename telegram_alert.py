@@ -14,6 +14,7 @@ Alert layout:
   🔗 link
 """
 import os
+import time
 import requests
 
 TELEGRAM_API_URL = "https://api.telegram.org/bot{token}/sendMessage"
@@ -52,6 +53,45 @@ def _source_line(post):
 
 def _post_link(post):
     return post.get("permalink") or post.get("url") or ""
+
+
+# Alerts Telegram wouldn't take after 3 tries. main.py saves them and sends
+# them again at the next run, so an offer is never lost to a Telegram hiccup.
+UNSENT = []
+
+
+def _post(payload, tries=3):
+    """Send one message; waits and retries on rate limits and hiccups."""
+    token = os.environ.get("TELEGRAM_BOT_TOKEN")
+    chat_id = os.environ.get("TELEGRAM_CHAT_ID")
+    err = ""
+    for attempt in range(tries):
+        try:
+            resp = requests.post(TELEGRAM_API_URL.format(token=token),
+                                 json={"chat_id": chat_id, **payload}, timeout=15)
+            if resp.status_code < 400:
+                return True
+            err = f"HTTP {resp.status_code}"
+            if resp.status_code != 429 and resp.status_code < 500:
+                print(f"[telegram_alert] Telegram refused the message: {err} {resp.text[:120]}")
+                return None      # it will never accept this one, don't retry
+            wait = 3 * (attempt + 1)
+            if resp.status_code == 429:
+                try:
+                    wait = int(resp.json()["parameters"]["retry_after"]) + 1
+                except (ValueError, KeyError, TypeError):
+                    pass
+        except requests.RequestException as e:
+            err, wait = type(e).__name__, 3 * (attempt + 1)   # never print the URL: it holds the token
+        if attempt < tries - 1:
+            time.sleep(min(wait, 40))
+    print(f"[telegram_alert] Failed to send after {tries} tries: {err}")
+    return False
+
+
+def resend(items):
+    """Send alerts left over from the last run. Returns the ones still unsent."""
+    return [p for p in items if _post(p) is False]
 
 
 def send_alert(post, matched_amount, reply_markup=None):
@@ -114,22 +154,14 @@ def send_alert(post, matched_amount, reply_markup=None):
     # if Markdown parsing fails on any of it. Plain text can never break.
     message = "\n".join(lines)[:4000]  # Telegram's hard limit is 4096
 
-    url = TELEGRAM_API_URL.format(token=token)
-    payload = {
-        "chat_id": chat_id,
-        "text": message,
-        "disable_web_page_preview": False,
-    }
+    payload = {"text": message, "disable_web_page_preview": False}
     if reply_markup:
-        payload["reply_markup"] = reply_markup   # 👍 / 👎 / 🔇 buttons
+        payload["reply_markup"] = reply_markup   # Good alert / Bad alert / Mute buttons
 
-    try:
-        resp = requests.post(url, json=payload, timeout=15)
-        resp.raise_for_status()
-        return True
-    except requests.RequestException as e:
-        print(f"[telegram_alert] Failed to send alert: {e}")
-        return False
+    ok = _post(payload)
+    if ok is False:
+        UNSENT.append(payload)     # no chat id in here: this gets saved in the repo
+    return bool(ok)
 
 
 def send_summary(new_count, scanned_count, extra=""):
@@ -145,11 +177,7 @@ def send_summary(new_count, scanned_count, extra=""):
     message = f"✅ Scan complete: {new_count} new opportunit{'y' if new_count == 1 else 'ies'} found (of {scanned_count} posts scanned)."
     if extra:
         message += "\n" + extra
-    url = TELEGRAM_API_URL.format(token=token)
-    try:
-        requests.post(url, json={"chat_id": chat_id, "text": message}, timeout=15)
-    except requests.RequestException:
-        pass
+    _post({"text": message}, tries=1)
 
 
 def send_text(message, reply_markup=None):
@@ -159,10 +187,7 @@ def send_text(message, reply_markup=None):
     if not token or not chat_id:
         print(f"[telegram_alert] Would have sent: {message}")
         return
-    payload = {"chat_id": chat_id, "text": message[:4000], "disable_web_page_preview": True}
+    payload = {"text": message[:4000], "disable_web_page_preview": True}
     if reply_markup:
         payload["reply_markup"] = reply_markup
-    try:
-        requests.post(TELEGRAM_API_URL.format(token=token), json=payload, timeout=15)
-    except requests.RequestException as e:
-        print(f"[telegram_alert] Failed to send message: {e}")
+    return bool(_post(payload))
