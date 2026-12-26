@@ -3072,10 +3072,10 @@
   },
   "2026-12-26": {
    "alerts": 0,
-   "scanned": 731,
-   "runs": 24,
+   "scanned": 783,
+   "runs": 25,
    "ai": 0.0,
-   "tweets": 209
+   "tweets": 228
   }
  },
  "history": [
@@ -13275,7 +13275,7 @@
    "https://lemfi.com/en-us/promotions": {
     "checked": "2026-12-26",
     "hash": "c28c35c63c6832ab",
-    "status": "ok (no change)"
+    "status": "ok, AI unavailable — will retry"
    },
    "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
     "checked": "2026-12-26",
@@ -13410,7 +13410,7 @@
     "last_seen": "2026-12-26"
    }
   },
-  "last_check": 1798282827,
+  "last_check": 1798304676,
   "seeded": true,
   "seed_count": 8
  }
