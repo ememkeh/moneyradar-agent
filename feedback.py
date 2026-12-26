@@ -248,6 +248,27 @@ def add_spend(data, cost):
     return data["spend"][month]
 
 
+def _ai_limit():
+    import config
+    return getattr(config, "AI_MONTHLY_LIMIT_USD", 2.50)
+
+
+def ai_budget_left(data, month_limit, day_limit):
+    """($ left this month, $ left today). Counted apart from "spend", from the day the limit was added."""
+    b, today = data.setdefault("ai_budget", {}), date.today().isoformat()
+    if b.get("month") != today[:7]:
+        b.update(month=today[:7], month_usd=0.0)
+    if b.get("day") != today:
+        b.update(day=today, day_usd=0.0)
+    return month_limit - b["month_usd"], day_limit - b["day_usd"]
+
+
+def add_ai_budget(data, cost):
+    b = data["ai_budget"]
+    b["month_usd"] = round(b["month_usd"] + cost, 6)
+    b["day_usd"] = round(b["day_usd"] + cost, 6)
+
+
 def _tg(method, token, **payload):
     try:
         r = requests.post(TG_API.format(token=token, method=method), json=payload, timeout=15)
@@ -355,7 +376,8 @@ def _stats_text(data):
         "MONEYRADAR STATS\n\n"
         f"today: {d1['alerts']} alerts · {d1['runs']} runs · {d1['scanned']} posts scanned · AI ~${d1['ai']:.2f}\n"
         f"7 days: {d7['alerts']} alerts · AI ~${d7['ai']:.2f} · X ~${d7['tweets'] * 0.00015:.2f}\n"
-        f"this month: {m_alerts} alerts · AI ~${data['spend'].get(month, 0):.2f} · X ~${m_tweets * 0.00015:.2f}\n\n"
+        f"this month: {m_alerts} alerts · AI ~${data['spend'].get(month, 0):.2f} · X ~${m_tweets * 0.00015:.2f}\n"
+        f"AI limit: ${data.get('ai_budget', {}).get('month_usd', 0):.2f} of ${_ai_limit():.2f} used this month\n\n"
         f"Good alerts: {len(data['likes'])} · Bad alerts: {len(data['dislikes'])} · "
         f"Muted projects: {len(data['muted'])} · "
         f"Blocked authors: {sum(1 for c in data['bad_authors'].values() if c >= BAD_AUTHOR_THRESHOLD)}\n"

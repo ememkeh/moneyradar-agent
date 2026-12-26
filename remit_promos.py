@@ -155,7 +155,7 @@ Respond with ONLY a JSON array (empty [] if nothing qualifies):
 def extract_offers(page, text):
     """One small AI call. Returns a list of offer dicts, or None if the AI failed."""
     api_key = os.environ.get("ANTHROPIC_API_KEY")
-    if not api_key or ai_verify.AI_DOWN["reason"]:
+    if not api_key or ai_verify.over_budget():
         return None
     fee_rule = ("Fee-free transfers and better exchange rates also count."
                 if getattr(config, "REMIT_INCLUDE_FEE_WAIVERS", False) else
@@ -169,8 +169,7 @@ def extract_offers(page, text):
             ai_verify.ANTHROPIC_API_URL,
             headers={"x-api-key": api_key, "anthropic-version": "2023-06-01",
                      "content-type": "application/json"},
-            json={"model": ai_verify.MODEL, "max_tokens": 900, "system": system,
-                  "messages": [{"role": "user", "content": content}]},
+            json=ai_verify.payload(system, content, 1200),
             timeout=45,
         )
         if ai_verify._check_account_error(resp):
@@ -178,7 +177,7 @@ def extract_offers(page, text):
         resp.raise_for_status()
         data = resp.json()
         ai_verify._track(data)
-        raw = ai_verify._strip_fences(data["content"][0]["text"])
+        raw = ai_verify._strip_fences(ai_verify.reply_text(data))
         start = raw.find("[")
         out = json.JSONDecoder().raw_decode(raw[start:])[0] if start >= 0 else []
         if not isinstance(out, list):

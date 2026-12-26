@@ -358,3 +358,9 @@ REMIT_PROMO_PAGES = [
     {"app": "BOSS Money", "region": "US", "kind": "official", "url": "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes"},
     {"app": "Taptap Send", "region": "UK", "kind": "deal site", "url": "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes"},
 ]
+
+# ── AI SPENDING LIMIT ──
+# The most the Claude AI check may cost. At a limit the AI rests, posts wait
+# (HELD_MAX_HOURS) and you get one message. Nothing is alerted unchecked.
+AI_MONTHLY_LIMIT_USD = 2.50
+AI_DAILY_LIMIT_USD = 0.25    # stops one wild day from eating the month

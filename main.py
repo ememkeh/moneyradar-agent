@@ -228,6 +228,10 @@ def run_scan():
     if taps:
         print(f"[controls] handled {taps} tap(s)/command(s)")
 
+    # how much the AI may still spend (config.py: AI_MONTHLY_LIMIT_USD / AI_DAILY_LIMIT_USD)
+    ai_verify.BUDGET["month_left"], ai_verify.BUDGET["day_left"] = feedback.ai_budget_left(
+        fb, config.AI_MONTHLY_LIMIT_USD, config.AI_DAILY_LIMIT_USD)
+
     import time as _time
     if fb["paused"]:
         # Paused with /pause: no X or AI spend. Keep "last run" at now so
@@ -563,6 +567,7 @@ def run_scan():
     # ── spend this run ──
     ai_cost = ai_verify.usage_cost()
     month_cost = feedback.add_spend(fb, ai_cost)
+    feedback.add_ai_budget(fb, ai_cost)
     x_cost = len(x_posts) * 0.00015   # about $0.15 per 1,000 tweets
     spend_line = (f"Cost this scan: AI {ai_verify.USAGE['calls']} call(s) ~${ai_cost:.3f} "
                   f"(this month ~${month_cost:.2f}) · X {len(x_posts)} tweets ~${x_cost:.3f}")
@@ -672,8 +677,17 @@ def run_scan():
 
     if ai_verify.AI_DOWN["reason"]:
         warn_key = f"aidown_warned_{date.today().isoformat()}"
+        if "this month's" in ai_verify.AI_DOWN["reason"]:
+            warn_key = f"ailimit_warned_{date.today().isoformat()[:7]}"   # once is enough
         if warn_key not in seen_ids:
-            send_text(
+            if ai_verify.LIMIT_HINT in ai_verify.AI_DOWN["reason"]:
+                send_text(
+                    f"MoneyRadar is resting: {ai_verify.AI_DOWN['reason']}, so your credits don't drain.\n\n"
+                    f"{len(fb['held'])} post(s) are waiting (kept for {getattr(config, 'HELD_MAX_HOURS', 48)} hours). "
+                    f"The limit is ${config.AI_MONTHLY_LIMIT_USD:.2f} a month and ${config.AI_DAILY_LIMIT_USD:.2f} a day."
+                )
+            else:
+                send_text(
                 "⚠️ MoneyRadar paused alerts — the Claude AI check isn't working.\n\n"
                 f"Reason: {ai_verify.AI_DOWN['reason'][:200]}\n\n"
                 "Most likely the Anthropic credits ran out. Top up at "

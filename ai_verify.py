@@ -24,7 +24,7 @@ import config
 ALLOW_FREE_CHANCE_CREDIT = getattr(config, "ALLOW_FREE_CHANCE_CREDIT", False)
 
 ANTHROPIC_API_URL = "https://api.anthropic.com/v1/messages"
-MODEL = "claude-haiku-4-5-20251001"
+MODEL = "claude-haiku-5-5"   # same job as 4.5 at a tenth of the price
 
 VALID_TIERS = ("cash", "airdrop", "points")
 
@@ -171,15 +171,50 @@ def _system(batch=False):
     return _PROMPT_CORE + FEEDBACK["text"] + (_RESPOND_BATCH if batch else _RESPOND_SINGLE)
 
 
-# ── SPEND TRACKING (Haiku 4.5: $1 / 1M input tokens, $5 / 1M output) ──
+# ── SPEND TRACKING (Haiku 5.5: $0.10 / 1M input tokens, $0.50 / 1M output) ──
 USAGE = {"calls": 0, "input": 0, "output": 0}
-PRICE_IN, PRICE_OUT = 1.0, 5.0
+PRICE_IN, PRICE_OUT = 0.10, 0.50
+
+# ── SPEND LIMIT ── main.py fills these in at the start of a run from what earlier
+# runs saved. Past the limit the AI rests and posts wait, like when credits run out.
+BUDGET = {"month_left": None, "day_left": None}
+LIMIT_HINT = "AI spending limit"
+
+
+def over_budget():
+    if AI_DOWN["reason"]:
+        return True
+    for k, name in (("month_left", "this month's"), ("day_left", "today's")):
+        if BUDGET[k] is not None and usage_cost() >= BUDGET[k]:
+            AI_DOWN["reason"] = f"{name} {LIMIT_HINT} is used up"
+            print(f"[ai_verify] {AI_DOWN['reason']}")
+            return True
+    return False
+
+
+def payload(system, content, max_tokens):
+    """The long instructions are cached, so the 2nd+ call of a run pays a tenth for them.
+    Thinking is on by default on this model and billed as output — we don't need it."""
+    return {
+        "model": MODEL,
+        "max_tokens": max_tokens,
+        "thinking": {"type": "disabled"},
+        "system": [{"type": "text", "text": system, "cache_control": {"type": "ephemeral"}}],
+        "messages": [{"role": "user", "content": content}],
+    }
+
+
+def reply_text(data):
+    """The answer's text, wherever it sits in the reply."""
+    return next((b.get("text", "") for b in data.get("content", []) if b.get("type") == "text"), "")
 
 
 def _track(data):
     u = (data or {}).get("usage") or {}
     USAGE["calls"] += 1
-    USAGE["input"] += int(u.get("input_tokens", 0) or 0)
+    USAGE["input"] += (int(u.get("input_tokens", 0) or 0)
+                       + 1.25 * int(u.get("cache_creation_input_tokens", 0) or 0)
+                       + 0.1 * int(u.get("cache_read_input_tokens", 0) or 0))
     USAGE["output"] += int(u.get("output_tokens", 0) or 0)
 
 
@@ -266,7 +301,7 @@ def classify_many(items):
 
 
 def _classify_chunk(chunk):
-    if len(chunk) == 1 or AI_DOWN["reason"]:
+    if len(chunk) == 1 or over_budget():
         return [classify_opportunity(t, b, h) for t, b, h in chunk]
 
     api_key = os.environ.get("ANTHROPIC_API_KEY")
@@ -288,14 +323,9 @@ def _classify_chunk(chunk):
                 "anthropic-version": "2023-06-01",
                 "content-type": "application/json",
             },
-            json={
-                "model": MODEL,
-                # generous cap — you only pay for tokens actually written, and a
-                # cut-off reply would force 10 separate (pricier) calls
-                "max_tokens": 250 * len(chunk) + 300,
-                "system": _system(batch=True),
-                "messages": [{"role": "user", "content": content}],
-            },
+            # generous cap — you only pay for tokens actually written, and a
+            # cut-off reply would force 10 separate (pricier) calls
+            json=payload(_system(batch=True), content, 330 * len(chunk) + 400),
             timeout=60,
         )
         if _check_account_error(resp):
@@ -305,7 +335,7 @@ def _classify_chunk(chunk):
         _track(data)
         if data.get("stop_reason") == "max_tokens":
             print("[ai_verify] batch reply was cut off (max_tokens)")
-        parsed = json.loads(_strip_fences(data["content"][0]["text"]))
+        parsed = json.loads(_strip_fences(reply_text(data)))
         by_n = {int(v.get("n", 0)): v for v in parsed if isinstance(v, dict)}
         out = []
         for n, (t, b, h) in enumerate(chunk, 1):
@@ -325,7 +355,7 @@ def classify_opportunity(title, body, tier_hint=None):
     tier is "cash", "airdrop" or "points" (or "none" when rejected).
     tier_hint is the keyword filter's guess from evaluate_post().
     """
-    if AI_DOWN["reason"]:
+    if over_budget():
         return _fail_result(tier_hint, "AI unavailable")
 
     api_key = os.environ.get("ANTHROPIC_API_KEY")
@@ -345,12 +375,7 @@ def classify_opportunity(title, body, tier_hint=None):
                 "anthropic-version": "2023-06-01",
                 "content-type": "application/json",
             },
-            json={
-                "model": MODEL,
-                "max_tokens": 300,
-                "system": _system(),
-                "messages": [{"role": "user", "content": text}],
-            },
+            json=payload(_system(), text, 450),
             timeout=20,
         )
         if _check_account_error(resp):
@@ -358,7 +383,7 @@ def classify_opportunity(title, body, tier_hint=None):
         resp.raise_for_status()
         data = resp.json()
         _track(data)
-        raw = data["content"][0]["text"].strip()
+        raw = reply_text(data).strip()
 
         # Strip markdown fences if the model wraps its JSON in them
         if raw.startswith("```"):
@@ -419,6 +444,8 @@ def is_same_campaign(project, new_summary, new_text, previous_summaries):
     api_key = os.environ.get("ANTHROPIC_API_KEY")
     if not api_key:
         return _exact_repeat(new_summary, previous_summaries)
+    if over_budget():
+        return True   # can't compare now — main.py holds the post for a later run
 
     prev = "\n".join(f"- {s}" for s in previous_summaries)
     content = (
@@ -435,12 +462,7 @@ def is_same_campaign(project, new_summary, new_text, previous_summaries):
                 "anthropic-version": "2023-06-01",
                 "content-type": "application/json",
             },
-            json={
-                "model": MODEL,
-                "max_tokens": 120,
-                "system": SAME_CAMPAIGN_PROMPT,
-                "messages": [{"role": "user", "content": content}],
-            },
+            json=payload(SAME_CAMPAIGN_PROMPT, content, 180),
             timeout=20,
         )
         if _check_account_error(resp):
@@ -448,7 +470,7 @@ def is_same_campaign(project, new_summary, new_text, previous_summaries):
         resp.raise_for_status()
         data = resp.json()
         _track(data)
-        verdict = json.loads(_strip_fences(data["content"][0]["text"]))
+        verdict = json.loads(_strip_fences(reply_text(data)))
         same = bool(verdict.get("same", False))
         print(f"[ai_verify] campaign check '{project}': {'SAME' if same else 'NEW'} — {verdict.get('reason', '')}")
         return same
@@ -474,7 +496,7 @@ Respond with ONLY JSON: {"status": "yes" | "no" | "unclear", "evidence": "..."}"
 
 def check_nigeria_eligibility(site, snippets):
     """One small AI call on just the country/eligibility sentences of a site."""
-    if AI_DOWN["reason"]:
+    if over_budget():
         return {"status": "unclear", "evidence": ""}
     api_key = os.environ.get("ANTHROPIC_API_KEY")
     if not api_key:
@@ -488,12 +510,7 @@ def check_nigeria_eligibility(site, snippets):
                 "anthropic-version": "2023-06-01",
                 "content-type": "application/json",
             },
-            json={
-                "model": MODEL,
-                "max_tokens": 120,
-                "system": ELIGIBILITY_PROMPT,
-                "messages": [{"role": "user", "content": content}],
-            },
+            json=payload(ELIGIBILITY_PROMPT, content, 180),
             timeout=20,
         )
         if _check_account_error(resp):
@@ -501,7 +518,7 @@ def check_nigeria_eligibility(site, snippets):
         resp.raise_for_status()
         data = resp.json()
         _track(data)
-        v = json.loads(_strip_fences(data["content"][0]["text"]))
+        v = json.loads(_strip_fences(reply_text(data)))
         status = str(v.get("status", "unclear")).lower()
         if status not in ("yes", "no", "unclear"):
             status = "unclear"
