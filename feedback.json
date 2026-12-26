@@ -3072,10 +3072,10 @@
   },
   "2026-12-26": {
    "alerts": 0,
-   "scanned": 783,
-   "runs": 25,
+   "scanned": 835,
+   "runs": 26,
    "ai": 0.0,
-   "tweets": 228
+   "tweets": 247
   }
  },
  "history": [
@@ -13413,5 +13413,35 @@
   "last_check": 1798304676,
   "seeded": true,
   "seed_count": 8
+ },
+ "held": [
+  {
+   "since": 1798306113,
+   "tries": 0,
+   "tier_hint": "airdrop",
+   "amount": null,
+   "post": {
+    "id": "tg_wublock/77149",
+    "title": "Tezos 拟于 2027 年初在主网部署抗量子账户",
+    "url": "https://t.me/wublock/77149",
+    "permalink": null,
+    "author": "wublock",
+    "source": "telegram",
+    "lang": null,
+    "watched": null,
+    "fast": null,
+    "created_at": "2026-12-26T10:01:06+00:00",
+    "body": "Tezos 拟于 2027 年初在主网部署抗量子账户\n\n据 The Fintech Times 报道，Tezos 联合创始人 Arthur Breitman 在治理论坛 Tezos Agora 发布抗量子密码学迁移设计草案，计划于 2027 年初在主网部署。该方案核心为引入“有状态账户（stateful accounts）”，允许用户在保留现有地址的情况下添加多个来自不同数学家族的后量子签名密钥，并配备离线保存的保守密码学“救援密钥（rescue key）”作为长期兜底，无需整体迁移资金。此前，Tezos 已在 2026 年 5 月上线隐私后量子支付实验性 Rollup TzEL 测试网，6 月通过 Ushuaia 升级预置后量子签名支持，9 月启动公共实验测试网 Quantumnet。 — link",
+    "links": []
+   }
+  }
+ ],
+ "unsent": [],
+ "health": {
+  "catchup_msg": 1798305880,
+  "ai": "DOWN",
+  "accounts": "working",
+  "keywords": "0 of 34 answered in the last full scan",
+  "kw_fail_streak": 1
  }
 }
