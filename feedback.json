@@ -3069,6 +3069,13 @@
    "runs": 34,
    "ai": 0.355304,
    "tweets": 813
+  },
+  "2026-12-26": {
+   "alerts": 0,
+   "scanned": 48,
+   "runs": 1,
+   "ai": 0.0,
+   "tweets": 9
   }
  },
  "history": [
@@ -13238,45 +13245,45 @@
  "remit": {
   "pages": {
    "https://www.riamoneytransfer.com/en-us/promo/": {
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "status": "HTTP 403"
    },
    "https://www.riamoneytransfer.com/en-gb/promo/": {
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "status": "HTTP 403"
    },
    "https://www.worldremit.com/en/promo-codes": {
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "hash": "9bd537b8c93a5f91",
     "status": "ok (no change)"
    },
    "https://www.worldremit.com/en-us/faq/refer-a-friend": {
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "hash": "6cac28a783c66d58",
     "status": "ok (no change)"
    },
    "https://www.worldremit.com/en-gb/faq/refer-a-friend": {
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "hash": "546dd87d48ef395a",
     "status": "ok (no change)"
    },
    "https://www.xe.com/en-gb/promo/": {
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "hash": "f2da5303873939e9",
     "status": "ok (no change)"
    },
    "https://lemfi.com/en-us/promotions": {
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "hash": "c28c35c63c6832ab",
-    "status": "ok, AI unavailable — will retry"
-   },
-   "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
-    "checked": "2026-12-25",
-    "hash": "5a925e34959fb924",
     "status": "ok (no change)"
    },
+   "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
+    "checked": "2026-12-26",
+    "hash": "5a925e34959fb924",
+    "status": "ok, AI unavailable — will retry"
+   },
    "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes": {
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "hash": "45ade6bfa7ac6cbc",
     "status": "ok (no change)"
    }
@@ -13295,7 +13302,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-26"
    },
    "worldremit|$15|15 reward voucher on first transfer": {
     "code": "",
@@ -13310,7 +13317,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-26"
    },
    "worldremit|$30|30 reward voucher on first transfer": {
     "code": "",
@@ -13325,7 +13332,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-26"
    },
    "worldremit|$25|25 reward voucher on first transfer": {
     "code": "",
@@ -13340,7 +13347,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-26"
    },
    "worldremit|£10|10 reward when referred friend sends": {
     "code": "",
@@ -13355,7 +13362,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-gb/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-26"
    },
    "xe|welcome|£30$30": {
     "code": "WELCOME",
@@ -13370,7 +13377,7 @@
     "kind": "official",
     "url": "https://www.xe.com/en-gb/promo/",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-26"
    },
    "xe|ready30|£30$30": {
     "code": "READY30",
@@ -13385,7 +13392,7 @@
     "kind": "official",
     "url": "https://www.xe.com/en-gb/promo/",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-26"
    },
    "taptap send|finder10|£10": {
     "code": "FINDER10",
@@ -13400,10 +13407,10 @@
     "kind": "deal site",
     "url": "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-25"
+    "last_seen": "2026-12-26"
    }
   },
-  "last_check": 1798218370,
+  "last_check": 1798261480,
   "seeded": true,
   "seed_count": 8
  }
