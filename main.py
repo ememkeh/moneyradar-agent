@@ -39,6 +39,8 @@ import feedback
 import link_check
 import eligibility
 import remit_promos
+import grok_feed
+import filters
 import telegram_alert
 from telegram_alert import send_alert, send_summary, send_text
 import ai_verify
@@ -362,7 +364,10 @@ def run_scan():
             print(f"[telegram] scanner failed, skipping this run: {e}")
     print(f"Fetched {len(telegram_posts)} posts from Telegram channels.")
 
-    all_posts = reddit_posts + x_posts + telegram_posts
+    # offers Grok found on X (read free from its finds file, full sweeps only)
+    grok_posts = grok_feed.scan() if full_sweep and getattr(config, "GROK_FEED_ENABLED", True) else []
+
+    all_posts = reddit_posts + x_posts + telegram_posts + grok_posts
     new_alerts = 0
 
     # ── UK/US remittance transfer promos, read from the apps' own pages ──
@@ -410,6 +415,9 @@ def run_scan():
                 continue  # already handled
             seen_ids.add(post["id"])  # mark as seen regardless of pass/fail — don't re-evaluate it next run
             result = evaluate_post(post["title"], post["body"])
+            if post.get("grok") and not filters.has_excluded_keyword(post["body"]):   # picked by our own rules: straight to the AI check
+                result = {**result, "passes": True, "tier_hint": result.get("tier_hint") or "cash",
+                          "matched_amount": result.get("matched_amount")}
             if not result["passes"]:
                 continue  # silently skip — no need to log every non-match
 

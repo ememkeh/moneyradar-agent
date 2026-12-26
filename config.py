@@ -269,6 +269,9 @@ X_MAX_PAGES = 3
 # + your watched accounts are checked (cheap, few searches). Every ~2 hours:
 # the full keyword sweep (all languages + Telegram channels) runs as before.
 # Every post still goes through the same filters, AI check and dedupe.
+# Offers Grok finds on X once a day (grok_feed.py). False = ignore them.
+GROK_FEED_ENABLED = True
+
 FULL_SWEEP_EVERY_MINUTES = 120
 
 # Official accounts to watch in the fast lane. Use the exact X handle (no @).

@@ -44,6 +44,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TWITTERAPI_IO_KEY: ${{ secrets.TWITTERAPI_IO_KEY }}
           BLIPBIRD_KEY: ${{ secrets.BLIPBIRD_KEY }}
+          GROK_FINDS_TOKEN: ${{ secrets.GROK_FINDS_TOKEN || github.token }}
           FORCE_FULL: ${{ inputs.full_sweep }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python main.py

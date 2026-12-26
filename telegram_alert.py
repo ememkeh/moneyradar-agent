@@ -45,6 +45,8 @@ def _source_line(post):
 
     if post.get("fast"):
         line = "FAST LANE (caught early) · " + line
+    if post.get("grok"):
+        line += " · found by Grok"
     lang_label = LANG_LABELS.get(post.get("lang"))
     if lang_label:
         line += f" · {lang_label}"

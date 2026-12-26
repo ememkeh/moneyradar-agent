@@ -47,6 +47,7 @@ class World:
         self.tweets, self.ai, self.main_x, self.blip, self.tg = [], "ok", "ok", "ok", "ok"
         self.sent, self.verdicts, self.same = [], {}, False
         self.ai_calls = self.blip_calls = 0
+        self.grok = ""
 
     def x(self, params, ok):
         if ok == "busy":
@@ -58,6 +59,8 @@ class World:
         return Resp(data={"tweets": self.tweets if hit else [], "has_next_page": False})
 
     def get(self, url, headers=None, params=None, **kw):
+        if "grok-finds" in url:
+            return Resp(200, text=self.grok) if self.grok else Resp(404)
         if "twittrapi" in url:
             return self.x(params, "ok" if " lang:" not in params["query"] and self.main_x == "busy_kw" else
                           {"busy_kw": "busy"}.get(self.main_x, self.main_x))
@@ -81,6 +84,8 @@ class World:
         if self.ai == "overloaded":
             return Resp(529, text="overloaded")
         content, system = json["messages"][0]["content"], json["system"]
+        if isinstance(system, list):          # sent as cacheable blocks, like the real API
+            system = " ".join(b["text"] for b in system)
         if "ONE alert" in system:
             out = {"same": self.same, "reason": "test"}
             self.compared = content
@@ -96,7 +101,7 @@ class World:
             else:
                 out = one(content)
         import json as j
-        return Resp(data={"content": [{"text": j.dumps(out)}], "usage": {"input_tokens": 10, "output_tokens": 5}})
+        return Resp(data={"content": [{"type": "text", "text": j.dumps(out)}], "usage": {"input_tokens": 10, "output_tokens": 5}})
 
 
 def offer(name, **kw):
@@ -306,6 +311,35 @@ class ScanTests(unittest.TestCase):
         text = feedback._stats_text(fb)
         self.assertIn("X account searches: working", text)
         self.assertIn("X keyword searches:", text)
+
+
+
+class _Base(unittest.TestCase):
+    setUp, tearDown, scan, alerts = ScanTests.setUp, ScanTests.tearDown, ScanTests.scan, ScanTests.alerts
+
+
+class GrokFeedTests(_Base):
+    """Offers from Grok's finds file go through the same checks as any other post."""
+    LINE = ("run: 2026-12-26\nMINT | Eggs | Ethereum | x | free | unknown | https://opensea.io/collection/e | https://x.com/a/status/2136872500495868228 | now\n"
+            "MONEY | Payzo | Nigeria | $10 for signing up, code AB1 | free | Dec 31 | https://payzo.com/r | https://x.com/bee/status/2136900567620272519 | 8 PM\n"
+            "MONEY | Broken | no link at all\n")
+
+    def test_grok_offer_alerts_once(self):
+        self.w.grok, self.w.verdicts = self.LINE, {"Payzo": offer("Payzo")}
+        self.scan()
+        self.assertEqual(len(self.alerts()), 1)
+        self.assertIn("found by Grok", self.alerts()[0])
+        self.scan(minutes=150)
+        self.assertEqual(len(self.alerts()), 1)
+
+    def test_grok_offer_still_needs_the_ai_check(self):
+        self.w.grok = self.LINE
+        self.scan()
+        self.assertEqual(self.alerts(), [])
+
+    def test_grok_folder_closed_changes_nothing(self):
+        self.scan()
+        self.assertEqual(self.alerts(), [])
 
 
 if __name__ == "__main__":
