@@ -323,8 +323,10 @@ def run_scan():
                + f" — scanning the last ~{gap_hours:.0f}h of posts")
         print(msg)
         # once per gap: during an outage every run is a catch-up run, and this
-        # used to message you every 30 minutes
-        if forced or now_ts - fb["health"].get("catchup_msg", 0) >= 6 * 3600:
+        # used to message you every 30 minutes. A gap left only by unanswered
+        # keyword searches isn't announced, the daily warning covers that.
+        kw_gap_only = bool(last_full) and now_ts - last_full < 3.5 * 3600
+        if forced or (not kw_gap_only and now_ts - fb["health"].get("catchup_msg", 0) >= 6 * 3600):
             fb["health"]["catchup_msg"] = now_ts
             send_text(msg)
 

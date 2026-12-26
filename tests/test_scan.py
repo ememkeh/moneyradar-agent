@@ -242,6 +242,14 @@ class ScanTests(unittest.TestCase):
             self.scan(30)
         self.assertEqual(sum("catch-up" in m for m in self.w.sent), 1)
 
+    def test_failed_keyword_searches_alone_dont_announce_catchups(self):
+        self.scan()
+        self.w.main_x, self.w.blip = "busy_kw", "nocredit"
+        for _ in range(12):                      # a day of full scans, accounts still fine
+            self.scan(120)
+        self.assertEqual(sum("catch-up" in m for m in self.w.sent), 0)
+        self.assertLessEqual(sum("missing most X keyword searches" in m for m in self.w.sent), 2)
+
     def test_offer_closed_to_nigeria_goes_to_digest(self):
         self.w.tweets = [tweet(1, "Acme wallet referral bonus: sign up, get $10 USDT"),
                          tweet(2, "Ria referral bonus promo code: £20 off, crypto wallet too", "ria")]
