@@ -3072,10 +3072,10 @@
   },
   "2026-12-26": {
    "alerts": 0,
-   "scanned": 188,
-   "runs": 12,
+   "scanned": 200,
+   "runs": 13,
    "ai": 0.0,
-   "tweets": 34
+   "tweets": 46
   }
  },
  "history": [
@@ -13410,7 +13410,7 @@
     "last_seen": "2026-12-26"
    }
   },
-  "last_check": 1798261480,
+  "last_check": 1798282827,
   "seeded": true,
   "seed_count": 8
  }
