@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.319048
+  "2026-12": 3.319676
  },
  "stats": {
   "2026-11-26": {
@@ -3078,11 +3078,11 @@
    "tweets": 253
   },
   "2026-12-27": {
-   "alerts": 0,
-   "scanned": 100,
-   "runs": 12,
-   "ai": 0.003055,
-   "tweets": 15
+   "alerts": 1,
+   "scanned": 126,
+   "runs": 13,
+   "ai": 0.003684,
+   "tweets": 16
   }
  },
  "history": [
@@ -11689,13 +11689,13 @@
    },
    "https://lemfi.com/en-us/promotions": {
     "checked": "2026-12-27",
-    "hash": "42cb8e54be5f5de4",
-    "status": "ok (0 offer(s))"
+    "hash": "c45826fadc73de4e",
+    "status": "ok (1 offer(s))"
    },
    "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
     "checked": "2026-12-27",
     "hash": "5e9bcb73e8c43260",
-    "status": "ok (0 offer(s))"
+    "status": "ok (no change)"
    },
    "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes": {
     "checked": "2026-12-27",
@@ -11823,9 +11823,24 @@
     "url": "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes",
     "first_seen": "2026-12-23",
     "last_seen": "2026-12-27"
+   },
+   "lemfi|1|1 cashback on first transfer to": {
+    "code": "",
+    "offer": "1% cashback on first transfer to Cameroon",
+    "value": "1%",
+    "who": "US senders, first transfer to Cameroon",
+    "minimum": "",
+    "ends": "Dec 31, 2026",
+    "how": "Applies automatically to first Cameroon transfer; see terms",
+    "app": "LemFi",
+    "region": "US",
+    "kind": "official",
+    "url": "https://lemfi.com/en-us/promotions",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27"
    }
   },
-  "last_check": 1798347860,
+  "last_check": 1798369461,
   "seeded": true,
   "seed_count": 8
  },
@@ -11836,12 +11851,12 @@
   "ai": "working",
   "accounts": "working",
   "keywords": "0 of 34 answered in the last full scan",
-  "kw_fail_streak": 6
+  "kw_fail_streak": 7
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.003467,
+  "month_usd": 0.004096,
   "day": "2026-12-27",
-  "day_usd": 0.003055
+  "day_usd": 0.003684
  }
 }
