@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.319676
+  "2026-12": 3.320086
  },
  "stats": {
   "2026-11-26": {
@@ -3079,9 +3079,9 @@
   },
   "2026-12-27": {
    "alerts": 1,
-   "scanned": 208,
-   "runs": 28,
-   "ai": 0.003684,
+   "scanned": 232,
+   "runs": 29,
+   "ai": 0.004094,
    "tweets": 27
   }
  },
@@ -9594,7 +9594,7 @@
      "http://superteam.fun/earn/r/ZUFXQ65"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136368570418491634": {
@@ -9624,7 +9624,7 @@
      "https://www.binance.com/zh-CN/activity/referral/bind-ref"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136369711197663295": {
@@ -9645,7 +9645,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136375158193668427": {
@@ -9666,7 +9666,7 @@
     "lang": "ko",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136401567662186786": {
@@ -9687,7 +9687,7 @@
     "lang": null,
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136401537161437261": {
@@ -9715,7 +9715,7 @@
      "https://docs.google.com/forms/d/e/1FAIpQLSf1W16rSBB3R3LW-C21MLs9RsVqMVcDqCoFmqIaXfnewN9dtw/viewform"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136388123688943621": {
@@ -9739,7 +9739,7 @@
      "https://app.xox.exchange/en/referral/SUD7O5"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136402623859212745": {
@@ -9762,7 +9762,7 @@
      "http://stepsole.net"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136399127197942239": {
@@ -9785,7 +9785,7 @@
      "https://www.bitunix.com/activity/basic/leverage?vipCode=9gf8"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136389119081107672": {
@@ -9808,7 +9808,7 @@
      "https://bingx.pro/activity/Christmas2026?ch=bingx_partner&ref=BRYSON"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136404383076430330": {
@@ -9831,7 +9831,7 @@
      "https://amahub.ama.one/airdrop?ref=SAM5QAQG"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136412444474180089": {
@@ -9854,7 +9854,7 @@
      "https://x.com/GreyCircc/status/2136066933942374877"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136412338869895336": {
@@ -9877,7 +9877,7 @@
      "https://x.com/GreyCircc/status/2136066933942374877"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136412300479541652": {
@@ -9900,7 +9900,7 @@
      "https://x.com/GreyCircc/status/2136066933942374877"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136412328342294723": {
@@ -10588,10 +10588,32 @@
    },
    "in_digest": true,
    "rescued": false
+  },
+  "x_2137220681003942252": {
+   "date": "2026-12-27",
+   "summary": "Backpack: new users get 20 GoPro (GPRO) shares after registering, net deposit of at least 500 USDT a",
+   "reason": "Requires the user to deposit and trade at least 500 USDT of their own money, and the reward is a share distribution with unclear eligibility",
+   "project": "",
+   "tier": "cash",
+   "amount": "$500.00",
+   "post": {
+    "id": "x_2137220681003942252",
+    "title": "Backpack: new users get 20 GoPro (GPRO) shares after registering, net deposit of at least 500 USDT a",
+    "body": "Backpack: new users get 20 GoPro (GPRO) shares after registering, net deposit of at least 500 USDT and trading volume of at least 500 USDT\nWho can join: unknown\nCost / requirement: deposit and trade at least 500 USDT\nDeadline: Dec 25 20:00 to Jan 8 20:00, timezone unknown\n\n(summary of an X post, written by a research bot)",
+    "url": "https://x.com/fangxiaoguo/status/2137220681003942252",
+    "permalink": "https://x.com/fangxiaoguo/status/2137220681003942252",
+    "author": "fangxiaoguo",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": true,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-12-26",
+ "digest_sent": "2026-12-27",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
@@ -11851,12 +11873,12 @@
   "ai": "working",
   "accounts": "working",
   "keywords": "0 of 34 answered in the last full scan",
-  "kw_fail_streak": 10
+  "kw_fail_streak": 11
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.004096,
+  "month_usd": 0.004506,
   "day": "2026-12-27",
-  "day_usd": 0.003684
+  "day_usd": 0.004094
  }
 }
