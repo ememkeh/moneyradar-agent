@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.317671
+  "2026-12": 3.318092
  },
  "stats": {
   "2026-11-26": {
@@ -3079,9 +3079,9 @@
   },
   "2026-12-27": {
    "alerts": 0,
-   "scanned": 37,
-   "runs": 4,
-   "ai": 0.001678,
+   "scanned": 66,
+   "runs": 5,
+   "ai": 0.002099,
    "tweets": 9
   }
  },
@@ -11836,12 +11836,12 @@
   "ai": "working",
   "accounts": "working",
   "keywords": "0 of 34 answered in the last full scan",
-  "kw_fail_streak": 4
+  "kw_fail_streak": 5
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.00209,
+  "month_usd": 0.002511,
   "day": "2026-12-27",
-  "day_usd": 0.001678
+  "day_usd": 0.002099
  }
 }
