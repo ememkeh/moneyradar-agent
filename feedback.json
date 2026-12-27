@@ -3079,8 +3079,8 @@
   },
   "2026-12-27": {
    "alerts": 1,
-   "scanned": 131,
-   "runs": 16,
+   "scanned": 156,
+   "runs": 17,
    "ai": 0.003684,
    "tweets": 21
   }
@@ -11851,7 +11851,7 @@
   "ai": "working",
   "accounts": "working",
   "keywords": "0 of 34 answered in the last full scan",
-  "kw_fail_streak": 7
+  "kw_fail_streak": 8
  },
  "ai_budget": {
   "month": "2026-12",
