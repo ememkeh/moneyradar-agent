@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.321233
+  "2026-12": 3.322
  },
  "stats": {
   "2026-11-26": {
@@ -3086,10 +3086,10 @@
   },
   "2026-12-28": {
    "alerts": 0,
-   "scanned": 195,
-   "runs": 24,
-   "ai": 0.001148,
-   "tweets": 38
+   "scanned": 222,
+   "runs": 25,
+   "ai": 0.001915,
+   "tweets": 40
   }
  },
  "history": [
@@ -9594,8 +9594,8 @@
    },
    "https://lemfi.com/en-us/promotions": {
     "checked": "2026-12-28",
-    "hash": "c45826fadc73de4e",
-    "status": "ok (1 offer(s))"
+    "hash": "42cb8e54be5f5de4",
+    "status": "ok (0 offer(s))"
    },
    "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
     "checked": "2026-12-28",
@@ -9745,7 +9745,7 @@
     "last_seen": "2026-12-28"
    }
   },
-  "last_check": 1798455863,
+  "last_check": 1798477453,
   "seeded": true,
   "seed_count": 8
  },
@@ -9756,12 +9756,12 @@
   "ai": "working",
   "accounts": "working",
   "keywords": "0 of 34 answered in the last full scan",
-  "kw_fail_streak": 18
+  "kw_fail_streak": 19
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.005653,
+  "month_usd": 0.00642,
   "day": "2026-12-28",
-  "day_usd": 0.001148
+  "day_usd": 0.001915
  }
 }
