@@ -1,20 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2127070078743220255": {
-   "author": "initialcontact",
-   "source": "x",
-   "project": "polymarket",
-   "summary": "[US/EU only] Download Polymarket app, use code INITIAL for $25 bonus.",
-   "date": "2026-11-29"
-  },
-  "x_2127062855753285883": {
-   "author": "jojeangsaing",
-   "source": "x",
-   "project": "telegramresourcechannel",
-   "summary": "Share referral link; earn 0.3 USDT per friend who joins & stays 1 day; withdraw at 1 USDT to wallet.",
-   "date": "2026-11-29"
-  },
   "x_2127094740063519119": {
    "author": "primywallet",
    "source": "x",
@@ -2803,6 +2789,20 @@
    "project": "okx",
    "summary": "OKX Year Prediction King: spend XP (no real money) to predict; top 5,000 share 100k USDT pool.",
    "date": "2026-12-25"
+  },
+  "x_2137547026938413212": {
+   "author": "ammar_jatoi",
+   "source": "x",
+   "project": "blofin",
+   "summary": "[Nigeria] BloFin: new users get 1 month VIP1 free (30 spots) and up to $1,600 futures bonus via deposit and trading.",
+   "date": "2026-12-28"
+  },
+  "x_2137312234481361225": {
+   "author": "FansTribeHQ",
+   "source": "x",
+   "project": "sendwave",
+   "summary": "Sendwave: promo code FansTribe gives $10 credit on a first-time transfer of at least $10.",
+   "date": "2026-12-28"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.322508
+  "2026-12": 3.323408
  },
  "stats": {
   "2026-11-26": {
@@ -3085,10 +3085,10 @@
    "tweets": 29
   },
   "2026-12-28": {
-   "alerts": 0,
-   "scanned": 229,
-   "runs": 28,
-   "ai": 0.002423,
+   "alerts": 2,
+   "scanned": 256,
+   "runs": 29,
+   "ai": 0.003323,
    "tweets": 47
   }
  },
@@ -3264,7 +3264,7 @@
   },
   "blofin.com": {
    "created": "2019-08-02",
-   "checked": "2026-11-27"
+   "checked": "2026-12-28"
   },
   "dgrid.ai": {
    "created": "2025-07-02",
@@ -6840,6 +6840,18 @@
    "down": 0,
    "alerts": 1,
    "last": "2026-12-25"
+  },
+  "ammar_jatoi": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-28"
+  },
+  "fanstribehq": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-28"
   }
  },
  "watched": [],
@@ -7159,7 +7171,7 @@
      "https://www.cinenote.de"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136356275659407780": {
@@ -7180,7 +7192,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136356448263344613": {
@@ -7203,7 +7215,7 @@
      "https://looty.fi/claim-username"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136349136366756240": {
@@ -7226,7 +7238,7 @@
      "https://rgbstone.com/#multi-chain"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136345777106739440": {
@@ -7250,7 +7262,7 @@
      "http://Four.meme"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136344826568425601": {
@@ -7273,7 +7285,7 @@
      "https://visionmakers.io/vm-ai-hub"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136329639949742378": {
@@ -7296,7 +7308,7 @@
      "https://badgerbtc.com/claim/?ref=1761C10E"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136321141388275874": {
@@ -7319,7 +7331,7 @@
      "https://mykin.id/@sanfeng"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136326953028428236": {
@@ -7340,7 +7352,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136376788716536083": {
@@ -7364,7 +7376,7 @@
      "https://www.million.com/en-ww/n/active/landing/26"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136368259851301028": {
@@ -7387,7 +7399,7 @@
      "https://airdrop.syqora.app/register?ref=bwhFYgCj7vGX"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136382175867998329": {
@@ -7410,7 +7422,7 @@
      "https://app-variationals.xyz"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136387222873985165": {
@@ -7433,7 +7445,7 @@
      "https://x.com/0xduyan/status/2136031731040014753"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136380335218987354": {
@@ -7454,7 +7466,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false
   },
   "x_2136379396738982334": {
@@ -8514,13 +8526,13 @@
      "https://www.kucoin.com/campaigns/New_Year_With_KuKu?utm_source=New_Year_With_KuKu&utm_medium=Social&utm_campaign=New_Year_With_KuKu"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-12-27",
+ "digest_sent": "2026-12-28",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
@@ -9780,12 +9792,12 @@
   "ai": "working",
   "accounts": "working",
   "keywords": "0 of 34 answered in the last full scan",
-  "kw_fail_streak": 19
+  "kw_fail_streak": 20
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.006928,
+  "month_usd": 0.007828,
   "day": "2026-12-28",
-  "day_usd": 0.002423
+  "day_usd": 0.003323
  }
 }
