@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.320859
+  "2026-12": 3.321233
  },
  "stats": {
   "2026-11-26": {
@@ -3086,10 +3086,10 @@
   },
   "2026-12-28": {
    "alerts": 0,
-   "scanned": 94,
-   "runs": 12,
-   "ai": 0.000773,
-   "tweets": 16
+   "scanned": 122,
+   "runs": 13,
+   "ai": 0.001148,
+   "tweets": 17
   }
  },
  "history": [
@@ -9594,7 +9594,7 @@
    },
    "https://lemfi.com/en-us/promotions": {
     "checked": "2026-12-28",
-    "hash": "42cb8e54be5f5de4",
+    "hash": "c45826fadc73de4e",
     "status": "ok (1 offer(s))"
    },
    "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
@@ -9736,7 +9736,7 @@
     "who": "US senders, first transfer to Cameroon",
     "minimum": "",
     "ends": "Dec 31, 2026",
-    "how": "Applied on first transfer to Cameroon via the app",
+    "how": "Applied via promotion terms; see T&Cs",
     "app": "LemFi",
     "region": "US",
     "kind": "official",
@@ -9745,7 +9745,7 @@
     "last_seen": "2026-12-28"
    }
   },
-  "last_check": 1798434248,
+  "last_check": 1798455863,
   "seeded": true,
   "seed_count": 8
  },
@@ -9756,12 +9756,12 @@
   "ai": "working",
   "accounts": "working",
   "keywords": "0 of 34 answered in the last full scan",
-  "kw_fail_streak": 15
+  "kw_fail_streak": 16
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.005279,
+  "month_usd": 0.005653,
   "day": "2026-12-28",
-  "day_usd": 0.000773
+  "day_usd": 0.001148
  }
 }
