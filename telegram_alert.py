@@ -14,8 +14,11 @@ Alert layout:
   🔗 link
 """
 import os
+import re
 import time
 import requests
+
+import filters
 
 TELEGRAM_API_URL = "https://api.telegram.org/bot{token}/sendMessage"
 
@@ -51,6 +54,24 @@ def _source_line(post):
     if lang_label:
         line += f" · {lang_label}"
     return line
+
+
+_ANY_NUMBER = re.compile(filters._NUM, re.I)
+
+
+def amount_agrees(amount, summary):
+    """The amount comes from the keyword filter: the biggest number anywhere in the
+    post, often a prize pool, a trading volume or the price of a raffle prize. It's
+    only shown as the reward when the AI's summary names the same number."""
+    def numbers(text):
+        found = set()
+        for m in _ANY_NUMBER.finditer(text or ""):
+            try:
+                found.add(filters._to_number(m.group(1)))
+            except ValueError:
+                pass
+        return found
+    return bool(numbers(str(amount)) & numbers(summary))
 
 
 def _post_link(post):
@@ -121,10 +142,11 @@ def send_alert(post, matched_amount, reply_markup=None):
     # prize pool or a trading requirement ("trade 500 USDT"), not your reward.
     # (transfer promos skip it: the biggest number there is often the minimum
     #  send, not the discount — the summary states the discount)
-    if matched_amount and post.get("tier", "cash") == "cash" and not post.get("remit"):
+    summary = (post.get("summary_en") or "").strip()
+    if (matched_amount and post.get("tier", "cash") == "cash" and not post.get("remit")
+            and (not summary or amount_agrees(matched_amount, summary))):
         lines.append(f"Reward: {matched_amount}")
 
-    summary = (post.get("summary_en") or "").strip()
     if summary:
         lines.append("")
         lines.append(f"Summary: {summary}")

@@ -16,9 +16,13 @@ kept separate from seen_posts.json so mutes and examples never get trimmed.
 """
 import json
 import os
+import re
 from datetime import date
+from difflib import SequenceMatcher
 
 import requests
+
+from telegram_alert import amount_agrees
 
 FEEDBACK_FILE = "feedback.json"
 TG_API = "https://api.telegram.org/bot{token}/{method}"
@@ -147,13 +151,13 @@ def add_near_miss(data, key, post, verdict, matched_amount):
     }
 
 
-def digest_items(data):
+def digest_items(data, limit=DIGEST_MAX_ITEMS):
     """Near-misses not yet shown in a digest: real offers that were hidden as not
     open to Nigeria first, then the rest, newest first."""
     items = [(k, v) for k, v in data["near_misses"].items()
              if not v.get("in_digest") and not v.get("rescued")][::-1]
     items.sort(key=lambda kv: 0 if kv[1].get("hidden") else 1)
-    return items[:DIGEST_MAX_ITEMS]
+    return items[:limit]
 
 
 # ── POSTS WAITING FOR THE AI CHECK ──
@@ -178,31 +182,58 @@ def take_held(data, max_posts=200, max_hours=48):
     return items
 
 
+DIGEST_MAX_LEN = 4000    # Telegram takes 4096 at most, counting most emojis as two
+
+
+def _len(text):
+    return len(text.encode("utf-16-le")) // 2
+
+
+def _same_offer(a, b):
+    """Two near-misses about one campaign (often one post copied by many accounts):
+    same project, same numbers, nearly the same words."""
+    x, y = (a.get("summary") or "").lower(), (b.get("summary") or "").lower()
+    if a.get("project") != b.get("project") or re.findall(r"\d+", x) != re.findall(r"\d+", y):
+        return False
+    return x == y or SequenceMatcher(None, x, y).ratio() >= 0.85
+
+
 def build_digest(data):
-    """Returns (text, reply_markup) or (None, None) if there's nothing to show."""
-    items = digest_items(data)
-    if not items:
-        return None, None
-    lines = [f"NEAR-MISS DIGEST — {len(items)} post(s) the AI almost rejected",
-             "Tap \"Rescue\" + the number to get that post as a full alert. "
-             "Rescuing also teaches the AI you wanted it.", ""]
-    buttons_row, keyboard = [], []
-    for n, (k, v) in enumerate(items, 1):
+    """Returns (text, reply_markup) or (None, None) if there's nothing to show.
+    Each campaign is listed once, and only offers that fit in the message whole:
+    the rest stay for the next digest."""
+    waiting = digest_items(data, limit=None)
+    shown, blocks, buttons_row, keyboard = [], [], [], []
+    room = DIGEST_MAX_LEN - 260          # what the heading below takes, at most
+    for k, v in waiting:
+        if any(_same_offer(v, s) for s in shown):
+            continue                     # a copy, marked as shown below
+        n = len(shown) + 1
         link = (v["post"].get("permalink") or v["post"].get("url") or "")
-        amount = f" · {v['amount']}" if v.get("amount") else ""
-        lines.append(f"{n}. {v['summary'] or '(no summary)'}{amount}")
-        lines.append(f"   Rejected because: {v['reason'] or 'unclear'}")
-        if link:
-            lines.append(f"   Link: {link}")
-        lines.append("")
-        v["in_digest"] = True
+        amount = f" · {v['amount']}" if v.get("amount") and amount_agrees(v["amount"], v["summary"]) else ""
+        block = (f"{n}. {v['summary'] or '(no summary)'}{amount}\n"
+                 f"   Turned down because: {v['reason'] or 'unclear'}\n"
+                 + (f"   Link: {link}\n" if link else ""))
+        if _len(block) + 1 > room or n > DIGEST_MAX_ITEMS:
+            break
+        room -= _len(block) + 1
+        shown.append(v)
+        blocks.append(block)
         buttons_row.append({"text": f"Rescue {n}", "callback_data": f"fb|rescue|{k}"[:64]})
         if len(buttons_row) == 3:
             keyboard.append(buttons_row)
             buttons_row = []
+    if not shown:
+        return None, None
     if buttons_row:
         keyboard.append(buttons_row)
-    return "\n".join(lines)[:4000], {"inline_keyboard": keyboard}
+    for _, v in waiting:
+        if any(v is s or _same_offer(v, s) for s in shown):
+            v["in_digest"] = True
+    head = (f"NEAR-MISS DIGEST — {len(shown)} post(s) the AI turned down but wasn't sure about\n"
+            "Tap \"Rescue\" + the number to get that post as a full alert. "
+            "Rescuing also teaches the AI you wanted it.\n\n")
+    return head + "\n".join(blocks), {"inline_keyboard": keyboard}
 
 
 def remember_alert(data, key, post, project, summary):

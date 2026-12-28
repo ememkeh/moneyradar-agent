@@ -9,8 +9,9 @@ What it does each run:
    (rejects betting/gambling/gift-card/scam content regardless)
 3. Skips posts already alerted on (dedupe via seen_posts.json). Posts the AI couldn't
    check (credits empty, outage) wait in feedback.json and are checked next run
-4. Skips a second alert from the same X author on the same day (X only — exchange
-   Telegram channels often post several real campaigns a day)
+4. Skips a second alert from the same X author on the same day (X only, and not for
+   the exchanges' own accounts: like their Telegram channels, they often post
+   several real campaigns a day)
 5. Runs a Claude Haiku check that confirms the post is real and live, picks the tier
    (💰 cash / 🪂 airdrop / 🎯 points) and writes a one-line English summary
 6. Sends a Telegram alert for each new qualifying post
@@ -30,6 +31,7 @@ import config
 # same project always alerts. (Set PROJECT_DEDUPE_DAYS in config.py)
 PROJECT_DEDUPE_DAYS = getattr(config, "PROJECT_DEDUPE_DAYS", 30)
 MAX_COMPARED = 15   # earlier alerts shown to the AI when it looks for a repeat
+OFFICIAL = {a.lower() for a in getattr(config, "X_OFFICIAL_ACCOUNTS", [])}   # the exchanges' own X accounts
 from x_scanner import scan_x
 import x_scanner
 from telegram_scanner import scan_telegram_channels
@@ -426,14 +428,16 @@ def run_scan():
         # author's genuine offer later the same day.
         author = post.get("author")
         author_key = None
-        # (watched accounts are exempt: a 2nd, different offer from them the same
-        #  day still comes through — repeats are caught by the campaign check)
+        # (watched accounts and the exchanges' own accounts are exempt: a 2nd,
+        #  different offer from them the same day still comes through — repeats
+        #  are caught by the campaign check)
         if author and post.get("source") != "telegram" and not post.get("watched"):
             if feedback.is_bad_author(fb, author):
                 print(f"👎 SKIPPED (author you downvoted 2+ times, no AI used): @{author}")
                 continue
-            author_key = f"authorday_{author}_{today_str}"
-            if author_key in seen_ids:
+            if author.lower() not in OFFICIAL:
+                author_key = f"authorday_{author}_{today_str}"
+            if author_key and author_key in seen_ids:
                 print(f"⏭️  SKIPPED (already alerted this author today): {post['title'][:60]}")
                 continue
 

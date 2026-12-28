@@ -342,5 +342,82 @@ class GrokFeedTests(_Base):
         self.assertEqual(self.alerts(), [])
 
 
+class AlertTextTests(_Base):
+    """The Reward line, the evening digest and the exchanges' own accounts (Dec 28 repair)."""
+
+    def test_reward_line_only_shows_an_amount_the_summary_names(self):
+        self.w.tweets = [tweet(1, "Acme wallet referral bonus: sign up, get $10 USDT. $27,000 watch in the raffle")]
+        self.w.verdicts = {"Acme": offer("Acme")}                       # summary says $10
+        self.scan()
+        self.assertEqual(len(self.alerts()), 1)
+        self.assertNotIn("Reward:", self.alerts()[0])
+        self.assertIn("get $10 bonus", self.alerts()[0])
+
+    def test_reward_line_stays_when_the_summary_agrees(self):
+        for amount, summary in (("$1,600.00", "BloFin: up to $1,600 futures bonus."), ("₦1,000", "OgaPay: ₦1,000 bonus"),
+                                ("$2,000,000.00", "Acme: share of $2M"), ("5,000 sats", "Breez: 5k sats each"),
+                                ("16.5 TRX", "16.5 TRX for new users"), ("£20.00", "[UK] Ria: £20 off")):
+            self.assertTrue(telegram_alert.amount_agrees(amount, summary), summary)
+        for amount, summary in (("$25,000,000,000.00", "BloFin: $25-$1,000 futures bonus."), ("$250,000.00", "Coinbase: up to 155 USDC"),
+                                ("$8.00", "Binance: 1.88 USDC welcome bonus")):
+            self.assertFalse(telegram_alert.amount_agrees(amount, summary), summary)
+
+    def _near(self, fb, n, summary, project="", why="x" * 140):
+        post = {"id": f"x_{n}", "title": summary, "body": summary, "url": f"https://x.com/someone/status/{n}0000000000000000"}
+        feedback.add_near_miss(fb, post["id"], post, {"summary_en": summary, "reason": why, "project": project}, "$10.00")
+
+    def test_digest_is_never_cut_off(self):
+        fb = feedback.load()
+        for n in range(15):
+            self._near(fb, n, f"\U0001f384 Offer number {n} " + "abcdefghi "[n % 9:] * 17)
+        seen, rounds = [], 0
+        while True:
+            text, markup = feedback.build_digest(fb)
+            if not text:
+                break
+            rounds += 1
+            self.assertLessEqual(len(text.encode("utf-16-le")) // 2, 4000)      # how Telegram counts
+            buttons = [b["callback_data"].split("|")[2] for row in markup["inline_keyboard"] for b in row]
+            for key in buttons:                                                # every button's offer is in the message
+                self.assertIn(fb["near_misses"][key]["post"]["url"], text)
+            self.assertIn(f"{len(buttons)} post(s)", text)
+            seen += buttons
+        self.assertEqual(len(seen), 15)
+        self.assertEqual(len(set(seen)), 15)
+        self.assertEqual(rounds, 2)
+
+    def test_digest_shows_one_campaign_once(self):
+        fb = feedback.load()
+        for n in range(9):
+            self._near(fb, n, "Grey Circ airdrop claimed live on Ink but no details on tasks or rewards.", "greycirc")
+        self._near(fb, 20, "Zulti: $10 referral bonus, $37 minimum withdrawal to Solana.", "zulti")
+        self._near(fb, 21, "Bitunix: up to 400 USDT futures bonus on deposit.", "bitunix")
+        self._near(fb, 22, "Bitunix: refer a friend, both get 5 USDT in cash.", "bitunix")
+        text, markup = feedback.build_digest(fb)
+        self.assertEqual(text.count("Grey Circ"), 1)
+        self.assertEqual(text.count("Bitunix"), 2)
+        self.assertEqual(sum(len(r) for r in markup["inline_keyboard"]), 4)
+        self.assertEqual(feedback.build_digest(fb), (None, None))               # the copies don't come back tomorrow
+
+    def test_second_offer_from_an_exchange_the_same_day_comes_through(self):
+        self.w.tweets = [tweet(1, "Acme card: new users get $10 USDT cashback", "binance"),
+                         tweet(2, "Zebra earn: first deposit bonus of 25 USDT for all", "binance"),
+                         tweet(3, "Quick wallet: sign up bonus 10 USDT", "somekol"),
+                         tweet(4, "Lemon exchange: invite friends, 7 USDT each", "somekol")]
+        self.w.verdicts = {k: offer(k) for k in ("Acme", "Zebra", "Quick", "Lemon")}
+        self.scan()
+        self.assertEqual(len(self.alerts()), 3)                                 # both exchange offers, one from the KOL
+        self.assertTrue(any("Acme" in m for m in self.alerts()) and any("Zebra" in m for m in self.alerts()))
+
+    def test_downvoted_exchange_account_is_still_skipped(self):
+        fb = feedback.load()
+        fb["bad_authors"]["binance"] = feedback.BAD_AUTHOR_THRESHOLD
+        feedback.save(fb)
+        self.w.tweets = [tweet(1, "Acme card: new users get $10 USDT cashback", "binance")]
+        self.w.verdicts = {"Acme": offer("Acme")}
+        self.scan()
+        self.assertEqual(self.alerts(), [])
+
+
 if __name__ == "__main__":
     unittest.main()
