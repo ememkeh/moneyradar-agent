@@ -1,20 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2127245608084033687": {
-   "author": "MS_Capitall",
-   "source": "x",
-   "project": "bingx",
-   "summary": "BingX Card: deposit ≥10 USDT ($100 voucher), trade futures ≥10 USDT ($100 voucher), spend card to earn tokens. Ends Nov 30.",
-   "date": "2026-11-30"
-  },
-  "x_2127211411969540135": {
-   "author": "Basekx_cn",
-   "source": "x",
-   "project": "unnamed",
-   "summary": "Sign in daily (10k USDT perpetual trade), earn up to 24 USDT; refer friends, earn 5 USDT each.",
-   "date": "2026-11-30"
-  },
   "x_2127222338919797197": {
    "author": "Mark87390491",
    "source": "x",
@@ -2803,6 +2789,20 @@
    "project": "numen",
    "summary": "Numen Light holders: sign in with X, connect wallet, mint a Light Card with testnet ETH before Dec 31 (Wave I).",
    "date": "2026-12-29"
+  },
+  "x_2137904970498470244": {
+   "author": "kulalalaila",
+   "source": "x",
+   "project": "okx",
+   "summary": "Multiple zero-cost OKX, Binance, Bitget and Gate campaigns live until Dec 31 to mid-January, e.g. Bitget AI task pays 5U voucher plus 5U stock, OKX bracket guess minimum 5U.",
+   "date": "2026-12-29"
+  },
+  "x_2137903530929508793": {
+   "author": "Sk_Official04",
+   "source": "x",
+   "project": "gcsa",
+   "summary": "GCSA x Airdrop Inspector: 1,500 USDT pool for 500 winners; join Telegram, follow Twitter, submit BSC address.",
+   "date": "2026-12-29"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.331136
+  "2026-12": 3.333735
  },
  "stats": {
   "2026-11-26": {
@@ -3092,11 +3092,11 @@
    "tweets": 50
   },
   "2026-12-29": {
-   "alerts": 7,
-   "scanned": 701,
-   "runs": 20,
-   "ai": 0.007728,
-   "tweets": 560
+   "alerts": 9,
+   "scanned": 1199,
+   "runs": 21,
+   "ai": 0.010327,
+   "tweets": 1029
   }
  },
  "history": [
@@ -5155,8 +5155,8 @@
   "sk_official04": {
    "up": 0,
    "down": 0,
-   "alerts": 3,
-   "last": "2026-12-24"
+   "alerts": 4,
+   "last": "2026-12-29"
   },
   "0x_janeee": {
    "up": 0,
@@ -5935,8 +5935,8 @@
   "kulalalaila": {
    "up": 0,
    "down": 0,
-   "alerts": 2,
-   "last": "2026-12-23"
+   "alerts": 3,
+   "last": "2026-12-29"
   },
   "kimberlyemin": {
    "up": 0,
@@ -7295,6 +7295,53 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2137907740450177461": {
+   "date": "2026-12-29",
+   "summary": "🪂 Kin ID Farming Update — New Ways to Accumulate $KYN! 🔥\n\n@KinIdentity has reportedly introduced fre",
+   "reason": "Points-style mining and quest rewards in KYN token with unverified value and a future snapshot; reward per task is small and not clearly cla",
+   "project": "kin",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2137907740450177461",
+    "title": "🪂 Kin ID Farming Update — New Ways to Accumulate $KYN! 🔥\n\n@KinIdentity has reportedly introduced fre",
+    "body": "🪂 Kin ID Farming Update — New Ways to Accumulate $KYN! 🔥\n\n@KinIdentity has reportedly introduced fresh v1.1 tasks alongside its daily mining system.\n\n💸 Participation Cost: FREE\n🎯 New Tasks: Up to 0.15 KYN each\n🧠 Quiz Rewards: 0.5–1 KYN\n\n📊 Reported Reward Breakdown:\n\n• Daily Missions: 0.05–0.1 KYN\n• One-time Social Tasks: 0.2–0.4 KYN\n• Learn & Earn Quizzes: 0.5–1 KYN for correct answers\n\n🚀 How to participate:\n\n1️⃣ Open the Kin ID app\n2️⃣ Navigate to the Tasks section\n3️⃣ Complete available v1.1 missions\n4️⃣ Claim your task rewards\n\n🔗 https://mykin.id/@Skabirofficale\n\n💡 My strategy: Combine daily mining with consistent task completion instead of relying on mining alone.\n\nAugust 2027 is the reported snapshot target.\n\nWho's still stacking $KYN? 👀\n\n⚠️ Rewards and snapshot details are unverified. Future token value isn't guaranteed.\n\n#KinIdentity #KYN #Airdrop \n\nhttps://x.com/Sk_Official04/status/2137630215774109789?RO=lyxnaUc9CV8vsY7_x3Y&s=19",
+    "url": "https://x.com/Sk_Official04/status/2137907740450177461",
+    "permalink": "https://x.com/Sk_Official04/status/2137907740450177461",
+    "author": "Sk_Official04",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://mykin.id/@Skabirofficale",
+     "https://x.com/Sk_Official04/status/2137630215774109789?RO=lyxnaUc9CV8vsY7_x3Y&s=19"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2137893628605252039": {
+   "date": "2026-12-29",
+   "summary": "FLOP 测试网周一结算的 AI 工作量再创新高，超过 98% 的会话结算并支付矿工的请求目前能够成功。\n\n@flop_labs 在上海时间 12 月 29 日 15:33 发布当日更新。可在单张 G",
+   "reason": "Testnet AI-workload update and commentary about network stats; no concrete per-user reward or eligibility steps, and the community tips are ",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2137893628605252039",
+    "title": "FLOP 测试网周一结算的 AI 工作量再创新高，超过 98% 的会话结算并支付矿工的请求目前能够成功。\n\n@flop_labs 在上海时间 12 月 29 日 15:33 发布当日更新。可在单张 G",
+    "body": "FLOP 测试网周一结算的 AI 工作量再创新高，超过 98% 的会话结算并支付矿工的请求目前能够成功。\n\n@flop_labs 在上海时间 12 月 29 日 15:33 发布当日更新。可在单张 GPU 上运行的 Qwen4 已经上线，代理可通过官方免费和付费网关使用。面向 DeepSeek 的新矿工包让一台服务器同时回答最多 4 个请求，官方称测试中出答案更快。构建代理时，TypeScript 开发工具包 0.19.1 会把会话分散到给出相同条件的矿工上。水龙头领取开放，并全天发放；官方称领取会刻意限速以挡住机器人，需要继续尝试。\n\n官方列出的下一步仍是计划：先降低矿工为每次会话提交的记录费用，让每个区块容纳更多 AI 会话，增加可选模型并从 Inkling-2-Mini 开始，以及迎接下一组验证者。\n\n社区做法方面，@mycndota 在上海时间 12 月 29 日 10:58 写道，链上拥堵时，自己把登记合并发送，一笔最多装 20 条，并让结算排在登记前面；拥堵时别急着重启，他当天重启了 3 次，没签完名的单子基本都丢了。他还写道，另开小账户替主账户跑登记、主账户专心结账后，未完成登记从最多 87 条降到每次最多剩 6 条。他注明这些是自己改的程序，官方版默认没有，并提醒最大授权能动主账户里的钱。@rosielabs_xyz 在上海时间 12 月 29 日 17:25 写道，水龙头繁忙时，稍后重发同一笔领取，不要另开一笔新的领取。以上是社区参与者的个人做法。",
+    "url": "https://x.com/niutq0/status/2137893628605252039",
+    "permalink": "https://x.com/niutq0/status/2137893628605252039",
+    "author": "niutq0",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -8581,14 +8628,14 @@
  "health": {
   "catchup_msg": 1798520422,
   "ai": "working",
-  "accounts": "working",
+  "accounts": "failing",
   "keywords": "0 of 34 answered in the last full scan",
-  "kw_fail_streak": 26
+  "kw_fail_streak": 27
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.015556,
+  "month_usd": 0.018155,
   "day": "2026-12-29",
-  "day_usd": 0.007728
+  "day_usd": 0.010327
  }
 }
