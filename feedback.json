@@ -1,48 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2127094740063519119": {
-   "author": "primywallet",
-   "source": "x",
-   "project": "primy",
-   "summary": "Earn 10% $PRIMY on each referred friend's purchase; share referral link.",
-   "date": "2026-11-29"
-  },
-  "x_2127134066046616017": {
-   "author": "prestonarcai",
-   "source": "x",
-   "project": "moove",
-   "summary": "Sign up with invite code, complete KYC (NIN/BVN), deposit $10.1+ via on-ramp; earn $6–$42 USDC instantly claimable.",
-   "date": "2026-11-29"
-  },
-  "x_2127232021114372430": {
-   "author": "CoinstoreExc",
-   "source": "x",
-   "project": "coinstore",
-   "summary": "Spot trade MNR/USDT: new users earn up to $45, referrers earn $2 per friend, top traders earn up to $3,000. Nov 29–Dec 10.",
-   "date": "2026-11-30"
-  },
-  "x_2127243947252859255": {
-   "author": "Gate__Square",
-   "source": "x",
-   "project": "gate",
-   "summary": "Gate Square: post to earn; TOP 1 wins 50 USDT, new creators double points & bonus.",
-   "date": "2026-11-30"
-  },
-  "x_2127206120708317328": {
-   "author": "Lithos__x",
-   "source": "x",
-   "project": "gmgn",
-   "summary": "[Korea] Sign up, open futures account, earn 10–50 USDC free credit; trade to enter raffle for Apple products.",
-   "date": "2026-11-30"
-  },
-  "x_2127212256119398677": {
-   "author": "Basekx_Global",
-   "source": "x",
-   "project": "",
-   "summary": "Trade perpetuals daily: earn up to 24 USDT for check-ins; invite friends for 5 USDT + 3 USDT bonus each. Dec 1–12.",
-   "date": "2026-11-30"
-  },
   "x_2127245608084033687": {
    "author": "MS_Capitall",
    "source": "x",
@@ -2803,6 +2761,48 @@
    "project": "sendwave",
    "summary": "Sendwave: promo code FansTribe gives $10 credit on a first-time transfer of at least $10.",
    "date": "2026-12-28"
+  },
+  "x_2137830448432656881": {
+   "author": "Gate_Launch",
+   "source": "x",
+   "project": "gate",
+   "summary": "Gate lead trading challenge: earn up to 330 USDT via copiers' volume targets, live until Jan 5.",
+   "date": "2026-12-29"
+  },
+  "x_2137806028473242033": {
+   "author": "GateFutures",
+   "source": "x",
+   "project": "gate",
+   "summary": "Gate weekly lead trading competition: top-5 earn up to 500 USDT per week, plus volume-based pool share.",
+   "date": "2026-12-29"
+  },
+  "x_2137829794045718947": {
+   "author": "TrapixExchange",
+   "source": "x",
+   "project": "trapix",
+   "summary": "TRAPIX: create account, follow @TrapixExchange on X, join Telegram for a chance at $50 USDT.",
+   "date": "2026-12-29"
+  },
+  "x_2137848583449710886": {
+   "author": "PUU60K1V",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance Futures: complete USDT-margined trading tasks to earn 0.0006-0.24 BNB per draw, paid to spot within 72 hours; live until Jan 12.",
+   "date": "2026-12-29"
+  },
+  "x_2137803100769657005": {
+   "author": "income360pro",
+   "source": "x",
+   "project": "folester",
+   "summary": "Folester: apply for whitelist and register airdrop wallet before Dec 30 for $ANUL airdrop at Jan 1 launch.",
+   "date": "2026-12-29"
+  },
+  "x_2137773741312713115": {
+   "author": "heymhk",
+   "source": "x",
+   "project": "numen",
+   "summary": "Numen Light holders: sign in with X, connect wallet, mint a Light Card with testnet ETH before Dec 31 (Wave I).",
+   "date": "2026-12-29"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.325626
+  "2026-12": 3.331136
  },
  "stats": {
   "2026-11-26": {
@@ -3092,11 +3092,11 @@
    "tweets": 50
   },
   "2026-12-29": {
-   "alerts": 1,
-   "scanned": 135,
-   "runs": 15,
-   "ai": 0.002218,
-   "tweets": 23
+   "alerts": 7,
+   "scanned": 700,
+   "runs": 16,
+   "ai": 0.007728,
+   "tweets": 559
   }
  },
  "history": [
@@ -4156,6 +4156,14 @@
   "mg668vip.net": {
    "created": "2026-01-12",
    "checked": "2026-12-25"
+  },
+  "folester.xyz": {
+   "created": "2026-07-19",
+   "checked": "2026-12-29"
+  },
+  "numen.cash": {
+   "created": "2026-08-21",
+   "checked": "2026-12-29"
   }
  },
  "commands_version": 7,
@@ -4181,8 +4189,8 @@
   "gatefutures": {
    "up": 0,
    "down": 0,
-   "alerts": 5,
-   "last": "2026-12-25"
+   "alerts": 6,
+   "last": "2026-12-29"
   },
   "singo_io": {
    "up": 0,
@@ -4193,8 +4201,8 @@
   "trapixexchange": {
    "up": 0,
    "down": 0,
-   "alerts": 4,
-   "last": "2026-12-23"
+   "alerts": 5,
+   "last": "2026-12-29"
   },
   "oussou_eric": {
    "up": 0,
@@ -4205,8 +4213,8 @@
   "gate_launch": {
    "up": 0,
    "down": 0,
-   "alerts": 4,
-   "last": "2026-12-25"
+   "alerts": 5,
+   "last": "2026-12-29"
   },
   "kar0_t": {
    "up": 0,
@@ -4565,8 +4573,8 @@
   "income360pro": {
    "up": 0,
    "down": 0,
-   "alerts": 4,
-   "last": "2026-12-18"
+   "alerts": 5,
+   "last": "2026-12-29"
   },
   "mrptechofficial": {
    "up": 0,
@@ -4577,8 +4585,8 @@
   "heymhk": {
    "up": 0,
    "down": 0,
-   "alerts": 3,
-   "last": "2026-12-18"
+   "alerts": 4,
+   "last": "2026-12-29"
   },
   "okktawhid": {
    "up": 0,
@@ -6719,8 +6727,8 @@
   "puu60k1v": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-25"
+   "alerts": 2,
+   "last": "2026-12-29"
   },
   "thorrlts": {
    "up": 0,
@@ -6933,6 +6941,360 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2137866462056403055": {
+   "date": "2026-12-29",
+   "summary": "📊 股票合约交易护航，三重回馈开启，领 500,000 USDT 仓位空投！\n\n🎁 交易关怀礼 10 USDT，限 10,000 名\n🎲 幸运回馈抽选，有机会领取最高 100 USDT\n🎟️ 交易保障",
+   "reason": "Trading-volume rewards are tied to futures trading; the 10 USDT care gift is per-user but the lucky draw portion is a raffle, and this is a ",
+   "project": "",
+   "tier": "cash",
+   "amount": "$500,000.00",
+   "post": {
+    "id": "x_2137866462056403055",
+    "title": "📊 股票合约交易护航，三重回馈开启，领 500,000 USDT 仓位空投！\n\n🎁 交易关怀礼 10 USDT，限 10,000 名\n🎲 幸运回馈抽选，有机会领取最高 100 USDT\n🎟️ 交易保障",
+    "body": "📊 股票合约交易护航，三重回馈开启，领 500,000 USDT 仓位空投！\n\n🎁 交易关怀礼 10 USDT，限 10,000 名\n🎲 幸运回馈抽选，有机会领取最高 100 USDT\n🎟️ 交易保障加码，单人最高领 1,000 USDT\n\n👉 立即参与：https://gate.onelink.me/7pdk/104cbbe90204800a\n📄 活动公告：https://www.gate.com/announcements/article/103521\n\n#股票合约 #GateFutures",
+    "url": "https://x.com/GateFutures/status/2137866462056403055",
+    "permalink": "https://x.com/GateFutures/status/2137866462056403055",
+    "author": "GateFutures",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://gate.onelink.me/7pdk/104cbbe90204800a",
+     "https://www.gate.com/announcements/article/103521"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2137866236180537639": {
+   "date": "2026-12-29",
+   "summary": "HTX Growth Academy learn-and-quiz event; share of a 1,000 USDT token reward pool for participants.",
+   "reason": "Learn-and-answer reward is a shared pool split among participants, not a fixed per-user payout, and it is a learning quiz rather than a guar",
+   "project": "htx",
+   "tier": "cash",
+   "amount": "$1,000.00",
+   "post": {
+    "id": "x_2137866236180537639",
+    "title": "💡 今天不光学知识，还能给知识变个现！\n\n火币成长学院「今日十大交易机会」学习活动来啦。\n> 学习＋答题，即有机会瓜分价值 1,000 USDT 的代币奖励！\n\nLearn to Earn，让学到的知",
+    "body": "💡 今天不光学知识，还能给知识变个现！\n\n火币成长学院「今日十大交易机会」学习活动来啦。\n> 学习＋答题，即有机会瓜分价值 1,000 USDT 的代币奖励！\n\nLearn to Earn，让学到的知识多一份收获！\n亲测不难，快来开赚：https://www.htx.com/zh-cn/learn/all-article/growth-academy-learn-about-the-top-10-trading-opportunities_learnId206555/",
+    "url": "https://x.com/HuobiGlobal/status/2137866236180537639",
+    "permalink": "https://x.com/HuobiGlobal/status/2137866236180537639",
+    "author": "HuobiGlobal",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.htx.com/zh-cn/learn/all-article/growth-academy-learn-about-the-top-10-trading-opportunities_learnId206555/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2137856048023355618": {
+   "date": "2026-12-29",
+   "summary": "Get instant rewards upt0 200 BNB\n\nBinance is giving users another reason to explore Futures! 👀\n\n🔥 Tr",
+   "reason": "Spin rewards are random and not guaranteed, with the amount explicitly uncertain; this is a prize pool, not a fixed user reward.",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$1,000,000.00",
+   "post": {
+    "id": "x_2137856048023355618",
+    "title": "Get instant rewards upt0 200 BNB\n\nBinance is giving users another reason to explore Futures! 👀\n\n🔥 Tr",
+    "body": "Get instant rewards upt0 200 BNB\n\nBinance is giving users another reason to explore Futures! 👀\n\n🔥 Trade Futures & Win 200 BNB Rewards!\n\nBinance has launched a new trading campaign where eligible users can complete Futures tasks and earn Activity Attempts to win BNB rewards.\n\nSome tasks visible on the campaign page:\n\nLink -: https://t.me/Realtrickloters/42528?single\n\n🎯 Trade 500 USDT in METUSDT Futures → 1 Spin\n\n🎯 Trade 500,000 USDT in USDⓈ-M Futures → 4 Spins\n\n🎯 Trade 1,000,000 USDT in USDⓈ-M Futures → 5 Spins\n\nEvery spin gives you a chance to win BNB rewards, but the amount isn't guaranteed.\n\n📅 Campaign ends: January 11, 2027 (UTC).\n\n#Binance #BNB",
+    "url": "https://x.com/META_STARx/status/2137856048023355618",
+    "permalink": "https://x.com/META_STARx/status/2137856048023355618",
+    "author": "META_STARx",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://t.me/Realtrickloters/42528?single"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2137853160169656341": {
+   "date": "2026-12-29",
+   "summary": "🪂 Claim $5 - $30 Free → Binance Spin Event\n\n@binance has launched a new spin event where users can t",
+   "reason": "Random spin rewards with non-guaranteed amounts; headline claims $5-$30 but the actual payout is a random BNB prize box, and the post is hyp",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$30.00",
+   "post": {
+    "id": "x_2137853160169656341",
+    "title": "🪂 Claim $5 - $30 Free → Binance Spin Event\n\n@binance has launched a new spin event where users can t",
+    "body": "🪂 Claim $5 - $30 Free → Binance Spin Event\n\n@binance has launched a new spin event where users can try their luck and win BNB rewards up to 0.12 BNB.\n\n⇨ Reward: Up To 0.12 BNB\n⇨ Event: Binance Spin\n⇨ Users: India / Pakistan Try\n\n🔗https://www.binance.com/activity/chance/trade-futures-win13-campaign?ref\n\n🔻Joining Full Guide:\n\n» Open the Binance event link\n» Login to your Binance account\n» Complete the event tasks\n» Press GO and spin\n» Done\n\n→ Prize Boxes:\nThe spin board shows 0.0006 BNB, 0.024 BNB, 0.0012 BNB, 0.12 BNB and 0.006 BNB prize boxes.\n\n→ My View:\nIndia and Pakistan users should try this one, because one lucky spin can land the 0.12 BNB box.\n\n#Binance #BNB #Crypto",
+    "url": "https://x.com/income360pro/status/2137853160169656341",
+    "permalink": "https://x.com/income360pro/status/2137853160169656341",
+    "author": "income360pro",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.binance.com/activity/chance/trade-futures-win13-campaign?ref"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2137843628332523876": {
+   "date": "2026-12-29",
+   "summary": "🏦 Fed Rate Prediction Challenge | Share 200 USDT!\n\nWill the Fed hike, hold, or cut rates at its firs",
+   "reason": "Prize draw of 20 random winners for a 10 USDT prediction-market voucher; a raffle with trading required, not a guaranteed per-user cash rewa",
+   "project": "gate",
+   "tier": "cash",
+   "amount": "$200.00",
+   "post": {
+    "id": "x_2137843628332523876",
+    "title": "🏦 Fed Rate Prediction Challenge | Share 200 USDT!\n\nWill the Fed hike, hold, or cut rates at its firs",
+    "body": "🏦 Fed Rate Prediction Challenge | Share 200 USDT!\n\nWill the Fed hike, hold, or cut rates at its first meeting of 2027? What's your outlook for BTC, ETH, gold, and crude oil?\n\n🎁 Share your market outlook and enter for a chance to win 10 USDT!\nHow to participate:\n1️⃣ Share your rate or market outlook in the comments.\n2️⃣ Trade over 10 USDT in the designated Fed rate prediction market.\n3️⃣ Share a screenshot of your executed prediction trade and submit your Gate UID as instructed.\n\n🏆 20 eligible participants will be randomly selected to receive a 10 USDT Prediction Markets trial voucher each.\n\n⏰ Ends: 3:00 AM (UTC), Dec 31\n\n👉 Predict now: https://gate.onelink.me/Hls0/prediction?page=detail&event_ticker=770451&source=cex",
+    "url": "https://x.com/Gate_Launch/status/2137843628332523876",
+    "permalink": "https://x.com/Gate_Launch/status/2137843628332523876",
+    "author": "Gate_Launch",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://gate.onelink.me/Hls0/prediction?page=detail&event_ticker=770451&source=cex"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2137791773414240457": {
+   "date": "2026-12-29",
+   "summary": "UPCOMING TGEs, ICOs & MAINNET LAUNCHES TO WATCH IN Q1 2027.\n\nThe next few weeks are looking interest",
+   "reason": "Unrelated list of upcoming TGEs with no concrete steps or stated rewards; informational only.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2137791773414240457",
+    "title": "UPCOMING TGEs, ICOs & MAINNET LAUNCHES TO WATCH IN Q1 2027.\n\nThe next few weeks are looking interest",
+    "body": "UPCOMING TGEs, ICOs & MAINNET LAUNCHES TO WATCH IN Q1 2027.\n\nThe next few weeks are looking interesting. Several projects are preparing for their token launches, ICOs and major product releases.\n\nHere's a list worth keeping on your radar:\n\nJANUARY EVENTS\n\n• $VRGO @Virgo_Global\nICO: January 4–11\n\n• $SO @0xSoulProtocol\nMainnet Release: January 7\n\n• $VAR @variational_io\nTGE: January 20\n\n• $BULL @Bullieverse\nTGE: January 27\n\n• $ABRX @AbraGlobal\nICO: January\n\nQ1 2027 UPCOMING EVENTS\n\n• $INK @inkonchain\nICO: Q1\n\n• $SPICE @spicenet\nTGE: Q1\n\n• $AMA @ama_protocol\nTGE: Q1\n\n• $VMKS @VisionMakersio\nTGE: Q1\n\n• $FLOP @flop_labs\nTGE: Q1\n\n• $DUCAT @Ducatstable\nTGE: Q1\n\n• $APYX @apyx_fi\nTGE: Q1\n\n• $TENEO @teneo_protocol\nTGE: Q1\n\n• $TOWN @TownSquarexyz\nTGE: Q1\n\n• $JUMP @jumperapp\nTGE: Q1\n\n• $DAWN @dawninternet\nTGE: Q1\n\n• $ALP @alpheanetwork\nTGE: Q1\n\n• $ASSET @RealFinOfficial\nMainnet Release: Q1\n\nA lot of projects to keep track of. DYOR, stay active and don't miss important updates.\n\nNow I'm curious:\n\nWhich of these projects are you already grinding or have joined?\n\nAnd how much allocation or airdrop reward are you expecting?\n\nLet's see who's positioned early for Q1 2027.",
+    "url": "https://x.com/META_STARx/status/2137791773414240457",
+    "permalink": "https://x.com/META_STARx/status/2137791773414240457",
+    "author": "META_STARx",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2137791050739540077": {
+   "date": "2026-12-29",
+   "summary": "🎁 Convert Lucky Draw Live: 100% Win, Up to 0.01 BTC\n\n🎯 Unlock Box: Convert 500 USDT cumulative, up t",
+   "reason": "Lucky draw with random box rewards and a deposit-style convert requirement; not a fixed per-user reward.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$500.00",
+   "post": {
+    "id": "x_2137791050739540077",
+    "title": "🎁 Convert Lucky Draw Live: 100% Win, Up to 0.01 BTC\n\n🎯 Unlock Box: Convert 500 USDT cumulative, up t",
+    "body": "🎁 Convert Lucky Draw Live: 100% Win, Up to 0.01 BTC\n\n🎯 Unlock Box: Convert 500 USDT cumulative, up to 6 draws. \n🏆 Box Rewards: Guaranteed BTC or Dual Investment Trial Funds.\nDaily pool updates regularly, limited spots, first come first served. \n\n👉 Join Now: https://gate.onelink.me/7pdk/abc25040ee4b2a66",
+    "url": "https://x.com/Gate_Launch/status/2137791050739540077",
+    "permalink": "https://x.com/Gate_Launch/status/2137791050739540077",
+    "author": "Gate_Launch",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://gate.onelink.me/7pdk/abc25040ee4b2a66"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2137775647762121115": {
+   "date": "2026-12-29",
+   "summary": "🔥 行情波动不断，Gate 事件合约聚焦年末市场波动，解锁股票交易新体验！\n\n参与涨跌预测，还能获得刮刮卡，参与事件积分排名。\n\n🔹 聚焦市场涨跌波动，覆盖 NVDA、AAPL 等 14 大股票标的\n",
+   "reason": "Gate event-contract promo requires trading to earn scratch cards and ranking points; no fixed payout per user, and it's a trading contest.",
+   "project": "gate",
+   "tier": "cash",
+   "amount": "$42,000.00",
+   "post": {
+    "id": "x_2137775647762121115",
+    "title": "🔥 行情波动不断，Gate 事件合约聚焦年末市场波动，解锁股票交易新体验！\n\n参与涨跌预测，还能获得刮刮卡，参与事件积分排名。\n\n🔹 聚焦市场涨跌波动，覆盖 NVDA、AAPL 等 14 大股票标的\n",
+    "body": "🔥 行情波动不断，Gate 事件合约聚焦年末市场波动，解锁股票交易新体验！\n\n参与涨跌预测，还能获得刮刮卡，参与事件积分排名。\n\n🔹 聚焦市场涨跌波动，覆盖 NVDA、AAPL 等 14 大股票标的\n🔹 交易累积事件积分，得 100% 中奖刮刮卡，还可享受积分周榜瓜分激励\n🔹 周末交易不停，紧跟市场动态\n🔹 新人挑战周即将结束：交易冲榜、亏损包赔，分享 42,000 USDT\n\n立即体验：https://www.gate.com/announcements/article/103321\n\n#Gate #事件合约 #GateFutures",
+    "url": "https://x.com/GateFutures/status/2137775647762121115",
+    "permalink": "https://x.com/GateFutures/status/2137775647762121115",
+    "author": "GateFutures",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.gate.com/announcements/article/103321"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2137884084898508928": {
+   "date": "2026-12-29",
+   "summary": "🪂 Injective Multichain Treasure Hunt — $10,000 Prize Pool! 💰\n\nA cross-chain giveaway featuring three",
+   "reason": "Prize-pool giveaway with leaderboard/draw structure and optional missions; not a per-user fixed reward.",
+   "project": "injective",
+   "tier": "airdrop",
+   "amount": "$10,000.00",
+   "post": {
+    "id": "x_2137884084898508928",
+    "title": "🪂 Injective Multichain Treasure Hunt — $10,000 Prize Pool! 💰\n\nA cross-chain giveaway featuring three",
+    "body": "🪂 Injective Multichain Treasure Hunt — $10,000 Prize Pool! 💰\n\nA cross-chain giveaway featuring three major ecosystems:\n\n⛓ Injective\n⛓ Base\n⛓ Solana\n\n🏆 Prize Distribution:\n\n🥇 1st Place — $5,000\n🥈 2nd Place — $3,000\n🥉 3rd Place — $1,000\n\n💸 Rewards: USDC / USDT\n🎁 Additional partner prizes available\n🆓 Free entry option\n\n📌 Optional ecosystem missions can unlock additional entries.\n\n⏳ Deadline: Jan 4, 2027 — 11:59 PM EST\n📢 Winners: Jan 7, 2027\n\n🔗 http://injective.com/blog/2026\n\nNo purchase necessary!\n\n⚠️ This is a prize draw, NOT an $INJ airdrop. Participation doesn't guarantee rewards. Verify regional eligibility before joining.\n\nWho's entering this treasure hunt? 👀\n\n#Injective #CryptoGiveaway #Airdrop",
+    "url": "https://x.com/Sk_Official04/status/2137884084898508928",
+    "permalink": "https://x.com/Sk_Official04/status/2137884084898508928",
+    "author": "Sk_Official04",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "http://injective.com/blog/2026"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2137806251228811333": {
+   "date": "2026-12-29",
+   "summary": "River 第 7 赛季已经开跑，时间从 10 月 1 日持续到 12 月 31 日。这条路线不需要本金，连上钱包、绑定 X，发帖就能积累 River Pts；不过如果你手里还有没领的 S6 积分，得",
+   "reason": "River season 7 points come from posting with no instant conversion; the S6 claim route is a real live claim but requires paying gas and lock",
+   "project": "river",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2137806251228811333",
+    "title": "River 第 7 赛季已经开跑，时间从 10 月 1 日持续到 12 月 31 日。这条路线不需要本金，连上钱包、绑定 X，发帖就能积累 River Pts；不过如果你手里还有没领的 S6 积分，得",
+    "body": "River 第 7 赛季已经开跑，时间从 10 月 1 日持续到 12 月 31 日。这条路线不需要本金，连上钱包、绑定 X，发帖就能积累 River Pts；不过如果你手里还有没领的 S6 积分，得抓紧了，领取和转换窗口同样在 12 月 31 日关闭，逾期直接作废 🪂\n\n先说新赛季的玩法。\n\n根据 River4FUN 的官方文档，任何人都可以参与。绑定 X 账号后，发布或回复关于 River 以及合作项目的内容，系统会根据曝光、互动质量和发布连续性来更新积分。这部分不需要买币，也没有链上操作，所以不会产生 Gas。\n\n📊 积分节奏\n\n• 官方每周六进行快照。\n\n• 快照后可以去排行榜核对新增的 River Pts。\n\n• S7 的理想转换率是 0.01。\n\n这个 0.01 只是理想值，实际兑换率会根据兑换人数和你选择的锁仓期浮动，最高也就是这个水平，不会更高。\n\n📝 参与步骤\n\n① 打开 https://app.riverai.inc/fun，连接 EVM 钱包并绑定 X 账号。\n\n② 按官方规则发布关于 River 或合作项目的内容。\n\n③ 每周六快照之后，到排行榜查看自己的积分变化。\n\n老用户这边要单独提醒一下 ⚠️\n\n之前拿到了 S6 River Pts 但还没领取的朋友，可以打开 https://app.riverai.inc/airdrop，核对清楚域名之后再连接当时使用的原钱包查询。\n\n领取之后还需要选择 Staked Until 锁仓档位，区间是 3 到 24 个月，确认后积分会转换成 Staked RIVER。兑换前记得看一眼页面上实时的转换率和剩余额度，因为这一步是动态转换曲线，和理想值可能有出入。\n\n另外，这一步属于链上交易，需要准备少量 BNB 当 Gas，具体费用官方页面没有写。锁仓意味着转换之后这部分资产在一段时间内动不了，选档位的时候可以留意一下。\n\n📌 两个容易搞混的地方\n\n社交发帖产生的 S7 积分和已经结算的 S6 积分是两回事，前者走每周快照，后者需要在截止前主动领取并转换，别以为账号一直在参与就自动处理好了。\n\n官方没有公布 12 月 31 日的具体截止时刻，只说是赛季结束当天。所以无论是领取还是转换，都建议尽量提前完成，不要卡在最后一天 🎁\n\n#空投 #积分 #社交任务 #截止提醒 #DeFi",
+    "url": "https://x.com/wobupingyong/status/2137806251228811333",
+    "permalink": "https://x.com/wobupingyong/status/2137806251228811333",
+    "author": "wobupingyong",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://app.riverai.inc/fun",
+     "https://app.riverai.inc/airdrop"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2137802700180078842": {
+   "date": "2026-12-29",
+   "summary": "🔥Binance Alpha New Airdrop Today!\n\n◑ Claim opens today at 4:00 PM (BD time)\n◑ Need 245+ Alpha Points",
+   "reason": "Vague Binance Alpha claim with no named token and no concrete steps beyond holding Alpha Points, and first-come-first-served hype.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2137802700180078842",
+    "title": "🔥Binance Alpha New Airdrop Today!\n\n◑ Claim opens today at 4:00 PM (BD time)\n◑ Need 245+ Alpha Points",
+    "body": "🔥Binance Alpha New Airdrop Today!\n\n◑ Claim opens today at 4:00 PM (BD time)\n◑ Need 245+ Alpha Points\n◑ First come, first served\n\nToken name not announced yet. Keep checking Binance Alpha 👀\n\nSource :- @BinanceWallet DYOR. NFA\n#BinanceAlpha #Airdrop",
+    "url": "https://x.com/skcrypto24/status/2137802700180078842",
+    "permalink": "https://x.com/skcrypto24/status/2137802700180078842",
+    "author": "skcrypto24",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2137880653823885347": {
+   "date": "2026-12-29",
+   "summary": "以前用过 UXUY TG 钱包的用户\n\n现在快去查空投额度了\n\n直接下载 UXUY 钱包用邮箱登录\n\n绑定用以前的 TG 账号就可以查看空投额度\n\n下载地址：https://uxuy.com/join",
+   "reason": "Vague claim of an airdrop allocation check for past UXUY TG wallet users; no stated reward or concrete qualifying steps, and a promotional l",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2137880653823885347",
+    "title": "以前用过 UXUY TG 钱包的用户\n\n现在快去查空投额度了\n\n直接下载 UXUY 钱包用邮箱登录\n\n绑定用以前的 TG 账号就可以查看空投额度\n\n下载地址：https://uxuy.com/join",
+    "body": "以前用过 UXUY TG 钱包的用户\n\n现在快去查空投额度了\n\n直接下载 UXUY 钱包用邮箱登录\n\n绑定用以前的 TG 账号就可以查看空投额度\n\n下载地址：https://uxuy.com/join/ouhweb1\n\n只做分享，不做投资建议 (非广子)",
+    "url": "https://x.com/Ouh_web1/status/2137880653823885347",
+    "permalink": "https://x.com/Ouh_web1/status/2137880653823885347",
+    "author": "Ouh_web1",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://uxuy.com/join/ouhweb1"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2137860086169280969": {
+   "date": "2026-12-29",
+   "summary": "🚨 InterLink Labs Airdrop Mining Is Coming to an End! New Update LIVE 😱\n\nGuys, a major update is now ",
+   "reason": "Mining/ranking update with speculative future TGE and no stated payout or doable steps; reads as farming hype.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2137860086169280969",
+    "title": "🚨 InterLink Labs Airdrop Mining Is Coming to an End! New Update LIVE 😱\n\nGuys, a major update is now ",
+    "body": "🚨 InterLink Labs Airdrop Mining Is Coming to an End! New Update LIVE 😱\n\nGuys, a major update is now live on InterLink Network! 👀\n\nThe ITLG mining transition is approaching, and the new Global Node Ranking system is here.\n\n→ Update your InterLink app now\n→ Check your Global Node Ranking\n→ Left side shows your global rank\n→ Right side shows your Node Score\n→ Rankings are based on Daily Mining, Group Mining & Synchronize Metrics\n→ Higher-ranked users may get faster $ITLG releases\n→ Open Mainnet Nodes will be limited\n→ Non-node owners will need to delegate their $ITL and $ITLG to participate in the network\n\n📢 ITLG mining is moving toward its next phase. Stay tuned for official TGE updates!\n\n💬 How much $ITLG have you mined so far? Drop your balance in the comments! 👇",
+    "url": "https://x.com/CryptoLakhan/status/2137860086169280969",
+    "permalink": "https://x.com/CryptoLakhan/status/2137860086169280969",
+    "author": "CryptoLakhan",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2137885345094238607": {
+   "date": "2026-12-29",
+   "summary": "周二收尾125,213个BuzzChain席位全天只添1位，你押夜里先凑齐作者还是明天席位才再动？\n我的#2114继续押着；发条原创提一下 @buzzchain_io 凑作者位，够1赞就算，测试网不承",
+   "reason": "Engagement-bait posting for BuzzChain testnet seats with no stated payout; testnet with no income promise.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2137885345094238607",
+    "title": "周二收尾125,213个BuzzChain席位全天只添1位，你押夜里先凑齐作者还是明天席位才再动？\n我的#2114继续押着；发条原创提一下 @buzzchain_io 凑作者位，够1赞就算，测试网不承",
+    "body": "周二收尾125,213个BuzzChain席位全天只添1位，你押夜里先凑齐作者还是明天席位才再动？\n我的#2114继续押着；发条原创提一下 @buzzchain_io 凑作者位，够1赞就算，测试网不承诺收益 https://testnet.buzzchain.xyz\n#BuzzChain #空投 #BUZZ",
+    "url": "https://x.com/0xhualuo/status/2137885345094238607",
+    "permalink": "https://x.com/0xhualuo/status/2137885345094238607",
+    "author": "0xhualuo",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://testnet.buzzchain.xyz"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2137781666932203532": {
+   "date": "2026-12-29",
+   "summary": "@taojukfc 2000U这个估值我先打个问号，今晚8点白名单开铸，到底是免费铸还是要自己塞钱进去？前面找FOUR和Ave联合宣发，热度确实堆起来了，但二级能不能接住，还得看开铸后第一波抛压。你觉",
+   "reason": "Commentary questioning a token valuation and mint; unclear whether it is free or paid, and no concrete earning steps are given.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "$2,000.00",
+   "post": {
+    "id": "x_2137781666932203532",
+    "title": "@taojukfc 2000U这个估值我先打个问号，今晚8点白名单开铸，到底是免费铸还是要自己塞钱进去？前面找FOUR和Ave联合宣发，热度确实堆起来了，但二级能不能接住，还得看开铸后第一波抛压。你觉",
+    "body": "@taojukfc 2000U这个估值我先打个问号，今晚8点白名单开铸，到底是免费铸还是要自己塞钱进去？前面找FOUR和Ave联合宣发，热度确实堆起来了，但二级能不能接住，还得看开铸后第一波抛压。你觉得这波是真有资金在等，还是宣发先把预期拉满了？",
+    "url": "https://x.com/0xhualuo/status/2137781666932203532",
+    "permalink": "https://x.com/0xhualuo/status/2137781666932203532",
+    "author": "0xhualuo",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -6957,7 +7319,7 @@
   "gate.com": {
    "status": "unclear",
    "evidence": "couldn't read gate.com's terms — check manually",
-   "checked": "2026-12-25"
+   "checked": "2026-12-29"
   },
   "singo.fans": {
    "status": "unclear",
@@ -6997,7 +7359,7 @@
   "binance.com": {
    "status": "unclear",
    "evidence": "couldn't read binance.com's terms — check manually",
-   "checked": "2026-12-25"
+   "checked": "2026-12-29"
   },
   "mec.me": {
    "status": "unclear",
@@ -7572,7 +7934,7 @@
   "trapix.com": {
    "status": "unclear",
    "evidence": "couldn't read trapix.com's terms — check manually",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   "propspace.fun": {
    "status": "unclear",
@@ -7998,6 +8360,16 @@
    "status": "yes",
    "evidence": "This event is open exclusively to users in Africa. (mexc.co)",
    "checked": "2026-12-25"
+  },
+  "folester.xyz": {
+   "status": "unclear",
+   "evidence": "The excerpts contain no mention of Nigeria, Africa, country availability, or a worldwide availability statement. (folester.xyz)",
+   "checked": "2026-12-29"
+  },
+  "numen.cash": {
+   "status": "unclear",
+   "evidence": "Excerpts describe testnet activities and XP but never mention Nigeria, country availability, or restrictions. (numen.cash)",
+   "checked": "2026-12-29"
   }
  },
  "force_catchup": false,
@@ -8209,14 +8581,14 @@
  "health": {
   "catchup_msg": 1798520422,
   "ai": "working",
-  "accounts": "working",
+  "accounts": "failing",
   "keywords": "0 of 34 answered in the last full scan",
-  "kw_fail_streak": 25
+  "kw_fail_streak": 26
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.010046,
+  "month_usd": 0.015556,
   "day": "2026-12-29",
-  "day_usd": 0.002218
+  "day_usd": 0.007728
  }
 }
