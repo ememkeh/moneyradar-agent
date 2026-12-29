@@ -67,12 +67,13 @@ def _watched_queries(accounts, per_query=10):
 
 
 def scan_x(since_timestamp=None, watched=None, keywords=True, accounts_since=None, official=None,
-           max_pages=None):
+           max_pages=None, regulars=None):
     """
     Returns a list of normalized post dicts from X, or an
     empty list if X_ENABLED is False or no API key is configured.
       keywords=False   -> fast lane: skip the keyword searches
       watched/official -> accounts read directly (since accounts_since)
+      regulars         -> accounts that gave alerts before, full sweeps only (since since_timestamp)
     """
     if not X_ENABLED:
         print("[x_scanner] X_ENABLED is False in config.py — skipping X scan.")
@@ -107,6 +108,10 @@ def scan_x(since_timestamp=None, watched=None, keywords=True, accounts_since=Non
     if official:
         sets = sets + [{"lang": None, "queries": _watched_queries(official), "since": acc_since,
                         "label": "official accounts"}]
+    skip = {a.lower() for a in (watched or []) + official}
+    regulars = [a for a in (regulars or []) if a.lower() not in skip]
+    if regulars:
+        sets = sets + [{"lang": None, "queries": _watched_queries(regulars), "label": "regular accounts"}]
 
     first = True
     for qset in sets:

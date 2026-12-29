@@ -418,6 +418,32 @@ class AlertTextTests(_Base):
         self.scan()
         self.assertEqual(self.alerts(), [])
 
+    def test_accounts_that_gave_alerts_are_read_when_keywords_are_busy(self):
+        fb = feedback.load()
+        day, old = date.today().isoformat(), (date.today() - timedelta(days=90)).isoformat()
+        fb["author_hits"].update({f"kol{i}": {"up": 0, "down": 0, "alerts": 1, "last": day} for i in range(80)})
+        fb["author_hits"].update(top={"up": 0, "down": 0, "alerts": 5, "last": day}, old={"up": 0, "down": 0, "alerts": 9, "last": old},
+                                 bad={"up": 0, "down": 1, "alerts": 9, "last": day}, odd={"alerts": 3, "last": ""})
+        r = feedback.regulars(fb)
+        self.assertEqual((len(r), r[0]), (feedback.REGULARS_MAX, "top"))
+        self.assertFalse({"old", "bad", "odd"} & set(r))
+        asked = []
+
+        def get(url, headers=None, params=None, timeout=0):
+            q = params["query"]
+            asked.append(q)
+            if "from:" not in q:
+                return Resp(409, {"message": "TWI-BUSY"})
+            return Resp(200, {"tweets": [tweet(1, "Acme card: new users get $10", "top")] if "from:top" in q else []})
+        with mock.patch.object(x_scanner.requests, "get", get), mock.patch.object(x_scanner.time, "sleep", lambda s: None):
+            posts = x_scanner.scan_x(1000, [], accounts_since=5000, official=["binance", "top"], regulars=r)
+        named = [q for q in asked if "from:" in q]
+        self.assertEqual([p["author"] for p in posts], ["top"])
+        self.assertFalse(posts[0]["watched"])                                   # same checks as any other post
+        self.assertEqual(len(named), 1 + 6)
+        self.assertTrue(all("since_time:1000" in q for q in named[1:]) and "since_time:5000" in named[0])
+        self.assertTrue(all(len(q) <= 512 for q in named))
+
 
 if __name__ == "__main__":
     unittest.main()

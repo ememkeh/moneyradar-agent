@@ -342,7 +342,8 @@ def run_scan():
         print(f"[sources] {msg}")
         send_text(msg)
     x_posts = scan_x(since_full, fb["watched"], keywords=full_sweep, accounts_since=since_any,
-                     official=getattr(config, "X_OFFICIAL_ACCOUNTS", []), max_pages=pages)
+                     official=getattr(config, "X_OFFICIAL_ACCOUNTS", []), max_pages=pages,
+                     regulars=feedback.regulars(fb) if full_sweep else None)
     if not full_sweep:
         for p in x_posts:
             p["fast"] = True

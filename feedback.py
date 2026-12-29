@@ -130,6 +130,28 @@ def update_watchlist(data):
     return changes
 
 
+REGULARS_MAX = 60
+REGULARS_DAYS = 45
+
+
+def regulars(data):
+    """
+    X accounts whose posts already became alerts. Searching inside named accounts works even while the provider answers
+    keyword searches "busy", so the full sweep reads these too. Their posts go through every normal check.
+    """
+    today = date.today()
+    out = []
+    for a, h in data["author_hits"].items():
+        try:
+            fresh = (today - date.fromisoformat(h.get("last") or "")).days <= REGULARS_DAYS
+        except ValueError:
+            continue
+        if (fresh and h.get("alerts", 0) > 0 and not h.get("down") and not is_bad_author(data, a)
+                and a not in data["watched"] and a not in data["unwatched"]):
+            out.append((h.get("up", 0), h["alerts"], h["last"], a))
+    return [x[3] for x in sorted(out, reverse=True)[:REGULARS_MAX]]
+
+
 # ── 🔁 NEAR-MISS DIGEST ──
 DIGEST_MAX_ITEMS = 15
 
