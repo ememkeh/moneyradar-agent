@@ -1,13 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2127251444046934254": {
-   "author": "CandaceJ47942",
-   "source": "x",
-   "project": "gatebinanceagentcards",
-   "summary": "Gate: 15–20 pts→0.017 QQQG or 100 USDT voucher tonight. Binance: hold ≥0.01 RLUSD, share 600k XRP by Dec 18. Agent Cards: season ends tonight, claim Dec 3.",
-   "date": "2026-11-30"
-  },
   "x_2127198608265183692": {
    "author": "00Q__",
    "source": "x",
@@ -2803,6 +2796,13 @@
    "project": "river",
    "summary": "Claim your Season 6 River airdrop before December 31; unclaimed points are forfeited.",
    "date": "2026-12-29"
+  },
+  "x_2137958346162626997": {
+   "author": "META_STARx",
+   "source": "x",
+   "project": "deca",
+   "summary": "DECA Labs: sign up via referral link, complete To-Do missions, follow socials, join Discord for a potential airdrop; creators can earn USDC.",
+   "date": "2026-12-29"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.33854
+  "2026-12": 3.33943
  },
  "stats": {
   "2026-11-26": {
@@ -3092,11 +3092,11 @@
    "tweets": 50
   },
   "2026-12-29": {
-   "alerts": 12,
-   "scanned": 2223,
-   "runs": 32,
-   "ai": 0.015132,
-   "tweets": 1994
+   "alerts": 13,
+   "scanned": 2755,
+   "runs": 33,
+   "ai": 0.016022,
+   "tweets": 2496
   }
  },
  "history": [
@@ -4164,6 +4164,10 @@
   "numen.cash": {
    "created": "2026-08-21",
    "checked": "2026-12-29"
+  },
+  "decalabs.ai": {
+   "created": "2026-07-01",
+   "checked": "2026-12-29"
   }
  },
  "commands_version": 7,
@@ -4345,8 +4349,8 @@
   "meta_starx": {
    "up": 0,
    "down": 0,
-   "alerts": 4,
-   "last": "2026-12-16"
+   "alerts": 5,
+   "last": "2026-12-29"
   },
   "iwk331": {
    "up": 0,
@@ -7438,6 +7442,28 @@
    "in_digest": true,
    "rescued": false,
    "hidden": true
+  },
+  "x_2137939021540233677": {
+   "date": "2026-12-29",
+   "summary": "[UK] WorldFirst: new users get £10 after a first GBP remittance to China over £100; new year tasks can add up to £25.",
+   "reason": "Not open to Nigeria: the offer is limited to: UK",
+   "project": "worldfirst",
+   "tier": "cash",
+   "amount": "",
+   "post": {
+    "id": "x_2137939021540233677",
+    "title": "WorldFirst: new UK users get £10 after a first GBP remittance to China over £100; new year remittanc",
+    "body": "WorldFirst: new UK users get £10 after a first GBP remittance to China over £100; new year remittance tasks can add up to £25\nWho can join: UK\nCost / requirement: first remittance over £100\nDeadline: unknown\n\n(summary of an X post, written by a research bot)",
+    "url": "https://x.com/qiyouqiu114/status/2137939021540233677",
+    "permalink": "https://x.com/qiyouqiu114/status/2137939021540233677",
+    "author": "qiyouqiu114",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": true
   }
  },
  "rescue_queue": [],
@@ -8513,6 +8539,11 @@
    "status": "unclear",
    "evidence": "Excerpts describe testnet activities and XP but never mention Nigeria, country availability, or restrictions. (numen.cash)",
    "checked": "2026-12-29"
+  },
+  "decalabs.ai": {
+   "status": "unclear",
+   "evidence": "couldn't read decalabs.ai's terms — check manually",
+   "checked": "2026-12-29"
   }
  },
  "force_catchup": false,
@@ -8724,14 +8755,14 @@
  "health": {
   "catchup_msg": 1798520422,
   "ai": "working",
-  "accounts": "working",
+  "accounts": "failing",
   "keywords": "0 of 34 answered in the last full scan",
-  "kw_fail_streak": 29
+  "kw_fail_streak": 30
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.02296,
+  "month_usd": 0.02385,
   "day": "2026-12-29",
-  "day_usd": 0.015132
+  "day_usd": 0.016022
  }
 }
