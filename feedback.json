@@ -1,13 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2127222338919797197": {
-   "author": "Mark87390491",
-   "source": "x",
-   "project": "ondoperpsextendedvariationalzestprotocolfloplabs",
-   "summary": "Ondo Perps: trade/hold/refer until S1 snapshot 11.30 23:59 UTC, claim 12/01+. Extended: TGE today, staking live. Variational: trading contest $50K pool, 32% allocation at Q4 TGE.",
-   "date": "2026-11-30"
-  },
   "x_2127215685919260793": {
    "author": "chengzi909",
    "source": "x",
@@ -2803,6 +2796,13 @@
    "project": "gcsa",
    "summary": "GCSA x Airdrop Inspector: 1,500 USDT pool for 500 winners; join Telegram, follow Twitter, submit BSC address.",
    "date": "2026-12-29"
+  },
+  "x_2137941724047831123": {
+   "author": "MEXC",
+   "source": "x",
+   "project": "mexc",
+   "summary": "MEXC: new users can earn $17+ in 2 days via the Earn campaign; check eligibility via the link.",
+   "date": "2026-12-29"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.333735
+  "2026-12": 3.335287
  },
  "stats": {
   "2026-11-26": {
@@ -3092,11 +3092,11 @@
    "tweets": 50
   },
   "2026-12-29": {
-   "alerts": 9,
-   "scanned": 1204,
-   "runs": 24,
-   "ai": 0.010327,
-   "tweets": 1034
+   "alerts": 10,
+   "scanned": 1790,
+   "runs": 25,
+   "ai": 0.011879,
+   "tweets": 1591
   }
  },
  "history": [
@@ -5191,8 +5191,8 @@
   "mexc": {
    "up": 0,
    "down": 0,
-   "alerts": 2,
-   "last": "2026-12-24"
+   "alerts": 3,
+   "last": "2026-12-29"
   },
   "motta27k": {
    "up": 0,
@@ -7342,6 +7342,30 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2137932786346647727": {
+   "date": "2026-12-29",
+   "summary": "感谢群友提醒可以领猪脚饭空投\n\n撸过的快去领取一下\n\n目前这个空投分俩种方式领取\n\n一种分期解锁每天释放\n\n一种一次性销毁全部领取\n\n富贵看了一下自己的大约价值 7 刀\n\n就分期慢慢领了,反正也不值钱",
+   "reason": "Personal commentary about claiming a token airdrop, with a claim link but no clear stated fixed reward; vesting and value are speculative.",
+   "project": "dhorse",
+   "tier": "cash",
+   "amount": "$7.00",
+   "post": {
+    "id": "x_2137932786346647727",
+    "title": "感谢群友提醒可以领猪脚饭空投\n\n撸过的快去领取一下\n\n目前这个空投分俩种方式领取\n\n一种分期解锁每天释放\n\n一种一次性销毁全部领取\n\n富贵看了一下自己的大约价值 7 刀\n\n就分期慢慢领了,反正也不值钱",
+    "body": "感谢群友提醒可以领猪脚饭空投\n\n撸过的快去领取一下\n\n目前这个空投分俩种方式领取\n\n一种分期解锁每天释放\n\n一种一次性销毁全部领取\n\n富贵看了一下自己的大约价值 7 刀\n\n就分期慢慢领了,反正也不值钱🤣🤣🤣\n\n空投领取链接 : https://dhorse.fun/airdrop-pools?view=campaigns",
+    "url": "https://x.com/Ouh_web1/status/2137932786346647727",
+    "permalink": "https://x.com/Ouh_web1/status/2137932786346647727",
+    "author": "Ouh_web1",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://dhorse.fun/airdrop-pools?view=campaigns"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -7805,8 +7829,8 @@
   },
   "mexc.com": {
    "status": "unclear",
-   "evidence": "Excerpts mention KYC requirements and trading features but contain no explicit country restrictions or Nigeria support statement. (mexc.com)",
-   "checked": "2026-12-24"
+   "evidence": "Excerpts never name Nigeria or list country restrictions; no availability statement covering Nigeria. (mexc.com)",
+   "checked": "2026-12-29"
   },
   "web.app": {
    "status": "unclear",
@@ -8628,14 +8652,14 @@
  "health": {
   "catchup_msg": 1798520422,
   "ai": "working",
-  "accounts": "working",
+  "accounts": "failing",
   "keywords": "0 of 34 answered in the last full scan",
-  "kw_fail_streak": 27
+  "kw_fail_streak": 28
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.018155,
+  "month_usd": 0.019707,
   "day": "2026-12-29",
-  "day_usd": 0.010327
+  "day_usd": 0.011879
  }
 }
