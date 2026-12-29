@@ -3094,7 +3094,7 @@
   "2026-12-29": {
    "alerts": 12,
    "scanned": 2220,
-   "runs": 29,
+   "runs": 30,
    "ai": 0.015132,
    "tweets": 1991
   }
@@ -7200,7 +7200,7 @@
     "lang": null,
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   },
@@ -7224,7 +7224,7 @@
      "https://uxuy.com/join/ouhweb1"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   },
@@ -7246,7 +7246,7 @@
     "lang": null,
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   },
@@ -7270,7 +7270,7 @@
      "https://testnet.buzzchain.xyz"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   },
@@ -7292,7 +7292,7 @@
     "lang": null,
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   },
@@ -7317,7 +7317,7 @@
      "https://x.com/Sk_Official04/status/2137630215774109789?RO=lyxnaUc9CV8vsY7_x3Y&s=19"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   },
@@ -7339,7 +7339,7 @@
     "lang": null,
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   },
@@ -7363,7 +7363,7 @@
      "https://dhorse.fun/airdrop-pools?view=campaigns"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   },
@@ -7387,7 +7387,7 @@
      "https://www.probly.com/?r=AFSAR123"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   },
@@ -7411,7 +7411,7 @@
      "https://airdropalert.com/airdrops/flop-network-testnet/"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": true
   },
@@ -7435,13 +7435,13 @@
      "https://airdropalert.com/airdrops/huma-finance/"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": true
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-12-28",
+ "digest_sent": "2026-12-29",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
@@ -8724,7 +8724,7 @@
  "health": {
   "catchup_msg": 1798520422,
   "ai": "working",
-  "accounts": "failing",
+  "accounts": "working",
   "keywords": "0 of 34 answered in the last full scan",
   "kw_fail_streak": 29
  },
