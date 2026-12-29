@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.324606
+  "2026-12": 3.325626
  },
  "stats": {
   "2026-11-26": {
@@ -3092,11 +3092,11 @@
    "tweets": 50
   },
   "2026-12-29": {
-   "alerts": 0,
-   "scanned": 101,
-   "runs": 12,
-   "ai": 0.001198,
-   "tweets": 18
+   "alerts": 1,
+   "scanned": 131,
+   "runs": 13,
+   "ai": 0.002218,
+   "tweets": 19
   }
  },
  "history": [
@@ -6909,6 +6909,30 @@
    "in_digest": true,
    "rescued": false,
    "hidden": false
+  },
+  "x_2137866234926714998": {
+   "date": "2026-12-29",
+   "summary": "🎉 THE PARTY GATES ARE OPEN 🎉\n\nKuku unlocked the golden gates, and 20,000 USDT is waiting inside for ",
+   "reason": "Prize-pool style campaign where only 'new users' with a trading-volume requirement compete for a stated 100 USDT, and the offer is framed as",
+   "project": "kucoin",
+   "tier": "cash",
+   "amount": "$20,000.00",
+   "post": {
+    "id": "x_2137866234926714998",
+    "title": "🎉 THE PARTY GATES ARE OPEN 🎉\n\nKuku unlocked the golden gates, and 20,000 USDT is waiting inside for ",
+    "body": "🎉 THE PARTY GATES ARE OPEN 🎉\n\nKuku unlocked the golden gates, and 20,000 USDT is waiting inside for new KuFam! \n\nRegister a new account, complete your first Futures trade with 200+ USDT in volume, and win 100 USDT. Confetti included! 🦊\n\n👉 Step through the gates: https://www.kucoin.com/campaigns/New_Year_With_KuKu?utm_source=New_Year_With_KuKu&utm_medium=Social&utm_campaign=New_Year_With_KuKu",
+    "url": "https://x.com/kucoincom/status/2137866234926714998",
+    "permalink": "https://x.com/kucoincom/status/2137866234926714998",
+    "author": "kucoincom",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.kucoin.com/campaigns/New_Year_With_KuKu?utm_source=New_Year_With_KuKu&utm_medium=Social&utm_campaign=New_Year_With_KuKu"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -8010,8 +8034,8 @@
    },
    "https://lemfi.com/en-us/promotions": {
     "checked": "2026-12-29",
-    "hash": "c45826fadc73de4e",
-    "status": "ok (0 offer(s))"
+    "hash": "42cb8e54be5f5de4",
+    "status": "ok (1 offer(s))"
    },
    "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
     "checked": "2026-12-29",
@@ -8159,9 +8183,24 @@
     "url": "https://lemfi.com/en-us/promotions",
     "first_seen": "2026-12-27",
     "last_seen": "2026-12-28"
+   },
+   "lemfi|1|1 cashback on your first transfer": {
+    "code": "",
+    "offer": "1% cashback on your first transfer to Cameroon",
+    "value": "1%",
+    "who": "US senders, first transfer to Cameroon",
+    "minimum": "",
+    "ends": "Dec 31, 2026",
+    "how": "Terms and conditions apply; no code listed",
+    "app": "LemFi",
+    "region": "US",
+    "kind": "official",
+    "url": "https://lemfi.com/en-us/promotions",
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29"
    }
   },
-  "last_check": 1798520664,
+  "last_check": 1798542253,
   "seeded": true,
   "seed_count": 8
  },
@@ -8172,12 +8211,12 @@
   "ai": "working",
   "accounts": "working",
   "keywords": "0 of 34 answered in the last full scan",
-  "kw_fail_streak": 24
+  "kw_fail_streak": 25
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.009026,
+  "month_usd": 0.010046,
   "day": "2026-12-29",
-  "day_usd": 0.001198
+  "day_usd": 0.002218
  }
 }
