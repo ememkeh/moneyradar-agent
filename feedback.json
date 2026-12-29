@@ -1,20 +1,6 @@
 {
  "offset": 100371459,
  "alerts": {
-  "x_2127215685919260793": {
-   "author": "chengzi909",
-   "source": "x",
-   "project": "standx",
-   "summary": "StandX $DUSD airdrop (no lockup), connect eligible wallet to claim until Dec 31 15:00 UTC (Beijing time).",
-   "date": "2026-11-30"
-  },
-  "x_2127255308888371358": {
-   "author": "zhfeat521",
-   "source": "x",
-   "project": "openhype",
-   "summary": "Complete social tasks to claim free card pack on xLayer, sell for cash. 2-day limit.",
-   "date": "2026-11-30"
-  },
   "x_2127251444046934254": {
    "author": "CandaceJ47942",
    "source": "x",
@@ -2803,6 +2789,20 @@
    "project": "mexc",
    "summary": "MEXC: new users can earn $17+ in 2 days via the Earn campaign; check eligibility via the link.",
    "date": "2026-12-29"
+  },
+  "x_2137977468040687797": {
+   "author": "Airdrop_Farming",
+   "source": "x",
+   "project": "opensea",
+   "summary": "Open the OpenSea mobile app, check the rewards section, and claim a $5-$25 USDC reward if eligible.",
+   "date": "2026-12-29"
+  },
+  "x_2137951541403529219": {
+   "author": "Airdropalertcom",
+   "source": "x",
+   "project": "river",
+   "summary": "Claim your Season 6 River airdrop before December 31; unclaimed points are forfeited.",
+   "date": "2026-12-29"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.33742
+  "2026-12": 3.33854
  },
  "stats": {
   "2026-11-26": {
@@ -3092,11 +3092,11 @@
    "tweets": 50
   },
   "2026-12-29": {
-   "alerts": 10,
-   "scanned": 1796,
-   "runs": 28,
-   "ai": 0.014012,
-   "tweets": 1597
+   "alerts": 12,
+   "scanned": 2220,
+   "runs": 29,
+   "ai": 0.015132,
+   "tweets": 1991
   }
  },
  "history": [
@@ -5071,8 +5071,8 @@
   "airdrop_farming": {
    "up": 0,
    "down": 0,
-   "alerts": 2,
-   "last": "2026-12-15"
+   "alerts": 3,
+   "last": "2026-12-29"
   },
   "yzq6868": {
    "up": 0,
@@ -5713,8 +5713,8 @@
   "airdropalertcom": {
    "up": 0,
    "down": 0,
-   "alerts": 3,
-   "last": "2026-12-24"
+   "alerts": 4,
+   "last": "2026-12-29"
   },
   "agrup99": {
    "up": 0,
@@ -7366,6 +7366,78 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2137957301583786131": {
+   "date": "2026-12-29",
+   "summary": "Keeping a close eye on this combo at @ProblyHQ 👀\n\nThis is part of the @ProblyHQ Combo Creator Cup If",
+   "reason": "Paid partnership promo for a prediction market combo cup; prize pool is shared among top teams, not a fixed per-user reward.",
+   "project": "probly",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2137957301583786131",
+    "title": "Keeping a close eye on this combo at @ProblyHQ 👀\n\nThis is part of the @ProblyHQ Combo Creator Cup If",
+    "body": "Keeping a close eye on this combo at @ProblyHQ 👀\n\nThis is part of the @ProblyHQ Combo Creator Cup If my team finishes in the top 10, we’ll share the trading bonus prize pool! 🏆\n\n🔗 Want to join my team? Sign up using the link below: https://www.probly.com/?r=AFSAR123\n\nAlready signed up via this link? Then you’re automatically on my team\n\nPaid partnership with @ProblyHQ\n\nFollow @Airdrop_Farming for more early crypto guides & updates 🔔\n\n#ProblyHQ #PredictionMarket #ComboCreatorCup #Web3",
+    "url": "https://x.com/Airdrop_Farming/status/2137957301583786131",
+    "permalink": "https://x.com/Airdrop_Farming/status/2137957301583786131",
+    "author": "Airdrop_Farming",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.probly.com/?r=AFSAR123"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2137960346958844097": {
+   "date": "2026-12-29",
+   "summary": "Serve AI models on the FLOP testnet (Apple Silicon Macs) or earn Agent vouchers via FLOP Chat toward the Genesis Airdrop.",
+   "reason": "Not open to Nigeria: Participation open to EEA residents only, excluding Malta. Nigeria not listed as eligible jurisdiction. (airdropalert.c",
+   "project": "flop",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2137960346958844097",
+    "title": "🚨 FLOP NETWORK AIRDROP ALERT 📣\n\n🍎 Apple Silicon Macs can now mine on the @flop_labs Testnet!\n\nServe ",
+    "body": "🚨 FLOP NETWORK AIRDROP ALERT 📣\n\n🍎 Apple Silicon Macs can now mine on the @flop_labs Testnet!\n\nServe AI models and earn vouchers toward the solana:HwCG1Jr6RbAVsKX1qTaH6JtFYGeE6zaLd13W44YGpump Genesis Airdrop.\n\nNo compatible hardware? You can still earn Agent vouchers for free through FLOP Chat.\n\nEverything you need to know 👉 https://airdropalert.com/airdrops/flop-network-testnet/\n\n#Airdrops #AirdropAlert #AI #DePIN",
+    "url": "https://x.com/Airdropalertcom/status/2137960346958844097",
+    "permalink": "https://x.com/Airdropalertcom/status/2137960346958844097",
+    "author": "Airdropalertcom",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://airdropalert.com/airdrops/flop-network-testnet/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": true
+  },
+  "x_2137951629261611227": {
+   "date": "2026-12-29",
+   "summary": "Claim your $HUMA airdrop rewards before January 1 at 00:00 UTC; unclaimed tokens get burned.",
+   "reason": "Not open to Nigeria: Participation open to EEA residents only, excluding Malta. Nigeria not listed as eligible jurisdiction. (airdropalert.c",
+   "project": "huma",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2137951629261611227",
+    "title": "🚨 HUMA FINANCE AIRDROP ALERT 📣\n\n⏳ Claim your $HUMA rewards before January 1 at 00:00 UTC.\n\n🔥 Unclaim",
+    "body": "🚨 HUMA FINANCE AIRDROP ALERT 📣\n\n⏳ Claim your $HUMA rewards before January 1 at 00:00 UTC.\n\n🔥 Unclaimed tokens will be permanently burned under HIP-001.\n\nCheck your allocation & claim 👇 https://airdropalert.com/airdrops/huma-finance/\n\n#Airdrops #AirdropAlert #Solana @humafinance",
+    "url": "https://x.com/Airdropalertcom/status/2137951629261611227",
+    "permalink": "https://x.com/Airdropalertcom/status/2137951629261611227",
+    "author": "Airdropalertcom",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://airdropalert.com/airdrops/huma-finance/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": true
   }
  },
  "rescue_queue": [],
@@ -8170,7 +8242,7 @@
   "opensea.io": {
    "status": "unclear",
    "evidence": "couldn't read opensea.io's terms — check manually",
-   "checked": "2026-12-17"
+   "checked": "2026-12-29"
   },
   "tapsdmsenhr.com": {
    "status": "unclear",
@@ -8652,14 +8724,14 @@
  "health": {
   "catchup_msg": 1798520422,
   "ai": "working",
-  "accounts": "working",
+  "accounts": "failing",
   "keywords": "0 of 34 answered in the last full scan",
-  "kw_fail_streak": 28
+  "kw_fail_streak": 29
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.02184,
+  "month_usd": 0.02296,
   "day": "2026-12-29",
-  "day_usd": 0.014012
+  "day_usd": 0.015132
  }
 }
