@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.345869
+  "2026-12": 3.34629
  },
  "stats": {
   "2026-11-26": {
@@ -3100,10 +3100,10 @@
   },
   "2026-12-30": {
    "alerts": 5,
-   "scanned": 459,
-   "runs": 6,
-   "ai": 0.006439,
-   "tweets": 361
+   "scanned": 460,
+   "runs": 7,
+   "ai": 0.00686,
+   "tweets": 362
   }
  },
  "history": [
@@ -7831,6 +7831,30 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2138180609092841818": {
+   "date": "2026-12-30",
+   "summary": "Before you close out 2026, don’t miss your last chance to make a VIP comeback. 👀\n\nIf you've previous",
+   "reason": "Vague VIP return offer requiring DM contact with a 'dedicated account manager' and sharing a UID; no concrete self-serve reward steps, and '",
+   "project": "kucoin",
+   "tier": "cash",
+   "amount": "$10,000.00",
+   "post": {
+    "id": "x_2138180609092841818",
+    "title": "Before you close out 2026, don’t miss your last chance to make a VIP comeback. 👀\n\nIf you've previous",
+    "body": "Before you close out 2026, don’t miss your last chance to make a VIP comeback. 👀\n\nIf you've previously held KuCoin VIP status but are no longer a VIP, you could be eligible for a personalized return package worth up to 10,000 USDT.\n\nSimply reach out to our VIP team, share your UID and let your dedicated account manager take it from there.\n\nFinal call to claim your return benefits before December 31 ends.\nhttps://www.kucoin.com/announcement/KuCoin_VIP_Return_Program?utm_source=ProductMKT&utm_medium=General&utm_campaign=vip",
+    "url": "https://x.com/kucoincom/status/2138180609092841818",
+    "permalink": "https://x.com/kucoincom/status/2138180609092841818",
+    "author": "kucoincom",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.kucoin.com/announcement/KuCoin_VIP_Return_Program?utm_source=ProductMKT&utm_medium=General&utm_campaign=vip"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -9127,14 +9151,14 @@
  "health": {
   "catchup_msg": 1798606818,
   "ai": "working",
-  "accounts": "failing",
+  "accounts": "working",
   "keywords": "1 of 34 answered in the last full scan",
   "kw_fail_streak": 33
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.030289,
+  "month_usd": 0.03071,
   "day": "2026-12-30",
-  "day_usd": 0.006439
+  "day_usd": 0.00686
  }
 }
