@@ -1,13 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2127410507237695530": {
-   "author": "antonina8622",
-   "source": "x",
-   "project": "bluwhaleai",
-   "summary": "$BLUAI Season 2 Month 3 claim live; complete KYC, visit airdrop page and claim rewards.",
-   "date": "2026-11-30"
-  },
   "x_2127392312468574239": {
    "author": "asmaaa_099",
    "source": "x",
@@ -2803,6 +2796,13 @@
    "project": "bybit",
    "summary": "Bybit referral IFRANKTECH: 20 USDT for identity verification plus card-opening welcome bonus and cashback, up to 66 USDT.",
    "date": "2026-12-30"
+  },
+  "x_2138334306967884011": {
+   "author": "binance",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance Earn Holiday Season: NIGHT locked APR boost up to 29.9% plus BNB locked APR bonus, with a $1M task leaderboard.",
+   "date": "2026-12-30"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.365654
+  "2026-12": 3.366339
  },
  "stats": {
   "2026-11-26": {
@@ -3099,11 +3099,11 @@
    "tweets": 2496
   },
   "2026-12-30": {
-   "alerts": 17,
-   "scanned": 3710,
-   "runs": 27,
-   "ai": 0.026224,
-   "tweets": 3420
+   "alerts": 18,
+   "scanned": 3713,
+   "runs": 28,
+   "ai": 0.026909,
+   "tweets": 3423
   }
  },
  "history": [
@@ -5338,8 +5338,8 @@
   "binance": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-15"
+   "alerts": 2,
+   "last": "2026-12-30"
   },
   "holdpnut": {
    "up": 0,
@@ -10163,8 +10163,8 @@
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.050074,
+  "month_usd": 0.050759,
   "day": "2026-12-30",
-  "day_usd": 0.026224
+  "day_usd": 0.026909
  }
 }
