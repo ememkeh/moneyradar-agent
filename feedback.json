@@ -3100,10 +3100,10 @@
   },
   "2026-12-30": {
    "alerts": 18,
-   "scanned": 3713,
-   "runs": 28,
+   "scanned": 3715,
+   "runs": 29,
    "ai": 0.026909,
-   "tweets": 3423
+   "tweets": 3425
   }
  },
  "history": [
@@ -7508,7 +7508,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": true
   },
@@ -7842,7 +7842,7 @@
      "https://x.com/Outcomexyz/status/2136480077185724480/video/1"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": true
   },
@@ -8308,7 +8308,7 @@
     "lang": null,
     "links": null
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": true
   },
@@ -8680,7 +8680,7 @@
      "https://survey.zohopublic.com.cn/zs/75C1lG?lang=en"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   },
@@ -8702,7 +8702,7 @@
     "lang": null,
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   },
@@ -8726,7 +8726,7 @@
      "https://testnet.quests.real.finance/?ref=Qgn6BtNE"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   },
@@ -8750,7 +8750,7 @@
      "https://3.cn/3hY2-Dvm"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   },
@@ -8772,7 +8772,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   },
@@ -8796,7 +8796,7 @@
      "https://mp.net/i/mp_ubp0kl"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   },
@@ -8818,7 +8818,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   },
@@ -8843,13 +8843,13 @@
      "https://x.com/teneo_protocol/status/2132099065273852301/video/1"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-12-29",
+ "digest_sent": "2026-12-30",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
