@@ -1,20 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2127370008158208502": {
-   "author": "sbcjlu",
-   "source": "x",
-   "project": "cashi",
-   "summary": "Open Cashi card for free; earn 1–3% cashback + $5 per referral signup with ≥$50 spend.",
-   "date": "2026-11-30"
-  },
-  "x_2127417390615175639": {
-   "author": "kucoincom",
-   "source": "x",
-   "project": "kucoin",
-   "summary": "Follow KuCoin, sign up, post dream crypto deals with #TradeFriday; 10 winners get 10 USDT each.",
-   "date": "2026-11-30"
-  },
   "x_2127411218973622301": {
    "author": "PhamNgocLikn",
    "source": "x",
@@ -2803,6 +2789,20 @@
    "project": "binance",
    "summary": "Binance Referral Rush Round 2: invite friends to earn a share of $250,000 USDT in token vouchers.",
    "date": "2026-12-30"
+  },
+  "x_2138276419319001271": {
+   "author": "Airdrop_Farming",
+   "source": "x",
+   "project": "bitbase",
+   "summary": "Bitbase: first 2,000 to fill the form get a free 5 USDT futures bonus, deadline Jan 10, 2027.",
+   "date": "2026-12-30"
+  },
+  "x_2138270711827574888": {
+   "author": "kulalalaila",
+   "source": "x",
+   "project": "binance",
+   "summary": "Roundup of live zero-cost exchange campaigns: Binance 300 USDC pool, Bybit 8th-anniversary tasks (~5 USDT), Bitget AI trial (5 USDT voucher + 5 USDT NVDA), with end dates.",
+   "date": "2026-12-30"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.35955
+  "2026-12": 3.361576
  },
  "stats": {
   "2026-11-26": {
@@ -3099,11 +3099,11 @@
    "tweets": 2496
   },
   "2026-12-30": {
-   "alerts": 14,
-   "scanned": 2398,
-   "runs": 21,
-   "ai": 0.02012,
-   "tweets": 2186
+   "alerts": 16,
+   "scanned": 3070,
+   "runs": 22,
+   "ai": 0.022146,
+   "tweets": 2820
   }
  },
  "history": [
@@ -3410,7 +3410,7 @@
   },
   "google.com": {
    "created": "1997-09-15",
-   "checked": "2026-11-28"
+   "checked": "2026-12-30"
   },
   "polyester.com": {
    "created": "1996-07-23",
@@ -5098,8 +5098,8 @@
   "airdrop_farming": {
    "up": 0,
    "down": 0,
-   "alerts": 3,
-   "last": "2026-12-29"
+   "alerts": 4,
+   "last": "2026-12-30"
   },
   "yzq6868": {
    "up": 0,
@@ -5962,8 +5962,8 @@
   "kulalalaila": {
    "up": 0,
    "down": 0,
-   "alerts": 3,
-   "last": "2026-12-29"
+   "alerts": 4,
+   "last": "2026-12-30"
   },
   "kimberlyemin": {
    "up": 0,
@@ -8653,6 +8653,100 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2138294521373102123": {
+   "date": "2026-12-30",
+   "summary": "Bitget is giving you a chance to win 20 USDT just for sharing your experience!\n\n• Cost: $0 (FREE)\n• ",
+   "reason": "Brand survey with a Bitget UID and a prize pool of 20 USDT; the reward is a lottery-style chance, not a fixed payout, and it is a survey on ",
+   "project": "bitget",
+   "tier": "cash",
+   "amount": "$20.00",
+   "post": {
+    "id": "x_2138294521373102123",
+    "title": "Bitget is giving you a chance to win 20 USDT just for sharing your experience!\n\n• Cost: $0 (FREE)\n• ",
+    "body": "Bitget is giving you a chance to win 20 USDT just for sharing your experience!\n\n• Cost: $0 (FREE)\n• Reward : 20 $USDT' 🪂\n• Time required: Just a few minutes.\n\nThe Bitget Q4 Brand Survey is now open.\n\nHere's how to participate:\n\nSurvey link: https://survey.zohopublic.com.cn/zs/75C1lG?lang=en\n\n1. Complete the official survey.\n2. Submit your Bitget UID.\n3. Share your honest feedback.\n\nDon't miss the opportunity. Share your feedback and give it a try.\n\nOfficial survey from @bitget\n\nBookmark this guide 🔖\n\n❤️ Like\n🔁 RT & Comment , To help others find it.",
+    "url": "https://x.com/META_STARx/status/2138294521373102123",
+    "permalink": "https://x.com/META_STARx/status/2138294521373102123",
+    "author": "META_STARx",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://survey.zohopublic.com.cn/zs/75C1lG?lang=en"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138287744246067201": {
+   "date": "2026-12-30",
+   "summary": "Official eligibility criteria for the Teneo Protocol airdrop are now live! 🪂\n\nGood news Discord user",
+   "reason": "Airdrop allocation based on points, badges and Discord roles with no concrete cash or token amount and no clear live claim.",
+   "project": "teneo",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138287744246067201",
+    "title": "Official eligibility criteria for the Teneo Protocol airdrop are now live! 🪂\n\nGood news Discord user",
+    "body": "Official eligibility criteria for the Teneo Protocol airdrop are now live! 🪂\n\nGood news Discord users can now also receive an additional airdrop allocation! 👀\n\nEssentially the better your Discord role the larger your airdrop allocation will be\n\nIf you only hold the Friend of Teneo role you will be eligible for just 25% of the airdrop\n\nSo to maximize your allocation be sure to meet the Discord role criteria and keep increasing your Fragments\n\nChecklist:\n- Points\n- Badges\n- Discord Roles\n\nHow are you doing? Are your points badges and roles all set? Let us know in the comments 👇\n\nFollow @Airdrop_Farming for more early crypto guides & updates 🔔\n\n#TeneoProtocol #TeneoAirdrop #CryptoAirdrop #Web3",
+    "url": "https://x.com/Airdrop_Farming/status/2138287744246067201",
+    "permalink": "https://x.com/Airdrop_Farming/status/2138287744246067201",
+    "author": "Airdrop_Farming",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138295638643355698": {
+   "date": "2026-12-30",
+   "summary": "Real Finance Airdrop – Free Testnet & Up To $200k Reward Pool\n\n@RealFinOfficial is an EVM-compatible",
+   "reason": "Testnet points campaign with speculative future allocation and quest-style tasks; no instant conversion.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$29,000,000.00",
+   "post": {
+    "id": "x_2138295638643355698",
+    "title": "Real Finance Airdrop – Free Testnet & Up To $200k Reward Pool\n\n@RealFinOfficial is an EVM-compatible",
+    "body": "Real Finance Airdrop – Free Testnet & Up To $200k Reward Pool\n\n@RealFinOfficial is an EVM-compatible Layer 1 blockchain focused on bringing real-world assets (RWA), tokenization, and financial products onchain.\n\nUp to $200,000 in potential rewards is allocated for Season 0. The currently unlocked amount is $2,000, with additional tiers depending on the growth of verified testers. Rewards are expected at mainnet launch. \n\nShort Guide:\n\n1. Visit https://testnet.quests.real.finance/?ref=Qgn6BtNE\n2. Connect your EVM wallet.\n3. Verify your email and social accounts.\n4. Claim free test ASSET from the faucet\n5. Mint your Genesis Passport.\n6. Complete daily and weekly quests to earn points.\n7. Invite friends to earn referral points and unlock Passport multipliers.\n\nFunding: $29 million raised, including a $25 million commitment led by Nimbus Capital.\n\nBackers: Nimbus Capital, Magnus Capital, and Frekaz Group.",
+    "url": "https://x.com/airdropblogs/status/2138295638643355698",
+    "permalink": "https://x.com/airdropblogs/status/2138295638643355698",
+    "author": "airdropblogs",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://testnet.quests.real.finance/?ref=Qgn6BtNE"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138276797569728617": {
+   "date": "2026-12-30",
+   "summary": "大厂京东灵稀的数藏\n\n现在去预约送个空投\n\n没弄的速度去\n\n明天开始空投了\n\nhttps://3.cn/3hY2-Dvm",
+   "reason": "Vague promo for a JD.com NFT collectible with an unspecified airdrop and no concrete steps or stated amount.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138276797569728617",
+    "title": "大厂京东灵稀的数藏\n\n现在去预约送个空投\n\n没弄的速度去\n\n明天开始空投了\n\nhttps://3.cn/3hY2-Dvm",
+    "body": "大厂京东灵稀的数藏\n\n现在去预约送个空投\n\n没弄的速度去\n\n明天开始空投了\n\nhttps://3.cn/3hY2-Dvm",
+    "url": "https://x.com/Ouh_web1/status/2138276797569728617",
+    "permalink": "https://x.com/Ouh_web1/status/2138276797569728617",
+    "author": "Ouh_web1",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://3.cn/3hY2-Dvm"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -9964,14 +10058,14 @@
  "health": {
   "catchup_msg": 1798606818,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "9 of 34 answered in the last full scan",
-  "kw_fail_streak": 36
+  "accounts": "failing",
+  "keywords": "4 of 34 answered in the last full scan",
+  "kw_fail_streak": 37
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.04397,
+  "month_usd": 0.045996,
   "day": "2026-12-30",
-  "day_usd": 0.02012
+  "day_usd": 0.022146
  }
 }
