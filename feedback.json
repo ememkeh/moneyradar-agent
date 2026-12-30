@@ -1,27 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2127433192793608332": {
-   "author": "Madridd1902",
-   "source": "x",
-   "project": "txflow",
-   "summary": "Deposit $50+ USDC, earn up to $100 fee credits + 0 trading fees, Nov 30–Dec 5.",
-   "date": "2026-11-30"
-  },
-  "x_2127438364190376066": {
-   "author": "Sk_Official04",
-   "source": "x",
-   "project": "flop",
-   "summary": "Testnet airdrop: claim faucet $FLOP daily, spend on compute to earn vouchers; 90-day earning window, TGE Q1 2027.",
-   "date": "2026-11-30"
-  },
-  "x_2127447570926481487": {
-   "author": "income360pro",
-   "source": "x",
-   "project": "grvt",
-   "summary": "Claim 2nd vesting round of $GRVT ($20–$1500 USDT) in Reward Portal.",
-   "date": "2026-11-30"
-  },
   "x_2127429445900497015": {
    "author": "0x_Janeee",
    "source": "x",
@@ -2803,6 +2782,27 @@
    "project": "polyester",
    "summary": "Polyester Testnet: like and repost the post, log in, trade any pair, and reply with your username for a share of $10,000 in BTC.",
    "date": "2026-12-30"
+  },
+  "x_2138375372899336547": {
+   "author": "dldusrjf12",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance 2027 New Year quests: complete trading, dual investment, and card tasks to enter a $3M pool; top prize up to 2027 USD.",
+   "date": "2026-12-30"
+  },
+  "x_2138360033939460146": {
+   "author": "abrarayuv_clone",
+   "source": "x",
+   "project": "biyapay",
+   "summary": "BiyaPay December events: bug-report payouts of 10-100 USDT, deposit-hold rewards of 20-50 USDT, U.S. stock perks; runs to mid-January.",
+   "date": "2026-12-30"
+  },
+  "x_2138282460001783829": {
+   "author": "zenitho_xbt",
+   "source": "x",
+   "project": "bitget",
+   "summary": "Bitget Stocks: first trade bonus of 2 USDT (spot 1,000 USDT) or 5 USDT (futures 5,000 USDT), up to 140 USDT combined.",
+   "date": "2026-12-30"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.367994
+  "2026-12": 3.371602
  },
  "stats": {
   "2026-11-26": {
@@ -3099,11 +3099,11 @@
    "tweets": 2496
   },
   "2026-12-30": {
-   "alerts": 20,
-   "scanned": 4313,
-   "runs": 33,
-   "ai": 0.028564,
-   "tweets": 3984
+   "alerts": 23,
+   "scanned": 4792,
+   "runs": 34,
+   "ai": 0.032172,
+   "tweets": 4424
   }
  },
  "history": [
@@ -4190,6 +4190,10 @@
   },
   "unwindfi.xyz": {
    "created": "2026-09-21",
+   "checked": "2026-12-30"
+  },
+  "biyagl.com": {
+   "created": "2019-07-18",
    "checked": "2026-12-30"
   }
  },
@@ -6924,6 +6928,24 @@
    "down": 0,
    "alerts": 1,
    "last": "2026-12-30"
+  },
+  "dldusrjf12": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-30"
+  },
+  "abrarayuv_clone": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-30"
+  },
+  "zenitho_xbt": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-30"
   }
  },
  "watched": [],
@@ -8970,6 +8992,53 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2138361599442510253": {
+   "date": "2026-12-30",
+   "summary": "🃏 MEXC TCG Chase is BACK for Season 2!\n\nNew season, new ways to win! Collect fragments, open card pa",
+   "reason": "MEXC prize-pool and card-pack draw with random pulls and first-come prizes, not a fixed per-user reward.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$1,000.00",
+   "post": {
+    "id": "x_2138361599442510253",
+    "title": "🃏 MEXC TCG Chase is BACK for Season 2!\n\nNew season, new ways to win! Collect fragments, open card pa",
+    "body": "🃏 MEXC TCG Chase is BACK for Season 2!\n\nNew season, new ways to win! Collect fragments, open card packs and pull NFT trading cards worth up to $1,000! 👀\n\n🧩 100 Fragments = 1 Card Pack\n\nEarn fragments by completing missions!\n🆕 New users: Complete deposit and Futures trading tasks\n💎 Premier VVIPs & above: Hit daily Futures trading milestones\n🤝 All eligible users: Invite friends to join MEXC\n\n🔥 Every draw wins while prizes last! First come, first served!\n\n📅 Dec 30, 2026 – Jan 13, 2027",
+    "url": "https://x.com/OSAMA_CRYPTO1/status/2138361599442510253",
+    "permalink": "https://x.com/OSAMA_CRYPTO1/status/2138361599442510253",
+    "author": "OSAMA_CRYPTO1",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138295274166714781": {
+   "date": "2026-12-30",
+   "summary": "What if your first crypto swap could cost you absolutely nothing?\n\nThat's what makes **Paper Swaps o",
+   "reason": "Paper-trading practice earning QP points with no stated conversion to money or tokens, plus a referral-driven promo.",
+   "project": "quipnetwork",
+   "tier": "cash",
+   "amount": "$3,500,000.00",
+   "post": {
+    "id": "x_2138295274166714781",
+    "title": "What if your first crypto swap could cost you absolutely nothing?\n\nThat's what makes **Paper Swaps o",
+    "body": "What if your first crypto swap could cost you absolutely nothing?\n\nThat's what makes **Paper Swaps on @quipnetwork** interesting.\n\nQuipSwap has already processed $3.5M in swaps, but beginners don't need to jump straight into real-money trading.\n\nWith Paper Swaps, you can learn how the order book works, understand maker and taker roles, compare exchange rates, explore settlement flows and practise reading offers without risking real assets.\n\nThe best part?\n\nYou can earn **1 QP per qualifying paper swap**, with a daily limit of 5.\n\nNo pressure. No real-money mistakes. Just practical experience and a better understanding of how swaps actually work.\n\nI've always believed that confidence in crypto should come from understanding what you're signing, not simply clicking buttons and hoping for the best.\n\nSometimes the smartest first trade is the one where no money moves.\n\nExplore first. Practise often. Trade when you're ready.\n\n**What's one crypto mistake you wish you'd been able to make with fake money?** 👀\n\nExplore-https://app.quip.network/?ref=0x1205B0DC4061Fc13C01f781Ede578Ea9CB54499A\n&\nhttps://nucleus.codes/invited?code=N0Lbzjnk\n\n@NucleusCodes",
+    "url": "https://x.com/MIMRAN3043/status/2138295274166714781",
+    "permalink": "https://x.com/MIMRAN3043/status/2138295274166714781",
+    "author": "MIMRAN3043",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://app.quip.network/?ref=0x1205B0DC4061Fc13C01f781Ede578Ea9CB54499A",
+     "https://nucleus.codes/invited?code=N0Lbzjnk"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -10070,6 +10139,11 @@
    "status": "unclear",
    "evidence": "couldn't read nucleus.codes's terms — check manually",
    "checked": "2026-12-30"
+  },
+  "biyagl.com": {
+   "status": "unclear",
+   "evidence": "couldn't read biyagl.com's terms — check manually",
+   "checked": "2026-12-30"
   }
  },
  "force_catchup": false,
@@ -10281,14 +10355,14 @@
  "health": {
   "catchup_msg": 1798606818,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "9 of 34 answered in the last full scan",
-  "kw_fail_streak": 39
+  "accounts": "failing",
+  "keywords": "11 of 34 answered in the last full scan",
+  "kw_fail_streak": 40
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.052414,
+  "month_usd": 0.056022,
   "day": "2026-12-30",
-  "day_usd": 0.028564
+  "day_usd": 0.032172
  }
 }
