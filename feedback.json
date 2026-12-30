@@ -1,13 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2127411218973622301": {
-   "author": "PhamNgocLikn",
-   "source": "x",
-   "project": "ax1zultiwahopredictpackrollwirexrewardjoyrampnetworkbitgetwalletbybit",
-   "summary": "15 signup + referral campaigns, no deposit required: Zulti $10, Wahoo up to $10, Packroll $50, others listed.",
-   "date": "2026-11-30"
-  },
   "x_2127410507237695530": {
    "author": "antonina8622",
    "source": "x",
@@ -2803,6 +2796,13 @@
    "project": "binance",
    "summary": "Roundup of live zero-cost exchange campaigns: Binance 300 USDC pool, Bybit 8th-anniversary tasks (~5 USDT), Bitget AI trial (5 USDT voucher + 5 USDT NVDA), with end dates.",
    "date": "2026-12-30"
+  },
+  "x_2138278047606575109": {
+   "author": "iFrankTech",
+   "source": "x",
+   "project": "bybit",
+   "summary": "Bybit referral IFRANKTECH: 20 USDT for identity verification plus card-opening welcome bonus and cashback, up to 66 USDT.",
+   "date": "2026-12-30"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.363053
+  "2026-12": 3.365654
  },
  "stats": {
   "2026-11-26": {
@@ -3099,11 +3099,11 @@
    "tweets": 2496
   },
   "2026-12-30": {
-   "alerts": 16,
-   "scanned": 3073,
-   "runs": 25,
-   "ai": 0.023623,
-   "tweets": 2823
+   "alerts": 17,
+   "scanned": 3708,
+   "runs": 26,
+   "ai": 0.026224,
+   "tweets": 3418
   }
  },
  "history": [
@@ -6912,6 +6912,12 @@
    "down": 0,
    "alerts": 1,
    "last": "2026-12-30"
+  },
+  "ifranktech": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-30"
   }
  },
  "watched": [],
@@ -8747,6 +8753,99 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2138322490745053214": {
+   "date": "2026-12-30",
+   "summary": "[Nigeria] ExchangeIndeed refer-and-earn: earnings depend on referred friends' monthly trading volume.",
+   "reason": "Referral program is a valid cash-style reward, but it is a hypothetical earnings projection and depends on friends trading large volumes rat",
+   "project": "exchangeindeed",
+   "tier": "cash",
+   "amount": "₦200,000",
+   "post": {
+    "id": "x_2138322490745053214",
+    "title": "Here’s the maths 🧮 Invite 10 friends who each trade ₦200,000 a month and you could earn about ₦2,421",
+    "body": "Here’s the maths 🧮 Invite 10 friends who each trade ₦200,000 a month and you could earn about ₦2,421 a month, for 12 months per friend. Get your link in the app → Refer & Earn.\n#crypto #USDT #naira #Nigeria #ExchangeIndeed\n📲 Search ExchangeIndeed",
+    "url": "https://x.com/exchangeindeed/status/2138322490745053214",
+    "permalink": "https://x.com/exchangeindeed/status/2138322490745053214",
+    "author": "exchangeindeed",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138322332426920370": {
+   "date": "2026-12-30",
+   "summary": "被地址验证卡住的人，看这张\n现在很多 U 卡，嘴上说身份证就能开\n真到审核那一步\n又要地址证明、又要海外资料\n卡在最后一步的人太多了\nMPChat（https://mp.net/i/mp_ubp0kl",
+   "reason": "Paid crypto card promo with a referral bonus, but the card-opening reward is a referral sign-up bonus tied to an unverified app and the post",
+   "project": "mpchat",
+   "tier": "cash",
+   "amount": "$5.00",
+   "post": {
+    "id": "x_2138322332426920370",
+    "title": "被地址验证卡住的人，看这张\n现在很多 U 卡，嘴上说身份证就能开\n真到审核那一步\n又要地址证明、又要海外资料\n卡在最后一步的人太多了\nMPChat（https://mp.net/i/mp_ubp0kl",
+    "body": "被地址验证卡住的人，看这张\n现在很多 U 卡，嘴上说身份证就能开\n真到审核那一步\n又要地址证明、又要海外资料\n卡在最后一步的人太多了\nMPChat（https://mp.net/i/mp_ubp0kl）我刚亲测完\n开卡只需要身份证\n不要地址验证\n从申请到下卡，十分钟\n卡下来我直接拿去验证Muse\n过了 ✅\n官方介绍说 GPT 那类 AI 订阅也能用\n这个我还没实测，先不吹\n测完我再单独更新\n适合什么人？\n就想订个 AI 订阅\n又没有海外地址证明的\n这张门槛是真低\n开卡时填邀请码：20076202\n立即得 5 USDT 现金奖励\n不填就没有，别开完才想起来",
+    "url": "https://x.com/jiumeng8852/status/2138322332426920370",
+    "permalink": "https://x.com/jiumeng8852/status/2138322332426920370",
+    "author": "jiumeng8852",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://mp.net/i/mp_ubp0kl"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138231655940919628": {
+   "date": "2026-12-30",
+   "summary": "目前已囤0.9386BNB\n$ZEC  $NEAR  $GENIUS   现货交易赛开始了\n18点开始，记得先去点参与\nZEC/USDC\nNEAR/USDC\nGENIUS/USDT\n三选一别刷错了\n\n",
+   "reason": "Binance spot trading-contest post; prize pool is shared among top 1000 ranks rather than a fixed per-user reward, and the author notes anti-",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "0.9386BNB",
+   "post": {
+    "id": "x_2138231655940919628",
+    "title": "目前已囤0.9386BNB\n$ZEC  $NEAR  $GENIUS   现货交易赛开始了\n18点开始，记得先去点参与\nZEC/USDC\nNEAR/USDC\nGENIUS/USDT\n三选一别刷错了\n\n",
+    "body": "目前已囤0.9386BNB\n$ZEC  $NEAR  $GENIUS   现货交易赛开始了\n18点开始，记得先去点参与\nZEC/USDC\nNEAR/USDC\nGENIUS/USDT\n三选一别刷错了\n\n相当于拿手续费换BNB\n1000名以后安交易量平分奖池\n现货500交易量\n251一买一卖也就0.5U左右的手续费\n\n最近的2个低保\n单号奖励0.63U\n我只是刷习惯了\n相当于拿手续费换BNB\n\n1000的交易量\n手续费大概1*0.75=0.75U\n减去返佣的话\n就是0.75*0.6=0.45U\n\n混个低保就行了\n交易赛排名有风险\n容易被反撸，参与需慎重\n记得打开BNB手续费折扣\n可以打7.5折\n拿到奖励还是继续换成BNB，慢慢屯",
+    "url": "https://x.com/happyhaha0302/status/2138231655940919628",
+    "permalink": "https://x.com/happyhaha0302/status/2138231655940919628",
+    "author": "happyhaha0302",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138301210587242647": {
+   "date": "2026-12-30",
+   "summary": "🚨 TENEO BEACON AIRDROP ALERT 📣\n\nEarn rewards by sharing unused internet bandwidth with @teneo_protoc",
+   "reason": "Airdrop with concrete steps (run Beacon, quests, invites), but the first distribution is not until Q1 2027 and the post is an unverified ale",
+   "project": "teneo",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138301210587242647",
+    "title": "🚨 TENEO BEACON AIRDROP ALERT 📣\n\nEarn rewards by sharing unused internet bandwidth with @teneo_protoc",
+    "body": "🚨 TENEO BEACON AIRDROP ALERT 📣\n\nEarn rewards by sharing unused internet bandwidth with @teneo_protocol's decentralized AI data network 🛰️\n\n🪂 Over 20% of the $TENEO supply allocated to community rewards, with the first airdrop at TGE, targeted for Q1 2027.\n\n➜ Run Beacon on phone or PC 💻\n➜ Complete quests & invite friends\n\nEverything you need to know 👉 https://airdropalert.com/airdrops/teneo-beacon/\n\n#Airdrops #AirdropAlert #DePIN #AI #Base",
+    "url": "https://x.com/Airdropalertcom/status/2138301210587242647",
+    "permalink": "https://x.com/Airdropalertcom/status/2138301210587242647",
+    "author": "Airdropalertcom",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://airdropalert.com/airdrops/teneo-beacon/",
+     "https://x.com/teneo_protocol/status/2132099065273852301/video/1"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -9016,7 +9115,7 @@
   "bybit.com": {
    "status": "unclear",
    "evidence": "couldn't read bybit.com's terms — check manually",
-   "checked": "2026-12-25"
+   "checked": "2026-12-30"
   },
   "bitbase.com": {
    "status": "unclear",
@@ -10058,14 +10157,14 @@
  "health": {
   "catchup_msg": 1798606818,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "4 of 34 answered in the last full scan",
-  "kw_fail_streak": 37
+  "accounts": "failing",
+  "keywords": "6 of 34 answered in the last full scan",
+  "kw_fail_streak": 38
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.047473,
+  "month_usd": 0.050074,
   "day": "2026-12-30",
-  "day_usd": 0.023623
+  "day_usd": 0.026224
  }
 }
