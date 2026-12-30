@@ -1,20 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2127392312468574239": {
-   "author": "asmaaa_099",
-   "source": "x",
-   "project": "curatrain",
-   "summary": "Nigerian Pidgin speakers: earn $25–60/hour for AI training (10–25 hrs/week); $50 per referral who works 30 days.",
-   "date": "2026-11-30"
-  },
-  "x_2127423961017487442": {
-   "author": "META_STARx",
-   "source": "x",
-   "project": "binance",
-   "summary": "Complete tasks & refer friends; earn up to 100 USDC. Campaign Nov 25 – Dec 8, 2026.",
-   "date": "2026-11-30"
-  },
   "x_2127433192793608332": {
    "author": "Madridd1902",
    "source": "x",
@@ -2803,6 +2789,20 @@
    "project": "binance",
    "summary": "Binance Earn Holiday Season: NIGHT locked APR boost up to 29.9% plus BNB locked APR bonus, with a $1M task leaderboard.",
    "date": "2026-12-30"
+  },
+  "x_2138248843598901330": {
+   "author": "AuroFarming",
+   "source": "x",
+   "project": "bitbase",
+   "summary": "5 USDT futures bonus for following @Bitbase_Global on X and submitting your UID; first 2,000 users, ends Jan 10 2027 (not directly withdrawable).",
+   "date": "2026-12-30"
+  },
+  "x_2138338775935877274": {
+   "author": "heymhk",
+   "source": "x",
+   "project": "polyester",
+   "summary": "Polyester Testnet: like and repost the post, log in, trade any pair, and reply with your username for a share of $10,000 in BTC.",
+   "date": "2026-12-30"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.366339
+  "2026-12": 3.367994
  },
  "stats": {
   "2026-11-26": {
@@ -3099,11 +3099,11 @@
    "tweets": 2496
   },
   "2026-12-30": {
-   "alerts": 18,
-   "scanned": 3715,
-   "runs": 29,
-   "ai": 0.026909,
-   "tweets": 3425
+   "alerts": 20,
+   "scanned": 4306,
+   "runs": 30,
+   "ai": 0.028564,
+   "tweets": 3977
   }
  },
  "history": [
@@ -3269,8 +3269,8 @@
    "checked": "2026-11-27"
   },
   "forms.gle": {
-   "created": null,
-   "checked": "2026-11-27"
+   "created": "2019-02-12",
+   "checked": "2026-12-30"
   },
   "ether.fi": {
    "created": null,
@@ -4612,8 +4612,8 @@
   "heymhk": {
    "up": 0,
    "down": 0,
-   "alerts": 4,
-   "last": "2026-12-29"
+   "alerts": 5,
+   "last": "2026-12-30"
   },
   "okktawhid": {
    "up": 0,
@@ -6918,6 +6918,12 @@
    "down": 0,
    "alerts": 1,
    "last": "2026-12-30"
+  },
+  "aurofarming": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-30"
   }
  },
  "watched": [],
@@ -8846,6 +8852,124 @@
    "in_digest": true,
    "rescued": false,
    "hidden": false
+  },
+  "x_2138322822082478527": {
+   "date": "2026-12-30",
+   "summary": "position airdrop\n\n𝐖𝐄𝐄𝐗 𝐄𝐱𝐜𝐡𝐚𝐧𝐠𝐞 𝐁𝐨𝐧𝐮𝐬 𝟐𝟎𝟐𝟕\n\nDeposit $100 or more.\n\nComplete $1 in Spot Trading.\n\nCom",
+   "reason": "Exchange trading-volume bonus that requires depositing $100 and trading $100 in futures; the user must deposit their own money to qualify, a",
+   "project": "weex",
+   "tier": "cash",
+   "amount": "$3,000.00",
+   "post": {
+    "id": "x_2138322822082478527",
+    "title": "position airdrop\n\n𝐖𝐄𝐄𝐗 𝐄𝐱𝐜𝐡𝐚𝐧𝐠𝐞 𝐁𝐨𝐧𝐮𝐬 𝟐𝟎𝟐𝟕\n\nDeposit $100 or more.\n\nComplete $1 in Spot Trading.\n\nCom",
+    "body": "position airdrop\n\n𝐖𝐄𝐄𝐗 𝐄𝐱𝐜𝐡𝐚𝐧𝐠𝐞 𝐁𝐨𝐧𝐮𝐬 𝟐𝟎𝟐𝟕\n\nDeposit $100 or more.\n\nComplete $1 in Spot Trading.\n\nComplete $100 in Futures Trading.\n\nGet up to $3,000 in BTC position airdrop = 2*1500\n\nLink : \nhttps://www.weex.com/en/events/promo/depositearn-22?qrType=activity&vipCode=secret",
+    "url": "https://x.com/CryptoStatsLive/status/2138322822082478527",
+    "permalink": "https://x.com/CryptoStatsLive/status/2138322822082478527",
+    "author": "CryptoStatsLive",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.weex.com/en/events/promo/depositearn-22?qrType=activity&vipCode=secret"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138317770836042230": {
+   "date": "2026-12-30",
+   "summary": "Ready to Supercharge crypto\nTrade $50,000 volumes get $10\nTrade $100,000 volumes  get $20\nTrade $1,0",
+   "reason": "Bybit volume-based reward that requires trading large volumes ($50k+) to earn a small payout; the user must trade their own money, and the o",
+   "project": "bybit",
+   "tier": "cash",
+   "amount": "$1,000,000.00",
+   "post": {
+    "id": "x_2138317770836042230",
+    "title": "Ready to Supercharge crypto\nTrade $50,000 volumes get $10\nTrade $100,000 volumes  get $20\nTrade $1,0",
+    "body": "Ready to Supercharge crypto\nTrade $50,000 volumes get $10\nTrade $100,000 volumes  get $20\nTrade $1,000,000 volumes  get $200\n\n👉 Sign Up & Claim Your Airdrop\nhttps://www.bybitglobal.com/exclusive-user-campaign/?campaign_id=66154&affiliate_id=46589\n\nFirst-come, first-served for the first 500 participants. Limited time only until Jan 30th, 2027.",
+    "url": "https://x.com/Chichidifferent/status/2138317770836042230",
+    "permalink": "https://x.com/Chichidifferent/status/2138317770836042230",
+    "author": "Chichidifferent",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.bybitglobal.com/exclusive-user-campaign/?campaign_id=66154&affiliate_id=46589"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138277328161804692": {
+   "date": "2026-12-30",
+   "summary": "卧槽？目前交易1万u差不多拿500u\n\nUYUX联动OFT代币的这个活动居然没人发出来。\n\n是不是都在偷撸？@uxuyzh \n\n我算了一下目前交易1万u差不多可以拿500u左右等值OFT代币奖励，滑点",
+   "reason": "Trading-volume campaign where the user must trade their own funds (about 10,000 USDT) for an OFT token reward with slippage and lottery elem",
+   "project": "uxuy",
+   "tier": "cash",
+   "amount": "$10,000.00",
+   "post": {
+    "id": "x_2138277328161804692",
+    "title": "卧槽？目前交易1万u差不多拿500u\n\nUYUX联动OFT代币的这个活动居然没人发出来。\n\n是不是都在偷撸？@uxuyzh \n\n我算了一下目前交易1万u差不多可以拿500u左右等值OFT代币奖励，滑点",
+    "body": "卧槽？目前交易1万u差不多拿500u\n\nUYUX联动OFT代币的这个活动居然没人发出来。\n\n是不是都在偷撸？@uxuyzh \n\n我算了一下目前交易1万u差不多可以拿500u左右等值OFT代币奖励，滑点在百分之0.5。\n\n而且平台里面可以3个活动一起吃！有肉吃。\n\n我整理了一下活动：\n\n1. 先报名两个活动：\nUXUY OFT 链上集结\nUXUY 交易赚积分\n\n切记一定要先报名！！！在交易\n\n2. 交易 OFT：\n目前来算累计交易 10,000 U预计可获得 500 U 等值 OFT 空投。\n\n3. OFT幸运大转盘：\n\n每100u可以拿一次抽奖，一共198次\n参与上面活动的交易量还能获得抽奖机会，一共125,000 OFT 奖池！\n\n4.积分商场\n\n10,000U交易量还能累计 1,000 商城积分，有条件的攒够积分可以撸一台价值 3000U的iPhone Duo！\n\n活动入口：\nhttp://uxuy.com/join/KunKun",
+    "url": "https://x.com/knknzi0001/status/2138277328161804692",
+    "permalink": "https://x.com/knknzi0001/status/2138277328161804692",
+    "author": "knknzi0001",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://uxuy.com/join/KunKun"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138336209298694434": {
+   "date": "2026-12-30",
+   "summary": "🚨 SATURN AIRDROP ALERT 📣\n\n⏳ The first monthly $STRN vesting eligibility cutoff is January 1 at 00:00",
+   "reason": "Reminder about an existing vesting cutoff for an airdrop already in progress; it is news about an ongoing program rather than a new actionab",
+   "project": "saturn",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138336209298694434",
+    "title": "🚨 SATURN AIRDROP ALERT 📣\n\n⏳ The first monthly $STRN vesting eligibility cutoff is January 1 at 00:00",
+    "body": "🚨 SATURN AIRDROP ALERT 📣\n\n⏳ The first monthly $STRN vesting eligibility cutoff is January 1 at 00:00 UTC.\n\nMissing the monthly Points requirement means forfeiting that month's share of your conditional allocation.\n\n🪂 Season 3 is live, with up to 5% of the $STRN supply allocated to eligible participants. Earn Titan Points toward both Season 3 rewards and your vesting requirements.\n\nEverything you need to know 👉 https://airdropalert.com/airdrops/saturn-credit-strategy-strc-yield/\n\n#Airdrops #AirdropAlert #Saturn #DeFi",
+    "url": "https://x.com/Airdropalertcom/status/2138336209298694434",
+    "permalink": "https://x.com/Airdropalertcom/status/2138336209298694434",
+    "author": "Airdropalertcom",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://airdropalert.com/airdrops/saturn-credit-strategy-strc-yield/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138198640820670777": {
+   "date": "2026-12-30",
+   "summary": "Ourbit: New Year Trading Carnival new user gift: 50 USDT booster bonus for the first 200 eligible ne",
+   "reason": "Requires a 100 USDT net deposit held three days plus 2,000 USDT futures volume, so the user must deposit their own money; the 50 USDT is a b",
+   "project": "ourbit",
+   "tier": "cash",
+   "amount": "$2,000.00",
+   "post": {
+    "id": "x_2138198640820670777",
+    "title": "Ourbit: New Year Trading Carnival new user gift: 50 USDT booster bonus for the first 200 eligible ne",
+    "body": "Ourbit: New Year Trading Carnival new user gift: 50 USDT booster bonus for the first 200 eligible new users\nWho can join: unknown\nCost / requirement: net deposit at least 100 USDT held 3 consecutive days plus futures volume at least 2,000 USDT\nDeadline: 2026-12-31 to 2027-01-14\n\n(summary of an X post, written by a research bot)",
+    "url": "https://x.com/Ourbit_Diana/status/2138198640820670777",
+    "permalink": "https://x.com/Ourbit_Diana/status/2138198640820670777",
+    "author": "Ourbit_Diana",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -9534,8 +9658,8 @@
   },
   "forms.gle": {
    "status": "unclear",
-   "evidence": "couldn't read forms.gle's terms — check manually",
-   "checked": "2026-12-16"
+   "evidence": "Excerpts give no mention of Nigeria or any country restrictions or availability list. (forms.gle)",
+   "checked": "2026-12-30"
   },
   "url.hk": {
    "status": "unclear",
@@ -10157,14 +10281,14 @@
  "health": {
   "catchup_msg": 1798606818,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "6 of 34 answered in the last full scan",
-  "kw_fail_streak": 38
+  "accounts": "failing",
+  "keywords": "9 of 34 answered in the last full scan",
+  "kw_fail_streak": 39
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.050759,
+  "month_usd": 0.052414,
   "day": "2026-12-30",
-  "day_usd": 0.026909
+  "day_usd": 0.028564
  }
 }
