@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.345459
+  "2026-12": 3.345869
  },
  "stats": {
   "2026-11-26": {
@@ -3100,9 +3100,9 @@
   },
   "2026-12-30": {
    "alerts": 5,
-   "scanned": 393,
-   "runs": 4,
-   "ai": 0.006029,
+   "scanned": 426,
+   "runs": 5,
+   "ai": 0.006439,
    "tweets": 361
   }
  },
@@ -7809,6 +7809,28 @@
    "in_digest": false,
    "rescued": false,
    "hidden": true
+  },
+  "tg_binance_announcements/9282": {
+   "date": "2026-12-30",
+   "summary": "Binance New Year Festival: Light Up 2027 and Share the 3,000,000 USDC Reward Pool",
+   "reason": "A prize pool shared by points-based ranking is not a fixed per-user reward; tasks earn points with no stated conversion rate, so it is not c",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$3,000,000.00",
+   "post": {
+    "id": "tg_binance_announcements/9282",
+    "title": "Binance New Year Festival: Light Up 2027 and Share the 3,000,000 USDC Reward Pool",
+    "body": "Binance New Year Festival: Light Up 2027 and Share the 3,000,000 USDC Reward Pool\n\nThe New Year fireworks are on their way. Every step you took with Binance this year counts. Start your New Year journey with a cookie. Complete tasks, collect cookies — every cookie counts as points, and the more points you earn, the greater your share of the 3,000,000 USDC New Year reward pool.\n\n👉🏻Learn more here\n\nDisclaimer: This is not available for users in the EEA.",
+    "url": "https://t.me/binance_announcements/9282",
+    "permalink": null,
+    "author": "binance_announcements",
+    "source": "telegram",
+    "lang": null,
+    "links": null
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -8897,7 +8919,7 @@
   }
  },
  "force_catchup": false,
- "x_fail_streak": 2,
+ "x_fail_streak": 3,
  "remit": {
   "pages": {
    "https://www.riamoneytransfer.com/en-us/promo/": {
@@ -9107,12 +9129,12 @@
   "ai": "working",
   "accounts": "failing",
   "keywords": "0 of 34 answered in the last full scan",
-  "kw_fail_streak": 31
+  "kw_fail_streak": 32
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.029879,
+  "month_usd": 0.030289,
   "day": "2026-12-30",
-  "day_usd": 0.006029
+  "day_usd": 0.006439
  }
 }
