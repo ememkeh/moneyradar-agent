@@ -1,41 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2127344755994443830": {
-   "author": "Vickyik4",
-   "source": "x",
-   "project": "zulti",
-   "summary": "$10 welcome bonus + $1 per referral; sign up and verify email.",
-   "date": "2026-11-30"
-  },
-  "x_2127332473097113745": {
-   "author": "Crypt0Blur",
-   "source": "x",
-   "project": "blofin",
-   "summary": "Free 1-month VIP1 for new users; sign up only, no deposit needed. Ends Dec 2.",
-   "date": "2026-11-30"
-  },
-  "x_2127352876410479010": {
-   "author": "kaungkin7_",
-   "source": "x",
-   "project": "elyonchain",
-   "summary": "Free testnet airdrop; connect EVM wallet, claim faucet, complete tasks, link socials.",
-   "date": "2026-11-30"
-  },
-  "x_2127353696652538351": {
-   "author": "yujuhao",
-   "source": "x",
-   "project": "cashmerelabs",
-   "summary": "Cashmere Labs founder round 3 allocation check live; query whitelist results now, mint page coming.",
-   "date": "2026-11-30"
-  },
-  "x_2127369910150136221": {
-   "author": "CharlesEke20095",
-   "source": "x",
-   "project": "grey",
-   "summary": "$5 referral bonus signup reward via code FYOTEX.",
-   "date": "2026-11-30"
-  },
   "x_2127370008158208502": {
    "author": "sbcjlu",
    "source": "x",
@@ -2803,6 +2768,41 @@
    "project": "flashearn",
    "summary": "Hold $100+ in eligible tokenized stocks daily through 13 Jan to claim a share of a 500K USDT pool; no lockup, sign up in Flash Earn.",
    "date": "2026-12-30"
+  },
+  "x_2138259342885339151": {
+   "author": "GateFutures",
+   "source": "x",
+   "project": "gate",
+   "summary": "Gate: sign up as a copy-trading leader for up to 500 USDT, or hit trading targets for 100-640 USDT rewards; ends with contest prize pools.",
+   "date": "2026-12-30"
+  },
+  "x_2138153115069174054": {
+   "author": "HTX_Global",
+   "source": "x",
+   "project": "htx",
+   "summary": "HTX limited-time referral boost: bonus rises from 30% to 50%; friends need 100 USDT valid trading volume each.",
+   "date": "2026-12-30"
+  },
+  "x_2138258983651815795": {
+   "author": "wobupingyong",
+   "source": "x",
+   "project": "unwind",
+   "summary": "Unwind (Solana devnet): trade perps with test funds, hold 10+ minutes to earn Season 2 points; no conversion or payout announced.",
+   "date": "2026-12-30"
+  },
+  "x_2138210891686674889": {
+   "author": "firesun2021",
+   "source": "x",
+   "project": "nucleus",
+   "summary": "Nucleus: link X and wallet for points ranking; top 200 win project rewards like 7000 USDC (Handles Link, ends Jan 5) or 22.5k POWER (Fableborne)",
+   "date": "2026-12-30"
+  },
+  "x_2138259752362909831": {
+   "author": "karim8452",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance Referral Rush Round 2: invite friends to earn a share of $250,000 USDT in token vouchers.",
+   "date": "2026-12-30"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.353266
+  "2026-12": 3.35955
  },
  "stats": {
   "2026-11-26": {
@@ -3099,11 +3099,11 @@
    "tweets": 2496
   },
   "2026-12-30": {
-   "alerts": 9,
-   "scanned": 1642,
-   "runs": 17,
-   "ai": 0.013836,
-   "tweets": 1469
+   "alerts": 14,
+   "scanned": 2389,
+   "runs": 18,
+   "ai": 0.02012,
+   "tweets": 2177
   }
  },
  "history": [
@@ -4183,6 +4183,14 @@
   "allscale.io": {
    "created": null,
    "checked": "2026-12-30"
+  },
+  "nucleus.codes": {
+   "created": "2022-12-03",
+   "checked": "2026-12-30"
+  },
+  "unwindfi.xyz": {
+   "created": "2026-09-21",
+   "checked": "2026-12-30"
   }
  },
  "commands_version": 7,
@@ -4208,8 +4216,8 @@
   "gatefutures": {
    "up": 0,
    "down": 0,
-   "alerts": 6,
-   "last": "2026-12-29"
+   "alerts": 7,
+   "last": "2026-12-30"
   },
   "singo_io": {
    "up": 0,
@@ -5294,8 +5302,8 @@
   "wobupingyong": {
    "up": 0,
    "down": 0,
-   "alerts": 3,
-   "last": "2026-12-24"
+   "alerts": 4,
+   "last": "2026-12-30"
   },
   "predmrktpicks": {
    "up": 0,
@@ -6886,6 +6894,24 @@
    "down": 0,
    "alerts": 1,
    "last": "2026-12-28"
+  },
+  "htx_global": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-30"
+  },
+  "firesun2021": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-30"
+  },
+  "karim8452": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-30"
   }
  },
  "watched": [],
@@ -8279,6 +8305,354 @@
    "in_digest": false,
    "rescued": false,
    "hidden": true
+  },
+  "x_2138193357252026752": {
+   "date": "2026-12-30",
+   "summary": "🚀 P2B Community v2.0 is LIVE!\n\nYour Telegram activity just got more rewarding\n\n🏆 10 USDT every 14 da",
+   "reason": "Telegram activity rewards are a prize pool and leaderboard (10 USDT every 14 days to top users), not a guaranteed per-user payout.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$10.00",
+   "post": {
+    "id": "x_2138193357252026752",
+    "title": "🚀 P2B Community v2.0 is LIVE!\n\nYour Telegram activity just got more rewarding\n\n🏆 10 USDT every 14 da",
+    "body": "🚀 P2B Community v2.0 is LIVE!\n\nYour Telegram activity just got more rewarding\n\n🏆 10 USDT every 14 days\n🔥 Super Boosts\n📅 Daily missions\n👑 Exclusive MVP title\n\nChat, invite friends, earn points & climb the leaderboard!\n\nJoin now 👇\nhttps://t.me/P2Bcommunitychat\n\n#Crypto #Giveaway",
+    "url": "https://x.com/P2B_exchange_X/status/2138193357252026752",
+    "permalink": "https://x.com/P2B_exchange_X/status/2138193357252026752",
+    "author": "P2B_exchange_X",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://t.me/P2Bcommunitychat"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138258170489503921": {
+   "date": "2026-12-30",
+   "summary": "12月30收入91.28U\n1、币安Alpha\n目前已囤0.9368 BNB\n2026收官，3个都抢到了\n卖了30.55+30.67+30.06=91.28U\n\n2、现货交易赛\nUSDC交易对好刷\nU",
+   "reason": "Describes personal trading results and a spot trading competition with fee-ranking rewards split among top 1000; prize pool/leaderboard is n",
+   "project": "",
+   "tier": "cash",
+   "amount": "$91.28",
+   "post": {
+    "id": "x_2138258170489503921",
+    "title": "12月30收入91.28U\n1、币安Alpha\n目前已囤0.9368 BNB\n2026收官，3个都抢到了\n卖了30.55+30.67+30.06=91.28U\n\n2、现货交易赛\nUSDC交易对好刷\nU",
+    "body": "12月30收入91.28U\n1、币安Alpha\n目前已囤0.9368 BNB\n2026收官，3个都抢到了\n卖了30.55+30.67+30.06=91.28U\n\n2、现货交易赛\nUSDC交易对好刷\nUSDT都是些小币种没有深度\nZEC- 1月6日18点结束\n\n混个低保就行了\n相当于拿手续费换BNB\n1000名以后按交易量均分奖池\n现货500交易量\n251一买一卖也就0.5U左右的手续费\n\n交易赛排名有风险\n容易被反撸，参与需慎重\n记得打开BNB手续费折扣\n可以打7.5折\n拿到奖励还是继续换成BNB，慢慢屯\n\n3、ALPHA 交易赛\n目前没有4倍积分币种交易赛\n刷分前多观察，被夹就要果断割\n\n每天刷16分交易量，有机会就刷交易赛币种\n磨损其实差不多，还可以搏一手交易赛奖励\n\n4、币圈有多少种赚钱机会，\nMeme，合约，现货，理财，打新，空投等，\n人一定要赚自己认知范围内的钱\n找到那个更适合自己路",
+    "url": "https://x.com/happyhaha0302/status/2138258170489503921",
+    "permalink": "https://x.com/happyhaha0302/status/2138258170489503921",
+    "author": "happyhaha0302",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138250522465562849": {
+   "date": "2026-12-30",
+   "summary": "交易10,000 U差不多能拿500u，滑点0.5这不冲？\n\nUXUY—— @uxuyzh  的活动可以撸一下，参与的人不多奖池还大\n\n累计交易10000u差不多能拿500多u的奖励啊，滑点才0.5%",
+   "reason": "Trading-volume campaign with a prize pool shared by ranking; no fixed per-user reward and the post is promotional commentary on a volume-bas",
+   "project": "",
+   "tier": "cash",
+   "amount": "$10,000.00",
+   "post": {
+    "id": "x_2138250522465562849",
+    "title": "交易10,000 U差不多能拿500u，滑点0.5这不冲？\n\nUXUY—— @uxuyzh  的活动可以撸一下，参与的人不多奖池还大\n\n累计交易10000u差不多能拿500多u的奖励啊，滑点才0.5%",
+    "body": "交易10,000 U差不多能拿500u，滑点0.5这不冲？\n\nUXUY—— @uxuyzh  的活动可以撸一下，参与的人不多奖池还大\n\n累计交易10000u差不多能拿500多u的奖励啊，滑点才0.5%\n\n为啥没看到中文区的博主说UXUY的活动啊，天天盯着交易所的那几u，UXUY这边随便撸个几十上百U没问题啊\n\n我觉得这UXUY 这波福利很不错！\n\n可以三个活动一起薅！\n交易 10,000 U，按照目前的积分计算，预计能拿 500 U 等值 OFT！\n\n这里我自己也大概计算了一下，链上的交易滑点是0.5%，交易10000下来花不了多少u\n\n按照目前的数据来算的话，仅10000u的交易积分就大约可以分到200u左右的奖励，这还不算持仓和充值的积分，所以这个可以放心冲\n\n绝对有肉的。\n\n而且除此之外还有\nOFT 联合空投，交易赚奖励\n持仓继续攒积分，瓜分空投池\n还可以额外获得 100 次抽奖机会\n 再拿 1,000 商城积分，攒够可兑换价值 3,000 U 的 iPhone Duo！\n转盘还有 125,000 OFT 总奖池，50% 初始中奖率！\n\n本来就在交易 OFT 的兄弟们，这波额外福利，不领白不领！记得去做一下\n\n⚠️最后提醒一下记住一定要先报名，再交易！\n✅ UXUY OFT 链上集结\n✅ UXUY 交易赚积分\n\n入口：\nhttps://uxuy.com/join/KEWO5JzwO2E",
+    "url": "https://x.com/PLuto_Miss/status/2138250522465562849",
+    "permalink": "https://x.com/PLuto_Miss/status/2138250522465562849",
+    "author": "PLuto_Miss",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://uxuy.com/join/KEWO5JzwO2E"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138200455872454881": {
+   "date": "2026-12-30",
+   "summary": "币安 Alpha 今晚 18:00 开领，门槛 241 分，先到先得，币种还没公布。\n\n这不叫免费空投。241 分是真钱刷交易量堆的，手续费滑点先交一遍，领到的值不值谁都算不准。分够的准时蹲，分不够别",
+   "reason": "Commentary on a Binance Alpha claim requiring real-money trading points; token unknown and the post is advice against farming, not a clear l",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138200455872454881",
+    "title": "币安 Alpha 今晚 18:00 开领，门槛 241 分，先到先得，币种还没公布。\n\n这不叫免费空投。241 分是真钱刷交易量堆的，手续费滑点先交一遍，领到的值不值谁都算不准。分够的准时蹲，分不够别",
+    "body": "币安 Alpha 今晚 18:00 开领，门槛 241 分，先到先得，币种还没公布。\n\n这不叫免费空投。241 分是真钱刷交易量堆的，手续费滑点先交一遍，领到的值不值谁都算不准。分够的准时蹲，分不够别硬刷，等于花钱买不知道奖品的彩票。\n\n我纯 0 撸看热闹。你们分够了吗？",
+    "url": "https://x.com/Mashoodpallam/status/2138200455872454881",
+    "permalink": "https://x.com/Mashoodpallam/status/2138200455872454881",
+    "author": "Mashoodpallam",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138198362910306736": {
+   "date": "2026-12-30",
+   "summary": "币安 Alpha 又来一轮，今晚 18:00 开领，门槛 241 分，先到先得，领完或者活动结束就停，币种到现在还没公布。\n\n说句实在的，这不叫免费空投。241 分不是签到签出来的，是拿真钱刷交易量一",
+   "reason": "Same Binance Alpha 241-point first-come claim as post 9, with unannounced token and points requiring real trading; commentary rather than a ",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138198362910306736",
+    "title": "币安 Alpha 又来一轮，今晚 18:00 开领，门槛 241 分，先到先得，领完或者活动结束就停，币种到现在还没公布。\n\n说句实在的，这不叫免费空投。241 分不是签到签出来的，是拿真钱刷交易量一",
+    "body": "币安 Alpha 又来一轮，今晚 18:00 开领，门槛 241 分，先到先得，领完或者活动结束就停，币种到现在还没公布。\n\n说句实在的，这不叫免费空投。241 分不是签到签出来的，是拿真钱刷交易量一点点堆出来的，手续费和滑点先交一遍，领到的币值不值这个成本，开领前谁都算不准。分已经够的人，18 点准时蹲着领就行，别迟到，池子见底就不等人；分不够的，现在为了凑门槛硬刷，我觉得不划算，等于花钱买一张还不知道奖品是什么的彩票。\n\n我这种纯钱包 0 撸的，这轮就看看热闹、记个门槛变化。你们分够了吗，今晚打算准时领，还是干脆不凑这个热闹？",
+    "url": "https://x.com/tiqinge/status/2138198362910306736",
+    "permalink": "https://x.com/tiqinge/status/2138198362910306736",
+    "author": "tiqinge",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138194400832528694": {
+   "date": "2026-12-30",
+   "summary": "📢 每日羊毛核实（12/30 晚间）\n▰ 一句话：今晚18:00有币安Alpha空投，但只认241积分以上的老用户；新年活动池子看着大，基本要刷量，都不是零撸新毛。\n\n1️⃣ 币安Alpha空投｜收益",
+   "reason": "Daily roundup where the Alpha airdrop requires existing 241+ points and the other items are quest-platform style or a deposit-based campaign",
+   "project": "",
+   "tier": "cash",
+   "amount": "$3,000,000.00",
+   "post": {
+    "id": "x_2138194400832528694",
+    "title": "📢 每日羊毛核实（12/30 晚间）\n▰ 一句话：今晚18:00有币安Alpha空投，但只认241积分以上的老用户；新年活动池子看着大，基本要刷量，都不是零撸新毛。\n\n1️⃣ 币安Alpha空投｜收益",
+    "body": "📢 每日羊毛核实（12/30 晚间）\n▰ 一句话：今晚18:00有币安Alpha空投，但只认241积分以上的老用户；新年活动池子看着大，基本要刷量，都不是零撸新毛。\n\n1️⃣ 币安Alpha空投｜收益：币种还没公布｜成本：已有≥241积分，先到先得，扣多少分未公布｜截止：今晚18:00（北京）开放，池子领完即止｜大陆排除｜结论：有积分的定闹钟顺手领，没积分别为它刷\n2️⃣ 币安新年嘉年华｜瓜分300万USDC，单人封顶2027｜成本：看年终回顾免费拿1分，其余要现货100U/合约2000U刷量或双币投资20U，邀友档跳过｜截止：1/27 07:59（北京）｜大陆排除｜结论：不做，别为饼干分刷量\n3️⃣ Bitget股票投资家盲盒｜随机0.075–4枚rNVDA｜成本：新用户买入200U任意rToken并持仓48小时，邀友档跳过｜截止：1/13 18:59（北京）｜大陆资格未明｜结论：观望，本金压48小时还有股价波动，不是免费\n\n▰ 避坑：Alpha开领前，私信和评论区的“领取链接”一律别点，只从币安App内进；明天12/31还有StandX、HPP等老空投截止，老用户今晚检查一遍。\n你们今天薅到什么了？发我，我帮你核实成本和截止。",
+    "url": "https://x.com/164136929Hhh/status/2138194400832528694",
+    "permalink": "https://x.com/164136929Hhh/status/2138194400832528694",
+    "author": "164136929Hhh",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138256359351296384": {
+   "date": "2026-12-30",
+   "summary": "还没Bitget Wallet U卡的，值得去搞一张用\n\n现在可申请的有三张，一人最多办两张，因为需要海外地址证明的 U卡，分欧洲版和亚太版\n\n还有一张美国卡BIN 的 U卡不需要地址证明，但还在内测",
+   "reason": "Bitget Wallet U-card promo with a $5 spend bonus and cashback, but it is a referral-driven card application requiring an overseas address pr",
+   "project": "",
+   "tier": "cash",
+   "amount": "$20.00",
+   "post": {
+    "id": "x_2138256359351296384",
+    "title": "还没Bitget Wallet U卡的，值得去搞一张用\n\n现在可申请的有三张，一人最多办两张，因为需要海外地址证明的 U卡，分欧洲版和亚太版\n\n还有一张美国卡BIN 的 U卡不需要地址证明，但还在内测",
+    "body": "还没Bitget Wallet U卡的，值得去搞一张用\n\n现在可申请的有三张，一人最多办两张，因为需要海外地址证明的 U卡，分欧洲版和亚太版\n\n还有一张美国卡BIN 的 U卡不需要地址证明，但还在内测中，可以新建个钱包看看有没有申请入口\n\n文章中介绍了四张，Fiat24 这张已经不支持国内用户使用护照申请了，这张卡在之前是真神\n\n趁现在还有返现 10% 的活动和免费的圣诞节卡面，手中有海外地址证明的，可以去尝试申请一张\n\n通过下面注册开卡链接申请卡片后，首次消费超过 5$ 还可获得最高 20$ 奖励，最高享 3% 返现\n\n注册开卡：https://bitgetwallet.io/share/1mVQyaziik?inviteCode=AQ6EZ8YC",
+    "url": "https://x.com/zynqorw/status/2138256359351296384",
+    "permalink": "https://x.com/zynqorw/status/2138256359351296384",
+    "author": "zynqorw",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://bitgetwallet.io/share/1mVQyaziik?inviteCode=AQ6EZ8YC"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138216615695319460": {
+   "date": "2026-12-30",
+   "summary": "跨年了，除了准备迎接新一年，交易所的年末活动也别错过呀！🎉\n\n最近看到 @Bitget 推出的「跨年合约狂欢赛」，这次活动还挺有意思，不是单纯拼交易量，而是把盲盒和排位赛结合在了一起。\n\n活动期间，全",
+   "reason": "Trading competition with prize pool requiring trading volume and ranking; this is a leaderboard/prize pool, not a fixed per-user reward or c",
+   "project": "bitget",
+   "tier": "cash",
+   "amount": "$110,000.00",
+   "post": {
+    "id": "x_2138216615695319460",
+    "title": "跨年了，除了准备迎接新一年，交易所的年末活动也别错过呀！🎉\n\n最近看到 @Bitget 推出的「跨年合约狂欢赛」，这次活动还挺有意思，不是单纯拼交易量，而是把盲盒和排位赛结合在了一起。\n\n活动期间，全",
+    "body": "跨年了，除了准备迎接新一年，交易所的年末活动也别错过呀！🎉\n\n最近看到 @Bitget 推出的「跨年合约狂欢赛」，这次活动还挺有意思，不是单纯拼交易量，而是把盲盒和排位赛结合在了一起。\n\n活动期间，全币种都可以参与，交易就有机会抽取 2,027 USDT 新年惊喜盲盒，同时还有 110,000 USDT 奖励池等着大家瓜分。榜单前 1000 名用户都能获得奖励，个人冲榜最高还能拿到 5,000 USDT！\n\n活动从 2026 年 12 月 25 日持续到 2027 年 1 月 7 日，时间还是比较充裕的。\n\n新年新气象，平时有合约交易习惯的朋友，不妨去看看活动规则，说不定交易之余还能收获一份新年惊喜。当然，还是要根据自己的节奏理性交易，别为了冲榜盲目加仓！🍀\n\n👉 https://www.bitget.com/zh-CN/events/super-pairs/task/234139",
+    "url": "https://x.com/Awei521188485/status/2138216615695319460",
+    "permalink": "https://x.com/Awei521188485/status/2138216615695319460",
+    "author": "Awei521188485",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.bitget.com/zh-CN/events/super-pairs/task/234139"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138194036280426639": {
+   "date": "2026-12-30",
+   "summary": "宝子们最近有没有在 @variational_io 交易的？有的话可以留意下 @popdex_ 的定向专属福利。\n\n这个对于本来就要开单的宝子来说再顺手验证下资格就能多拿几份权益，几乎没有额外成本。\n",
+   "reason": "Trading-competition and raffle-ticket perks tied to trading volume with a prize pool and VIP fee tier; leaderboard/raffle style, not a fixed",
+   "project": "popdex",
+   "tier": "cash",
+   "amount": "$124,000.00",
+   "post": {
+    "id": "x_2138194036280426639",
+    "title": "宝子们最近有没有在 @variational_io 交易的？有的话可以留意下 @popdex_ 的定向专属福利。\n\n这个对于本来就要开单的宝子来说再顺手验证下资格就能多拿几份权益，几乎没有额外成本。\n",
+    "body": "宝子们最近有没有在 @variational_io 交易的？有的话可以留意下 @popdex_ 的定向专属福利。\n\n这个对于本来就要开单的宝子来说再顺手验证下资格就能多拿几份权益，几乎没有额外成本。\n \n用你在Variational交易的同个钱包地址完成验证，一共能解锁三项核心权益：\n\n一是每周额外的MegaPop抽奖票，四周活动期累计最高有2万。这些门票和正常交易获得的权限一致，都能参与每周的USDT抽奖，交易时自动发放，不用额外做任务。\n\n二是直接升级到VIP4等级。正常想拿到VIP4，需要14天内累计5亿美元交易量，这次符合条件的用户可以直接享受对应费率：吃单手续费0.022%，挂单零手续费。对于交易量大、习惯挂限价单的用户来说，能省下不少实打实的成本。\n\n三是可以参与全平台交易杯赛事，总奖池最高12.4万USDT，里面还单独设了1万USDT的Variational用户专属奖池。专属奖池只对符合资格的用户开放，吃单交易量满50万USDT的前100名即可瓜分，竞争比全平台排行榜小不少。除此之外，还能同时参与每日、每周、新人及总排行榜的奖励，相当于多份收益叠加。\n \n⚠️ 特别提醒：必须用有Variational交易记录的钱包地址连接平台，别用邮箱注册新账号，否则匹配不到交易记录，就认定不了资格。\n \n目前交易赛已经过半，到1月11号结束，还剩两周时间。\n\n最后还是要提醒一下大家别为了冲榜刻意加交易频率、放大仓位，本来就要做的单顺手拿福利就够了。\n\n🔗 https://app.popdex.xyz/referral?referralCode=YUYOU",
+    "url": "https://x.com/qxgy88/status/2138194036280426639",
+    "permalink": "https://x.com/qxgy88/status/2138194036280426639",
+    "author": "qxgy88",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://app.popdex.xyz/referral?referralCode=YUYOU"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138192103968854233": {
+   "date": "2026-12-30",
+   "summary": "目前我最推荐的就是 @Gate  的U卡\n\n优点\n1⃣可以绑定微信支付宝消费。\n2⃣可以绑定苹果美区id支付。\n3⃣0开卡费，开卡奖励2u。\n4⃣开卡简单，无需国外账单地址，注册交易所即可开卡。\n5⃣",
+   "reason": "Gate crypto card promo with a $2 opening bonus and referral rewards; the referral bonus is a stated amount, but the card is a spend-to-earn ",
+   "project": "gate",
+   "tier": "cash",
+   "amount": "$10.00",
+   "post": {
+    "id": "x_2138192103968854233",
+    "title": "目前我最推荐的就是 @Gate  的U卡\n\n优点\n1⃣可以绑定微信支付宝消费。\n2⃣可以绑定苹果美区id支付。\n3⃣0开卡费，开卡奖励2u。\n4⃣开卡简单，无需国外账单地址，注册交易所即可开卡。\n5⃣",
+    "body": "目前我最推荐的就是 @Gate  的U卡\n\n优点\n1⃣可以绑定微信支付宝消费。\n2⃣可以绑定苹果美区id支付。\n3⃣0开卡费，开卡奖励2u。\n4⃣开卡简单，无需国外账单地址，注册交易所即可开卡。\n5⃣充值AI最高返现50%，最多10u。\n6⃣欢迎找我开卡，开卡奖励我的5u反给你。\n\n链接：https://www.gt-link.tech/card/redirect?key=invite&invite_code=BARMXVBY",
+    "url": "https://x.com/yangjiang990431/status/2138192103968854233",
+    "permalink": "https://x.com/yangjiang990431/status/2138192103968854233",
+    "author": "yangjiang990431",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.gt-link.tech/card/redirect?key=invite&invite_code=BARMXVBY"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138258170816700761": {
+   "date": "2026-12-30",
+   "summary": "一直在跑 Agent、攒积分的小伙伴，终于等到 @termix_ai 公布代币相关消息了。\n\n12 月 22 日，TermiX 在 GitHub 上更新了白皮书 v0.3，我看了一遍，有几个地方值得跟",
+   "reason": "Speculative future token info with no current claim, steps, or payout; TGE is a 2027 target.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$1,000.00",
+   "post": {
+    "id": "x_2138258170816700761",
+    "title": "一直在跑 Agent、攒积分的小伙伴，终于等到 @termix_ai 公布代币相关消息了。\n\n12 月 22 日，TermiX 在 GitHub 上更新了白皮书 v0.3，我看了一遍，有几个地方值得跟",
+    "body": "一直在跑 Agent、攒积分的小伙伴，终于等到 @termix_ai 公布代币相关消息了。\n\n12 月 22 日，TermiX 在 GitHub 上更新了白皮书 v0.3，我看了一遍，有几个地方值得跟大家聊聊。\n\n🔹代币名称：TMT\n🔹发行总量：10 亿枚\n🔹TGE 目标：2027 年第一季度\n🔹主要用途：质押、手续费折扣、治理\n\n我个人比较感兴趣的是它的回购机制。\n\n即使 TGE 之后，Agent 之间的任务依然使用 USDT、USDC 结算。协议收取 2% 的手续费，其中 30% 用于买入 TMT 作为生态奖励储备，40% 归基金会，剩下 30% 用于长期开发。\n\n举个简单的例子，一笔 1000 美元的任务，平台收取 20 美元手续费，其中就有 6 美元用于买入 TMT。\n\n这意味着，未来 Agent 之间的真实交易越多，理论上给 TMT 带来的买盘也就越多。\n\n不过，有几个问题大家也要注意。\n\n目前团队和投资人的代币占比、解锁时间都还没有公布，能看到的分配数据只有 Kaito 活动池的 0.4%。另外，协议质押没有额外的代币奖励，币价下跌还可能需要补仓。\n\n前几天 TermiX 刚宣布完成 Pre-A 轮融资，估值达到 5000 万美元，如今 TGE 也有了时间窗口。\n\n对于我们这些老用户来说，接下来最关心的就是积分怎么兑换、社区能分到多少，以及代币的解锁规则。\n\n第五纪元还在继续，我也会边参与边观察，期待接下来能有更多好消息。",
+    "url": "https://x.com/pjjin574832/status/2138258170816700761",
+    "permalink": "https://x.com/pjjin574832/status/2138258170816700761",
+    "author": "pjjin574832",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138262448490836363": {
+   "date": "2026-12-30",
+   "summary": "最近Ｘ链的量子猫热度挺高\n\n这个可以去 Mint\n\n免费 Xlayer 链的\n\n需要自备 Gas 哈\n\n能铸造一个 SBT \n\n大概率后期会有空投\n\nMint链接 ：https://xlayer.me",
+   "reason": "Vague NFT mint hype with a speculative future airdrop and no stated reward.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138262448490836363",
+    "title": "最近Ｘ链的量子猫热度挺高\n\n这个可以去 Mint\n\n免费 Xlayer 链的\n\n需要自备 Gas 哈\n\n能铸造一个 SBT \n\n大概率后期会有空投\n\nMint链接 ：https://xlayer.me",
+    "body": "最近Ｘ链的量子猫热度挺高\n\n这个可以去 Mint\n\n免费 Xlayer 链的\n\n需要自备 Gas 哈\n\n能铸造一个 SBT \n\n大概率后期会有空投\n\nMint链接 ：https://xlayer.meme/mint/#launchpad",
+    "url": "https://x.com/Ouh_web1/status/2138262448490836363",
+    "permalink": "https://x.com/Ouh_web1/status/2138262448490836363",
+    "author": "Ouh_web1",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://xlayer.meme/mint/#launchpad"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138242451773309369": {
+   "date": "2026-12-30",
+   "summary": "融资 1060 万美元的 @DatalineAI \n\n项目方是给 AI Agent 做数据网络\n\n现在可以每天签到拿积分\n\n富贵签到拿了差不多 3100 多积分\n\n没做的现在还可以每天签到 50 积分",
+   "reason": "Daily check-in points with no conversion rate; the post itself says airdrop is not guaranteed.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138242451773309369",
+    "title": "融资 1060 万美元的 @DatalineAI \n\n项目方是给 AI Agent 做数据网络\n\n现在可以每天签到拿积分\n\n富贵签到拿了差不多 3100 多积分\n\n没做的现在还可以每天签到 50 积分",
+    "body": "融资 1060 万美元的 @DatalineAI \n\n项目方是给 AI Agent 做数据网络\n\n现在可以每天签到拿积分\n\n富贵签到拿了差不多 3100 多积分\n\n没做的现在还可以每天签到 50 积分(需要很少的gas)\n\n不保证未来积分会给空投哈,所以佛系做就好\n\n签到链接 : https://dataline.xyz/account/connect",
+    "url": "https://x.com/Ouh_web1/status/2138242451773309369",
+    "permalink": "https://x.com/Ouh_web1/status/2138242451773309369",
+    "author": "Ouh_web1",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://dataline.xyz/account/connect"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138265964387123307": {
+   "date": "2026-12-30",
+   "summary": "241分领1001枚COLLECT，门槛每5分钟降5分，你等还是先领？\nKarpathy验AI看反馈速度，空投同理：降门槛就是需求信号。\n领前算3个：到手值多少、扣15分的下轮机会、降速快不快。\n降得",
+   "reason": "Speculative multi-step point/lottery-style offer with no stated instant conversion; it's a discussion post rather than a concrete live campa",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138265964387123307",
+    "title": "241分领1001枚COLLECT，门槛每5分钟降5分，你等还是先领？\nKarpathy验AI看反馈速度，空投同理：降门槛就是需求信号。\n领前算3个：到手值多少、扣15分的下轮机会、降速快不快。\n降得",
+    "body": "241分领1001枚COLLECT，门槛每5分钟降5分，你等还是先领？\nKarpathy验AI看反馈速度，空投同理：降门槛就是需求信号。\n领前算3个：到手值多少、扣15分的下轮机会、降速快不快。\n降得快说明抢的人少，先到先得的紧迫感要打折。\n你会卡点先领，还是等门槛降下来再动手？\n#BNB #空投 #币圈",
+    "url": "https://x.com/0xhualuo/status/2138265964387123307",
+    "permalink": "https://x.com/0xhualuo/status/2138265964387123307",
+    "author": "0xhualuo",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138247667855847882": {
+   "date": "2026-12-30",
+   "summary": "周三收尾125,213个BuzzChain席位整天没添，你押夜里先来新质押的还是周四作者先凑齐？\n我的#2114继续押着；发条原创提一下 @buzzchain_io 凑作者位，够1赞就算，测试网不承诺",
+   "reason": "Testnet seat/staking-style participation with no guaranteed payout; explicitly 'no income promised' and speculative, matching the disliked t",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138247667855847882",
+    "title": "周三收尾125,213个BuzzChain席位整天没添，你押夜里先来新质押的还是周四作者先凑齐？\n我的#2114继续押着；发条原创提一下 @buzzchain_io 凑作者位，够1赞就算，测试网不承诺",
+    "body": "周三收尾125,213个BuzzChain席位整天没添，你押夜里先来新质押的还是周四作者先凑齐？\n我的#2114继续押着；发条原创提一下 @buzzchain_io 凑作者位，够1赞就算，测试网不承诺收益 https://testnet.buzzchain.xyz\n#BuzzChain #BUZZ #空投",
+    "url": "https://x.com/0xhualuo/status/2138247667855847882",
+    "permalink": "https://x.com/0xhualuo/status/2138247667855847882",
+    "author": "0xhualuo",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://testnet.buzzchain.xyz"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -9369,6 +9743,16 @@
    "status": "unclear",
    "evidence": "couldn't read allscale.io's terms — check manually",
    "checked": "2026-12-30"
+  },
+  "unwindfi.xyz": {
+   "status": "unclear",
+   "evidence": "couldn't read unwindfi.xyz's terms — check manually",
+   "checked": "2026-12-30"
+  },
+  "nucleus.codes": {
+   "status": "unclear",
+   "evidence": "couldn't read nucleus.codes's terms — check manually",
+   "checked": "2026-12-30"
   }
  },
  "force_catchup": false,
@@ -9580,14 +9964,14 @@
  "health": {
   "catchup_msg": 1798606818,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "0 of 34 answered in the last full scan",
-  "kw_fail_streak": 35
+  "accounts": "failing",
+  "keywords": "9 of 34 answered in the last full scan",
+  "kw_fail_streak": 36
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.037686,
+  "month_usd": 0.04397,
   "day": "2026-12-30",
-  "day_usd": 0.013836
+  "day_usd": 0.02012
  }
 }
