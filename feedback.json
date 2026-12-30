@@ -1,34 +1,6 @@
 {
  "offset": 100371481,
  "alerts": {
-  "x_2127308111321186775": {
-   "author": "yzq6868",
-   "source": "x",
-   "project": "flop",
-   "summary": "Flop Network testnet: miners earn 2 vouchers, agents earn via compute spend, validators earn seat rewards; snapshot Feb 2027.",
-   "date": "2026-11-30"
-  },
-  "x_2127323400607842660": {
-   "author": "Phurcat",
-   "source": "x",
-   "project": "flopnetwork",
-   "summary": "Complete testnet activities, earn vouchers for genesis airdrop eligibility.",
-   "date": "2026-11-30"
-  },
-  "x_2127356434224501100": {
-   "author": "Nafis_4v",
-   "source": "x",
-   "project": "moove",
-   "summary": "[Nigeria & Indonesia] Sign up Moove, verify KYC, complete missions (import wallet, top-up, refer) → $4–$15 USDT instant.",
-   "date": "2026-11-30"
-  },
-  "x_2127327767234826688": {
-   "author": "sovaming",
-   "source": "x",
-   "project": "gate",
-   "summary": "New user 50U voucher, VIP 30U, share activity 20U; trading contest with mileage/volume rewards; Nov 30–Dec 30.",
-   "date": "2026-11-30"
-  },
   "x_2127344755994443830": {
    "author": "Vickyik4",
    "source": "x",
@@ -2803,6 +2775,34 @@
    "project": "badger",
    "summary": "BADGER airdrop live on DarkHorse: claim now (30% instant) or daily over 30 days for 100%; BTC and Horseshoe holder pools.",
    "date": "2026-12-30"
+  },
+  "x_2138175760557076534": {
+   "author": "TrapixExchange",
+   "source": "x",
+   "project": "trapix",
+   "summary": "Join the TRAPIX IB program: earn $1 per referral, plus $1 bonus after liking, commenting 'IB' and reposting the post.",
+   "date": "2026-12-30"
+  },
+  "x_2138200409705496636": {
+   "author": "CryptoLakhan",
+   "source": "x",
+   "project": "allscale",
+   "summary": "AllScale: earn AS Points via app sign-in, email verification, first invoice payment and referrals ahead of a Q1 2027 TGE.",
+   "date": "2026-12-30"
+  },
+  "x_2138153113827905804": {
+   "author": "HuobiGlobal",
+   "source": "x",
+   "project": "htx",
+   "summary": "HTX referral: invite friends who trade 100+ USDT to raise your commission to 40-50%, active until Jan 25, 2027.",
+   "date": "2026-12-30"
+  },
+  "x_2138205954827288918": {
+   "author": "okx",
+   "source": "x",
+   "project": "flashearn",
+   "summary": "Hold $100+ in eligible tokenized stocks daily through 13 Jan to claim a share of a 500K USDT pool; no lockup, sign up in Flash Earn.",
+   "date": "2026-12-30"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.346718
+  "2026-12": 3.349595
  },
  "stats": {
   "2026-11-26": {
@@ -3099,11 +3099,11 @@
    "tweets": 2496
   },
   "2026-12-30": {
-   "alerts": 5,
-   "scanned": 462,
-   "runs": 9,
-   "ai": 0.007288,
-   "tweets": 364
+   "alerts": 9,
+   "scanned": 1038,
+   "runs": 10,
+   "ai": 0.010165,
+   "tweets": 904
   }
  },
  "history": [
@@ -3361,8 +3361,8 @@
    "checked": "2026-11-28"
   },
   "htx.com": {
-   "created": "1995-12-13",
-   "checked": "2026-11-28"
+   "created": null,
+   "checked": "2026-12-30"
   },
   "dappos.com": {
    "created": "2004-09-13",
@@ -4179,6 +4179,10 @@
   "hyperlend.finance": {
    "created": "2024-06-22",
    "checked": "2026-12-30"
+  },
+  "allscale.io": {
+   "created": null,
+   "checked": "2026-12-30"
   }
  },
  "commands_version": 7,
@@ -4216,8 +4220,8 @@
   "trapixexchange": {
    "up": 0,
    "down": 0,
-   "alerts": 5,
-   "last": "2026-12-29"
+   "alerts": 6,
+   "last": "2026-12-30"
   },
   "oussou_eric": {
    "up": 0,
@@ -4336,8 +4340,8 @@
   "okx": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-27"
+   "alerts": 2,
+   "last": "2026-12-30"
   },
   "gzj12345678": {
    "up": 0,
@@ -4534,8 +4538,8 @@
   "huobiglobal": {
    "up": 0,
    "down": 0,
-   "alerts": 3,
-   "last": "2026-12-25"
+   "alerts": 4,
+   "last": "2026-12-30"
   },
   "yanyan_nsy": {
    "up": 0,
@@ -4750,8 +4754,8 @@
   "cryptolakhan": {
    "up": 0,
    "down": 0,
-   "alerts": 2,
-   "last": "2026-12-15"
+   "alerts": 3,
+   "last": "2026-12-30"
   },
   "bashorunedward": {
    "up": 0,
@@ -7879,6 +7883,122 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2138198612693623270": {
+   "date": "2026-12-30",
+   "summary": "🎉 Gate 事件市场 × 事件合约加密跨年交易挑战赛正式开启，40,000 USDT 总奖池等你解锁！\n\n🎁 邀请好友：每次有效邀请得 10 USDT，最高 50 USDT\n🔥 老用户回归：完成 5",
+   "reason": "Exchange prediction-contest prize pool and leaderboard; rewards depend on tasks plus ranking, and invite/check-in bonuses are not clearly gu",
+   "project": "gate",
+   "tier": "cash",
+   "amount": "$40,000.00",
+   "post": {
+    "id": "x_2138198612693623270",
+    "title": "🎉 Gate 事件市场 × 事件合约加密跨年交易挑战赛正式开启，40,000 USDT 总奖池等你解锁！\n\n🎁 邀请好友：每次有效邀请得 10 USDT，最高 50 USDT\n🔥 老用户回归：完成 5",
+    "body": "🎉 Gate 事件市场 × 事件合约加密跨年交易挑战赛正式开启，40,000 USDT 总奖池等你解锁！\n\n🎁 邀请好友：每次有效邀请得 10 USDT，最高 50 USDT\n🔥 老用户回归：完成 5 日交易打卡得 50 USDT\n🏆 交易排行榜：新老用户冲榜瓜分 25,000 USDT\n\n⏰ 活动时间：2026.12.29 16:00 – 2027.1.12 16:00（UTC+8）\n\n👉 立即参与：https://www.gate.com/campaigns/7579 \n\n#GateFutures",
+    "url": "https://x.com/GateFutures/status/2138198612693623270",
+    "permalink": "https://x.com/GateFutures/status/2138198612693623270",
+    "author": "GateFutures",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.gate.com/campaigns/7579"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138156895034556634": {
+   "date": "2026-12-30",
+   "summary": "🎁 【大咖联动抽奖励，30 USDT 送不停】\n@GateFutures 与 @CryptoPilot3226 强强联合，随机抽出同时关注两个账号的 3 位用户各送出 10 USDT 合约体验金\n\n参",
+   "reason": "Random raffle among followers; a prize drawn for a few winners rather than a guaranteed per-user reward.",
+   "project": "gate",
+   "tier": "cash",
+   "amount": "$30.00",
+   "post": {
+    "id": "x_2138156895034556634",
+    "title": "🎁 【大咖联动抽奖励，30 USDT 送不停】\n@GateFutures 与 @CryptoPilot3226 强强联合，随机抽出同时关注两个账号的 3 位用户各送出 10 USDT 合约体验金\n\n参",
+    "body": "🎁 【大咖联动抽奖励，30 USDT 送不停】\n@GateFutures 与 @CryptoPilot3226 强强联合，随机抽出同时关注两个账号的 3 位用户各送出 10 USDT 合约体验金\n\n参与方式：\n1️⃣ 关注 @GateFutures 和 @CryptoPilot3226\n2️⃣ 转发此推文\n3️⃣ 评论任何内容 \n\n🍀 本活动于周五 13:00（UTC+8） 截止，快来参与，一起分享好运吧！\n\n#GateFutures #GateFuturesChallenge",
+    "url": "https://x.com/GateFutures/status/2138156895034556634",
+    "permalink": "https://x.com/GateFutures/status/2138156895034556634",
+    "author": "GateFutures",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138175760016036052": {
+   "date": "2026-12-30",
+   "summary": "Check Your Allocation $BADGER for Dhorse holders 🪂\n\n🔗 Claim : https://dhorse.fun/airdrop/adc_edcbfe3",
+   "reason": "Allocation claim for existing holders of another token; eligibility depends on prior holding, no concrete steps to qualify and the claim lin",
+   "project": "dhorse",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138175760016036052",
+    "title": "Check Your Allocation $BADGER for Dhorse holders 🪂\n\n🔗 Claim : https://dhorse.fun/airdrop/adc_edcbfe3",
+    "body": "Check Your Allocation $BADGER for Dhorse holders 🪂\n\n🔗 Claim : https://dhorse.fun/airdrop/adc_edcbfe36159f0a67ad27d43c\n\nLet us know in the comments who has already claimed their tokens and how many tokens you received 👇\n\nFollow @Airdrop_Farming for more early crypto guides & updates 🔔",
+    "url": "https://x.com/Airdrop_Farming/status/2138175760016036052",
+    "permalink": "https://x.com/Airdrop_Farming/status/2138175760016036052",
+    "author": "Airdrop_Farming",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://dhorse.fun/airdrop/adc_edcbfe36159f0a67ad27d43c"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138160430321455424": {
+   "date": "2026-12-30",
+   "summary": "【#Binance】\n币安新年活动来了\n新年嘉年华瓜分300万USDC\n就是凑积分瓜分奖池的活动，长期活动，低成本能玩\n\n1、登录活动页，看年度回顾白拿1个饼干，一次性的\n2、双币申购20U再拿1个饼",
+   "reason": "Binance prize pool event where points are split pro-rata with unknown payouts; not a fixed per-user reward.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$3,000,000.00",
+   "post": {
+    "id": "x_2138160430321455424",
+    "title": "【#Binance】\n币安新年活动来了\n新年嘉年华瓜分300万USDC\n就是凑积分瓜分奖池的活动，长期活动，低成本能玩\n\n1、登录活动页，看年度回顾白拿1个饼干，一次性的\n2、双币申购20U再拿1个饼",
+    "body": "【#Binance】\n币安新年活动来了\n新年嘉年华瓜分300万USDC\n就是凑积分瓜分奖池的活动，长期活动，低成本能玩\n\n1、登录活动页，看年度回顾白拿1个饼干，一次性的\n2、双币申购20U再拿1个饼干，也是一次性的\n3、现货/闪兑交易100U给1个饼干，每8小时刷新\n4、指定交易对交易100U再给1个饼干，每8小时刷新\n5、还有其他交易任务\n\n1个饼干=1分，不用集齐也能平分\n字母要完成指定任务才给，凑齐7个合成2027饼干多给8分\n（零手续费交易不算）\n\n1分大概预测0.3U，人多奖励就少，\n白拿的2分先拿了，交易任务顺手做就行，注意磨损\n\n活动到1月26日晚上结束，时间还长不用急\n\n仅分享，非投资建议\n#撸毛",
+    "url": "https://x.com/kulalalaila/status/2138160430321455424",
+    "permalink": "https://x.com/kulalalaila/status/2138160430321455424",
+    "author": "kulalalaila",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138194345211879799": {
+   "date": "2026-12-30",
+   "summary": "😱 Claim $5 – $10 From Binance New Year Festival, 3M USDC Prize Pool 🔥\n\n✅ Random USDC rewards through",
+   "reason": "Binance prize pool with random USDC amounts and no guaranteed per-user reward; rewards are not fixed.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$3,000,000.00",
+   "post": {
+    "id": "x_2138194345211879799",
+    "title": "😱 Claim $5 – $10 From Binance New Year Festival, 3M USDC Prize Pool 🔥\n\n✅ Random USDC rewards through",
+    "body": "😱 Claim $5 – $10 From Binance New Year Festival, 3M USDC Prize Pool 🔥\n\n✅ Random USDC rewards through task-based attempts and points over 27 days.\n\n→ Event Details :-\n\n• Total Prize Pool: 3,000,000 USDC\n• Campaign: Light Up 2027\n• Rewards: Random USDC amounts\n\n✅ Join Here :- https://www.binance.com/activity/collect-and-win/2027newyear-festival?ref=TAWHIDX2\n\n- Register Event & Do Task\n- Claim Free Latter\n- & Collect Attempts\n\n⚠️ Disclaimer: Rewards are not guaranteed. Eligibility requirements and campaign terms apply. Some tasks may involve financial risk.\n\nSource: @binance DYOR. NFA.\n\n#Binance #USDC #NewYear2027 #CryptoNews",
+    "url": "https://x.com/OkkTawhid/status/2138194345211879799",
+    "permalink": "https://x.com/OkkTawhid/status/2138194345211879799",
+    "author": "OkkTawhid",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.binance.com/activity/collect-and-win/2027newyear-festival?ref=TAWHIDX2"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -8063,7 +8183,7 @@
   "htx.com": {
    "status": "unclear",
    "evidence": "couldn't read htx.com's terms — check manually",
-   "checked": "2026-12-25"
+   "checked": "2026-12-30"
   },
   "conso.xyz": {
    "status": "unclear",
@@ -8964,6 +9084,11 @@
    "status": "unclear",
    "evidence": "couldn't read hyperlend.finance's terms — check manually",
    "checked": "2026-12-30"
+  },
+  "allscale.io": {
+   "status": "unclear",
+   "evidence": "couldn't read allscale.io's terms — check manually",
+   "checked": "2026-12-30"
   }
  },
  "force_catchup": false,
@@ -9175,14 +9300,14 @@
  "health": {
   "catchup_msg": 1798606818,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "1 of 34 answered in the last full scan",
-  "kw_fail_streak": 33
+  "accounts": "failing",
+  "keywords": "0 of 34 answered in the last full scan",
+  "kw_fail_streak": 34
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.031138,
+  "month_usd": 0.034015,
   "day": "2026-12-30",
-  "day_usd": 0.007288
+  "day_usd": 0.010165
  }
 }
