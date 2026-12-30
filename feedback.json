@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.350824
+  "2026-12": 3.353266
  },
  "stats": {
   "2026-11-26": {
@@ -3100,10 +3100,10 @@
   },
   "2026-12-30": {
    "alerts": 9,
-   "scanned": 1047,
-   "runs": 13,
-   "ai": 0.011394,
-   "tweets": 913
+   "scanned": 1636,
+   "runs": 14,
+   "ai": 0.013836,
+   "tweets": 1463
   }
  },
  "history": [
@@ -7999,6 +7999,286 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2138218940602237305": {
+   "date": "2026-12-30",
+   "summary": "😱 3,000,000 $USDC Prize Pool on Binance New Year Festival!\n\n@binance has launched its “Light Up 2027",
+   "reason": "Random prize pool campaign with no fixed per-user reward; prize pool and point tiers are not a guaranteed payout.",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$3,000,000.00",
+   "post": {
+    "id": "x_2138218940602237305",
+    "title": "😱 3,000,000 $USDC Prize Pool on Binance New Year Festival!\n\n@binance has launched its “Light Up 2027",
+    "body": "😱 3,000,000 $USDC Prize Pool on Binance New Year Festival!\n\n@binance has launched its “Light Up 2027” campaign, giving eligible users a chance to win random USDC rewards over 27 days!\n\n🎁 Campaign Details:\n• Total Prize Pool: 3,000,000 USDC\n• Duration: 27 Days\n• Rewards: Random USDC prizes\n\nHow to Participate:\n\nJoin Here: https://www.binance.com/activity/collect-and-win/2027newyear-festival?ref=KNHNNK2U&utm_medium=web_share_copy\n\n1. Register for the campaign.\n2. Complete tasks to collect Cookies.\n3. Each Cookie = 1 Point.\n4. Collect the complete “NEW YEAR” set to unlock an Ultimate Cookie worth 8 points.\n5. Earn more points to increase your share of the 3M USDC prize pool.\n\nDon't miss your chance to grab some free USDC this New Year!\n\nNote: Rewards are not guaranteed. Eligibility requirements and campaign terms apply. DYOR.",
+    "url": "https://x.com/META_STARx/status/2138218940602237305",
+    "permalink": "https://x.com/META_STARx/status/2138218940602237305",
+    "author": "META_STARx",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.binance.com/activity/collect-and-win/2027newyear-festival?ref=KNHNNK2U&utm_medium=web_share_copy"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138213663458705522": {
+   "date": "2026-12-30",
+   "summary": "🎉 华语用户专享合约跨年三重礼，8,000 USDT 限时放送！\n\n🎁 新人首单： 交易达标领 3 USDT\n🤝 邀友加码： 最高领 20 USDT，自动到账\n🏆 跨年冲榜： 新老用户分榜瓜分 3,0",
+   "reason": "Futures trading bonuses require trading and the 3,000 USDT leaderboard pool is not a fixed reward; includes trading-dependent contract activ",
+   "project": "gate",
+   "tier": "cash",
+   "amount": "$8,000.00",
+   "post": {
+    "id": "x_2138213663458705522",
+    "title": "🎉 华语用户专享合约跨年三重礼，8,000 USDT 限时放送！\n\n🎁 新人首单： 交易达标领 3 USDT\n🤝 邀友加码： 最高领 20 USDT，自动到账\n🏆 跨年冲榜： 新老用户分榜瓜分 3,0",
+    "body": "🎉 华语用户专享合约跨年三重礼，8,000 USDT 限时放送！\n\n🎁 新人首单： 交易达标领 3 USDT\n🤝 邀友加码： 最高领 20 USDT，自动到账\n🏆 跨年冲榜： 新老用户分榜瓜分 3,000 USDT\n\n👉 立即参与：https://www.gate.com/announcements/article/103536\n\n#Gate #合约交易 #GateFutures #USDT",
+    "url": "https://x.com/GateFutures/status/2138213663458705522",
+    "permalink": "https://x.com/GateFutures/status/2138213663458705522",
+    "author": "GateFutures",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.gate.com/announcements/article/103536"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138145558774624580": {
+   "date": "2026-12-30",
+   "summary": "900,000 USDT worth of rewards across 3 Concrete 0-Fee Gala events. 👀\n\n🔹 Welcome: New users, make a 1",
+   "reason": "Gala events with a shared pool and draw chances; rewards depend on deposits and trading volume, not a fixed per-user payout.",
+   "project": "mexc",
+   "tier": "cash",
+   "amount": "$900,000.00",
+   "post": {
+    "id": "x_2138145558774624580",
+    "title": "900,000 USDT worth of rewards across 3 Concrete 0-Fee Gala events. 👀\n\n🔹 Welcome: New users, make a 1",
+    "body": "900,000 USDT worth of rewards across 3 Concrete 0-Fee Gala events. 👀\n\n🔹 Welcome: New users, make a 100+ USDT net deposit & hold for 24h+\n🔹 Treasure: Complete eligible missions for draw chances\n🔹 Trading Rush: Meet CT Spot or Futures trading volume requirements\n\nWhich one's still on your calendar heading into 2027? 👇\nhttps://www.mexc.com/events/star/Concrete?utm_source=socialmedia&utm_medium=MEXC&utm_campaign=concrete_gala",
+    "url": "https://x.com/MEXC/status/2138145558774624580",
+    "permalink": "https://x.com/MEXC/status/2138145558774624580",
+    "author": "MEXC",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.mexc.com/events/star/Concrete?utm_source=socialmedia&utm_medium=MEXC&utm_campaign=concrete_gala"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138218775774482548": {
+   "date": "2026-12-30",
+   "summary": "15. Gate 网格交易赛｜100,000 USDT 奖池，Top 1 独享 45%：使用 Gate 合约网格交易 BTC、美股、MEME、$ANT 等热门资产参与网格交易赛，100,000 USD",
+   "reason": "Compilation of trading contests, leaderboards and prize pools; not a fixed reward per eligible user, and requires real trading.",
+   "project": "gate",
+   "tier": "cash",
+   "amount": "$500,000.00",
+   "post": {
+    "id": "x_2138218775774482548",
+    "title": "15. Gate 网格交易赛｜100,000 USDT 奖池，Top 1 独享 45%：使用 Gate 合约网格交易 BTC、美股、MEME、$ANT 等热门资产参与网格交易赛，100,000 USD",
+    "body": "15. Gate 网格交易赛｜100,000 USDT 奖池，Top 1 独享 45%：使用 Gate 合约网格交易 BTC、美股、MEME、$ANT 等热门资产参与网格交易赛，100,000 USDT 奖池，交易量 Top 50 均可获奖，Top 1 独享 45% 奖池。\nhttps://x.com/Gate_zw/status/2138213001367081198\n \n16. Gate CFD 老友回归｜交易奖励+亏损补贴最高 1,361 USDT：限活动开始前连续 7 天未交易的 CFD 老用户参与：回归交易逐档解锁最高 1,311 USDT，按实际净亏损补贴最高 50 USDT，双重福利可叠加，单人最高 1,361 USDT 现货代币。\nhttps://x.com/Gate_zw/status/2138208219818578056\n \n17. Bitget 2027 新年礼盒｜开仓许愿赢 10 倍「美梦券」：关注 @Bitget_zh 并在 Bitget 开设任意股票合约仓位，引用转发主推文附仓位截图、带 #Bitget2027新年季 许愿；抽 1 位赠 10 倍仓位放大「美梦券」（体验券本金上限 500 USDT），另抽 5 位各得 2027 开年礼盒。\nhttps://x.com/Bitget_zh/status/2138213872905728220\n \n18. Gate 合约带单周周赛｜连冠最高 2,000 U、榜外分 2 万 U：连续四周报名参与合约带单；每周带单收益额前 5 名有奖、周冠军 500 USDT，连续三周进前 5 额外 100 USDT，四周均未进前 5 凭带单量瓜分 20,000 USDT；需真实带单交易，收益不确定。\nhttps://x.com/Gate_zw/status/2137437894021124125\n \n19. Gate 事件合约新人挑战周 × 事件积分｜首单 20 U + 刮刮卡：参与「新人挑战周」交易事件合约，首单达标最高 20 USDT、冲榜瓜分 20,000 USDT、最高 200 USDT 亏损包赔；叠加刮刮卡：事件合约累计交易每满 20 USDT 赠 1 张（100% 中奖），路径 Gate App【事件合约】→【事件积分】刮卡。12-28 官方补充：交易冲榜、亏损补偿，新人挑战周合计瓜分 42,000 USDT 奖池；需真实交易，收益不确定。\nhttps://x.com/GateFutures/status/2137413511202357286\n \n20. **Gate 合约网格 $ANT 新用户抽奖｜最高 10 次额外抽奖机会**：报名 Gate 合约网格交易 $ANT，解锁新用户专属抽奖福利，投资金额越高抽奖机会越多、最高额外 10 次抽奖机会；需真实交易，收益不确定。\nhttps://x.com/GateFutures/status/2137428460700143934\n \n21. Bitget 新年 AI Agent 实盘交易赛｜5 万 U 等值奖池：不同模型、Agent 与交易策略同场实盘比拼，预计 50,000 USDT 等值奖池，交易量、盈利表现、邀请好友均有机会获奖；需真实交易，收益不确定。\nhttps://x.com/Bitget_zh/status/2136703574398943358\n \n22. Gate 股票合约交易护航计划｜50 万 U 仓位空投：500,000 USDT 仓位空投来袭，10 USDT 交易关怀礼限量 10,000 份，参与幸运抽选还有机会赢最高 100 USDT，交易保障加码单人最高可领 1,000 USDT；需真实股票合约交易，收益不确定。\nhttps://x.com/Gate_zh/status/2137488750158422526\n \n23. Bybit Stock Buzz AI 赛季（NVDA/ANT）｜瓜分 50 万 USDT：报名 Bybit Stock Buzz AI 赛季，交易 NVDAUSDT、ANTUSDT 永续合约，达标冲榜，参与瓜分赛季高达 500,000 USDT 总奖池；需真实合约交易，收益不确定。\nhttps://x.com/Bybit_ZH/status/2137460515727184342\n \n24. Gate 半导体双向交易季｜交易 SOXL & SOXS 瓜分 65,000 USDT：每日打卡完成指定交易任务单人最高领 50 USDT，分别交易 SOXL 与 SOXS 最高领 100 USDT，完成指定有效交易笔数的多空接力再领 60 USDT。\nhttps://x.com/GateFutures/status/2137851390965789047\n \n25. Gate 跨年合约三重礼｜8,000 USDT 限时放送：华语用户专享：新人首单达标即领 3 USDT，邀请好友最高再领 20 USDT，新老用户分榜竞技共同瓜分 3,000 USDT 排名奖池，三重奖励可叠加。\nhttps://x.com/Gate_zh/status/2137836062307135522",
+    "url": "https://x.com/shao_54544/status/2138218775774482548",
+    "permalink": "https://x.com/shao_54544/status/2138218775774482548",
+    "author": "shao_54544",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://x.com/Gate_zw/status/2138213001367081198",
+     "https://x.com/Gate_zw/status/2138208219818578056",
+     "https://x.com/Bitget_zh/status/2138213872905728220",
+     "https://x.com/Gate_zw/status/2137437894021124125",
+     "https://x.com/GateFutures/status/2137413511202357286",
+     "https://x.com/GateFutures/status/2137428460700143934",
+     "https://x.com/Bitget_zh/status/2136703574398943358",
+     "https://x.com/Gate_zh/status/2137488750158422526",
+     "https://x.com/Bybit_ZH/status/2137460515727184342",
+     "https://x.com/GateFutures/status/2137851390965789047",
+     "https://x.com/Gate_zh/status/2137836062307135522"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138217673804874233": {
+   "date": "2026-12-30",
+   "summary": "三、需要真实交易（不算纯撸毛，收益不确定，仅作风险提示）\n1. Gate 事件市场 × 事件合约加密跨年交易挑战赛｜40,000 USDT 奖池：有效邀请好友每次得 10 USDT（最高 50 USD",
+   "reason": "Compilation of trading-dependent contests and prize pools with uncertain returns; no fixed per-user reward.",
+   "project": "gate",
+   "tier": "cash",
+   "amount": "$1,000,000.00",
+   "post": {
+    "id": "x_2138217673804874233",
+    "title": "三、需要真实交易（不算纯撸毛，收益不确定，仅作风险提示）\n1. Gate 事件市场 × 事件合约加密跨年交易挑战赛｜40,000 USDT 奖池：有效邀请好友每次得 10 USDT（最高 50 USD",
+    "body": "三、需要真实交易（不算纯撸毛，收益不确定，仅作风险提示）\n1. Gate 事件市场 × 事件合约加密跨年交易挑战赛｜40,000 USDT 奖池：有效邀请好友每次得 10 USDT（最高 50 USDT），回归用户完成 5 日交易打卡得 50 USDT，新老用户交易冲榜瓜分 25,000 USDT；活动期 2026-12-29 16:00 至 2027-01-12 16:00（UTC+8）。\n截止：2027-01-12 16:00\n\n2. 币安 C2C 交易好礼抽不停｜iPhone Duo 等：完成指定任务抽 iPhone Duo、USDT 代币券及手续费返还券；新用户首笔买入超 50 USDT 得 2 次抽奖机会，每日任务可累积机会。\n截止：2026-12-31 23:59\nhttps://x.com/binancezh/status/2128038183137132575\n \n3. Gate 事件市场 NBA 交易争霸赛第二期｜瓜分 55,000 USDT：邀请好友参与 NBA 预测每次得 20 USDT；参与 NBA 预测累计打卡 10 天得 20 USDT；预测冲榜瓜分 35,000 USDT。活动时间 12/21 16:00–1/22 16:00（UTC+8）。\n截止：2027-01-22 16:00\nhttps://x.com/GateFutures/status/2134952094939439184\n \n4. Bitget 新人跨年礼包｜交易打卡最高 252 U：新人交易达标领先 8 USDT 并有亏损补贴，交易打卡累计最高领 252 USDT，首次晋升正式合约 VIP 解锁实物周边盲盒；活动时间 12 月 21 日至 1 月 4 日。\n截止：2027-01-04 23:59\nhttps://x.com/Bitget_zh/status/2134862172178272612\n \n5. Gate VIP 双旦年度升级礼遇｜持仓抽 LV 与 CFD 最高 1,000 U：VIP 5 以下完成任务即享：持仓满 40,000 美元可抽 LV 行李箱、护照夹及定制手表（不需交易，次数可叠加）；合约达标赢 LV 滑雪板与体验金，CFD 达标享最高 1,000 USDT 空投；活动 2026/12/22–2027/01/04，需交易任务收益不确定。\n截止：2027-01-04 23:59\nhttps://x.com/GateVIP_zh/status/2135586196705460575\n \n6. Gate VIP 2026 合约精英挑战赛年终盛典｜5 万 U 现金奖池：瓜分 50,000 USDT 现金奖池，往期选手最高 10% 额外现金加成；每日合约交易满 1,000,000 USDT 解锁 100% 中奖抽奖（飞天茅台、美酒礼盒、定制卡牌等），年度综合 Top 3 有机会获 2027 赛季 F1 门票；报名 12-24 16:00–2027-01-15 23:59，比赛 12-28 08:00–2027-01-18 23:59。\n截止：2027-01-15 23:59\nhttps://x.com/GateVIP_zh/status/2136024087206015404\n \n7. Gate VIP CFD 冬日福利赏｜100 万 USDx 体验券护航：VIP 5+ 每日 CFD 交易量达 10,000,000 USDx 享 1 次专属盲盒抽奖（100% 中奖，麦卡伦威士忌礼盒）；总奖池 1,000,000 USDx CFD 仓位体验券，累计亏损达 10,000 USDT 即享补贴，按亏损额由高到低发放；活动时间 2026/12/23 16:00–2027/01/14 23:59。\n截止：2027-01-14 23:59\nhttps://x.com/GateVIP_zh/status/2135691906466086941\n \n8. Bitget 百亿交易巅峰赛｜66,666 USDT 苹果股票奖池：完成任务开盲盒最高开出 10 股 rAAPL，排行榜头奖 16 rAAPL（约 5,500 USDT），总价值 66,666 USDT 苹果股票等你瓜分；活动时间 12月23日19:00–12月31日23:59（UTC+8）。\n截止：2026-12-31 23:59\nhttps://x.com/Bitget_zh/status/2135691904146973098\n \n9. Bitget 跨年合约狂欢赛｜瓜分 110,000 USDT、完成任务开盲盒：完成任务开盲盒抽 2,027 USDT 体验金、1 ETH、1 XAUT 等，交易量冲榜前 1,000 名有奖、单人最高 5,000 USDT；活动时间 12 月 25 日—1 月 7 日（UTC+8）。\n截止：2027-01-07 23:59\nhttps://x.com/Bitget_zh/status/2136318517784002817\n \n10. Gate CFD 黄金双响｜XAUT 空投 + 50 万 U 奖池：活动 1：CFD 交易达标最高解锁 0.121 XAUT 自动发放、累计打卡最高再领 3,000 USDx 等值奖励（至 12-29 17:00）；活动 2：CFD 全球资产黄金赛季周榜每周瓜分 5,000 USDT、总榜交易量解锁最高 500,000 USDT 奖池（至 2027-01-06 16:00）；需真实 CFD 交易，收益不确定。\n截止：2027-01-06 16:00\nhttps://x.com/Gate_zw/status/2137399703407087933\n \n11. Bitget AI Playbook 入金福利｜百万 U 体验券最高 10,000 U：入金达指定档位并开启 Playbook AI 策略运行至少 3 天（官方英文帖明确需至少完成 1 笔交易）即可领对应体验券，最高 10,000 USDT，活动截至 1 月 15 日；需策略实盘交易，收益不确定。\n截止：2027-01-15 23:59\nhttps://x.com/Bitget_zh/status/2136779073120882931\n \n12. 币安合约交易赢大奖｜完成任务瓜分 200 BNB：合约交易新用户、活跃用户及回归用户均可报名参与，完成指定合约交易任务即可瓜分 200 BNB 奖励，活动持续至 2027 年 1 月 12 日。\n截止：2027-01-12 23:59\nhttps://x.com/binancezh/status/2137833446261313963\n \n13. Gate 美联储利率竞猜｜抽 10 人各送 20 USDT 体验券：关注 @Gate_zh，在 Gate 事件市场完成利率预测成交并截图，评论区留下预测分析+成交截图（QT 引用转发中奖概率翻倍），抽 10 位各送 20 USDT 事件市场体验券。\nhttps://x.com/Gate_zh/status/2138213948847497567\n \n14. Gate ETH 跨年期权体验券｜抢 10+15+5+30 USDT 期权券：本周交易 ETH 永续合约卖出开仓达标抢 10 USDT 看涨期权体验券，期权交易达标抢 15 USDT；期权新人首笔成交达标领 5 USDT，符合回归资格老用户达标领 30 USDT。\nhttps://x.com/GateFutures/status/2138183425987076295",
+    "url": "https://x.com/shao_54544/status/2138217673804874233",
+    "permalink": "https://x.com/shao_54544/status/2138217673804874233",
+    "author": "shao_54544",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://x.com/binancezh/status/2128038183137132575",
+     "https://x.com/GateFutures/status/2134952094939439184",
+     "https://x.com/Bitget_zh/status/2134862172178272612",
+     "https://x.com/GateVIP_zh/status/2135586196705460575",
+     "https://x.com/GateVIP_zh/status/2136024087206015404",
+     "https://x.com/GateVIP_zh/status/2135691906466086941",
+     "https://x.com/Bitget_zh/status/2135691904146973098",
+     "https://x.com/Bitget_zh/status/2136318517784002817",
+     "https://x.com/Gate_zw/status/2137399703407087933",
+     "https://x.com/Bitget_zh/status/2136779073120882931",
+     "https://x.com/binancezh/status/2137833446261313963",
+     "https://x.com/Gate_zh/status/2138213948847497567",
+     "https://x.com/GateFutures/status/2138183425987076295"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138216811292438529": {
+   "date": "2026-12-30",
+   "summary": "二、需要小额资金\n1. OKX 稳定币生息宝限时加息｜持有 RLUSD 享 8% 年化\n门槛：即日起至 2027-01-28，完成净充值任务并持有 RLUSD 可享 8% 年化收益，收益每日发放。\n截",
+   "reason": "Compilation of deposit-dependent yield and RWA earn campaigns; the user must deposit their own money and returns are not a fixed guaranteed ",
+   "project": "okx",
+   "tier": "cash",
+   "amount": "$1,000,000.00",
+   "post": {
+    "id": "x_2138216811292438529",
+    "title": "二、需要小额资金\n1. OKX 稳定币生息宝限时加息｜持有 RLUSD 享 8% 年化\n门槛：即日起至 2027-01-28，完成净充值任务并持有 RLUSD 可享 8% 年化收益，收益每日发放。\n截",
+    "body": "二、需要小额资金\n1. OKX 稳定币生息宝限时加息｜持有 RLUSD 享 8% 年化\n门槛：即日起至 2027-01-28，完成净充值任务并持有 RLUSD 可享 8% 年化收益，收益每日发放。\n截止：2027-01-28 23:59\nhttps://x.com/okxchinese/status/2138188551627972828\n \n2. 币安钱包 RWA 理财季\n门槛：申购 ≥100 USDC 到 Ember Bitwise 参与，总奖池 100 万美元等值，首周 70 万\n截止：2027-01-30 07:59\nhttps://x.com/binancezh/status/2127754316631208441\n \n3. 币安钱包 Plume RWA Earn 季｜40 万美元 BNB 奖池\n门槛：申购至少 100 USDT 到 RWA Earn Plume BlackOpal，活动期 2026-12-01 00:00 至 2027-01-29 23:59 UTC，分享 40 万美元 BNB 奖励。\n截止：2027-01-30 07:59\nhttps://x.com/BinanceWallet/status/2127741998451007900\n \n4. BIT 证券跨年礼｜入金 / 转仓达标送 Apple 好礼\n门槛：无需报名，14 天累计净转入满 10 万 / 50 万 / 100 万 / 200 万美元，资产留存 90 天，分别得 AirPods Pro / Apple Watch Ultra / iPhone 18 Pro Max / iPhone Duo\n截止：2027-01-03 23:59\nhttps://x.com/BITstocks_CN/status/2129873336889168089\n \n5. 币安 VIP 高球之旅｜升级 VIP 赢迪拜精英赛之旅\n门槛：即日起至 2027-01-09 07:59（UTC+8）升级 VIP 等级，有机会赢取 Hero 迪拜沙漠精英赛之旅、与职业球手同场挥杆及高尔夫装备套装；VIP 升级通常需资产或交易达标，量力而行。\n截止：2027-01-09 07:59\nhttps://x.com/binancezh/status/2130598204609859929\n \n6. Gate Launchpool 第 390 期｜质押赚 378 万 GEN\n门槛：质押 USDT / GT / GEN 挖 GenLayer（GEN），预计年化最高 262.8%，收益每小时自动到账，支持提前质押；活动 12-15 20:00 至 2027-01-05 20:00（UTC+8），只需质押、不需买卖交易。\n截止：2027-01-05 20:00\nhttps://x.com/Gate_zw/status/2132791527940530306\n \n7. Bitget Wallet 圣诞消费返现 10%\n门槛：选择卡片消费类别，最高 200 美元合格消费享额外 10% 返现，并可免费领节日限定卡面；活动 12-15 至 2027-01-05，需刷卡消费、不需交易（属真实消费支出）。\n截止：2027-01-05 23:59\nhttps://x.com/BitgetWalletCN/status/2132779858338197526\n \n8. Bybit 节日好礼大派送｜瓜分 8 万 USDT 奖池\n门槛：报名活动并完成每周任务解锁幸运抽奖，奖池 80,000 USDT，奖品含 iPhone、PS5、GTA6 等值 USDT 及 1–20 USDT 空投；任务含刷卡/充值，部分需现货 1 万或合约 3 万交易量。需 KYC1 并持有 Bybit Card，EEA 用户不可参与，先到先得。\n截止：2027-01-29 23:59\nhttps://x.com/Bybit_ZH/status/2133896096216699252\n \n9. Gate 四币种定期加息跨年继续｜最高 10% 综合年化\n门槛：净充值达标后申购对应币种余币宝 14 天定期，符合条件本金享综合年化：USDT 10.00%、BTC 3.10%、ETH 6.80%、XAUT 8.20%；活动 2026-12-21 16:00 至 2027-01-04 16:00（UTC+8），只需充值申购、不需交易。\n截止：2027-01-04 16:00\nhttps://x.com/GateFutures/status/2135269108648407418\n \n10. 币安支付 × PayPay 日本游客 10% 立减\n门槛：圣诞新年出行期间在日本使用币安支付扫码享游客专属限时 10% 立减，年底截止、先到先享；需消费付款、不需开仓交易。\n截止：2026-12-31 23:59\nhttps://x.com/binancezh/status/2135297499435086026\n \n11. Gate VIP 首升 VIP 5｜加息券+体验卡+30U 及大疆抽奖\n门槛：资产 4 万 U / GT 持仓 2000 / 30 日交易量 100 万 U 三选一升级 VIP 5，享加息券+体验卡+30U 体验金三重礼；充值每满 2 万 U 抽大疆 Pocket 4，合约交易达标另最高领 8,000 USDT；活动时间 2026-12-14 至 12-31。\n截止：2026-12-31 23:59\nhttps://x.com/GateVIP_zh/status/2135291753175584836\n \n12. Binance Wallet RWA 理财季第三轮｜认购 100 USDC 瓜分 10 万美元\n门槛：RWA Season Round 3 于 12-23 00:00 UTC 开启，通过 DeFi RWA Earn 认购至少 100 USDC 的 R25 Axil Pot 金库，与 Axil、R25、Pharos 共同瓜分 100,000 美元奖池；活动至 2027-01-12 23:59 UTC（UTC+8 为 2027-01-13 07:59），需放钱不需交易。\n截止：2027-01-13 07:59\nhttps://x.com/BinanceWallet/status/2135331950227497079\n \n13. BIT 圣诞点灯嘉年华｜3 万 U AAPL 奖池封顶，入金 100 美元可参与\n门槛：圣诞点灯季 15,000 盏灯全亮，US$30,000 AAPL 平安果奖池正式封顶；开户入金 100 美元仍可自动参与瓜分，每人 1 张 AAPL 股票卡，单张最高 200 美元。\n截止：2027-01-03 23:59\nhttps://x.com/BITstocks_CN/status/2136009889705283639\n \n14. **币安理财节日季 × $NIGHT｜500K NIGHT 定期加息最高 29.9%**\n门槛：参与 $500K NIGHT 定期加息年化最高 29.9%，叠加 BNB 定期加息额外福利；另有 $1M 任务排行榜做任务冲排名拿奖励。\nhttps://x.com/binancezh/status/2138141734639124865\n \n15. Bybit Stocks 美股转入奖励｜2% 最高 600 USDC + 补贴 100 USDC\n门槛：首次从本人外部券商账户转入符合条件的美股，按合资格可获 2% 奖励、最高 600 USDC；还可申请转仓手续费补贴、最高 100 USDC。需转入股票资产、不需开仓交易。\nhttps://x.com/Bybit_ZH/status/2137465500451885331",
+    "url": "https://x.com/shao_54544/status/2138216811292438529",
+    "permalink": "https://x.com/shao_54544/status/2138216811292438529",
+    "author": "shao_54544",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://x.com/okxchinese/status/2138188551627972828",
+     "https://x.com/binancezh/status/2127754316631208441",
+     "https://x.com/BinanceWallet/status/2127741998451007900",
+     "https://x.com/BITstocks_CN/status/2129873336889168089",
+     "https://x.com/binancezh/status/2130598204609859929",
+     "https://x.com/Gate_zw/status/2132791527940530306",
+     "https://x.com/BitgetWalletCN/status/2132779858338197526",
+     "https://x.com/Bybit_ZH/status/2133896096216699252",
+     "https://x.com/GateFutures/status/2135269108648407418",
+     "https://x.com/binancezh/status/2135297499435086026",
+     "https://x.com/GateVIP_zh/status/2135291753175584836",
+     "https://x.com/BinanceWallet/status/2135331950227497079",
+     "https://x.com/BITstocks_CN/status/2136009889705283639",
+     "https://x.com/binancezh/status/2138141734639124865",
+     "https://x.com/Bybit_ZH/status/2137465500451885331"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138216743000777027": {
+   "date": "2026-12-30",
+   "summary": "一、零成本可参与（转发 / 评论 / 留言即可）\n1. Gate Futures 大咖联动抽奖励｜30 USDT 送不停\n参与：关注 @GateFutures 与 @CryptoPilot3226、转",
+   "reason": "Compilation of giveaways and draws; the user must follow/repost and each prize is random, though several are small fixed-amount draws.",
+   "project": "gate",
+   "tier": "cash",
+   "amount": "$100,000.00",
+   "post": {
+    "id": "x_2138216743000777027",
+    "title": "一、零成本可参与（转发 / 评论 / 留言即可）\n1. Gate Futures 大咖联动抽奖励｜30 USDT 送不停\n参与：关注 @GateFutures 与 @CryptoPilot3226、转",
+    "body": "一、零成本可参与（转发 / 评论 / 留言即可）\n1. Gate Futures 大咖联动抽奖励｜30 USDT 送不停\n参与：关注 @GateFutures 与 @CryptoPilot3226、转发并评论，随机抽 3 位各送 10 USDT 合约体验金；活动至 2027-01-01 13:00（UTC+8）结束。\n截止：2027-01-01 13:00\nhttps://x.com/GateFutures/status/2138156895034556634\n \n2. Bybit 2027 新款外套抽奖｜关注转发 @3 位好友抽 5 人\n参与：关注 @Bybit_ZH、转发并 @3 位好友、评论「2027，一起穿Bybit 最温暖外套」，抽 5 位用户每人送 Bybit 2027 新款外套一件。\n截止：2027-01-06 23:59\nhttps://x.com/Bybit_ZH/status/2137388450386956450\n \n3. Gate 广场创作者成长计划｜瓜分 1 万 U 奖池与仓位体验券\n参与：无需报名，在 Gate 广场发帖即自动参与；新人创作最高 $60、持续创作最高 $200、回归创作最高 $70 仓位体验券，并瓜分 $10,000 奖池与限定周边。\n截止：2027-01-28 23:59\nhttps://x.com/Gate_zw/status/2137405684337840317\n \n4. 币安钱包新返佣队长限时招募｜80% 返佣最长 60 天\n参与：此前返佣比例未达 80% 的用户可申请成为新返佣队长，申请即享 80% 返佣比例、最长 60 天，仅限前 100 名先到先得，邀请好友共同赚币；截止 1 月 4 日 18:00 UTC+8（名额满提前截止）。零成本申请，需邀请好友才产生返佣。\n截止：2027-01-04 18:00\nhttps://x.com/binancezh/status/2137474557594493086\n \n5. 币安新手学堂新年才艺荟｜评论区抽 10 人各送 10 美元\n参与：12 月 30 日 20:00（HKT）直播开聊才艺，限 10 人上麦、过关即得 50 美元，2 位最佳才艺达人各加奖 100 美元，评论区再抽 10 人各送 10 美元，本场奖池最高 800 美元；在币安 App 预约直播并参与评论即可。\n截止：2026-12-30 20:00\nhttps://x.com/binancezh/status/2137774931878527039\n \n6. Gate Futures BTC 现货涨跌预测｜抽 3 位各送 10 USDT\n参与：关注 @GateFutures、转发本帖并评论预测两天后（12 月 31 日）BTC 现货价格相较今日是涨是跌，抽取 3 位猜中的用户各送 10 USDT 合约体验金；两天后统计、次日公布结果。\n截止：2026-12-31 23:59\nhttps://x.com/GateFutures/status/2137790790575300885\n \n7. OKX 预言家年度预测王｜瓜分 100,000 美元独立奖池\n参与：上 OKX 预言家参与 BTC 年末走势等年度预测，冲击「年度预测王」并瓜分 100,000 美元独立奖池。\nhttps://x.com/okxchinese/status/2138149538099872047\n \n8. Gate Live 直播挖矿升级｜5,000 U/周创作奖池\n参与：2027-01-01 起生效；稳定开播、提升真实观看与互动，按综合贡献参与 5,000 USDT/周 创作奖池；直播间代币组件带动现货及合约交易另享最高 20% 手续费返佣。\nhttps://x.com/Gate_zw/status/2137434799564591115\n \n9. OKX 美股名场面卡包｜抽 SSR 晒卡赢周边礼盒与加息券\n参与：前往活动页抽美股年度名场面卡，带 #上OKX做云股东 转发晒卡并分享 2027 看好的美股资产，再提交表单领赚币加息券，随机抽体检套餐（100 U）3 份、新款周边礼盒 5 份。\nhttps://x.com/okxchinese/status/2137538628956106833",
+    "url": "https://x.com/shao_54544/status/2138216743000777027",
+    "permalink": "https://x.com/shao_54544/status/2138216743000777027",
+    "author": "shao_54544",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://x.com/GateFutures/status/2138156895034556634",
+     "https://x.com/Bybit_ZH/status/2137388450386956450",
+     "https://x.com/Gate_zw/status/2137405684337840317",
+     "https://x.com/binancezh/status/2137474557594493086",
+     "https://x.com/binancezh/status/2137774931878527039",
+     "https://x.com/GateFutures/status/2137790790575300885",
+     "https://x.com/okxchinese/status/2138149538099872047",
+     "https://x.com/Gate_zw/status/2137434799564591115",
+     "https://x.com/okxchinese/status/2137538628956106833"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138211885388616046": {
+   "date": "2026-12-30",
+   "summary": "[Binance] Collect cookies by completing tasks; points split a 3M USDC prize pool, up to 2,027 USDC each, ends Jan 27.",
+   "reason": "Binance 'New Year' event is a points-based share of a 3M USDC prize pool (leaderboard-style), not a fixed per-user reward; no fixed payout s",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$3,000,000.00",
+   "post": {
+    "id": "x_2138211885388616046",
+    "title": "币安新年盛典：集曲奇，瓜分 300 万 USDC 🍪\n\n12 月 30 日，币安上线新年活动「点亮 2027」：做任务收集字母曲奇，每块曲奇都是积分，按积分瓜分 3,000,000 USDC 新年奖池",
+    "body": "币安新年盛典：集曲奇，瓜分 300 万 USDC 🍪\n\n12 月 30 日，币安上线新年活动「点亮 2027」：做任务收集字母曲奇，每块曲奇都是积分，按积分瓜分 3,000,000 USDC 新年奖池。\n\n📅 时间：12 月 30 日 14:00 至 2027 年 1 月 27 日 07:59（东八区）\n\n📌 怎么玩\n1️⃣ 登录活动页，完成任务拿字母曲奇\n2️⃣ 任务有：现货或闪兑累计交易满 100 美元（每 8 小时可做一次）、申购 20 USDC 以上双币理财、查看个人年度账单、邀请好友注册等\n3️⃣ 集齐全部字母，点亮 NEW YEAR，合成终极曲奇「2027」\n\n🎁 奖励\n• 字母曲奇 1 块 = 1 积分，终极曲奇「2027」= 8 积分\n• 按积分占比瓜分奖池，单人最高 2,027 USDC\n• 2027 年 2 月 12 日前发到现货账户\n\n⚠️ 需完成身份认证；零手续费交易量不计入；曲奇要在活动期内领取、合成才算数。\n\n币安注册 https://binance.com/zh-CN/join?ref=TRUSTBNB\n邀请码：TRUSTBNB\n\n#币安 #币安新年盛典 不构成投资建议",
+    "url": "https://x.com/PUU60K1V/status/2138211885388616046",
+    "permalink": "https://x.com/PUU60K1V/status/2138211885388616046",
+    "author": "PUU60K1V",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://binance.com/zh-CN/join?ref=TRUSTBNB"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138217898518917378": {
+   "date": "2026-12-30",
+   "summary": "给兄弟们多争取了一波 Robinhood 链上的免费白单福利：@PixelFeathersRH 共 15 个 Free Mint 名额（5 GTD + 10 FCFS）！\n\n先简单介绍一下这个项目：\n",
+   "reason": "Free-mint NFT whitelist giveaway via social raffle; NFT mint is not a token airdrop or stated cash reward, and it's a promotional giveaway w",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138217898518917378",
+    "title": "给兄弟们多争取了一波 Robinhood 链上的免费白单福利：@PixelFeathersRH 共 15 个 Free Mint 名额（5 GTD + 10 FCFS）！\n\n先简单介绍一下这个项目：\n",
+    "body": "给兄弟们多争取了一波 Robinhood 链上的免费白单福利：@PixelFeathersRH 共 15 个 Free Mint 名额（5 GTD + 10 FCFS）！\n\n先简单介绍一下这个项目：\nPixel Feathers RH 是部署在 Robinhood Chain、将在 OpenSea 发射的 3D 霓虹玻璃像素羽毛系列。总量只有 1,111 枚，全程 Free Mint（免费铸造，仅需少量链上 Gas），而且是纯白名单制（Allowlist Only），没有公售抢跑。\n\n关键铸造信息（北京时间）：\n▫️平台与链：OpenSea / Robinhood Chain\n▫️开铸时间：2027 年 1 月 5 日 21:30（13:30 UTC）\n▫️铸造规则：Free Mint，单钱包限 1 枚，总量 1,111 枚，仅白单可打\n\n本次 @BTC_Lab 双渠道总共拿了 15 个名额：\n▫️X 公开抽：3 个 GTD（必中）+ 5 个 FCFS\n▫️QQ 核心群(1090788741)抽：2 个 GTD（必中）+ 5 个 FCFS\n\nX 端参与方式：\n1. 关注 @BTC_Lab 与 @PixelFeathersRH\n2. 点赞 + 转发本帖\n3. 评论区直接留下你的 0x 钱包地址，顺便聊聊你最喜欢图里哪种颜色的霓虹羽毛\n\n⏰ 1 月 2 日 20:00 开奖（1 月 3 日前统一提交给项目方录入，不填地址视作放弃）\n\n#NFT #RobinhoodChain #FreeMint #Giveaway",
+    "url": "https://x.com/BTC_Lab/status/2138217898518917378",
+    "permalink": "https://x.com/BTC_Lab/status/2138217898518917378",
+    "author": "BTC_Lab",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "tg_binance_announcements/9286": {
+   "date": "2026-12-30",
+   "summary": "[Not EEA] Binance: hold USD1 on the platform from 2027-01-01 to share a 5 million USD1 token prize pool.",
+   "reason": "Not open to Nigeria: the offer is limited to: Not EEA",
+   "project": "binance",
+   "tier": "airdrop",
+   "amount": "$1.00",
+   "post": {
+    "id": "tg_binance_announcements/9286",
+    "title": "Hold USD1 to Share 5 Million USD1 Tokens (2027-01-01)",
+    "body": "Hold USD1 to Share 5 Million USD1 Tokens (2027-01-01)\n\nFrom 2027-01-01 00:00 (UTC), Binance will continue the airdrop campaign rewarding all eligible users who hold World Liberty Financial USD (USD1) on our platform. Eligible users will share rewards from a grand prize pool of 5 million USD1 tokens.\n\n👉🏻 Learn more here \n\nDisclaimer: This is not available for users in the EEA.",
+    "url": "https://t.me/binance_announcements/9286",
+    "permalink": null,
+    "author": "binance_announcements",
+    "source": "telegram",
+    "lang": null,
+    "links": null
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": true
   }
  },
  "rescue_queue": [],
@@ -9300,14 +9580,14 @@
  "health": {
   "catchup_msg": 1798606818,
   "ai": "working",
-  "accounts": "working",
+  "accounts": "failing",
   "keywords": "0 of 34 answered in the last full scan",
-  "kw_fail_streak": 34
+  "kw_fail_streak": 35
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.035244,
+  "month_usd": 0.037686,
   "day": "2026-12-30",
-  "day_usd": 0.011394
+  "day_usd": 0.013836
  }
 }
