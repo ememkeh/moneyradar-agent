@@ -1,41 +1,6 @@
 {
  "offset": 100371481,
  "alerts": {
-  "x_2127198608265183692": {
-   "author": "00Q__",
-   "source": "x",
-   "project": "singo",
-   "summary": "Sign up to Singo messaging app, claim 1,000 $SINGO and 10 BTC lottery tickets.",
-   "date": "2026-11-30"
-  },
-  "x_2127274098292305920": {
-   "author": "CM77801",
-   "source": "x",
-   "project": "binance",
-   "summary": "Binance Black Friday: earn 0.05–32.88 USDC per task, trade, or deposit; new users up to 2.64 USDC.",
-   "date": "2026-11-30"
-  },
-  "x_2127294695424590189": {
-   "author": "soap0718",
-   "source": "x",
-   "project": "tronsellplxnetworkzoionrefinancetellerprotocolflorinprotocol",
-   "summary": "Six DePIN/DeFi airdrops live: follow, sign daily, mine, refer, connect wallet, complete testnet tasks.",
-   "date": "2026-11-30"
-  },
-  "x_2127300882454708469": {
-   "author": "Tradewithusexc",
-   "source": "x",
-   "project": "tradewithus",
-   "summary": "Sign up and receive ₦3,000 welcome bonus instantly.",
-   "date": "2026-11-30"
-  },
-  "x_2127323839218823245": {
-   "author": "Airdrop_Farming",
-   "source": "x",
-   "project": "kucoin",
-   "summary": "$1.5–$8 $GAIB for new users; trade 300 USDT volume on spot by Dec 14.",
-   "date": "2026-11-30"
-  },
   "x_2127308111321186775": {
    "author": "yzq6868",
    "source": "x",
@@ -2803,6 +2768,41 @@
    "project": "deca",
    "summary": "DECA Labs: sign up via referral link, complete To-Do missions, follow socials, join Discord for a potential airdrop; creators can earn USDC.",
    "date": "2026-12-29"
+  },
+  "x_2138062727910199688": {
+   "author": "Gate_Launch",
+   "source": "x",
+   "project": "gate",
+   "summary": "Gate CandyDrop: first CLO Futures trade earns 100 CLO; STAR spot check-ins share 2.5M STAR.",
+   "date": "2026-12-30"
+  },
+  "x_2138107053289652328": {
+   "author": "Sk_Official04",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance: trade set USDT volumes in Futures to earn spins for a chance at BNB rewards; ends Jan 11, 2027.",
+   "date": "2026-12-30"
+  },
+  "x_2138032318543745208": {
+   "author": "income360pro",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance Reward Hub: trade 10 USDC of bStocks for 1.5 USDC voucher; margin trade gives 2 USDC.",
+   "date": "2026-12-30"
+  },
+  "x_2138118932871659578": {
+   "author": "chengzi909",
+   "source": "x",
+   "project": "hyperlend",
+   "summary": "Claim leftover HPL airdrop on HyperEVM via the HyperLend dashboard with your old wallet; needs a little HYPE for gas. Deadline Jan 1, 2027 08:00 Beijing time.",
+   "date": "2026-12-30"
+  },
+  "x_2138065010144239692": {
+   "author": "niutq0",
+   "source": "x",
+   "project": "badger",
+   "summary": "BADGER airdrop live on DarkHorse: claim now (30% instant) or daily over 30 days for 100%; BTC and Horseshoe holder pools.",
+   "date": "2026-12-30"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.33943
+  "2026-12": 3.345459
  },
  "stats": {
   "2026-11-26": {
@@ -3097,6 +3097,13 @@
    "runs": 35,
    "ai": 0.016022,
    "tweets": 2496
+  },
+  "2026-12-30": {
+   "alerts": 5,
+   "scanned": 392,
+   "runs": 1,
+   "ai": 0.006029,
+   "tweets": 360
   }
  },
  "history": [
@@ -3279,7 +3286,7 @@
   },
   "dhorse.fun": {
    "created": "2026-08-08",
-   "checked": "2026-11-27"
+   "checked": "2026-12-30"
   },
   "cerebree.com": {
    "created": "2019-02-11",
@@ -4168,6 +4175,10 @@
   "decalabs.ai": {
    "created": "2026-07-01",
    "checked": "2026-12-29"
+  },
+  "hyperlend.finance": {
+   "created": "2024-06-22",
+   "checked": "2026-12-30"
   }
  },
  "commands_version": 7,
@@ -4217,8 +4228,8 @@
   "gate_launch": {
    "up": 0,
    "down": 0,
-   "alerts": 5,
-   "last": "2026-12-29"
+   "alerts": 6,
+   "last": "2026-12-30"
   },
   "kar0_t": {
    "up": 0,
@@ -4253,8 +4264,8 @@
   "chengzi909": {
    "up": 0,
    "down": 0,
-   "alerts": 3,
-   "last": "2026-11-30"
+   "alerts": 4,
+   "last": "2026-12-30"
   },
   "kerngutor_": {
    "up": 0,
@@ -4577,8 +4588,8 @@
   "income360pro": {
    "up": 0,
    "down": 0,
-   "alerts": 5,
-   "last": "2026-12-29"
+   "alerts": 6,
+   "last": "2026-12-30"
   },
   "mrptechofficial": {
    "up": 0,
@@ -5159,8 +5170,8 @@
   "sk_official04": {
    "up": 0,
    "down": 0,
-   "alerts": 4,
-   "last": "2026-12-29"
+   "alerts": 5,
+   "last": "2026-12-30"
   },
   "0x_janeee": {
    "up": 0,
@@ -6299,8 +6310,8 @@
   "niutq0": {
    "up": 0,
    "down": 0,
-   "alerts": 2,
-   "last": "2026-12-25"
+   "alerts": 3,
+   "last": "2026-12-30"
   },
   "mej50749": {
    "up": 0,
@@ -7464,6 +7475,340 @@
    "in_digest": false,
    "rescued": false,
    "hidden": true
+  },
+  "x_2138138275810291900": {
+   "date": "2026-12-30",
+   "summary": "🎁 跨年红包组队拆，邀请好友一起开赚！\n\n💰 100,000 USDT 现金奖池狂送\n🧧 单次最高开出 50 USDT\n📈 每邀一位达标好友，多开一份红包，奖励上不封顶\n\n分享专属邀请链接，好友注册并",
+   "reason": "Shared prize pool with per-invite rewards that depend on friends meeting unspecified targets; the individual reward is not clearly fixed.",
+   "project": "gate",
+   "tier": "cash",
+   "amount": "$100,000.00",
+   "post": {
+    "id": "x_2138138275810291900",
+    "title": "🎁 跨年红包组队拆，邀请好友一起开赚！\n\n💰 100,000 USDT 现金奖池狂送\n🧧 单次最高开出 50 USDT\n📈 每邀一位达标好友，多开一份红包，奖励上不封顶\n\n分享专属邀请链接，好友注册并",
+    "body": "🎁 跨年红包组队拆，邀请好友一起开赚！\n\n💰 100,000 USDT 现金奖池狂送\n🧧 单次最高开出 50 USDT\n📈 每邀一位达标好友，多开一份红包，奖励上不封顶\n\n分享专属邀请链接，好友注册并完成指定任务，您和好友都能领红包。\n👉 立即参与：https://gate.com/referral/earn-together?gt_nav_bar=0\n\n#Gate #GateFutures",
+    "url": "https://x.com/GateFutures/status/2138138275810291900",
+    "permalink": "https://x.com/GateFutures/status/2138138275810291900",
+    "author": "GateFutures",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://gate.com/referral/earn-together?gt_nav_bar=0"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138132775467368851": {
+   "date": "2026-12-30",
+   "summary": "🪂 Teneo Airdrop → Eligibility Update Live\n\n@teneo_protocol users, check your eligibility and potenti",
+   "reason": "Eligibility check with no concrete tasks stated for the user to complete; vague allocation hype.",
+   "project": "teneo",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138132775467368851",
+    "title": "🪂 Teneo Airdrop → Eligibility Update Live\n\n@teneo_protocol users, check your eligibility and potenti",
+    "body": "🪂 Teneo Airdrop → Eligibility Update Live\n\n@teneo_protocol users, check your eligibility and potential allocation now.\n\n⇨ Check: Points\n⇨ Check: Badges And Fragments\n⇨ Discord Roles: Important\n\nYour Discord activity and community roles may play an important part in your final rewards. The \"Friend of Teneo\" role reportedly qualifies for only 25% of the allocation.\n\n→ My View:\nPoints alone may not be enough. Check every criteria carefully and complete what is missing before the next update.\n\n#Teneo #Airdrop #Web3",
+    "url": "https://x.com/income360pro/status/2138132775467368851",
+    "permalink": "https://x.com/income360pro/status/2138132775467368851",
+    "author": "income360pro",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138107816707563747": {
+   "date": "2026-12-30",
+   "summary": "🚨 DarkHorse $BADGER Claim → Check Burn First\n\nDarkHorse $BADGER airdrop claim is live, but instant c",
+   "reason": "Claim carries a 70% instant burn, so the net payout is heavily reduced; the owner dislikes token claims with heavy upfront deductions and ve",
+   "project": "darkhorse",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138107816707563747",
+    "title": "🚨 DarkHorse $BADGER Claim → Check Burn First\n\nDarkHorse $BADGER airdrop claim is live, but instant c",
+    "body": "🚨 DarkHorse $BADGER Claim → Check Burn First\n\nDarkHorse $BADGER airdrop claim is live, but instant claim comes with a big burn.\n\n⇨ Allocation: 30,000 BADGER\n⇨ Instant Claim Burn: 70%\n⇨ Received: 9,000 BADGER\n\n🔗https://dhorse.fun/airdrop\n\n🔻Joining Full Guide:\n\n» Open the claim link\n» Check your allocation\n» Check the burn percentage\n» Choose instant or wait option\n» Claim carefully\n» Done\n\n→ My View:\nFree claim is good, but 70% burn is huge. DYOR and check the burn percentage before claiming.\n\n#BADGER #Airdrop #Crypto",
+    "url": "https://x.com/income360pro/status/2138107816707563747",
+    "permalink": "https://x.com/income360pro/status/2138107816707563747",
+    "author": "income360pro",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://dhorse.fun/airdrop"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138106852378636348": {
+   "date": "2026-12-30",
+   "summary": "🎡 Get a Chance to Win $50 USD with Bullgem's Daily Free Spins!\n\nBig update! @Bullshot911 has partner",
+   "reason": "Random daily spins and leaderboard prizes with no guaranteed per-user reward; the $50 is a prize pool, not a stated payout.",
+   "project": "bullgem",
+   "tier": "cash",
+   "amount": "$50.00",
+   "post": {
+    "id": "x_2138106852378636348",
+    "title": "🎡 Get a Chance to Win $50 USD with Bullgem's Daily Free Spins!\n\nBig update! @Bullshot911 has partner",
+    "body": "🎡 Get a Chance to Win $50 USD with Bullgem's Daily Free Spins!\n\nBig update! @Bullshot911 has partnered with @SonicLabs.\n\nBull Gems 2.2 brings daily free spins, mystery chests, and competitive leagues with chances to win USD.\n\nWhat's included?\n• Cost: $0 (FREE)\n• Daily free spin\n• Mystery chests with potential USD rewards\n• Top 5 league players can win USD\n• Top 50 leaderboard players can receive chests\n• Community rewards through the progress bar\n• Wallet withdrawals for eligible rewards\n\nHow to join:\n\n🔗 https://gem.bullshot.io/r/0x7df2d2e0\n\n1. Visit the Bullgem platform.\n2. Create your account.\n3. Connect your wallet if required.\n4. Claim your daily free spin.\n5. Complete activities and open chests.\n6. Compete in leagues and climb the leaderboard.\n7. Check and claim available rewards.\n\nDon't miss your daily spin. You could be the next winner!\n\nBookmark this guide 🔖\n\n❤️ Like\n🔁 RT & Comment , To help others find it.",
+    "url": "https://x.com/META_STARx/status/2138106852378636348",
+    "permalink": "https://x.com/META_STARx/status/2138106852378636348",
+    "author": "META_STARx",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://gem.bullshot.io/r/0x7df2d2e0"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138085159975145909": {
+   "date": "2026-12-30",
+   "summary": "🪂 New FREE Early Access → XATO Waitlist Is OPEN!\n\nXATO has opened early registration for its upcomin",
+   "reason": "Waitlist registration with no confirmed reward or airdrop; no concrete payout.",
+   "project": "xato",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138085159975145909",
+    "title": "🪂 New FREE Early Access → XATO Waitlist Is OPEN!\n\nXATO has opened early registration for its upcomin",
+    "body": "🪂 New FREE Early Access → XATO Waitlist Is OPEN!\n\nXATO has opened early registration for its upcoming platform. Worth adding to your 2027 watchlist!\n\n→ Registration: LIVE → Cost: $0 (FREE) → Early Access: Open → Airdrop: Not confirmed\n\nHow to Join:\n\n🔗 Link: http://xato.com/waitlist\n\n* Visit the official waitlist page.\n\n* Fill in your details.\n\n* Submit your registration.\n\n* Confirm your application.\n\nNo payment required to register.\n\nNo confirmed token or airdrop announcement yet. Just register early and follow future updates.\n\nFree opportunity. Keep it on your 2027 radar! 👀",
+    "url": "https://x.com/Sk_Official04/status/2138085159975145909",
+    "permalink": "https://x.com/Sk_Official04/status/2138085159975145909",
+    "author": "Sk_Official04",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "http://xato.com/waitlist"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138080619418841247": {
+   "date": "2026-12-30",
+   "summary": "XATO Waitlist is now LIVE! @xatodotcom\n\n• Cost: $0 (FREE) \n• Reward : Potential Airdrop' 🪂\n\n\"** XATO",
+   "reason": "Waitlist registration with only a 'potential' airdrop and no confirmed reward.",
+   "project": "xato",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138080619418841247",
+    "title": "XATO Waitlist is now LIVE! @xatodotcom\n\n• Cost: $0 (FREE) \n• Reward : Potential Airdrop' 🪂\n\n\"** XATO",
+    "body": "XATO Waitlist is now LIVE! @xatodotcom\n\n• Cost: $0 (FREE) \n• Reward : Potential Airdrop' 🪂\n\n\"** XATO has opened early registrations for its upcoming platform. You can join without spending anything.\n\nHow to Join:\n\n* Visit https://xato.com/waitlist\n\n1. Fill in the required details.\n2. Submit your application.\n3. Confirm your registration.\n\nNo payment or investment required.\n\nNo confirmed airdrop or rewards program yet. Keep your expectations realistic and follow official updates.\n\nAnother free project to keep on your radar. Get registered early!",
+    "url": "https://x.com/META_STARx/status/2138080619418841247",
+    "permalink": "https://x.com/META_STARx/status/2138080619418841247",
+    "author": "META_STARx",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://xato.com/waitlist"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138075325087318110": {
+   "date": "2026-12-30",
+   "summary": "🪂 INK Airdrop guide — Get Ready for 2027 @inkonchain\n\nKraken's Layer 2, Ink, is building momentum ah",
+   "reason": "Speculative guide with no confirmed airdrop or eligibility criteria.",
+   "project": "ink",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138075325087318110",
+    "title": "🪂 INK Airdrop guide — Get Ready for 2027 @inkonchain\n\nKraken's Layer 2, Ink, is building momentum ah",
+    "body": "🪂 INK Airdrop guide — Get Ready for 2027 @inkonchain\n\nKraken's Layer 2, Ink, is building momentum ahead of its expected Q1 2027 token launch.\n\nA few activities worth exploring:\n\n→ Trade through Kraken Pro \n→ Check out the Nado ecosystem \n→ Explore Tydro lending opportunities\n\nImportant: No official airdrop allocation or eligibility criteria have been confirmed yet.\n\nStay active, use official platforms, and never risk more than you can afford to lose.\n\nDYOR. No rewards guaranteed.\n\n#Ink #Airdrop #Layer2 #Web3",
+    "url": "https://x.com/Sk_Official04/status/2138075325087318110",
+    "permalink": "https://x.com/Sk_Official04/status/2138075325087318110",
+    "author": "Sk_Official04",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138132082002169899": {
+   "date": "2026-12-30",
+   "summary": "【#Binance】\n零撸1-5u，理财假日季\n瓜分100万美元NIGHT，\n有低保平分，最后几天参与就行\n\n⭐️零撸低保玩法：\n1、先在活动页提前报名\n2、不用现在就存钱，1月26号或者27号再申购",
+   "reason": "Binance earn-and-trade campaign with fixed low-tier payouts, but it is a finished-state strategy guide with a 1-2 day window and the owner's",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$1,000,000.00",
+   "post": {
+    "id": "x_2138132082002169899",
+    "title": "【#Binance】\n零撸1-5u，理财假日季\n瓜分100万美元NIGHT，\n有低保平分，最后几天参与就行\n\n⭐️零撸低保玩法：\n1、先在活动页提前报名\n2、不用现在就存钱，1月26号或者27号再申购",
+    "body": "【#Binance】\n零撸1-5u，理财假日季\n瓜分100万美元NIGHT，\n有低保平分，最后几天参与就行\n\n⭐️零撸低保玩法：\n1、先在活动页提前报名\n2、不用现在就存钱，1月26号或者27号再申购1000U的USDC活期理财，刚好5000分够门槛\n3、1月28日活动结束前别赎回，就存最后两三天，赎回扣分，扣到5000分以下就没资格了\n\n保底平分5万美元，单人上限10U，预计分1.6-5U\n活动最后几天，我也会提醒的\n\n⭐️冲榜玩法：\n1、买NIGHT每1U给20分，申购NIGHT理财每1U给30分，越早申购倍数越高，最高30倍每天减1，冲榜的要趁早\n2、前3000名奖励52U起步，越靠前越多\n3、币安开NIGHT空单对冲会取消资格，想对冲只能去其他所开空\n\n冲榜基本是大户局，还有理财余额快照分，活动期间其他理财赎回也会扣分，这一个月别乱动理财里的钱\n\n普通人1月26、27号拿低保就行\n活动到1月28日晚上结束\n\n仅分享，非投资建议\n#撸毛",
+    "url": "https://x.com/kulalalaila/status/2138132082002169899",
+    "permalink": "https://x.com/kulalalaila/status/2138132082002169899",
+    "author": "kulalalaila",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138079321541525835": {
+   "date": "2026-12-30",
+   "summary": "Set a reminder for my upcoming Space! https://x.com/i/spaces/1aWaglpkkLqWbd\n\n🚨 $BTC | GOING LIVE ON ",
+   "reason": "Promotion of a live analysis session and a BTCC deposit bonus; the bonus is a real $40 cash offer but is padded inside a trading-influencer ",
+   "project": "btcc",
+   "tier": "cash",
+   "amount": "$60,000.00",
+   "post": {
+    "id": "x_2138079321541525835",
+    "title": "Set a reminder for my upcoming Space! https://x.com/i/spaces/1aWaglpkkLqWbd\n\n🚨 $BTC | GOING LIVE ON ",
+    "body": "Set a reminder for my upcoming Space! https://x.com/i/spaces/1aWaglpkkLqWbd\n\n🚨 $BTC | GOING LIVE ON X SPACES! 🎙️\n\nBITCOIN BEAR FLAG PLAYING OUT! IS MORE DOWNSIDE COMING? 👀\n\nLast night, I identified a potential bear flag on Bitcoin's 4-hour time frame, and the setup is playing out!\n\n📊 TRADE SETUP UPDATE:\n\n🔹 Entry: $49,210\n🔹 Lowest price reached: $47,830\n🔹 Measured move: $46,933\n🔹 Price decline: 2.80%\n🔹 Measured move completed: 60.61% ✅\n\nBitcoin is now trading below the 4-hour 50-MA. Unless we can reclaim the 50-MA, 21-MA and eventually the 200-MA, we could see the remainder of this bearish measured move play out.\n\n🎙️ TONIGHT'S LIVE ANALYSIS:\n\n🔸 Full top-down analysis from the 3-day chart to the 15-minute time frame.\n🔸 Recap of our successful 4-hour bear flag setup.\n🔸 Critical moving averages, support and resistance levels.\n🔸 Is the $46,933 target next?\n🔸 Can Bitcoin recover and reignite the relief rally toward $58K–$60K?\n\nLet's break down both scenarios and allow the charts to dictate our directional bias!\n\nCome join the conversation! 🔥\n\n👓 Read The 🕯Candles. 💪 Flex The Moves\n\n🟣 Join my FREE Discord for trading setups, education, technical analysis & more!\n🔗 https://discord.gg/flexcandletrading\n\n🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥\n\n💰 Get a $40 BONUS W/ 200 USDT deposit!\n\n🔥 BTCC Exchange is Rewarding New Users!\n\n🔥 CLAIM YOUR BONUS! 👇\nhttps://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX\n\n📈 Get 20% on your first deposit of 200 USDT or more!\n\nNOT FINANCIAL ADVICE! I'M NOT A FINANCIAL ADVISOR 🚫\n\n#Bitcoin #BTC #BTCC #BTCUSDT #Crypto #BitcoinAnalysis #TechnicalAnalysis #BearFlag #CryptoTrading #PriceAction #XSpaces #FlexCandle",
+    "url": "https://x.com/FlexCandle/status/2138079321541525835",
+    "permalink": "https://x.com/FlexCandle/status/2138079321541525835",
+    "author": "FlexCandle",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://x.com/i/spaces/1aWaglpkkLqWbd",
+     "https://discord.gg/flexcandletrading",
+     "https://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138083455212667369": {
+   "date": "2026-12-30",
+   "summary": "REAL 测试网任务已经开放，先铸造 Genesis Passport，再做每日签到和每周链上任务来攒积分。\n\n官方账号 @RealFinOfficial 在上海时间 12 月 29 日 21:01 ",
+   "reason": "Testnet points task with a future prize pool distributed at mainnet; points are not convertible now.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138083455212667369",
+    "title": "REAL 测试网任务已经开放，先铸造 Genesis Passport，再做每日签到和每周链上任务来攒积分。\n\n官方账号 @RealFinOfficial 在上海时间 12 月 29 日 21:01 ",
+    "body": "REAL 测试网任务已经开放，先铸造 Genesis Passport，再做每日签到和每周链上任务来攒积分。\n\n官方账号 @RealFinOfficial 在上海时间 12 月 29 日 21:01 发帖称，参与者可共同分配最高 20 万美元的奖励池，奖励在主网上线时发放。奖池会随已验证测试者增加而分档解锁。OG 社区成员以及第一季、第二季质押者，用原来的钱包地址铸造 Passport，可获得更高积分倍数，倍数从第一档的 1.2 倍到最高档的 2.5 倍。",
+    "url": "https://x.com/niutq0/status/2138083455212667369",
+    "permalink": "https://x.com/niutq0/status/2138083455212667369",
+    "author": "niutq0",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138127716121809367": {
+   "date": "2026-12-30",
+   "summary": "平头哥 @BadgerRGB  的空投代币$BADGER可以去领取了，两个空投池已经正式开放！🦡\n\nDarkHorse @RGBHorse  这次总奖励已经超过 $100K，看看自己能领到多少：\n\n1",
+   "reason": "Promotional recap of the BADGER airdrop mixed with mining hype and a presale-return brag; no new actionable steps beyond the already-covered",
+   "project": "",
+   "tier": "cash",
+   "amount": "$100,000.00",
+   "post": {
+    "id": "x_2138127716121809367",
+    "title": "平头哥 @BadgerRGB  的空投代币$BADGER可以去领取了，两个空投池已经正式开放！🦡\n\nDarkHorse @RGBHorse  这次总奖励已经超过 $100K，看看自己能领到多少：\n\n1",
+    "body": "平头哥 @BadgerRGB  的空投代币$BADGER可以去领取了，两个空投池已经正式开放！🦡\n\nDarkHorse @RGBHorse  这次总奖励已经超过 $100K，看看自己能领到多少：\n\n1️⃣ BTC 生态及亏损补偿池\n占总供应量 5%，共 4792 万枚 BADGER。\n之前登记过 BTC、Runes、Ordinals、BRC-20、质押 NFT、HoneyBadgersBtc，以及 SOL/EVM 亏损钱包的用户，都可以看看自己有没有资格。\n\n2️⃣ 马蹄铁持有者池\n占 3%，共 3000 万枚 BADGER。\n每枚马蹄铁可以领取 0.3 枚，目前已经有 3700 多人领了。\n\n领取方式有两种：\n- 立即领取：先拿 30%，剩下 70% 销毁。\n- 分 30 天领取：每天领一次，最终拿到 100%，不销毁。\n\n3️⃣ BADGER 空投挖矿获得也开始了！\n\n这次不只是马蹄铁持有者能参与，普通用户也可以通过持有 BADGER 参与挖矿，而且持有越多，矿池算力越高！\n\n目前身份算力分为三个等级：\n\n🔸普通用户： 算力 100，无额外加成。\n\n🔸黑马骑士： 算力 200，持币额外加成 10%。\n\n🔸黑马合伙人： 算力 500，持币额外加成 20%。\n\n如何获得身份？\n\n🏇 黑马骑士： 完成马蹄铁活动的骑士任务，并通过官方验证即可获得。\n\n👉 骑士任务：https://genesis.dhorse.fun/share?r=AHFAGY\n\n🐎 黑马合伙人： 提交申请，由官方审核。\n\n👉 合伙人权益：https://genesis.dhorse.fun/partner\n\n也就是说，有马蹄铁的可以做任务升级身份，已经拿到 BADGER 的可以通过持币参与挖矿，持有更多 BADGER 还能进一步提高矿池算力。\n\n————\n我觉得这次 DarkHorse 的玩法还挺丰富，不只是领完空投就结束，后面还有持续挖矿的机会。\n\n已经参与的朋友，记得去看看自己的资格，别错过了！\n\n👉 空投领取：https://dhorse.fun/airdrop-pools?view=campaigns\n\n我觉得这次比较有意思的是马蹄铁池，持有多少就能按规则领多少，马蹄铁会是金铲子，羡慕马蹄铁一大堆的大佬们。\n\n这波吃饱的是之前参与预售的大佬，投入 $3000，可能只需要分配不到 $2 的额度，就有机会拿到价值 $300 多的奖励，接近 200 倍回报。\n\n敢参与、敢下注的大佬，这波确实舒服了！😂\n\n黑马的RGB生态才是刚刚开始，平头哥也只是打响头炮，未来将会有更加多的项目到黑马发射平台，期待黑马成为黑马。\n\n还没领取的可以去看看：\n\n👉 https://dhorse.fun/airdrop-pools?view=campaigns\n\n以上仅作信息分享，奖励价值会随 BADGER 价格波动。",
+    "url": "https://x.com/mjhuo888/status/2138127716121809367",
+    "permalink": "https://x.com/mjhuo888/status/2138127716121809367",
+    "author": "mjhuo888",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://genesis.dhorse.fun/share?r=AHFAGY",
+     "https://genesis.dhorse.fun/partner",
+     "https://dhorse.fun/airdrop-pools?view=campaigns",
+     "https://dhorse.fun/airdrop-pools?view=campaigns"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138097915029762365": {
+   "date": "2026-12-30",
+   "summary": "家人们速冲！挖到个真能赚美元的链游羊毛！\nBullshot 联手高性能 EVM 公链 Sonic，Bull Gems 2.2 重磅更新，这次奖励直接是**可提现到个人钱包的 USD**，挖到就是真金白",
+   "reason": "Gaming reward platform paying USD withdrawable to wallet, but it is a promo with referral link and unclear per-user reward; leaderboard/priz",
+   "project": "",
+   "tier": "points",
+   "amount": "",
+   "post": {
+    "id": "x_2138097915029762365",
+    "title": "家人们速冲！挖到个真能赚美元的链游羊毛！\nBullshot 联手高性能 EVM 公链 Sonic，Bull Gems 2.2 重磅更新，这次奖励直接是**可提现到个人钱包的 USD**，挖到就是真金白",
+    "body": "家人们速冲！挖到个真能赚美元的链游羊毛！\nBullshot 联手高性能 EVM 公链 Sonic，Bull Gems 2.2 重磅更新，这次奖励直接是**可提现到个人钱包的 USD**，挖到就是真金白银！\n\n8 大玩法覆盖所有玩家类型：\n\n- 佛系躺赢：每天免费转 1 次幸运转盘、开神秘宝箱，随缘就能开出 USD\n- 竞技冲榜：每周排行榜前 10 拿美元奖励；青铜 - 钻石 4 段位分级联赛，同段位公平竞技，每个段位前 5 都有 USD\n- 组队协作：全社区共同推进任务，进度拉满所有贡献玩家平分宝箱\n- 长线养成：累计成就解锁黄金宝箱，满级可重生重开，奖励循环拿\n- 收藏限定：4 款 Sonic 专属联名徽章，链上身份直接拉满\n\n最有意思的是竞技协作两不误 —— 前一秒还在周榜抢排名，后一秒就能组队冲社区目标，玩着玩着就把钱赚了。所有 USD 奖励支持直接提至个人钱包，不是画饼的平台积分。\n\n刚上线正是红利期，早进场吃肉概率拉满，想玩的抓紧上车！https://gem.bullshot.io/r/0x544798cf",
+    "url": "https://x.com/VICOINDAO/status/2138097915029762365",
+    "permalink": "https://x.com/VICOINDAO/status/2138097915029762365",
+    "author": "VICOINDAO",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://gem.bullshot.io/r/0x544798cf"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138094579232436401": {
+   "date": "2026-12-30",
+   "summary": "@BitunixOfficial @musawirshah1167 5th Anniversary is LIVE!\n\nBitunix is sharing $1,000,000 with users",
+   "reason": "Exchange giveaway is a prize pool and lucky draw (win up to 500 USDT) rather than a fixed per-user reward.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$1,000,000.00",
+   "post": {
+    "id": "x_2138094579232436401",
+    "title": "@BitunixOfficial @musawirshah1167 5th Anniversary is LIVE!\n\nBitunix is sharing $1,000,000 with users",
+    "body": "@BitunixOfficial @musawirshah1167 5th Anniversary is LIVE!\n\nBitunix is sharing $1,000,000 with users \nWin up to 500 USDT, a new phone & more gifts!\n\nNew users, this is your chance. Don't miss it  click my invite link 👇\n\nhttps://www.bitunix.com/register?vipCode=VtxB0527\n\n#Bitunix #Crypto #Bitcoin #BTC",
+    "url": "https://x.com/Airdrophunjo/status/2138094579232436401",
+    "permalink": "https://x.com/Airdrophunjo/status/2138094579232436401",
+    "author": "Airdrophunjo",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.bitunix.com/register?vipCode=VtxB0527"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138024863625609331": {
+   "date": "2026-12-30",
+   "summary": "Outcome on Hyperliquid: trade prediction markets with limit orders to earn up to $2M USDC liquidity rewards daily.",
+   "reason": "Not open to Nigeria: Participation open to EEA residents only, excluding Malta. Nigeria not listed as eligible jurisdiction. (airdropalert.c",
+   "project": "outcome",
+   "tier": "airdrop",
+   "amount": "$2,000,000.00",
+   "post": {
+    "id": "x_2138024863625609331",
+    "title": "🚨 OUTCOME AIRDROP ALERT 📣\n\nPrediction Markets on @HyperliquidX 🔮\n\nTrade outcomes on Sports, Crypto, ",
+    "body": "🚨 OUTCOME AIRDROP ALERT 📣\n\nPrediction Markets on @HyperliquidX 🔮\n\nTrade outcomes on Sports, Crypto, Economics, Finance, Politics & more via @Outcomexyz.\n\n💸 Up to $2M in liquidity rewards for Season 2, paid daily in $USDC.\n\n➜ Use your existing #Hyperliquid balance\n➜ Earn rewards even if your qualifying limit orders never fill\n➜ Earn additional rewards when your maker orders execute\n\nEverything you need to know 👉 https://airdropalert.com/airdrops/outcome-rewards/\n\n#Airdrops #AirdropAlert #PredictionMarkets #DeFi",
+    "url": "https://x.com/Airdropalertcom/status/2138024863625609331",
+    "permalink": "https://x.com/Airdropalertcom/status/2138024863625609331",
+    "author": "Airdropalertcom",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://airdropalert.com/airdrops/outcome-rewards/",
+     "https://x.com/Outcomexyz/status/2136480077185724480/video/1"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": true
   }
  },
  "rescue_queue": [],
@@ -8544,6 +8889,11 @@
    "status": "unclear",
    "evidence": "couldn't read decalabs.ai's terms — check manually",
    "checked": "2026-12-29"
+  },
+  "hyperlend.finance": {
+   "status": "unclear",
+   "evidence": "couldn't read hyperlend.finance's terms — check manually",
+   "checked": "2026-12-30"
   }
  },
  "force_catchup": false,
@@ -8551,45 +8901,45 @@
  "remit": {
   "pages": {
    "https://www.riamoneytransfer.com/en-us/promo/": {
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "status": "HTTP 403"
    },
    "https://www.riamoneytransfer.com/en-gb/promo/": {
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "status": "HTTP 403"
    },
    "https://www.worldremit.com/en/promo-codes": {
-    "checked": "2026-12-29",
-    "hash": "c1305482f3fee9c8",
+    "checked": "2026-12-30",
+    "hash": "9bd537b8c93a5f91",
     "status": "ok (0 offer(s))"
    },
    "https://www.worldremit.com/en-us/faq/refer-a-friend": {
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "hash": "6cac28a783c66d58",
     "status": "ok (no change)"
    },
    "https://www.worldremit.com/en-gb/faq/refer-a-friend": {
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "hash": "546dd87d48ef395a",
     "status": "ok (no change)"
    },
    "https://www.xe.com/en-gb/promo/": {
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "hash": "f2da5303873939e9",
     "status": "ok (no change)"
    },
    "https://lemfi.com/en-us/promotions": {
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "hash": "c45826fadc73de4e",
-    "status": "ok (1 offer(s))"
+    "status": "ok (no change)"
    },
    "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
-    "checked": "2026-12-29",
-    "hash": "3fe1c226fdb48e1b",
+    "checked": "2026-12-30",
+    "hash": "66c3ac87f0df35e2",
     "status": "ok (0 offer(s))"
    },
    "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes": {
-    "checked": "2026-12-29",
+    "checked": "2026-12-30",
     "hash": "45ade6bfa7ac6cbc",
     "status": "ok (no change)"
    }
@@ -8608,7 +8958,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-30"
    },
    "worldremit|$15|15 reward voucher on first transfer": {
     "code": "",
@@ -8623,7 +8973,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-30"
    },
    "worldremit|$30|30 reward voucher on first transfer": {
     "code": "",
@@ -8638,7 +8988,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-30"
    },
    "worldremit|$25|25 reward voucher on first transfer": {
     "code": "",
@@ -8653,7 +9003,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-30"
    },
    "worldremit|£10|10 reward when referred friend sends": {
     "code": "",
@@ -8668,7 +9018,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-gb/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-30"
    },
    "xe|welcome|£30$30": {
     "code": "WELCOME",
@@ -8683,7 +9033,7 @@
     "kind": "official",
     "url": "https://www.xe.com/en-gb/promo/",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-30"
    },
    "xe|ready30|£30$30": {
     "code": "READY30",
@@ -8698,7 +9048,7 @@
     "kind": "official",
     "url": "https://www.xe.com/en-gb/promo/",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-30"
    },
    "taptap send|finder10|£10": {
     "code": "FINDER10",
@@ -8713,7 +9063,7 @@
     "kind": "deal site",
     "url": "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-30"
    },
    "lemfi|1|1 cashback on first transfer to": {
     "code": "",
@@ -8728,7 +9078,7 @@
     "kind": "official",
     "url": "https://lemfi.com/en-us/promotions",
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-28"
+    "last_seen": "2026-12-30"
    },
    "lemfi|1|1 cashback on your first transfer": {
     "code": "",
@@ -8743,26 +9093,26 @@
     "kind": "official",
     "url": "https://lemfi.com/en-us/promotions",
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29"
+    "last_seen": "2026-12-30"
    }
   },
-  "last_check": 1798563637,
+  "last_check": 1798607158,
   "seeded": true,
   "seed_count": 8
  },
  "held": [],
  "unsent": [],
  "health": {
-  "catchup_msg": 1798520422,
+  "catchup_msg": 1798606818,
   "ai": "working",
-  "accounts": "working",
+  "accounts": "failing",
   "keywords": "0 of 34 answered in the last full scan",
-  "kw_fail_streak": 30
+  "kw_fail_streak": 31
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.02385,
+  "month_usd": 0.029879,
   "day": "2026-12-30",
-  "day_usd": 0.0
+  "day_usd": 0.006029
  }
 }
