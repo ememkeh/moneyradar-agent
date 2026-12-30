@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.34629
+  "2026-12": 3.346718
  },
  "stats": {
   "2026-11-26": {
@@ -3100,10 +3100,10 @@
   },
   "2026-12-30": {
    "alerts": 5,
-   "scanned": 460,
-   "runs": 7,
-   "ai": 0.00686,
-   "tweets": 362
+   "scanned": 462,
+   "runs": 8,
+   "ai": 0.007288,
+   "tweets": 364
   }
  },
  "history": [
@@ -7855,6 +7855,30 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2138183339873882567": {
+   "date": "2026-12-30",
+   "summary": "Your 2027 starts with a Cookie. 🍪\n\nComplete tasks, collect Cookies, earn points and share a 3,000,00",
+   "reason": "Points-based Binance activity with a shared prize pool and no stated per-user cash or token payout; eligibility is via task-based points, no",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$3,000,000.00",
+   "post": {
+    "id": "x_2138183339873882567",
+    "title": "Your 2027 starts with a Cookie. 🍪\n\nComplete tasks, collect Cookies, earn points and share a 3,000,00",
+    "body": "Your 2027 starts with a Cookie. 🍪\n\nComplete tasks, collect Cookies, earn points and share a 3,000,000 USDC reward pool.\n\nLet’s light up 2027 together 👇 \nhttps://app.binance.com/activity/collect-and-win/2027newyear-festival?utm_source=social&_dp=L21wL2FwcD9hcHBJZD1nTkoyQk5xMk5qWTZlWFNvNzR0aVpXJnN0YXJ0UGFnZVBhdGg9Y0dGblpYTXZZbTF3TDJOdmJHeGxZM1F0WVc1a0xYZHBiaTlwYm1SbGVBJnN0YXJ0UGFnZVF1ZXJ5PWFXUTlNakF5TjI1bGQzbGxZWEl0Wm1WemRHbDJZV3dtZFhSdFgzTnZkWEpqWlQxemIyTnBZV3c",
+    "url": "https://x.com/binance/status/2138183339873882567",
+    "permalink": "https://x.com/binance/status/2138183339873882567",
+    "author": "binance",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://app.binance.com/activity/collect-and-win/2027newyear-festival?utm_source=social&_dp=L21wL2FwcD9hcHBJZD1nTkoyQk5xMk5qWTZlWFNvNzR0aVpXJnN0YXJ0UGFnZVBhdGg9Y0dGblpYTXZZbTF3TDJOdmJHeGxZM1F0WVc1a0xYZHBiaTlwYm1SbGVBJnN0YXJ0UGFnZVF1ZXJ5PWFXUTlNakF5TjI1bGQzbGxZWEl0Wm1WemRHbDJZV3dtZFhSdFgzTnZkWEpqWlQxemIyTnBZV3c"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -9157,8 +9181,8 @@
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.03071,
+  "month_usd": 0.031138,
   "day": "2026-12-30",
-  "day_usd": 0.00686
+  "day_usd": 0.007288
  }
 }
