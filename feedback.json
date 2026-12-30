@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.349595
+  "2026-12": 3.350824
  },
  "stats": {
   "2026-11-26": {
@@ -3100,10 +3100,10 @@
   },
   "2026-12-30": {
    "alerts": 9,
-   "scanned": 1046,
-   "runs": 12,
-   "ai": 0.010165,
-   "tweets": 912
+   "scanned": 1047,
+   "runs": 13,
+   "ai": 0.011394,
+   "tweets": 913
   }
  },
  "history": [
@@ -9106,7 +9106,7 @@
    "https://www.worldremit.com/en/promo-codes": {
     "checked": "2026-12-30",
     "hash": "9bd537b8c93a5f91",
-    "status": "ok (0 offer(s))"
+    "status": "ok (no change)"
    },
    "https://www.worldremit.com/en-us/faq/refer-a-friend": {
     "checked": "2026-12-30",
@@ -9125,12 +9125,12 @@
    },
    "https://lemfi.com/en-us/promotions": {
     "checked": "2026-12-30",
-    "hash": "c45826fadc73de4e",
-    "status": "ok (no change)"
+    "hash": "42cb8e54be5f5de4",
+    "status": "ok (0 offer(s))"
    },
    "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
     "checked": "2026-12-30",
-    "hash": "66c3ac87f0df35e2",
+    "hash": "af11d441b0123f62",
     "status": "ok (0 offer(s))"
    },
    "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes": {
@@ -9291,7 +9291,7 @@
     "last_seen": "2026-12-30"
    }
   },
-  "last_check": 1798607158,
+  "last_check": 1798628437,
   "seeded": true,
   "seed_count": 8
  },
@@ -9306,8 +9306,8 @@
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.034015,
+  "month_usd": 0.035244,
   "day": "2026-12-30",
-  "day_usd": 0.010165
+  "day_usd": 0.011394
  }
 }
