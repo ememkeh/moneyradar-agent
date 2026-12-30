@@ -3100,8 +3100,8 @@
   },
   "2026-12-30": {
    "alerts": 5,
-   "scanned": 426,
-   "runs": 5,
+   "scanned": 459,
+   "runs": 6,
    "ai": 0.006439,
    "tweets": 361
   }
@@ -8919,7 +8919,7 @@
   }
  },
  "force_catchup": false,
- "x_fail_streak": 3,
+ "x_fail_streak": 0,
  "remit": {
   "pages": {
    "https://www.riamoneytransfer.com/en-us/promo/": {
@@ -9128,8 +9128,8 @@
   "catchup_msg": 1798606818,
   "ai": "working",
   "accounts": "failing",
-  "keywords": "0 of 34 answered in the last full scan",
-  "kw_fail_streak": 32
+  "keywords": "1 of 34 answered in the last full scan",
+  "kw_fail_streak": 33
  },
  "ai_budget": {
   "month": "2026-12",
