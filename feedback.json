@@ -1,5 +1,5 @@
 {
- "offset": 100371481,
+ "offset": 100371483,
  "alerts": {
   "x_2127344755994443830": {
    "author": "Vickyik4",
@@ -3100,10 +3100,10 @@
   },
   "2026-12-30": {
    "alerts": 9,
-   "scanned": 1042,
-   "runs": 11,
+   "scanned": 1046,
+   "runs": 12,
    "ai": 0.010165,
-   "tweets": 908
+   "tweets": 912
   }
  },
  "history": [
