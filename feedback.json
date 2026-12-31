@@ -3107,10 +3107,10 @@
   },
   "2026-12-31": {
    "alerts": 18,
-   "scanned": 1521,
-   "runs": 11,
+   "scanned": 1527,
+   "runs": 12,
    "ai": 0.020319,
-   "tweets": 1403
+   "tweets": 1409
   }
  },
  "history": [
