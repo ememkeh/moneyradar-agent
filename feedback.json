@@ -3106,10 +3106,10 @@
   },
   "2026-12-31": {
    "alerts": 40,
-   "scanned": 5272,
-   "runs": 33,
+   "scanned": 5273,
+   "runs": 34,
    "ai": 0.043979,
-   "tweets": 4892
+   "tweets": 4893
   }
  },
  "history": [
@@ -12567,7 +12567,7 @@
  "health": {
   "catchup_msg": 1798693215,
   "ai": "working",
-  "accounts": "failing",
+  "accounts": "working",
   "keywords": "8 of 34 answered in the last full scan",
   "kw_fail_streak": 7
  },
