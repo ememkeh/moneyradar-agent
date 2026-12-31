@@ -1,20 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2132634972007645385": {
-   "author": "Airdrophunjo",
-   "source": "x",
-   "project": "bitunix",
-   "summary": "Deposit ≥5 USDT, trade futures Dec 14–20 to earn up to 800 USDT bonus + 10k USDT pool.",
-   "date": "2026-12-15"
-  },
-  "x_2132689454381043990": {
-   "author": "bfs20x",
-   "source": "x",
-   "project": "okx",
-   "summary": "Hold tokenized US stocks (min $100) to split 500k USDT; signup bonus up to 100 USDT, 20% fee rebate.",
-   "date": "2026-12-15"
-  },
   "x_2132666555121250611": {
    "author": "CandaceJ47942",
    "source": "x",
@@ -2803,6 +2789,20 @@
    "project": "infini",
    "summary": "AI subscription cashback on crypto cards: Infini 30% (up to $10/mo), Gate AI Card 50% in USDT coupons, Bybit 2% basic, Bitget Wallet 2-3% plus 10% promo until Jan 5.",
    "date": "2026-12-31"
+  },
+  "x_2138621445710454998": {
+   "author": "META_STARx",
+   "source": "x",
+   "project": "kucoin",
+   "summary": "KuCoin Learn & Earn: complete lessons and quizzes to earn 500–3,000 NEA or 10–60 POWER, both live.",
+   "date": "2026-12-31"
+  },
+  "x_2138606984433897848": {
+   "author": "Airdrop_Farming",
+   "source": "x",
+   "project": "bullshot",
+   "summary": "Bullshot: complete 2 daily quests to unlock a free wheel spin, winning $0.10–$5 cash plus gems and energy.",
+   "date": "2026-12-31"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.396574
+  "2026-12": 3.400623
  },
  "stats": {
   "2026-11-26": {
@@ -3106,11 +3106,11 @@
    "tweets": 4424
   },
   "2026-12-31": {
-   "alerts": 22,
-   "scanned": 1983,
-   "runs": 16,
-   "ai": 0.024972,
-   "tweets": 1822
+   "alerts": 24,
+   "scanned": 2527,
+   "runs": 17,
+   "ai": 0.029021,
+   "tweets": 2323
   }
  },
  "history": [
@@ -4431,8 +4431,8 @@
   "meta_starx": {
    "up": 0,
    "down": 0,
-   "alerts": 5,
-   "last": "2026-12-29"
+   "alerts": 6,
+   "last": "2026-12-31"
   },
   "iwk331": {
    "up": 0,
@@ -5157,8 +5157,8 @@
   "airdrop_farming": {
    "up": 0,
    "down": 0,
-   "alerts": 4,
-   "last": "2026-12-30"
+   "alerts": 5,
+   "last": "2026-12-31"
   },
   "yzq6868": {
    "up": 0,
@@ -10354,6 +10354,124 @@
    "in_digest": false,
    "rescued": false,
    "hidden": true
+  },
+  "x_2138579564603601389": {
+   "date": "2026-12-31",
+   "summary": "[Unverified] Zulti: $10 sign-up bonus plus tasks, daily spins and gem draws; withdraw at $37 via Solana.",
+   "reason": "Vague sign-up bonus and points for Zulti with a withdrawal threshold, but the post links to an unverified app with no clear current status; ",
+   "project": "zulti",
+   "tier": "cash",
+   "amount": "$37.00",
+   "post": {
+    "id": "x_2138579564603601389",
+    "title": "How to Earn on Zulti?\n\nHere's the quick breakdown:\n\n✅ $10 sign-up bonus\n✅ Tasks that take less than ",
+    "body": "How to Earn on Zulti?\n\nHere's the quick breakdown:\n\n✅ $10 sign-up bonus\n✅ Tasks that take less than 2 minutes\n✅ Daily spins and rewards\n✅ Collect gems and enter draws\n✅ Level up to unlock more rewards\n✅ Withdraw at $37, paid through Solana\n\nLink in the comments section 👇",
+    "url": "https://x.com/HeisPsalm/status/2138579564603601389",
+    "permalink": "https://x.com/HeisPsalm/status/2138579564603601389",
+    "author": "HeisPsalm",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138545702833955310": {
+   "date": "2026-12-31",
+   "summary": "BitKan lists PREDICT spot pair; new user sign-up gift of $100 via referral link.",
+   "reason": "Exchange listing announcement for a spot pair with a referral sign-up gift; the listing itself is news and the $100 gift is a sign-up bonus,",
+   "project": "bitkan",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2138545702833955310",
+    "title": "🔥 New Listing: @predictdotfun #PREDICT spot trading pair is now available for trade on BitKan Crypto",
+    "body": "🔥 New Listing: @predictdotfun #PREDICT spot trading pair is now available for trade on BitKan Crypto Exchange \n\nsolana:5FtV5gisCyCqJHsiCne4pX2r6d2YPRF9Kcfx2DKvmeta Spot Trading Pair:\nhttps://bitkan.com/trade/PREDICT-USDT?utm_campaign=TWTR\n\nOfficial #BitKan Announcement\nhttps://bitkan.com/notices/8468?utm_campaign=TWTR\n\nFree $100 New User Sign-Up Gift:\nhttps://bitkan.com/account/signup?hid=NEWGIFT&utm_campaign=TWTR",
+    "url": "https://x.com/BitKanOfficial/status/2138545702833955310",
+    "permalink": "https://x.com/BitKanOfficial/status/2138545702833955310",
+    "author": "BitKanOfficial",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://bitkan.com/trade/PREDICT-USDT?utm_campaign=TWTR",
+     "https://bitkan.com/notices/8468?utm_campaign=TWTR",
+     "https://bitkan.com/account/signup?hid=NEWGIFT&utm_campaign=TWTR"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138610121706021331": {
+   "date": "2026-12-31",
+   "summary": "守岁倒计时，125,214个BuzzChain席位停在跨年夜，你押新年第一帖先凑齐作者还是新质押先报到？\n我的#2114继续押着；发条原创提一下 @buzzchain_io 凑作者位，够1赞就算，测试",
+   "reason": "Speculative testnet participation with no stated reward, vague 'test' call to repost, and no concrete claim or distribution mechanism.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138610121706021331",
+    "title": "守岁倒计时，125,214个BuzzChain席位停在跨年夜，你押新年第一帖先凑齐作者还是新质押先报到？\n我的#2114继续押着；发条原创提一下 @buzzchain_io 凑作者位，够1赞就算，测试",
+    "body": "守岁倒计时，125,214个BuzzChain席位停在跨年夜，你押新年第一帖先凑齐作者还是新质押先报到？\n我的#2114继续押着；发条原创提一下 @buzzchain_io 凑作者位，够1赞就算，测试网不承诺收益 https://testnet.buzzchain.xyz\n#BuzzChain #空投 #BUZZ",
+    "url": "https://x.com/0xhualuo/status/2138610121706021331",
+    "permalink": "https://x.com/0xhualuo/status/2138610121706021331",
+    "author": "0xhualuo",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://testnet.buzzchain.xyz"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138609181083218379": {
+   "date": "2026-12-31",
+   "summary": "海耶斯当 CEO 的 @flop_labs 测试网，水龙头额度直接放大了100倍！\n\n单个钱包24小时能领的测试币，从100枚 FLOP 提到了10,000枚！\n\n这项目是给 AI 智能体用的算力网络",
+   "reason": "Testnet faucet and agent-compute project with airdrop only implied through vouchers; no fixed reward or confirmed distribution date.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138609181083218379",
+    "title": "海耶斯当 CEO 的 @flop_labs 测试网，水龙头额度直接放大了100倍！\n\n单个钱包24小时能领的测试币，从100枚 FLOP 提到了10,000枚！\n\n这项目是给 AI 智能体用的算力网络",
+    "body": "海耶斯当 CEO 的 @flop_labs 测试网，水龙头额度直接放大了100倍！\n\n单个钱包24小时能领的测试币，从100枚 FLOP 提到了10,000枚！\n\n这项目是给 AI 智能体用的算力网络，智能体花 FLOP 买矿工的算力，海耶斯自己也说过，想拿 agent voucher 只有一条路：从水龙头领，然后花掉。官方也说了，这些 voucher 跟空投资格挂钩。\n\n不过别以为点一下网页就能领，得先跑起来一个 agent，用它去领。现在排队的人很多，提交后显示 accepted 也不一定马上到账，官方说是故意放慢来防脚本，多试几次就行。另外测试网手续费目前偏高，余额别压得太死。\n\n海耶斯亲自下场、还零成本的项目，我反正先跑着。\n\n教程看官方文档👇\nhttp://docs.flop.network",
+    "url": "https://x.com/VIP8888883/status/2138609181083218379",
+    "permalink": "https://x.com/VIP8888883/status/2138609181083218379",
+    "author": "VIP8888883",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://docs.flop.network"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138619865808134324": {
+   "date": "2026-12-31",
+   "summary": "🚨 DAWN Network Official Airdrop – Allocation & Eligibility Update💰\n\nGuys, $DAWN’s official whitepape",
+   "reason": "Explicitly states no confirmed airdrop distribution date; node-based points with unclear conversion.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138619865808134324",
+    "title": "🚨 DAWN Network Official Airdrop – Allocation & Eligibility Update💰\n\nGuys, $DAWN’s official whitepape",
+    "body": "🚨 DAWN Network Official Airdrop – Allocation & Eligibility Update💰\n\nGuys, $DAWN’s official whitepaper explains how token rewards will be distributed among network contributors. However, no confirmed airdrop distribution date is mentioned in this section yet.\n\nHere’s what you should know:\n\n1️⃣ Early Contributors: Early adopters who bring significant value to the network will receive rewards.\n2️⃣ Node Activity: Users actively running nodes and contributing bandwidth will be rewarded.\n3️⃣ Network Quality: Stable connectivity, good performance and consistent uptime will be important factors.\n4️⃣ Geographic Contribution: Users supporting high-demand regions may receive additional rewards.\n5️⃣ Points & Performance: More points can help with allocation, but actual network contributions and quality also matter.\n\n🔥 Remember the Grass Airdrop? Users with better network quality received higher allocations. DAWN also highlights actual network performance, so even with fewer points, good network quality could help you secure a better allocation.\n\nNote: All these details are taken from DAWN’s official whitepaper. I’ve simply explained them in a shorter and easier way for everyone.\n\n25% of the total token supply is allocated to Node Operators (Community).\n\n👇 How many points do you currently have? Let me know in the comments!\n\nAlso, what’s your average node uptime? Mine usually stays above 80%. 🚀",
+    "url": "https://x.com/CryptoLakhan/status/2138619865808134324",
+    "permalink": "https://x.com/CryptoLakhan/status/2138619865808134324",
+    "author": "CryptoLakhan",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -10362,8 +10480,8 @@
  "elig_cache": {
   "kucoin.com": {
    "status": "unclear",
-   "evidence": "Excerpts show KuCoin requires KYC verification but contain no specific information about Nigeria's eligibility or restrictions. (kucoin.com)",
-   "checked": "2026-12-24"
+   "evidence": "Excerpts show KYC process steps and a Exclusive Guide for Indian Users, but no explicit list naming Nigeria as supported or restricted. (kucoin.com)",
+   "checked": "2026-12-31"
   },
   "zoomex.com": {
    "status": "unclear",
@@ -11108,7 +11226,7 @@
   "bullshot.io": {
    "status": "unclear",
    "evidence": "couldn't read bullshot.io's terms — check manually",
-   "checked": "2026-12-17"
+   "checked": "2026-12-31"
   },
   "mintme.com": {
    "status": "unclear",
@@ -11715,14 +11833,14 @@
  "health": {
   "catchup_msg": 1798693215,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "8 of 34 answered in the last full scan",
-  "kw_fail_streak": 2
+  "accounts": "failing",
+  "keywords": "12 of 34 answered in the last full scan",
+  "kw_fail_streak": 3
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.080994,
+  "month_usd": 0.085043,
   "day": "2026-12-31",
-  "day_usd": 0.024972
+  "day_usd": 0.029021
  }
 }
