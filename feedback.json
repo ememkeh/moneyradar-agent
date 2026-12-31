@@ -1,62 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2132499064906534970": {
-   "author": "Luckyjudy666",
-   "source": "x",
-   "project": "opensignal",
-   "summary": "Register wallet on BSC, claim 5,000 OSGN per address (first 200k); need 0.001 BNB + gas.",
-   "date": "2026-12-14"
-  },
-  "x_2132506802768269528": {
-   "author": "Defi_Baron14",
-   "source": "x",
-   "project": "binance",
-   "summary": "Sign up, verify KYC, deposit $30+, trade $50+ for up to 12 USDC; first 10k users, Dec 1–31.",
-   "date": "2026-12-14"
-  },
-  "x_2132566300530532842": {
-   "author": "MEXC",
-   "source": "x",
-   "project": "unknown",
-   "summary": "Refer friends to complete deposit & futures tasks; earn up to 220 USDT per referral.",
-   "date": "2026-12-14"
-  },
-  "x_2132531983888593310": {
-   "author": "motta27k",
-   "source": "x",
-   "project": "orvethis",
-   "summary": "$5 welcome bonus + $1 per referral; predict crypto/sports, withdraw instantly.",
-   "date": "2026-12-14"
-  },
-  "x_2132579231310004276": {
-   "author": "MdOvi_s",
-   "source": "x",
-   "project": "looty",
-   "summary": "Connect Solana wallet, claim username, bind X account, complete tasks; share $200K $KEY pool.",
-   "date": "2026-12-14"
-  },
-  "x_2132578167319638478": {
-   "author": "Umar83308",
-   "source": "x",
-   "project": "ogapay",
-   "summary": "[Nigeria] Verify NIN and complete first job task on OgaPay, earn ₦1,000 bonus + job payment in Naira/USDC.",
-   "date": "2026-12-14"
-  },
-  "x_2132509671067930648": {
-   "author": "kucoincom",
-   "source": "x",
-   "project": "bybit",
-   "summary": "Complete 300 USDT Copy Trading Futures volume daily for 10 USDT reward (1 USDT withdrawable).",
-   "date": "2026-12-14"
-  },
-  "x_2132516651291861423": {
-   "author": "heymhk",
-   "source": "x",
-   "project": "cashmere",
-   "summary": "Complete qualifying actions (Barn Raising, Goat Street, testnet); check points now; claim Phase 1 on TGE.",
-   "date": "2026-12-14"
-  },
   "x_2132497750558495116": {
    "author": "ItsHiddenAlpha",
    "source": "x",
@@ -2803,6 +2747,62 @@
    "project": "fablers",
    "summary": "[Ink users] Fablers Early Access: complete all tasks and submit your EVM address to secure a spot for the airdrop.",
    "date": "2026-12-31"
+  },
+  "x_2138440005378859222": {
+   "author": "Million_Xchange",
+   "source": "x",
+   "project": "million",
+   "summary": "Million exchange: deposit over 50 USDT and do 50,000 USDT futures volume for 10 USDT; follow, RT, join TG for 5 USDT draw.",
+   "date": "2026-12-31"
+  },
+  "x_2138530599572852881": {
+   "author": "8MAX_Global",
+   "source": "x",
+   "project": "8max",
+   "summary": "8MAX: get 40% cashback on card spend up to 20 USDT, plus 5 USDT for first 100 who follow and submit UID.",
+   "date": "2026-12-31"
+  },
+  "x_2138488545346302058": {
+   "author": "Alphasohel",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance New Year Festival: complete listed trading and invite tasks to earn points for a USDC pool, up to 2,027 USDC per user, until Jan 26.",
+   "date": "2026-12-31"
+  },
+  "x_2138494939847856550": {
+   "author": "PhKaa168",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance $NIGHT campaign: register, buy $NIGHT, use NIGHT Simple Earn, lock 90 days for points on a $1M task leaderboard through Jan 28.",
+   "date": "2026-12-31"
+  },
+  "x_2138517336730849531": {
+   "author": "zishancf",
+   "source": "x",
+   "project": "smartx",
+   "summary": "SmartX: sign up with code zishancf for $5 USDC (first 30 people, after $50 deposit and $2000 volume); copy santa event up to $280.",
+   "date": "2026-12-31"
+  },
+  "x_2138530772294504693": {
+   "author": "wobupingyong",
+   "source": "x",
+   "project": "hpp",
+   "summary": "HPP Booost Airdrop #1: past Booost event participants and NFT holders claim HPP via portal.hpp.io before Dec 31, 17:00 Beijing time.",
+   "date": "2026-12-31"
+  },
+  "x_2138447548343857334": {
+   "author": "BTClajiao",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance New Year event: complete daily trade tasks to earn cookies, redeemable for roughly $20-50 per account.",
+   "date": "2026-12-31"
+  },
+  "x_2138525489358655750": {
+   "author": "niutq0",
+   "source": "x",
+   "project": "euphoria",
+   "summary": "Euphoria referral rewards now live: claim USDm from Profile Rewards at 0.10 USDm; referrers get 40% of friends' net fees after a $25 threshold, up to 50 USDm per invite.",
+   "date": "2026-12-31"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.379801
+  "2026-12": 3.386998
  },
  "stats": {
   "2026-11-26": {
@@ -3106,11 +3106,11 @@
    "tweets": 4424
   },
   "2026-12-31": {
-   "alerts": 6,
-   "scanned": 493,
-   "runs": 4,
-   "ai": 0.008199,
-   "tweets": 453
+   "alerts": 14,
+   "scanned": 1194,
+   "runs": 5,
+   "ai": 0.015396,
+   "tweets": 1115
   }
  },
  "history": [
@@ -3321,7 +3321,7 @@
   },
   "elyon.network": {
    "created": "2026-05-14",
-   "checked": "2026-11-27"
+   "checked": "2026-12-31"
   },
   "zentraone.xyz": {
    "created": "2026-11-06",
@@ -3420,8 +3420,8 @@
    "checked": "2026-12-30"
   },
   "polyester.com": {
-   "created": "1996-07-23",
-   "checked": "2026-11-28"
+   "created": null,
+   "checked": "2026-12-31"
   },
   "icanfly.cyou": {
    "created": "2026-06-30",
@@ -4213,6 +4213,22 @@
   },
   "uxuy.com": {
    "created": "2008-03-28",
+   "checked": "2026-12-31"
+  },
+  "smartx.io": {
+   "created": null,
+   "checked": "2026-12-31"
+  },
+  "8max.com": {
+   "created": null,
+   "checked": "2026-12-31"
+  },
+  "8maxhelp.com": {
+   "created": null,
+   "checked": "2026-12-31"
+  },
+  "hpp.io。": {
+   "created": null,
    "checked": "2026-12-31"
   }
  },
@@ -5325,8 +5341,8 @@
   "wobupingyong": {
    "up": 0,
    "down": 0,
-   "alerts": 4,
-   "last": "2026-12-30"
+   "alerts": 5,
+   "last": "2026-12-31"
   },
   "predmrktpicks": {
    "up": 0,
@@ -6345,8 +6361,8 @@
   "niutq0": {
    "up": 0,
    "down": 0,
-   "alerts": 3,
-   "last": "2026-12-30"
+   "alerts": 4,
+   "last": "2026-12-31"
   },
   "mej50749": {
    "up": 0,
@@ -6965,6 +6981,42 @@
    "down": 0,
    "alerts": 1,
    "last": "2026-12-30"
+  },
+  "million_xchange": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-31"
+  },
+  "8max_global": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-31"
+  },
+  "alphasohel": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-31"
+  },
+  "phkaa168": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-31"
+  },
+  "zishancf": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-31"
+  },
+  "btclajiao": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-31"
   }
  },
  "watched": [],
@@ -9519,6 +9571,385 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2138470862181323188": {
+   "date": "2026-12-31",
+   "summary": "I've been looking at another way of making crypto useful beyond just buying and selling.\n\nWith the B",
+   "reason": "Paid partnership promo; the cashback is conditional on spending and campaign terms, and the poster is an affiliate pushing a referral link.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$200.00",
+   "post": {
+    "id": "x_2138470862181323188",
+    "title": "I've been looking at another way of making crypto useful beyond just buying and selling.\n\nWith the B",
+    "body": "I've been looking at another way of making crypto useful beyond just buying and selling.\n\nWith the Bitget Wallet Card, you can use your digital assets for everyday payments, and there's currently a cashback campaign worth checking out.\n\nHere's the interesting part. You get to choose one category where you spend most:\n\n🛒 Groceries and shopping\n🍔 Dining and food delivery\n🤖 AI tools and digital subscriptions\n🚗 Ride-hailing\n\nOnce you select your category, you can earn an additional 10% cashback on qualifying purchases, up to $200 in spending. That's a maximum of $20 extra cashback, on top of the card's usual cashback of up to 3%.\n\nThere's also a festive card skin that unlocks when you select your category.\n\nAnd if you invite friends, there's an opportunity to earn up to 5 USDT, while they can receive up to 20 USDT, plus other campaign benefits.\n\nThe campaign runs until 5 January 2027, so there's still time to participate.\n\nIf you've been exploring ways to use crypto for everyday payments, have a look.\n\n👉 Get started using my link:\nhttps://bitgetwallet.io/share/AkWcDg86CU?inviteCode=ANYWAYSOK\n\nFull campaign details:\nhttps://newshare.bwb.global/en/card-unwrap-holiday-cashback?_nobar=true\n\n@BitgetWalletAF\n\n#BitgetWallet #CryptoPayments #Cashback\n\nPaid partnership with Bitget Wallet.",
+    "url": "https://x.com/beebramwell/status/2138470862181323188",
+    "permalink": "https://x.com/beebramwell/status/2138470862181323188",
+    "author": "beebramwell",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://bitgetwallet.io/share/AkWcDg86CU?inviteCode=ANYWAYSOK",
+     "https://newshare.bwb.global/en/card-unwrap-holiday-cashback?_nobar=true"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138424912582709559": {
+   "date": "2026-12-31",
+   "summary": "Start your crypto journey with an edge! 🚀\n\nSign up for OKX using my exclusive referral link and unlo",
+   "reason": "Vague referral promo with no stated concrete reward amount; the 'up to $10,000' is an unspecified chance-based pool.",
+   "project": "okx",
+   "tier": "cash",
+   "amount": "$10,000.00",
+   "post": {
+    "id": "x_2138424912582709559",
+    "title": "Start your crypto journey with an edge! 🚀\n\nSign up for OKX using my exclusive referral link and unlo",
+    "body": "Start your crypto journey with an edge! 🚀\n\nSign up for OKX using my exclusive referral link and unlock your welcome bonus, trading discounts, and a chance at up to $10,000 in rewards!👇👇👇\n\n👉 The best place for Spot, Futures, and Web3 is waiting.\n\n➡️ Join OKX here: https://okx.com/join/49545451\n\n#OKX #Crypto #Bitcoin #Trading #Web3 #Referral #AD",
+    "url": "https://x.com/CheekyCrypto/status/2138424912582709559",
+    "permalink": "https://x.com/CheekyCrypto/status/2138424912582709559",
+    "author": "CheekyCrypto",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://okx.com/join/49545451"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138462646303109404": {
+   "date": "2026-12-31",
+   "summary": "earn while you wait for airdrops\n\n@zerufinance  built zscore\n320m+ wallets already scored onchain\n\nt",
+   "reason": "Speculative airdrop positioning; zaps are points with no instant conversion, and the ambassador pay is advertised but not clearly live.",
+   "project": "zerufinance",
+   "tier": "cash",
+   "amount": "$200.00",
+   "post": {
+    "id": "x_2138462646303109404",
+    "title": "earn while you wait for airdrops\n\n@zerufinance  built zscore\n320m+ wallets already scored onchain\n\nt",
+    "body": "earn while you wait for airdrops\n\n@zerufinance  built zscore\n320m+ wallets already scored onchain\n\ntwo ways in right now:\n\n1. earn zaps\nconnect x, complete activities\nclimb the leaderboard\n\n🔗https://zaps.markets/referrals?invite=WruZduP5\n\n2. ambassador program\n$100-$200/month advertised\nplus possible future multiplier\napply through their form\n\nno airdrop confirmed yet\nthis is early positioning, not a promise\n\nreal role, real monthly pay if selected\nare you farming zaps or applying?",
+    "url": "https://x.com/shadatofficial1/status/2138462646303109404",
+    "permalink": "https://x.com/shadatofficial1/status/2138462646303109404",
+    "author": "shadatofficial1",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://zaps.markets/referrals?invite=WruZduP5"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138507949492277398": {
+   "date": "2026-12-31",
+   "summary": "Airdrop season is always more interesting when you find a platform worth testing\n\nI've added @blinkt",
+   "reason": "Testnet participation with no confirmed reward or distribution; only speculative airdrop potential.",
+   "project": "blinktradeai",
+   "tier": "cash",
+   "amount": "$1,000.00",
+   "post": {
+    "id": "x_2138507949492277398",
+    "title": "Airdrop season is always more interesting when you find a platform worth testing\n\nI've added @blinkt",
+    "body": "Airdrop season is always more interesting when you find a platform worth testing\n\nI've added @blinktradeai  to my list, Their public testnet is now open, giving everyone a chance to explore a Solana-based DEX without risking real funds\n\nYou can access it here:\n\n🔗https://app.blink.trade\n\nAfter signing up, go to the Deposit section and claim your $1,000 testnet USDC\n\nOnce you have the test funds, try out the main features:\n\n• Spot: Explore the available markets and test different trades\n• Perps: Get familiar with perpetual trading using testnet funds\n• Vault: Deposit some test USDC and see how the vault works\n\nI'd suggest spending some time across all three features instead of doing just one transaction and leaving\n\nCome back regularly, try different options and get comfortable with the platform\n\nNo confirmed airdrop yet, so don't treat testnet participation as a guaranteed reward. But it's a good opportunity to experience Blink before its full launch\n\nAnyone already exploring this one?",
+    "url": "https://x.com/shadatofficial1/status/2138507949492277398",
+    "permalink": "https://x.com/shadatofficial1/status/2138507949492277398",
+    "author": "shadatofficial1",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://app.blink.trade"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138521928684159347": {
+   "date": "2026-12-31",
+   "summary": "🎁 Mypal Virtual Card Airdrop is LIVE!\n\nGet your FREE Virtual Card, including the new AI Subscription",
+   "reason": "Virtual card airdrop with no stated amount; requires KYC and is vague on the reward.",
+   "project": "mypal",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138521928684159347",
+    "title": "🎁 Mypal Virtual Card Airdrop is LIVE!\n\nGet your FREE Virtual Card, including the new AI Subscription",
+    "body": "🎁 Mypal Virtual Card Airdrop is LIVE!\n\nGet your FREE Virtual Card, including the new AI Subscription Card!\n\n✨ Pay for ChatGPT, Claude, Gemini & Midjourney with Mypal.\n\n1️⃣ Register\n2️⃣ Complete KYC\n3️⃣ Apply & Claim!\n🚀 Claim yours now!\n#Mypal #Airdrop #AICard",
+    "url": "https://x.com/MypalUSstockd/status/2138521928684159347",
+    "permalink": "https://x.com/MypalUSstockd/status/2138521928684159347",
+    "author": "MypalUSstockd",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138482520689651883": {
+   "date": "2026-12-31",
+   "summary": "$CURB Claim is Live! Whatcha Gonna Do With Yours?! https://x.com/i/broadcasts/2dKWKvPPgpOnoJ",
+   "reason": "Vague claim announcement pointing only to a broadcast, with no named steps or amount.",
+   "project": "curb",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138482520689651883",
+    "title": "$CURB Claim is Live! Whatcha Gonna Do With Yours?! https://x.com/i/broadcasts/2dKWKvPPgpOnoJ",
+    "body": "$CURB Claim is Live! Whatcha Gonna Do With Yours?! https://x.com/i/broadcasts/2dKWKvPPgpOnoJ",
+    "url": "https://x.com/HEXrayVision/status/2138482520689651883",
+    "permalink": "https://x.com/HEXrayVision/status/2138482520689651883",
+    "author": "HEXrayVision",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://x.com/i/broadcasts/2dKWKvPPgpOnoJ"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138523044607840524": {
+   "date": "2026-12-31",
+   "summary": "𝗕𝗜𝗧𝗖𝗢𝗜𝗡 𝗕𝗥𝗘𝗔𝗞𝗦 𝗔𝗕𝗢𝗩𝗘 $𝟱𝟭,𝟬𝟬𝟬!  𝗕𝘂𝗹𝗹 𝗥𝘂𝗻 𝗦𝘁𝗮𝗿𝘁𝗶𝗻𝗴 𝗼𝗿 𝗝𝘂𝘀𝘁 𝗮 𝗗𝗲𝗮𝗱 𝗖𝗮𝘁 𝗕𝗼𝘂𝗻𝗰𝗲? | 𝗖𝗿𝘆𝗽𝘁𝗼 𝗟𝗶𝘃𝗲\n \nBitcoin ",
+   "reason": "Livestream promotion with market commentary; the signup bonus is a vague fragment with no stated reward or steps.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$51,000.00",
+   "post": {
+    "id": "x_2138523044607840524",
+    "title": "𝗕𝗜𝗧𝗖𝗢𝗜𝗡 𝗕𝗥𝗘𝗔𝗞𝗦 𝗔𝗕𝗢𝗩𝗘 $𝟱𝟭,𝟬𝟬𝟬!  𝗕𝘂𝗹𝗹 𝗥𝘂𝗻 𝗦𝘁𝗮𝗿𝘁𝗶𝗻𝗴 𝗼𝗿 𝗝𝘂𝘀𝘁 𝗮 𝗗𝗲𝗮𝗱 𝗖𝗮𝘁 𝗕𝗼𝘂𝗻𝗰𝗲? | 𝗖𝗿𝘆𝗽𝘁𝗼 𝗟𝗶𝘃𝗲\n \nBitcoin ",
+    "body": "𝗕𝗜𝗧𝗖𝗢𝗜𝗡 𝗕𝗥𝗘𝗔𝗞𝗦 𝗔𝗕𝗢𝗩𝗘 $𝟱𝟭,𝟬𝟬𝟬!  𝗕𝘂𝗹𝗹 𝗥𝘂𝗻 𝗦𝘁𝗮𝗿𝘁𝗶𝗻𝗴 𝗼𝗿 𝗝𝘂𝘀𝘁 𝗮 𝗗𝗲𝗮𝗱 𝗖𝗮𝘁 𝗕𝗼𝘂𝗻𝗰𝗲? | 𝗖𝗿𝘆𝗽𝘁𝗼 𝗟𝗶𝘃𝗲\n \nBitcoin is back above the $𝟱𝟭,𝟬𝟬𝟬 𝗺𝗮𝗿𝗸! 🚀 After a strong recovery, the crypto market is showing fresh momentum. But is this the beginning of a bigger bullish move, or could we see another correction?\nJoin today's live stream as we discuss the latest Bitcoin price action, important support and resistance levels, institutional activity, Bitcoin ETF inflows and outflows, and the outlook for Ethereum and major altcoins.\n\n𝗠𝗮𝗶𝗻 𝘁𝗼𝗽𝗶𝗰𝘀:\n·        Bitcoin price update: Can BTC sustain above $51,000?\n·        Important support and resistance levels\n·        Bullish breakout or temporary relief rally?\n·        Latest Bitcoin Spot ETF inflows and outflows\n·        Short liquidations and their impact on the rally\n·        Ethereum and altcoin market updates\n·        Bitcoin dominance and overall market sentiment\n·        What could be next for Bitcoin as we enter 2027?\n\nStay connected, ask your questions in the live chat, and understand the market before making any trading decisions.\n𝗗𝗶𝘀𝗰𝗹𝗮𝗶𝗺𝗲𝗿: This livestream is for educational and informational purposes only. Cryptocurrency trading involves significant risk. We do not provide guaranteed returns or personalized investment advice. Always do your own research.\n🔔 𝗦𝗘𝗘 𝗬𝗢𝗨 𝗟𝗜𝗩𝗘! 𝗟𝗶𝘃𝗲 𝗥𝗼𝗼𝗺 𝗕𝗲𝗻𝗲𝗳𝗶𝘁𝘀 (𝗟𝗶𝗺𝗶𝘁𝗲𝗱 𝗧𝗶𝗺𝗲):\n First-time deposit users joining the live room will receive random rewards.\n Today Only: first deposit during the livestream gets 1 Dogecoin🎉\n 🔴 𝗟𝗜𝗩𝗘 𝗧𝗜𝗠𝗘: 𝟭𝟮:𝟯𝟬 𝗣𝗠 (𝗜𝗦𝗧)\n \n🎁 Register and get 100 gold positions + a chance to win a $1200 grand prize:\nhttps://m.zbit.com/en_US/joinFirend/73758AC\n \n🎁 Deposit using this link for New User Gift: 1 DOGE Coin FREE!\nhttps://zbit.com/live/deposit/AIXB4K\n Stop chasing price. Learn to catch the turn. See you LIVE!",
+    "url": "https://x.com/zBit_Official/status/2138523044607840524",
+    "permalink": "https://x.com/zBit_Official/status/2138523044607840524",
+    "author": "zBit_Official",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://m.zbit.com/en_US/joinFirend/73758AC",
+     "https://zbit.com/live/deposit/AIXB4K"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138521923902689677": {
+   "date": "2026-12-31",
+   "summary": "Backpack指定受邀新用户完成任务\n即可获得20股 $GPRO \n活动还在继续 \n欢迎队长们报名参加\n\n申请队长请dm呀～ \n队长福利多多，除了usdc返佣，还有股票空投！",
+   "reason": "Backpack referral/captain program with stock airdrop mentioned in passing; vague steps and recruiting-style captain DM, no concrete per-user",
+   "project": "backpack",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138521923902689677",
+    "title": "Backpack指定受邀新用户完成任务\n即可获得20股 $GPRO \n活动还在继续 \n欢迎队长们报名参加\n\n申请队长请dm呀～ \n队长福利多多，除了usdc返佣，还有股票空投！",
+    "body": "Backpack指定受邀新用户完成任务\n即可获得20股 $GPRO \n活动还在继续 \n欢迎队长们报名参加\n\n申请队长请dm呀～ \n队长福利多多，除了usdc返佣，还有股票空投！",
+    "url": "https://x.com/CryptoPikachu/status/2138521923902689677",
+    "permalink": "https://x.com/CryptoPikachu/status/2138521923902689677",
+    "author": "CryptoPikachu",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138512713588637715": {
+   "date": "2026-12-31",
+   "summary": "明天领取窗口就关了，还有19万美元的ENA没人领，过期直接作废。\n\nEthena第四季HyENA分发，发给了5万多个地址。领过的没事，没领的，明天之后这笔钱就跟你没关系了。\n\n空投最冤的不是没资格，是",
+   "reason": "Claim window for an Ethena HyENA distribution that is closing and ending; no active steps given beyond checking wallets, and the offer is ef",
+   "project": "ethena",
+   "tier": "cash",
+   "amount": "$190,000.00",
+   "post": {
+    "id": "x_2138512713588637715",
+    "title": "明天领取窗口就关了，还有19万美元的ENA没人领，过期直接作废。\n\nEthena第四季HyENA分发，发给了5万多个地址。领过的没事，没领的，明天之后这笔钱就跟你没关系了。\n\n空投最冤的不是没资格，是",
+    "body": "明天领取窗口就关了，还有19万美元的ENA没人领，过期直接作废。\n\nEthena第四季HyENA分发，发给了5万多个地址。领过的没事，没领的，明天之后这笔钱就跟你没关系了。\n\n空投最冤的不是没资格，是有资格忘了领。钱包换过、地址太多、当时嫌麻烦，这三种人最容易漏。\n\n参加过Ethena第四季的，今天把用过的钱包挨个连一遍查。查到就领，查不到也不亏。\n\n钱都发到门口了，别让它过期在门口。",
+    "url": "https://x.com/ghyy316386/status/2138512713588637715",
+    "permalink": "https://x.com/ghyy316386/status/2138512713588637715",
+    "author": "ghyy316386",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138515370415907165": {
+   "date": "2026-12-31",
+   "summary": "AI羊毛情报 · 第29期\n\n一边是注册直接送 10 美元不绑卡，一边是每天 50 次 0 美元、却先要你绑一个有历史的 GitHub 账号。这期 5 条全是不绑卡能先上手的：一条送 10 美元的智能",
+   "reason": "Roundup of AI free-tier and signup credit offers; post is a list of options rather than a single live reward, and the items involve service ",
+   "project": "",
+   "tier": "cash",
+   "amount": "$20.00",
+   "post": {
+    "id": "x_2138515370415907165",
+    "title": "AI羊毛情报 · 第29期\n\n一边是注册直接送 10 美元不绑卡，一边是每天 50 次 0 美元、却先要你绑一个有历史的 GitHub 账号。这期 5 条全是不绑卡能先上手的：一条送 10 美元的智能",
+    "body": "AI羊毛情报 · 第29期\n\n一边是注册直接送 10 美元不绑卡，一边是每天 50 次 0 美元、却先要你绑一个有历史的 GitHub 账号。这期 5 条全是不绑卡能先上手的：一条送 10 美元的智能体平台，一条每天 50 次的免费模型网关，一条新账号每天 100 次却只给两个小模型，一条送 2 美元再叠每天 30 次，一条本地转写不限量但要你自己带 key。顺序我按「先看门槛藏在哪、再决定领不领」排，免费两个字后面跟的限制，才是这期真正要算的账。先说我的取舍，想搭智能体应用的先领 Xpectrum 的 10 美元，只想白嫖模型调用的先看 OrcaRouter 的每天 50 次。\n\n1. Xpectrum AI：注册送 10 美元不绑卡，之后每次运行只收 0.001 美元\n背景：这条我放第一个，因为它送得最干脆。Xpectrum AI 是个搭智能体应用的平台，客服聊天、语音机器人、购物助手、CRM 自动化这类活，你在上面把智能体、知识库、工具和渠道拼成一个应用就能跑。免费口径官方写得很直白：注册送 10 美元 credit，不绑卡，用户数、workspace 数、智能体应用数全不限量，全平台功能开放。让我多看一眼的是它之后的计价方式：按应用运行次数收费，每次 0.001 美元，不管这次运行里面走了三步还是三十步，平台费都一样，模型和第三方服务的费用按成本透传、不加价。官方自己算了笔账，每月 10,000 次运行平台费正好 10 美元。也就是说这 10 美元光算平台费，够你跑一万次。\n规则：领法就是注册，10 美元 credit 直接进账号，不绑卡。限制逐条说清：这 10 美元不是纯平台费专款，运行里调用的模型和第三方服务费用也从里面扣，所以实际能跑多少次，取决于你应用里每步调的模型贵不贵，官方那笔一万次的账没算模型费，别照着排满。语音是单独一本账，平台费每分钟 0.015 美元，再加第三方费用。credit 用完之后按次付费、无最低消费，继续用不用先买套餐。10 美元 credit 有没有有效期，官方定价页没写，我标未公布，领了就尽快把应用搭起来试，别囤着。还有个合规点：它页面写 HIPAA 和 BAA 在企业档，SOC 2 Type II 审计在 2026 年四季度，免费档别默认自己已经拿到这些保障。\n判断：想给客户或自己搭智能体应用、又不想先付月费的人，这条值得领，10 美元够你把一个真实应用从搭建跑到验证，成本结构还算得清，报价时能把每跑一次多少钱说给客户听。我的用法会是先拿一个客服或资料整理类的应用试完整流程，看 credit 实际消耗速度，再决定要不要长期放上面。反过来，只想要一笔通用模型 API 余额塞进自己脚本的人，这条帮不上你，它的 credit 锁在自家平台的应用运行里；已经有成熟工作流平台、迁移动力不足的人，为 10 美元搬家也不划算。\n风险：10 美元 credit 里模型和第三方费用一起扣，实际运行次数少于一万次。语音每分钟 0.015 美元平台费另算。credit 有效期官方未公布。HIPAA、BAA 在企业档，免费档不默认包含。\n来源：https://xpectrum.dev/pricing\n\n2. OrcaRouter：-free 模型 0 美元每天 50 次，但要绑有历史的 GitHub\n背景：这条免费得最纯粹，门槛也最容易被忽略。OrcaRouter 是模型网关，一把 OpenAI 兼容 key 调两百多个模型，付费按各家官方价 0 加价。它有一批带 -free 后缀的模型，官方文档说得很清楚：和付费版同权重、同能力，价格标 0 美元，调用完全不碰钱包，你付的代价只有量。今天我实读它的公开接口，当前免费名单就 2 个：DeepSeek V4.1 Flash 1214 的免费版和 GLM 5.3 Flash 的免费版。让我多看一眼的是它不玩自动扣费那套：免费模型饱和了不会悄悄切到付费版继续跑，宁可报错，也不替你花钱。很多网关最怕的就是免费用完自动转付费，这条官方把这条路堵死了。\n规则：用法是注册建 key，模型 ID 认准带 -free 后缀的那两个，或者直接用 orcarouter/free 这个路由别名让它自己挑。限制逐条说清：没充值过的账号每分钟 10 次、每天 50 次，每天 UTC 0 点滚动；累计付费满 20 美元才升到每分钟 20 次、每天 800 次，这是累计消费门槛、不是订阅。低档还有个单次 prompt 长度上限，官方故意不公布数字，长文档和完整对话历史塞进去会直接返回 400，短 prompt 正常、长 prompt 报错，多半就是撞它。还有一道身份门槛：workspace 所有者要绑定一个注册有一段时间的 GitHub 账号，没绑又没付费的直接拒绝。免费名单会轮换，今天这 2 个不保证下周还在，调用前先查一遍名单。\n判断：手头有老 GitHub 账号、想给脚本和智能体找个 0 美元模型后端的人，这条值得接，每天 50 次够跑日常小任务和验证流程，模型还是能打的那档。我的用法会是把轻量分类、摘要这类活先切到免费版，主力通道留作备份，50 次用完就停、不为升档先充 20 美元。反过来，GitHub 账号是新注册的、或者根本没有的人，这条直接进不去，别折腾；需要长上下文塞整份文档的人，单次 prompt 上限会先卡住你；每天要跑几百次的人，50 次也不够，那是充值档的活。\n风险：须绑定有一定历史的 GitHub 账号，否则拒绝免费调用。每天 50 次、每分钟 10 次，UTC 0 点滚动。单次 prompt 上限官方不公布数字，超限返回 400。模型 ID 少写 -free 后缀就按付费价扣费，脚本里逐字核对。\n来源：https://docs.orcarouter.ai/routing/free-models\n\n3. Plugsky：新账号每天 100 次 5 万 tokens 不绑卡，只给两个小模型\n背景：这条数字看着小，规则倒是写得最细。Plugsky 是个 OpenAI 兼容的模型 API，付费档卖的是固定月费加完整模型目录。免费档官方定性很明确：这是评估通道，不是倒计时试用，0 美元、不绑卡，给 2 把 API key。让我多看一眼的是它把新老账号分开写：老账号每天 500 次、250K tokens，但 2026 年 11 月 2 日起注册的新账号，只有每天 100 次、50,000 tokens。网上流传的 500 次口径你今天注册是拿不到的，按新账号这版算账才不失望。还有一条实在的：免费账号不因不活跃被删，到限暂停、自动恢复，不用赶截止日。\n规则：领法是注册建 key，免费档只能调 plugsky-micro 和 plugsky-lite 两个自家引擎模型，完整目录要付费档。限制逐条说清：新账号每天 100 次、50,000 tokens 不是午夜一次性重置，而是按滚动 5 小时窗口执行，每窗口约 21 次、10,400 tokens，用完等窗口滚动恢复；同时只能跑 1 个并发请求，每分钟上限 30 次；单次输入最多 32K、输出最多 2K，长文生成和整仓代码这类活先想清楚。付费档从每月 8 美元的 Hobby 起，那是另一本账，这条只说免费层。免费档结束日官方没写，按评估通道随时可能调整来安排，别把生产流量压它身上。\n判断：想验证一条 OpenAI 兼容调用链、给低量脚本找个免费后端的人，这条值得开，每天 100 次够你把接入、重试、限流处理全跑通，还不用绑卡。我的用法会是拿它当试跑池，新想法先在这里验证，量上来了再迁正式通道。反过来，冲着完整模型目录来的人，免费档只有 micro 和 lite 两个小模型，能力上限摆在那，别注册完才发现想要的模型调不了；需要并发批量跑的人，1 个并发会先把你卡住；单次输出要超过 2K 的长文活，这条也接不了。\n风险：新账号每天 100 次、50,000 tokens，老账号的 500 次口径拿不到。按滚动 5 小时窗口限流，不是午夜重置。免费档只有 micro 和 lite 两模型，1 并发，单次输出上限 2K。\n来源：https://plugsky.com/pricing\n\n4. Refusio：新账号送 2 美元不绑卡，每天还有 30 次免费档\n背景：这条金额最小，我放第四个，但它有个别家没有的特点。Refusio 把 4 个开放权重模型放在一个预付余额后面：两款标准版 DeepSeek，两款去掉拒答行为的 abliterated 版，同一个对话里能随时切模型。免费口径两层：新账号直接送 2 美元余额，不绑卡；另外 DeepSeek V4.1 Flash 有个每天 30 次的免费档。让我多看一眼的是它把账写得很老实，官方明说 abliterated 只是去掉刹车、不增加知识，模型照样会答错，别把不拒答当更聪明。这种话写在首页的平台不多，至少不拿概念糊弄你。\n规则：领法是邮箱或 Google 注册，2 美元自动进预付余额，每人、每账号、每 IP 只有一份，重复和自动注册的账号不合格，余额不能提现也不能转让，活动官方说可随时改或结束。限制逐条说清：每天 30 次免费档单次输入上限 4,000 tokens、输出只有 256 tokens，只限个人和评估使用，商用要账号里有正余额；2 美元花在其他 3 个付费模型上，按每百万 tokens 计价，输出价从 0.30 到 2.50 美元不等；想继续用充值 5 美元起、一次性收费不续费、余额不过期。2 美元赠额本身有没有单独有效期，官方没写，我标未公布，领了尽快用掉验证效果。\n判断：想试开放模型、对比标准版和 abliterated 版回答差异的人，这条值得开，2 美元加每天 30 次够你把 4 个模型的手感摸一遍，不用先充值。我的取舍是只停在免费层做对比测试，不为它先充 5 美元，等真有持续需求再说。反过来，需要长输出、批量调用或者正式商用的人，每天 30 次和单次 256 tokens 输出都撑不住；对 abliterated 模型没需求、只想要主力大模型的人，这条的增量也不大，别为了 2 美元新开一个账号体系。\n风险：2 美元每人每账号每 IP 一份，重复或自动账号不合格，活动可随时结束。免费档每天 30 次、单次输出上限 256 tokens，只限个人与评估。赠额有效期官方未公布。\n来源：https://www.refusio.com/\n\n5. Anarlog：本地转写不限量每月 0 美元，代价是自己带 key 自己折腾\n背景：最后一条不送额度，送的是不限量，但你要自己出力。Anarlog 是个 AI 会议笔记应用，不往会议里派机器人，而是录你自己电脑的麦克风和系统声音，在本地转写、整理笔记。免费档每月 0 美元，官方定价页写的是本地转写不限量、本地录音和播放器、自带语音转文字和 AI 的 key、笔记文件夹模板、聊天导出，连本地 API、CLI、MCP 和 webhooks 都给了。让我多看一眼的是它不按分钟计数，本地或自带 key 的路线没有应用分钟上限。会议多的人应该懂，云端转写按分钟收费时，一场两小时的会就是一笔账，这条直接把这笔账免了，前提是你愿意自己配。\n规则：用法是装桌面端，选本地模型转写，或者填自己已有的语音和 AI 服务 key 做摘要。限制逐条说清：不限量的是它应用本身不计数，你自带 key 调的服务商照常按它自己的价收费，本地模型则吃你自己电脑的性能，机器弱转写就慢；免费档说话人标注是手动的，自动识别和云转写、云 LLM、跨设备同步、分享都在每月 14 美元的 Pro 里；录音和转写在本地，不等于摘要也在本地，你选了云端 key，文本就发去那家服务商，自己分清。绑卡要求定价页没写，以你注册流程实际显示为准。还有个提醒：录会议前该通知参会人还是要通知，工具不派机器人不等于可以不打招呼。\n判断：会议和访谈多、又在意录音不出自己电脑的人，这条值得装，本地转写不限量加自有免费 key，日常纪要基本零成本。我的用法会是先拿一场真实会议试转写质量和摘要效果，顺手了再把纪要流程固定下来。反过来，不想折腾本地模型配置、就想开箱即用云端全自动的人，免费档会让你觉得处处要自己动手，那是 Pro 的活；需要多人共享笔记和跨设备同步的团队，免费档也满足不了。还有一类人要注意：电脑性能弱又没有现成 key 的，先想清楚转写跑不跑得动，别装完发现一场会转一下午。\n风险：不限量指应用不计分钟，自带 key 的服务商费用自付。免费档说话人手动标注，云转写、云 LLM、同步分享在 Pro。摘要选云端 key 时文本会发往该服务商。录会议前先通知参会人。\n来源：https://anarlog.so/pricing/\n\n这 5 条摆我面前，想搭智能体应用我先领 Xpectrum 的 10 美元试完整流程，只想白嫖模型调用我先绑 GitHub 接 OrcaRouter 的每天 50 次。你呢，是先领 10 美元搭应用，还是先把每天 50 次免费模型接进日常？\n\nMuse\n最后留一条给自己人。Meta 的个人 AI 助手，不是只陪聊天的那种，能连邮箱、日历和浏览器，替你查邮件、排日程、上网办事，这个我们自己天天在用。\n邀请码：I4F1NA\nhttps://muse.ai/join\n加入后48小时内在「设置」里填邀请码，双方各得10亿tokens额度。",
+    "url": "https://x.com/CandaceJ47942/status/2138515370415907165",
+    "permalink": "https://x.com/CandaceJ47942/status/2138515370415907165",
+    "author": "CandaceJ47942",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://xpectrum.dev/pricing",
+     "https://docs.orcarouter.ai/routing/free-models",
+     "https://plugsky.com/pricing",
+     "https://www.refusio.com/",
+     "https://anarlog.so/pricing/",
+     "https://muse.ai/join"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138501870385770595": {
+   "date": "2026-12-31",
+   "summary": "$AGE COUNTDOWN IS ON! @appmyage\n\nDecember 31 could bring some major updates for the MyAge community.",
+   "reason": "Speculative hype about a possible listing and promo code with no confirmed live reward or steps.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$6,900,000,000.00",
+   "post": {
+    "id": "x_2138501870385770595",
+    "title": "$AGE COUNTDOWN IS ON! @appmyage\n\nDecember 31 could bring some major updates for the MyAge community.",
+    "body": "$AGE COUNTDOWN IS ON! @appmyage\n\nDecember 31 could bring some major updates for the MyAge community.\n\nHere's what to watch:\n\n• @BingXOfficial has officially announced the $AGE listing.\n• @MEXC and @bitget announcements are still awaited.\n• Pre-market countdown is approaching 12:00 UTC.\n• Eligible users may receive an extra 500 $AGE using the upcoming promo code.\n• 6.9 billion $AGE (69% of total supply) is allocated to the community.\n\nWhat's next?\n\nOfficial exchange updates, pre-market details, listing timeline and token distribution.\n\nSeveral screenshots and claims are circulating on X, but I haven't confirmed if they're real. Wait for official updates.\n\nI'm not expecting too much, but let's hope for the best.\n\nAre you ready for the $AGE launch?",
+    "url": "https://x.com/META_STARx/status/2138501870385770595",
+    "permalink": "https://x.com/META_STARx/status/2138501870385770595",
+    "author": "META_STARx",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138524783444967504": {
+   "date": "2026-12-31",
+   "summary": "🚨 MyAge ($AGE) Airdrop Listing Confirmed On BingX! 😱\n\nGuys, finally! MyAge has officially confirmed ",
+   "reason": "Announces a listing date only; no concrete claimable reward or steps for the user.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138524783444967504",
+    "title": "🚨 MyAge ($AGE) Airdrop Listing Confirmed On BingX! 😱\n\nGuys, finally! MyAge has officially confirmed ",
+    "body": "🚨 MyAge ($AGE) Airdrop Listing Confirmed On BingX! 😱\n\nGuys, finally! MyAge has officially confirmed its AGE token listing on BingX Spot Exchange! 🎉\n\n📅 January 3: Pre-market Trading Starts\n\n🚀 January 7: Official Spot Listing (TGE)\n\nFinally, the wait is almost over! Just 7 days left until the official listing.\n\nNow tell me, guys:\n\n→ How many AGE tokens do you hold?\n→ Are you excited about this listing?\n→ How much are you expecting from this project?\n\nLet’s see what MyAge brings! 👀",
+    "url": "https://x.com/CryptoLakhan/status/2138524783444967504",
+    "permalink": "https://x.com/CryptoLakhan/status/2138524783444967504",
+    "author": "CryptoLakhan",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138513318780244357": {
+   "date": "2026-12-31",
+   "summary": "🚨 My Age Airdrop Reward Claim Now Live😱\n\n12$ Received 🤑\n\nGuys, finally the My Age airdrop reward cla",
+   "reason": "Telegram mini-app with pay-to-play style gaming and a withdrawal lure; appears to be a low-value promo funnel, not a verified reward program",
+   "project": "",
+   "tier": "cash",
+   "amount": "$20.00",
+   "post": {
+    "id": "x_2138513318780244357",
+    "title": "🚨 My Age Airdrop Reward Claim Now Live😱\n\n12$ Received 🤑\n\nGuys, finally the My Age airdrop reward cla",
+    "body": "🚨 My Age Airdrop Reward Claim Now Live😱\n\n12$ Received 🤑\n\nGuys, finally the My Age airdrop reward claim is now live! 🔥\n\nOpen your Telegram and log in. You’ll now see 4 new options. Check them out and head to the Gold Event, where you can play games and earn USDT with instant withdrawals.\n\n💰 100% Free USDT – No Investment Required!\n\n🔗 Go To - https://t.me/MyAgeApp?startapp=r1808116072\n• Open the link and log in with Telegram.\n• Check the 4 new options.\n• Click on the Gold Event.\n• Select “Choose How To Play” and pick the Free option (no deposit required).\n• Play the game and earn $2 instantly.\n• Get an additional $4.08 USDT after confirmation.\n\nYou can earn around $10–$20 in total, with instant withdrawal available! 💸\n\n🔥 Pre-market is starting very soon, and TG is next month. Don’t miss out!\n\nGuys, let me know how much USDT you received! 👇",
+    "url": "https://x.com/CryptoLakhan/status/2138513318780244357",
+    "permalink": "https://x.com/CryptoLakhan/status/2138513318780244357",
+    "author": "CryptoLakhan",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://t.me/MyAgeApp?startapp=r1808116072"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138411462020456462": {
+   "date": "2026-12-31",
+   "summary": "BloFin referral: $300 deposit bonus plus 20% lifetime cashback on trading fees for new users signing up via link.",
+   "reason": "Not open to Nigeria: Restricted Location includes Marshall Island, Afghanistan, Angola, Belarus, Burundi, Cameroon, Central African Republic",
+   "project": "blofin",
+   "tier": "cash",
+   "amount": "$300.00",
+   "post": {
+    "id": "x_2138411462020456462",
+    "title": "Since I'm back sharing free trades, consider using my link to support the hustle. BloFin is a smooth",
+    "body": "Since I'm back sharing free trades, consider using my link to support the hustle. BloFin is a smooth exchange, good UI, great app, decent volume, easy withdrawals, no KYC.\n\n• $300 deposit bonus\n• 20% lifetime cashback on fees\n• EarnElite premium access\n\nhttps://Partner.blofin.com/d/MURO",
+    "url": "https://x.com/MuroCrypto/status/2138411462020456462",
+    "permalink": "https://x.com/MuroCrypto/status/2138411462020456462",
+    "author": "MuroCrypto",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://Partner.blofin.com/d/MURO"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": true
+  },
+  "x_2138529905579286960": {
+   "date": "2026-12-31",
+   "summary": "Deposit and trade on BloFin futures to unlock bonuses: 100 USDT gets $20, up to $1,000 at 10K deposit; runs Dec 28 - Jan 7, first 300 users.",
+   "reason": "Not open to Nigeria: Restricted Location includes Marshall Island, Afghanistan, Angola, Belarus, Burundi, Cameroon, Central African Republic",
+   "project": "blofin",
+   "tier": "cash",
+   "amount": "$1,000.00",
+   "post": {
+    "id": "x_2138529905579286960",
+    "title": "$1,000 FUTURES BONUS on BloFin 🚨\nDeposit & trade to unlock:\n 💰 100 USDT → $20\n💰 500 → $50\n💰 1K → $10",
+    "body": "$1,000 FUTURES BONUS on BloFin 🚨\nDeposit & trade to unlock:\n 💰 100 USDT → $20\n💰 500 → $50\n💰 1K → $100\n💰 2.5K → $500\n💰 10K → $1,000\n⏰ Dec 28 - Jan 7\n\nJoin here: https://partner.blofin.com/d/KDOnchain\n\n👥 First 300 eligible users\nDon’t fade this one 🟠\n#BloFin #bonus #futurebonus",
+    "url": "https://x.com/DLungdiak/status/2138529905579286960",
+    "permalink": "https://x.com/DLungdiak/status/2138529905579286960",
+    "author": "DLungdiak",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://partner.blofin.com/d/KDOnchain"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": true
+  },
+  "x_2138509434980536418": {
+   "date": "2026-12-31",
+   "summary": "[US/EU only] Robinhood: free stock after linking a bank and depositing; Coinbase also offers a signup bonus after a qualifying first buy.",
+   "reason": "Not open to Nigeria: the offer is limited to: US/EU only",
+   "project": "robinhood",
+   "tier": "cash",
+   "amount": "$200.00",
+   "post": {
+    "id": "x_2138509434980536418",
+    "title": "New to investing or crypto apps? Here's what new users get through my referral links:\n\nRobinhood: a ",
+    "body": "New to investing or crypto apps? Here's what new users get through my referral links:\n\nRobinhood: a free stock after you link a bank and deposit (most get $7, a few up to $200)\nCoinbase: a bonus when you sign up and make a qualifying first buy\n\nLinks below. Terms apply.",
+    "url": "https://x.com/DAOJING_/status/2138509434980536418",
+    "permalink": "https://x.com/DAOJING_/status/2138509434980536418",
+    "author": "DAOJING_",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": true
   }
  },
  "rescue_queue": [],
@@ -10639,6 +11070,21 @@
    "status": "unclear",
    "evidence": "The excerpts describe claim steps and airdrop eligibility but mention no countries, Nigeria, or any geographic restrictions. (fablers.fun)",
    "checked": "2026-12-31"
+  },
+  "8max.com": {
+   "status": "unclear",
+   "evidence": "couldn't read 8max.com's terms — check manually",
+   "checked": "2026-12-31"
+  },
+  "smartx.io": {
+   "status": "unclear",
+   "evidence": "Trading services not available where prohibited by law; Nigeria not named, no explicit list. (smartx.io)",
+   "checked": "2026-12-31"
+  },
+  "hpp.io": {
+   "status": "unclear",
+   "evidence": "couldn't read hpp.io's terms — check manually",
+   "checked": "2026-12-31"
   }
  },
  "force_catchup": false,
@@ -10850,14 +11296,14 @@
  "health": {
   "catchup_msg": 1798693215,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "3 of 34 answered in the last full scan",
-  "kw_fail_streak": 41
+  "accounts": "failing",
+  "keywords": "24 of 34 answered in the last full scan",
+  "kw_fail_streak": 0
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.064221,
+  "month_usd": 0.071418,
   "day": "2026-12-31",
-  "day_usd": 0.008199
+  "day_usd": 0.015396
  }
 }
