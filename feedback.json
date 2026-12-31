@@ -1,20 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2132587570525782359": {
-   "author": "OntologyAU",
-   "source": "x",
-   "project": "ccecash",
-   "summary": "Swap ≥$20 in ONTO Wallet with CCECash by Dec 24, 08:00 UTC for first-swap reward (amount unstated, first-come-first-served).",
-   "date": "2026-12-15"
-  },
-  "x_2132618361070616842": {
-   "author": "meondotfun",
-   "source": "x",
-   "project": "proofofgrind",
-   "summary": "$GRIND airdrop live; check eligibility now.",
-   "date": "2026-12-15"
-  },
   "x_2132724167929679990": {
    "author": "binance",
    "source": "x",
@@ -2803,6 +2789,20 @@
    "project": "weex",
    "summary": "WEEX New Year: 100 USDT signup airdrop, 50 USDT on 100 USDT deposit, up to 4,000 USDT in trading milestones; ends Jan 6.",
    "date": "2026-12-31"
+  },
+  "x_2138617820959392049": {
+   "author": "happyhaha0302",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance Alpha and spot trading contest (ZEC/USDC pairs, ends Jan 6): trade to earn BNB and a share of a prize pool; 7.5% fee discount with BNB fees.",
+   "date": "2026-12-31"
+  },
+  "x_2138641833236295696": {
+   "author": "defimaestro90",
+   "source": "x",
+   "project": "cyberrillaz",
+   "summary": "Cyber Rillaz: holders of certain collections apply for GTD/whitelist and complete tasks for a potential token airdrop.",
+   "date": "2026-12-31"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.405204
+  "2026-12": 3.409133
  },
  "stats": {
   "2026-11-26": {
@@ -3106,11 +3106,11 @@
    "tweets": 4424
   },
   "2026-12-31": {
-   "alerts": 30,
-   "scanned": 3227,
-   "runs": 24,
-   "ai": 0.033602,
-   "tweets": 2980
+   "alerts": 32,
+   "scanned": 3854,
+   "runs": 25,
+   "ai": 0.037531,
+   "tweets": 3564
   }
  },
  "history": [
@@ -4257,6 +4257,14 @@
   },
   "zendesk.com": {
    "created": "2005-05-16",
+   "checked": "2026-12-31"
+  },
+  "freeairdrop.io": {
+   "created": null,
+   "checked": "2026-12-31"
+  },
+  "rillazndahood.xyz": {
+   "created": "2026-10-04",
    "checked": "2026-12-31"
   }
  },
@@ -6383,8 +6391,8 @@
   "happyhaha0302": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-19"
+   "alerts": 2,
+   "last": "2026-12-31"
   },
   "niutq0": {
    "up": 0,
@@ -7095,6 +7103,12 @@
    "last": "2026-12-31"
   },
   "joyhasan88": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-31"
+  },
+  "defimaestro90": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -10748,6 +10762,127 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2138626548014227801": {
+   "date": "2026-12-31",
+   "summary": "🌐 LinkersBeacon × BitFlip 생태계 파트너십! 🤝\n\n🎮 LinkersBeacon: 온체인 게임, NFT 민팅, 비콘 XP\n🎯 BitFlip: 비트코인 UP/DOW",
+   "reason": "Partnership announcement with a vague 5-winner airdrop event and no stated steps or claim details; also a near miss on an unclear, quest-sty",
+   "project": "linkersbeacon",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138626548014227801",
+    "title": "🌐 LinkersBeacon × BitFlip 생태계 파트너십! 🤝\n\n🎮 LinkersBeacon: 온체인 게임, NFT 민팅, 비콘 XP\n🎯 BitFlip: 비트코인 UP/DOW",
+    "body": "🌐 LinkersBeacon × BitFlip 생태계 파트너십! 🤝\n\n🎮 LinkersBeacon: 온체인 게임, NFT 민팅, 비콘 XP\n🎯 BitFlip: 비트코인 UP/DOWN 예측, ITL·ITLG 활용\n🔗 게임과 예측을 연결하는 온체인 생태계 확장\n🎁 파트너십 기념 에어드롭 이벤트 — 당첨자 5명!\n함께 플레이하고, 함께 예측하고, 함께 성장하는 인터링크 생태계! 💜\n\n#InterLink #ITLG #ITL",
+    "url": "https://x.com/SJChoi30868702/status/2138626548014227801",
+    "permalink": "https://x.com/SJChoi30868702/status/2138626548014227801",
+    "author": "SJChoi30868702",
+    "source": "x",
+    "lang": "ko",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138678176708702597": {
+   "date": "2026-12-31",
+   "summary": "🎁 Free $0.25 Cash Received Again! 💸\n\nGuys, I just received another $0.25 cash reward for free! 🔥\n\n@B",
+   "reason": "Spin-to-win and mining-task app with a $10 withdrawal threshold and promoted via a shill-style post; rewards are randomized and the pitch re",
+   "project": "bullshot",
+   "tier": "cash",
+   "amount": "$8,000,000.00",
+   "post": {
+    "id": "x_2138678176708702597",
+    "title": "🎁 Free $0.25 Cash Received Again! 💸\n\nGuys, I just received another $0.25 cash reward for free! 🔥\n\n@B",
+    "body": "🎁 Free $0.25 Cash Received Again! 💸\n\nGuys, I just received another $0.25 cash reward for free! 🔥\n\n@Bullshot911 You can spin once every 24 hours and win different rewards, including USDT. Once you reach $10, you can withdraw your earnings instantly!\n\n🚀 Project Highlights:\n• $8M+ Funding Raised\n• TGE Confirmed\n• Airdrop Confirmed\n• 100% Community Allocation Unlock At TGE\n\nHow To Earn:\n\n🔗 Go To - https://gem.bullshot.io/r/0x7c4fc0af\n→ Open the link below.\n→ Login using your EVM wallet (MetaMask).\n→ Go to the Rewards section.\n→ Complete your Daily Spin and claim USDT if you win.\n→ Complete all mining and upgrade tasks to maximize your rewards.\n\nThe more active you are, the more tokens you can earn! 👀\n\nDon’t miss out, guys. Start earning now! 💰",
+    "url": "https://x.com/CryptoLakhan/status/2138678176708702597",
+    "permalink": "https://x.com/CryptoLakhan/status/2138678176708702597",
+    "author": "CryptoLakhan",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://gem.bullshot.io/r/0x7c4fc0af"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138668852581945725": {
+   "date": "2026-12-31",
+   "summary": "🚨 **ANTHROPIC ($ANT) | MAKE-OR-BREAK LEVEL!**\n\nI just dropped this analysis in my FREE Discord, wher",
+   "reason": "Trade analysis post whose only offer is a generic exchange deposit bonus promoted by a KOL; the reward is a standard sign-up promo but the p",
+   "project": "btcc",
+   "tier": "cash",
+   "amount": "$200.00",
+   "post": {
+    "id": "x_2138668852581945725",
+    "title": "🚨 **ANTHROPIC ($ANT) | MAKE-OR-BREAK LEVEL!**\n\nI just dropped this analysis in my FREE Discord, wher",
+    "body": "🚨 **ANTHROPIC ($ANT) | MAKE-OR-BREAK LEVEL!**\n\nI just dropped this analysis in my FREE Discord, where I share trade setups, chart updates and trading education regularly! 💪 https://discord.gg/flexcandletrading\n\nAnthropic is currently retesting the 21 MA on the 4-hour timeframe at $145.64.\n\n🟢 **Bullish Scenario:** If we hold the 21 MA as support and confirm a breakout from this potential falling wedge, the measured move could take us to **$172.13**.\n\n🔴 **Bearish Scenario:** If we lose the 4-hour 21 MA, we could see a correction toward the daily 21 MA at $134.50, and potentially the 4-hour 50 MA at $125.26.\n\nThe daily Stochastic RSI still has room for further downside.\n\nLet's allow the moving averages to dictate which scenario plays out.\n\nWant access to more setups like this? Join my FREE Discord and become part of the FlexCandle community!\n\n👓 Read The 🕯Candles. 💪 Flex The Moves\n\n🟣 Join my FREE Discord for trading setups, education, technical analysis & more!\n🔗 https://discord.gg/flexcandletrading\n\n🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥\n\n💰 Get a $40 BONUS W/ 200 USDT deposit!\n\n🔥 BTCC Exchange is Rewarding New Users!\n\n🔥 CLAIM YOUR BONUS! 👇\nhttps://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX\n\n📈 Get 20% on your first deposit of 200 USDT or more!\n\nNOT FINANCIAL ADVICE! I'M NOT A FINANCIAL ADVISOR 🚫\n\n#Anthropic #ANT #AI #StockMarket #TechnicalAnalysis #FallingWedge #TradeSetups #TradingCommunity #FlexCandle",
+    "url": "https://x.com/FlexCandle/status/2138668852581945725",
+    "permalink": "https://x.com/FlexCandle/status/2138668852581945725",
+    "author": "FlexCandle",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://discord.gg/flexcandletrading",
+     "https://discord.gg/flexcandletrading",
+     "https://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138658980037595266": {
+   "date": "2026-12-31",
+   "summary": "[Global] BTCC: get $40 bonus plus 20% on first deposit of 200 USDT or more, via KOL link.",
+   "reason": "Trading analysis post; the BTCC $40 bonus is a real deposit bonus but is embedded in a TA promo, not a standalone alert, and the post is ess",
+   "project": "btcc",
+   "tier": "cash",
+   "amount": "$53,675.00",
+   "post": {
+    "id": "x_2138658980037595266",
+    "title": "🚨 **BITCOIN UPDATE | BULL FLAG OR DESCENDING TRIANGLE?**\n\nYesterday, I anticipated two possible scen",
+    "body": "🚨 **BITCOIN UPDATE | BULL FLAG OR DESCENDING TRIANGLE?**\n\nYesterday, I anticipated two possible scenarios on the 1-hour timeframe: a falling wedge if BTC pulled back toward the 21 MA, or a bull flag if price consolidated sideways and allowed the 21 MA to catch up.\n\nWe ended up going sideways, but now we're starting to lose the 21 MA.\n\n🟢 **Bullish Scenario:** Reclaim the 21 MA at $50,539, regain the pattern and confirm a breakout.\n\n🎯 Measured move: $53,675\n\n🔴 **Bearish Scenario:** The consolidation turns into a descending triangle. We're already seeing signs of a potential breakdown.\n\n🎯 200 MA: $48,960\n🎯 Full measured move: $48,261\n\nRight now, the 21 MA is the deciding factor. I'm leaning bearish in the short term until we reclaim it.\n\nNever get married to a pattern. Anticipate, confirm and adapt!\n\nWhich scenario do you see playing out? 👀\n\n👓 Read The 🕯Candles. 💪 Flex The Moves\n\n🟣 Join my FREE Discord for trading setups, education, technical analysis & more!\n🔗 https://discord.gg/flexcandletrading\n\n🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥\n\n💰 Get a $40 BONUS W/ 200 USDT deposit!\n\n🔥 BTCC Exchange is Rewarding New Users!\n\n🔥 CLAIM YOUR BONUS! 👇\nhttps://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX\n\n📈 Get 20% on your first deposit of 200 USDT or more!\n\nNOT FINANCIAL ADVICE! I'M NOT A FINANCIAL ADVISOR 🚫\n\n#Bitcoin #BTC #BTCC #Crypto #TechnicalAnalysis #ChartPatterns #BullFlag #DescendingTriangle #FlexCandle",
+    "url": "https://x.com/FlexCandle/status/2138658980037595266",
+    "permalink": "https://x.com/FlexCandle/status/2138658980037595266",
+    "author": "FlexCandle",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://discord.gg/flexcandletrading",
+     "https://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138674605967417429": {
+   "date": "2026-12-31",
+   "summary": "Polyester: like/repost announcement, trade any testnet pair, reply with username for a share of $10,000 BTC.",
+   "reason": "Concrete steps (like/repost, trade on testnet, reply with username) and a stated $10,000 BTC pool, but the reward is a prize pool shared amo",
+   "project": "polyester",
+   "tier": "airdrop",
+   "amount": "$10,000.00",
+   "post": {
+    "id": "x_2138674605967417429",
+    "title": "@Polyester is giving away $10,000 in $BTC to testnet users! 🟠🔥\n\nAll it takes:\n• Like + Repost the an",
+    "body": "@Polyester is giving away $10,000 in $BTC to testnet users! 🟠🔥\n\nAll it takes:\n• Like + Repost the announcement\n• Trade any pair on the testnet\n• Reply with your username\n\nDon’t miss out:\n👉 https://testnet.polyester.com\n\n#Polyester #Bitcoin #Giveaway",
+    "url": "https://x.com/MaxiBkh/status/2138674605967417429",
+    "permalink": "https://x.com/MaxiBkh/status/2138674605967417429",
+    "author": "MaxiBkh",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://testnet.polyester.com"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -11903,6 +12038,11 @@
    "status": "unclear",
    "evidence": "couldn't read sodex.com's terms — check manually",
    "checked": "2026-12-31"
+  },
+  "rillazndahood.xyz": {
+   "status": "unclear",
+   "evidence": "couldn't read rillazndahood.xyz's terms — check manually",
+   "checked": "2026-12-31"
   }
  },
  "force_catchup": false,
@@ -11939,13 +12079,13 @@
    },
    "https://lemfi.com/en-us/promotions": {
     "checked": "2026-12-31",
-    "hash": "87c5cc98c93f4ddd",
+    "hash": "62539421c5d076b7",
     "status": "ok (0 offer(s))"
    },
    "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
     "checked": "2026-12-31",
-    "hash": "5e4a550e38bf74b2",
-    "status": "ok (no change)"
+    "hash": "3f726f99688fb3ca",
+    "status": "ok (0 offer(s))"
    },
    "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes": {
     "checked": "2026-12-31",
@@ -12105,7 +12245,7 @@
     "last_seen": "2026-12-30"
    }
   },
-  "last_check": 1798715200,
+  "last_check": 1798736866,
   "seeded": true,
   "seed_count": 8
  },
@@ -12114,14 +12254,14 @@
  "health": {
   "catchup_msg": 1798693215,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "14 of 34 answered in the last full scan",
-  "kw_fail_streak": 4
+  "accounts": "failing",
+  "keywords": "8 of 34 answered in the last full scan",
+  "kw_fail_streak": 5
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.089624,
+  "month_usd": 0.093553,
   "day": "2026-12-31",
-  "day_usd": 0.033602
+  "day_usd": 0.037531
  }
 }
