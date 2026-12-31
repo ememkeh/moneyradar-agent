@@ -1,14 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2132742564398637467": {
-   "author": "MrPraetorian",
-   "source": "x",
-   "project": "alphax",
-   "summary": "Deposit and earn position vouchers + up to $400 signup bonuses; instant rewards.",
-   "date": "2026-12-15",
-   "voted": "down"
-  },
   "x_2132749425227239623": {
    "author": "charles48011843",
    "source": "x",
@@ -2803,6 +2795,13 @@
    "project": "meteora",
    "summary": "Meteora: log into official Campaigns with X, check allocation, bind a Solana wallet to claim 6M MET; deadline is 31 Dec.",
    "date": "2026-12-31"
+  },
+  "x_2138703718262665248": {
+   "author": "OfficialApeXdex",
+   "source": "x",
+   "project": "apex",
+   "summary": "[New ApeX users] Trade 1,000 USDT in perps, get 20 USDT of $QRL; 5M QRL pool, runs 1–8 Jan 2027.",
+   "date": "2026-12-31"
   }
  },
  "likes": [
@@ -2857,7 +2856,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.414362
+  "2026-12": 3.415581
  },
  "stats": {
   "2026-11-26": {
@@ -3106,11 +3105,11 @@
    "tweets": 4424
   },
   "2026-12-31": {
-   "alerts": 39,
-   "scanned": 4572,
-   "runs": 32,
-   "ai": 0.04276,
-   "tweets": 4237
+   "alerts": 40,
+   "scanned": 5272,
+   "runs": 33,
+   "ai": 0.043979,
+   "tweets": 4892
   }
  },
  "history": [
@@ -4273,6 +4272,10 @@
   },
   "lemfi.com": {
    "created": "2021-11-06",
+   "checked": "2026-12-31"
+  },
+  "apex.exchange": {
+   "created": null,
    "checked": "2026-12-31"
   }
  },
@@ -7141,6 +7144,12 @@
    "last": "2026-12-31"
   },
   "chosen_btc999": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-31"
+  },
+  "officialapexdex": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -11083,6 +11092,100 @@
    "in_digest": true,
    "rescued": false,
    "hidden": false
+  },
+  "x_2138686801795805527": {
+   "date": "2026-12-31",
+   "summary": "Fablers Early Access: complete tasks and submit EVM wallet for Early Access Pass and whitelist; 1,400 FABLE shown on pass.",
+   "reason": "Named project (fablers, $INK community) with concrete steps (complete tasks, submit EVM wallet) for Early Access and whitelist, but no state",
+   "project": "fablers",
+   "tier": "airdrop",
+   "amount": "$1,400.00",
+   "post": {
+    "id": "x_2138686801795805527",
+    "title": "🪂 INK farmers don’t miss this one 👀\n\nAnother FREE opportunity to explore\n\n@usefablers is welcoming e",
+    "body": "🪂 INK farmers don’t miss this one 👀\n\nAnother FREE opportunity to explore\n\n@usefablers is welcoming early users from the $INK community.\n\nHere’s how to join:\n\nVisit https://fablers.fun\nEnter code: QLUFJNT\nComplete all required tasks.\nSubmit your EVM wallet.\nCheck your Early Access status.\n\nWhat’s interesting? 👀\n\n→ Early Access Pass\n→ Whitelist access\n→ 1,400 $FABLE shown on the pass\n\nNo payment required to join.\n\nI’m securing my spot What about u INK fam? 💜",
+    "url": "https://x.com/0xcbharat/status/2138686801795805527",
+    "permalink": "https://x.com/0xcbharat/status/2138686801795805527",
+    "author": "0xcbharat",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://fablers.fun"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138658462057799697": {
+   "date": "2026-12-31",
+   "summary": "Just got $100 from Pumpfun because someone new used my code NLD 🤝 They put in $100 and got $100 matc",
+   "reason": "Referral-code offer where the poster also takes a cut of fees and gets matched funds; requires the user to deposit $100 of their own money, ",
+   "project": "pumpfun",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2138658462057799697",
+    "title": "Just got $100 from Pumpfun because someone new used my code NLD 🤝 They put in $100 and got $100 matc",
+    "body": "Just got $100 from Pumpfun because someone new used my code NLD 🤝 They put in $100 and got $100 matched too.\n\nFull honesty: when you use my code, I get the same match you do, plus a cut of your fees. You get lower fees (0.40% instead of 0.45%).\n\nHow it works in the US:\n• New Pumpfun users only, in the mobile app\n• Enter code NLD before your first buy\n• Pay with Apple Pay, Google Pay or card (sending SOL doesn't count)\n• Up to $100 matched, and hold it until the match settles\n\nFree $100 on day one beats any 100x you're chasing. And I'll keep an eye on you so you don't do anything stupid with it.\n\nhttp://pump.fun/u/NLD",
+    "url": "https://x.com/RESPECT5a/status/2138658462057799697",
+    "permalink": "https://x.com/RESPECT5a/status/2138658462057799697",
+    "author": "RESPECT5a",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://pump.fun/u/NLD"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138700142396252301": {
+   "date": "2026-12-31",
+   "summary": "Only 500 slots. First come, first served.\n\nInvite 3 friends, verify your ID and unlock:\n- 2x mining\n",
+   "reason": "Invite-and-verify slots and badges/multipliers with no stated payout or project token distribution; resembles referral-multiplier farming.",
+   "project": "oreumnetwork",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138700142396252301",
+    "title": "Only 500 slots. First come, first served.\n\nInvite 3 friends, verify your ID and unlock:\n- 2x mining\n",
+    "body": "Only 500 slots. First come, first served.\n\nInvite 3 friends, verify your ID and unlock:\n- 2x mining\n- 2x referral rewards\n- OG badge\n- Early testnet access\n\n🌍 The app now speaks 7 new languages.\n\n📲 Update your app and grab your slot.\n@oreumnetwork",
+    "url": "https://x.com/Atta1982Sible/status/2138700142396252301",
+    "permalink": "https://x.com/Atta1982Sible/status/2138700142396252301",
+    "author": "Atta1982Sible",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138678653860855878": {
+   "date": "2026-12-31",
+   "summary": "The last Punks of 2026 are now minting on @inkonchain.\n\nA little bit of 2017, nine years later.\n\n10,",
+   "reason": "NFT mint with allowlists tied to holding specific collections or transaction counts; free mint but no payout, only a collectible.",
+   "project": "onchainmaxipunks",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138678653860855878",
+    "title": "The last Punks of 2026 are now minting on @inkonchain.\n\nA little bit of 2017, nine years later.\n\n10,",
+    "body": "The last Punks of 2026 are now minting on @inkonchain.\n\nA little bit of 2017, nine years later.\n\n10,000 unique Punks.\n24×24 pixels.\nFully onchain.\nFree mint. Gas only.\n\nALLOWLIST 1 — LIVE (2 HOURS)\n\nPunkTag authors, wallets with 1,000+ transactions on Ink, and holders of the following collections.\n\nInk\n@nadoHQ (Templars of the Storm) · @Quotrons404 · @ThinkersClub_ · @rektink · @WiredonInk\n\nEthereum\n@cryptopunks · @pudgypenguins · @normiesART · @Nakamigos · @MiladyMaker333\n\nALLOWLIST 2 — 2 HOURS\n\nWallets with 500–999 transactions on Ink.\nPUBLIC MINT\n\nIf there’s anything left.\nOne Punk per wallet. First come, first served.\n\nSee you onchain.\n\nhttps://onchainmaxipunks.xyz/mint",
+    "url": "https://x.com/OMPunks/status/2138678653860855878",
+    "permalink": "https://x.com/OMPunks/status/2138678653860855878",
+    "author": "OMPunks",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://onchainmaxipunks.xyz/mint"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -12248,6 +12351,11 @@
    "status": "unclear",
    "evidence": "Excerpts show a wallet eligibility checker and winter drop but no mention of Nigeria or country restrictions. (arenzo.xyz)",
    "checked": "2026-12-31"
+  },
+  "apex.exchange": {
+   "status": "unclear",
+   "evidence": "couldn't read apex.exchange's terms — check manually",
+   "checked": "2026-12-31"
   }
  },
  "force_catchup": false,
@@ -12459,14 +12567,14 @@
  "health": {
   "catchup_msg": 1798693215,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "11 of 34 answered in the last full scan",
-  "kw_fail_streak": 6
+  "accounts": "failing",
+  "keywords": "8 of 34 answered in the last full scan",
+  "kw_fail_streak": 7
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.098782,
+  "month_usd": 0.100001,
   "day": "2026-12-31",
-  "day_usd": 0.04276
+  "day_usd": 0.043979
  }
 }
