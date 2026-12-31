@@ -1,55 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2132724167929679990": {
-   "author": "binance",
-   "source": "x",
-   "project": "binance",
-   "summary": "New user: complete up to 5 P2P trading missions, earn cashback vouchers worth up to 99 USDT.",
-   "date": "2026-12-15"
-  },
-  "x_2132732457552122162": {
-   "author": "GateFutures",
-   "source": "x",
-   "project": "gate",
-   "summary": "Gate Square: post to earn 0.1–10 USDT red packet + up to 50 USDT cumulative creation rewards.",
-   "date": "2026-12-15"
-  },
-  "x_2132705332904255849": {
-   "author": "holdpnut",
-   "source": "x",
-   "project": "pnut",
-   "summary": "Migrate to Robinhood Chain by Dec 16, 12 PM ET; first 1% of on-chain migrators get 1:1 PNUT airdrop.",
-   "date": "2026-12-15"
-  },
-  "x_2132720869738692978": {
-   "author": "CryptoPilot3226",
-   "source": "x",
-   "project": "gmgn",
-   "summary": "Register via link, receive 10–20 USDT contract credit (no deposit); trade and withdraw profits; daily/signup bonuses.",
-   "date": "2026-12-15"
-  },
-  "x_2132715390253842771": {
-   "author": "oussou_eric",
-   "source": "x",
-   "project": "memebitcoin",
-   "summary": "Connect X, complete tasks, submit EVM address, mint SBT daily; earn MemeBitcoin airdrop.",
-   "date": "2026-12-15"
-  },
-  "x_2132732395514458589": {
-   "author": "HuobiGlobal",
-   "source": "x",
-   "project": "htx",
-   "summary": "HTX: refer a friend, earn up to 300 USDT per referral; cumulative max 3,000 USDT.",
-   "date": "2026-12-15"
-  },
-  "x_2132753560035094696": {
-   "author": "kookiegirlxo",
-   "source": "x",
-   "project": "mobimatter",
-   "summary": "Sign up with code SHAY613, buy eSIM plan, receive up to 50% ($8) cashback instantly to wallet.",
-   "date": "2026-12-15"
-  },
   "x_2132742564398637467": {
    "author": "MrPraetorian",
    "source": "x",
@@ -2803,6 +2754,55 @@
    "project": "cyberrillaz",
    "summary": "Cyber Rillaz: holders of certain collections apply for GTD/whitelist and complete tasks for a potential token airdrop.",
    "date": "2026-12-31"
+  },
+  "x_2138711600911777839": {
+   "author": "ruibenn",
+   "source": "x",
+   "project": "arenzo",
+   "summary": "Arenzo INK airdrop: claim ~$15 in ARZ for participants until New Year at the claim link.",
+   "date": "2026-12-31"
+  },
+  "x_2138616354899157110": {
+   "author": "jinan_ai",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance New Year: earn cookie points via trading-volume tasks every 8 hours to share a 3M USDC pool, plus a 20 USDC dual-currency subscription.",
+   "date": "2026-12-31"
+  },
+  "x_2138593967717617875": {
+   "author": "kulalalaila",
+   "source": "x",
+   "project": "bybit",
+   "summary": "Bybit 8th-anniversary week 5 tasks (robot grid, AI trade, futures trades) with expected reward around 5 USDT, running until Jan 7.",
+   "date": "2026-12-31"
+  },
+  "x_2138453688926818391": {
+   "author": "qiyue_76",
+   "source": "x",
+   "project": "worldfirst",
+   "summary": "[UK senders] WorldFirst: cashback of £5, £8 and £12 on your first three transfers of at least £999, until about Jan 15.",
+   "date": "2026-12-31"
+  },
+  "x_2138690940068077894": {
+   "author": "CryptoLakhan",
+   "source": "x",
+   "project": "myage",
+   "summary": "My Age $AGE airdrop: join the Telegram app, enter BingX UID, complete KYC, deposit and trade for up to 40% extra allocation; claim expected soon.",
+   "date": "2026-12-31"
+  },
+  "x_2138611215152918673": {
+   "author": "mackpeterm88538",
+   "source": "x",
+   "project": "bitcat",
+   "summary": "Bitcat (BTC-based MEME) airdrop claimable now, either vested over 120 periods or one-time with 70% burned.",
+   "date": "2026-12-31"
+  },
+  "x_2138609264147234986": {
+   "author": "chosen_btc999",
+   "source": "x",
+   "project": "meteora",
+   "summary": "Meteora: log into official Campaigns with X, check allocation, bind a Solana wallet to claim 6M MET; deadline is 31 Dec.",
+   "date": "2026-12-31"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.409133
+  "2026-12": 3.414362
  },
  "stats": {
   "2026-11-26": {
@@ -3106,11 +3106,11 @@
    "tweets": 4424
   },
   "2026-12-31": {
-   "alerts": 32,
-   "scanned": 3859,
-   "runs": 28,
-   "ai": 0.037531,
-   "tweets": 3569
+   "alerts": 39,
+   "scanned": 4569,
+   "runs": 29,
+   "ai": 0.04276,
+   "tweets": 4234
   }
  },
  "history": [
@@ -4266,6 +4266,14 @@
   "rillazndahood.xyz": {
    "created": "2026-10-04",
    "checked": "2026-12-31"
+  },
+  "arenzo.xyz": {
+   "created": "2026-12-21",
+   "checked": "2026-12-31"
+  },
+  "lemfi.com": {
+   "created": "2021-11-06",
+   "checked": "2026-12-31"
   }
  },
  "commands_version": 7,
@@ -4363,8 +4371,8 @@
   "mackpeterm88538": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-11-27"
+   "alerts": 2,
+   "last": "2026-12-31"
   },
   "drofcredit": {
    "up": 0,
@@ -4837,8 +4845,8 @@
   "cryptolakhan": {
    "up": 0,
    "down": 0,
-   "alerts": 3,
-   "last": "2026-12-30"
+   "alerts": 4,
+   "last": "2026-12-31"
   },
   "bashorunedward": {
    "up": 0,
@@ -6037,8 +6045,8 @@
   "kulalalaila": {
    "up": 0,
    "down": 0,
-   "alerts": 4,
-   "last": "2026-12-30"
+   "alerts": 5,
+   "last": "2026-12-31"
   },
   "kimberlyemin": {
    "up": 0,
@@ -7109,6 +7117,30 @@
    "last": "2026-12-31"
   },
   "defimaestro90": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-31"
+  },
+  "ruibenn": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-31"
+  },
+  "jinan_ai": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-31"
+  },
+  "qiyue_76": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-31"
+  },
+  "chosen_btc999": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -9997,7 +10029,7 @@
      "https://Partner.blofin.com/d/MURO"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": true
   },
@@ -10021,7 +10053,7 @@
      "https://partner.blofin.com/d/KDOnchain"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": true
   },
@@ -10043,7 +10075,7 @@
     "lang": "en",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": true
   },
@@ -10403,7 +10435,7 @@
      "https://blofin.com/register?referral_code=CRYPTOBLUR"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": true
   },
@@ -10883,10 +10915,178 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2138653511466279052": {
+   "date": "2026-12-31",
+   "summary": "🎉 NEW YEAR. NEW COMPANION. NEW ADVENTURES.\n\nWe're kicking off 2027 with the arrival of CATALYST - th",
+   "reason": "NFT mint/claim for 150 holders who qualified by holding species across snapshots; no open steps for a general user, and it is a collectible ",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138653511466279052",
+    "title": "🎉 NEW YEAR. NEW COMPANION. NEW ADVENTURES.\n\nWe're kicking off 2027 with the arrival of CATALYST - th",
+    "body": "🎉 NEW YEAR. NEW COMPANION. NEW ADVENTURES.\n\nWe're kicking off 2027 with the arrival of CATALYST - the 5th Companion! 🔥\n\n🐾 Only 150 NFTs\n💜 +50% staking rewards multiplier\n\n🗓️ Free claim on OpenSea: January 1–3\nThe eligibility checker is LIVE!\n\nhttps://opensea.io/collection/the-5th-companion-by-wfit/overview\n\nOnly 150 exclusive Companions, rewarding our loyal holders who qualified by completing first and holding all four Companion species throughout both snapshots!\n\nHappy New Year, Companions! The adventure is just beginning. 🚀",
+    "url": "https://x.com/CompanionsWfit/status/2138653511466279052",
+    "permalink": "https://x.com/CompanionsWfit/status/2138653511466279052",
+    "author": "CompanionsWfit",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://opensea.io/collection/the-5th-companion-by-wfit/overview"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138707627928375783": {
+   "date": "2026-12-31",
+   "summary": "🏆 GOLD WINNING TRADE | DECEMBER 13 UPDATE 🔮🔮🔮\n\nOn December 13, I identified potential tweezer tops a",
+   "reason": "Trading-signal post whose main content is a past trade recap; the BTCC bonus is a bonus for new users, but it is buried in KOL promotion wit",
+   "project": "btcc",
+   "tier": "cash",
+   "amount": "$3,790.00",
+   "post": {
+    "id": "x_2138707627928375783",
+    "title": "🏆 GOLD WINNING TRADE | DECEMBER 13 UPDATE 🔮🔮🔮\n\nOn December 13, I identified potential tweezer tops a",
+    "body": "🏆 GOLD WINNING TRADE | DECEMBER 13 UPDATE 🔮🔮🔮\n\nOn December 13, I identified potential tweezer tops and a developing bear flag on Gold's daily timeframe.\n\nI anticipated further downside if we lost the 21 MA.\n\n📍 Original posted price: $3,729.88\n🎯 Projected target: $3,395\n✅ Low reached: $3,509.25\n\nGold has dropped 5.92%, completing approximately 66% of the projected move!\n\nI'm already satisfied with this bearish setup. You don't need to capture the entire measured move to have a successful trade.\n\nWith the daily Stochastic RSI resetting and beginning to curl upward, a relief rally toward the 21 MA at $3,670 is possible. Reclaiming that level could open the door toward the 50 MA at $3,790.\n\nAnother successful setup called in advance on X and my FREE Discord! 💪\n\n👓 Read The 🕯Candles. 💪 Flex The Moves\n\n🟣 Join my FREE Discord for trading setups, education, technical analysis & more!\n🔗 https://discord.gg/flexcandletrading\n\n🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥\n\n💰 Get a $40 BONUS W/ 200 USDT deposit!\n\n🔥 BTCC Exchange is Rewarding New Users!\n\n🔥 CLAIM YOUR BONUS! 👇\nhttps://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX\n\n📈 Get 20% on your first deposit of 200 USDT or more!\n\nNOT FINANCIAL ADVICE! I'M NOT A FINANCIAL ADVISOR 🚫\n\n#Gold #XAUUSD #BTCC #GoldTrading #PreciousMetals #TweezerTops #BearFlag #TechnicalAnalysis #WinningTrade #FlexCandle",
+    "url": "https://x.com/FlexCandle/status/2138707627928375783",
+    "permalink": "https://x.com/FlexCandle/status/2138707627928375783",
+    "author": "FlexCandle",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://discord.gg/flexcandletrading",
+     "https://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138690667832295858": {
+   "date": "2026-12-31",
+   "summary": "✅ **BITCOIN WINNING TRADE | DESCENDING TRIANGLE**\n\nEarlier today, I called two possible scenarios: a",
+   "reason": "Trading-signal post recapping a past trade; the BTCC new-user deposit bonus is mentioned only as promotion around the analysis.",
+   "project": "btcc",
+   "tier": "cash",
+   "amount": "$50,539.00",
+   "post": {
+    "id": "x_2138690667832295858",
+    "title": "✅ **BITCOIN WINNING TRADE | DESCENDING TRIANGLE**\n\nEarlier today, I called two possible scenarios: a",
+    "body": "✅ **BITCOIN WINNING TRADE | DESCENDING TRIANGLE**\n\nEarlier today, I called two possible scenarios: a bull flag or a descending triangle on the 1-hour timeframe.\n\nI stated that losing the 21 MA at $50,539 could trigger a breakdown toward the 200 MA at $48,960, with a full measured move of $48,261.\n\nBTC went as low as **$48,875**, completing approximately 73% of the projected move! 🎯\n\nWe're currently bouncing around the 200 MA. If we lose it, the remaining measured move could still play out, especially with the 4-hour Stochastic RSI continuing to roll over.\n\nI'm satisfied with this setup so far. You don't necessarily need to wait for the entire measured move to secure profits.\n\nAnother setup called in advance on X and my FREE Discord! 💪\n\n👓 Read The 🕯Candles. 💪 Flex The Moves\n\n🟣 Join my FREE Discord for trading setups, education, technical analysis & more!\n🔗 https://discord.gg/flexcandletrading\n\n🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥\n\n💰 Get a $40 BONUS W/ 200 USDT deposit!\n\n🔥 BTCC Exchange is Rewarding New Users!\n\n🔥 CLAIM YOUR BONUS! 👇\nhttps://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX\n\n📈 Get 20% on your first deposit of 200 USDT or more!\n\nNOT FINANCIAL ADVICE! I'M NOT A FINANCIAL ADVISOR 🚫\n\n#Bitcoin #BTC #BTCC #Crypto #TechnicalAnalysis #DescendingTriangle #WinningTrade #RiskManagement #FlexCandle",
+    "url": "https://x.com/FlexCandle/status/2138690667832295858",
+    "permalink": "https://x.com/FlexCandle/status/2138690667832295858",
+    "author": "FlexCandle",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://discord.gg/flexcandletrading",
+     "https://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138652234044801393": {
+   "date": "2026-12-31",
+   "summary": "积分刷量还是真实使用：用公开机制读懂 𝗔𝗜𝗡𝗙𝗧 免费积分的“含金量”。\n\n几乎每个用免费额度拉新的平台，都会遇到同一个问题：领取的人很多，但其中有多少是真正在用产品的人？\n\nAINFT 在 2026",
+   "reason": "Analysis of AINFT credit mechanics; the free credits are a usage subsidy that cannot be withdrawn as cash, and the claim window is not clear",
+   "project": "",
+   "tier": "cash",
+   "amount": "$16,000.00",
+   "post": {
+    "id": "x_2138652234044801393",
+    "title": "积分刷量还是真实使用：用公开机制读懂 𝗔𝗜𝗡𝗙𝗧 免费积分的“含金量”。\n\n几乎每个用免费额度拉新的平台，都会遇到同一个问题：领取的人很多，但其中有多少是真正在用产品的人？\n\nAINFT 在 2026",
+    "body": "积分刷量还是真实使用：用公开机制读懂 𝗔𝗜𝗡𝗙𝗧 免费积分的“含金量”。\n\n几乎每个用免费额度拉新的平台，都会遇到同一个问题：领取的人很多，但其中有多少是真正在用产品的人？\n\nAINFT 在 2026 年 2 月上线 AI 大模型聚合平台时，给出的新用户福利是连接 TronLink 钱包即可手动领取 1,000,000 免费积分，并注明名额限 100,000 个账户。\n\n同期还有与 http://SUN.io、JUST、BitTorrent、WINkLink 联合发起的“AINFT 超级空投狂欢季”，总奖池价值 16,000 USDT，活动持续到 3 月中旬。\n\n需要先说明一点：AINFT 没有公开过领取人数、转化率或留存数据，所以本文不猜数字，只从官方文档和公开报道里的机制出发，讨论怎样区分“为激励而来”和“为使用而来”。\n\n第一层：免费积分本身就设了边界。\n\n➜ 名额上限 100,000 个账户，意味着补贴总量有天花板，而不是无限放水。\n\n➜ 领取需要连接钱包并在登录后手动点击“Claim”，或在 Chat 页面右上角点击“Claim Free Credits”，这不是自动发放。\n\n➜ 积分只能在平台内按模型价格消耗，不是可以转出的代币，因此“领了就卖”的路径并不存在。\n\n从机制设计的角度看，这种“使用权补贴”比直接发放代币更难被套利，因为它的价值只有在真正调用模型时才会兑现。\n\n这三点决定了一个基本事实：刷积分的人能拿到的，只是一段免费的模型使用时间。\n\n第二层：一百万积分到底能用多久。\n\n先看计费规则：根据官方文档，每一次与 AI 的交互所消耗的 token，都会按照所选模型的定价标准换算成积分，再从账户余额中扣除。\n\nAI 回复详情中还会显示 token 消耗明细，用户可以清楚看到积分花在了哪里。\n\n能力越强的模型，单价通常越高；联网搜索另外按次收费，部分模型不支持联网搜索。\n\n按照 Pricing and Usage 页面目前公布的单价，我做了一个示意计算，假设每次对话输入 2,000 个 token、输出 500 个 token。\n\n➜ DeepSeek-V4-Flash：每次约 840 积分，一百万积分约可用 1,190 次。\n\n➜ Claude Sonnet 4.6：每次约 13,500 积分，约 74 次。\n\n➜ GPT-5.5：每次约 25,000 积分，约 40 次。\n\n这只是示意，二月份上线时的价格和模型列表与现在并不完全相同。\n\n但它说明了一个设计逻辑：免费额度足够让人认真比较几款模型，却不够支撑长期重度使用，真正留下来的人迟早要充值。\n\n第三层：付费门槛把两类用户自然分开。\n\nClaude Code 接入指南的常见问题里写得很清楚：带有 Premium 标签的模型，如果账户从未充值过，可能返回 403 access_denied，仅有有效的 API Key 并不够。\n\n换句话说，最强的一批模型本来就不对“只领不充”的账户开放。\n\n充值本身是链上行为：在 Top up 页面通过 TronLink 确认转账，文档列出的支持代币包括 TRX、USDT、USDD 和 USD1，到账后在 History 标签下能看到每笔充值的交易哈希。\n\n二月份的报道还提到用 NFT 充值可额外获得 20% 积分奖励，但目前的定价文档没有把 NFT 列入支持代币，这一点我建议以平台页面为准。\n\n第四层：怎样判断一个账户是在“真实使用”。\n\n如果你是开发者、生态研究者，或者只是想审视自己的使用习惯，下面这些信号比“领取人数”更有意义。\n\n➜ 是否创建了 API Key，并把模型接入了自己的工具，比如 OpenClaw 或 Claude Code。\n\n➜ Usage Detail 表里的记录是否持续：文档说明每一条记录对应一次 AI 交互，包含时间、模型、token 用量、消耗积分和响应时间。\n\n➜ 模型组合是否随任务变化，而不是只盯着单价最低的一款反复调用。\n\n➜ 免费额度用完之后是否出现链上充值记录。\n\n➜ 是否用到了缓存等需要一定使用深度才会关心的功能，比如文档里 Claude Sonnet 4.6 缓存读取相比标准输入可节省 90% 的示例。\n\n第五层：把活动期和日常期分开看。\n\n超级空投狂欢季从 2 月 11 日开始，持续到 3 月中旬，这段时间里出现的活跃度，天然会被任务和奖池放大。\n\n研究一个平台是否被真实采用，最朴素也最可靠的方法，是比较激励结束之后的状态，而不是把高峰期当作常态。\n\n聊天次数和活跃账户属于平台内部数据，外界无法核实；而充值是链上转账，每一笔都有交易哈希，这是少数可以被第三方独立验证的信号。\n\n所以在官方没有公布汇总数据之前，任何关于“多少人在真实使用”的说法，都应该被当作推测，而不是结论。\n\n给不同角色的实用建议。\n\n➜ 普通用户：领取免费积分后，先按任务挑模型，写作、编程、分析各试一款，再用 Usage 页面的月度柱状图看自己的消耗节奏，判断是否值得充值。\n\n➜ 开发者：先用单价低的模型调通流程，例如 DeepSeek-V4-Flash 或 GPT-5 Nano，确认提示词和工具调用稳定之后，再切换到更贵的模型处理关键任务。\n\n➜ 生态研究者：不要把“领取人数”直接等同于“用户规模”，更值得追踪的是充值频率、API 接入案例以及开发者文档的更新节奏。\n\n➜ 内容创作者：讨论免费积分时，把它描述成试用额度，而不是收益或空投，这样既准确，也避免误导读者。\n\n我的看法。\n\n激励活动带来的流量不可避免地夹杂着“刷”的成分，这在任何生态都一样，不必回避。\n\n但 AINFT 这套设计有两个值得肯定的地方：补贴是有上限的使用权而不是可提现的资产，而高端模型与充值挂钩，让真实需求自己浮出水面。\n\n真正该看的指标不是有多少人领了积分，而是有多少人在积分用完之后还愿意回来。\n\n免费额度负责打开门，留下来靠的是产品本身。\n\n@justinsuntron @AINFTcom #TRONEcoStar",
+    "url": "https://x.com/Ashtonexi/status/2138652234044801393",
+    "permalink": "https://x.com/Ashtonexi/status/2138652234044801393",
+    "author": "Ashtonexi",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://SUN.io"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138646877876912458": {
+   "date": "2026-12-31",
+   "summary": "📢 每日羊毛核实（12/31 夜）\n▰ 跨年这期结论：没有白捡的，只有持仓的和刷量的；付费领空投的别碰。\n\n1. Binance 持 USD1 分 500 万 USD1 池｜收益：按周有效 APR 浮",
+   "reason": "Daily roundup; the Binance USD1 pool is variable-APR and not clearly cash, the Gate CFD needs heavy volume and is excluded for mainland, and",
+   "project": "",
+   "tier": "cash",
+   "amount": "$1.00",
+   "post": {
+    "id": "x_2138646877876912458",
+    "title": "📢 每日羊毛核实（12/31 夜）\n▰ 跨年这期结论：没有白捡的，只有持仓的和刷量的；付费领空投的别碰。\n\n1. Binance 持 USD1 分 500 万 USD1 池｜收益：按周有效 APR 浮",
+    "body": "📢 每日羊毛核实（12/31 夜）\n▰ 跨年这期结论：没有白捡的，只有持仓的和刷量的；付费领空投的别碰。\n\n1. Binance 持 USD1 分 500 万 USD1 池｜收益：按周有效 APR 浮动发放，非固定利率，池子是全体持仓者分｜成本：需持仓 USD1（≥0.01 起算，持得越多分越多；每天按小时快照的最低余额计）｜截止：1/1 08:00（北京）至 1/29 08:00，每周五发一次｜大陆：官方排除名单未列大陆，但要求 KYC 且须在合资格地区，资格未明，以账号页为准｜结论：本来就持 USD1 的可观望，为这点 APR 专门换仓不值\n\n2. Gate CFD 跨年黄金｜收益：最高 0.18 XAUT，另有 2,027 USDx 仓位券｜成本：累计 CFD 交易量 150 万 USDx 才解锁第一档 0.001 XAUT；仓位券要跨年前后各刷 50 万 USDx｜截止：1/5 17:00（北京）｜大陆排除｜结论：不做，刷量磨损远大于奖励\n\n3. OMC 空投（仅项目方页面，项目真实性未核实）｜收益：每份 20 OMC，单钱包基础 5 份｜成本：登记免费，但领取每份收 0.01 BNB 且不退，5 份共 0.05 BNB 另加 gas，代币价值未明｜截止：1/1 08:00（北京）起领取，池子领完为止｜大陆资格未明｜结论：不做付费领取；邀友加份那档跳过\n\n▰ 避坑提醒：凡是“免费空投、领取先交费”的，先按付费买币算账，别被免费两个字带偏。\n你们今天薅到什么了？我帮你核实。",
+    "url": "https://x.com/164136929Hhh/status/2138646877876912458",
+    "permalink": "https://x.com/164136929Hhh/status/2138646877876912458",
+    "author": "164136929Hhh",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": true,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138612008098709513": {
+   "date": "2026-12-31",
+   "summary": "🎉 年底给币圈的老板们送点真实福利！\n\n感谢这一年每一位老板的支持，这次拿出 1000U 手续费佣金全部抽奖送出！\n\n🎁 抽取 10 位幸运用户，每人 100U！\n\n参与方式：\n1️⃣ 关注我\n2️⃣",
+   "reason": "Giveaway of 100U to 10 winners from a referral-style draw plus referral codes for exchange commissions; this is a referral/draw post with no",
+   "project": "",
+   "tier": "cash",
+   "amount": "$1,000.00",
+   "post": {
+    "id": "x_2138612008098709513",
+    "title": "🎉 年底给币圈的老板们送点真实福利！\n\n感谢这一年每一位老板的支持，这次拿出 1000U 手续费佣金全部抽奖送出！\n\n🎁 抽取 10 位幸运用户，每人 100U！\n\n参与方式：\n1️⃣ 关注我\n2️⃣",
+    "body": "🎉 年底给币圈的老板们送点真实福利！\n\n感谢这一年每一位老板的支持，这次拿出 1000U 手续费佣金全部抽奖送出！\n\n🎁 抽取 10 位幸运用户，每人 100U！\n\n参与方式：\n1️⃣ 关注我\n2️⃣ 评论区留下你的 Gate UID\n3️⃣ 抽取 10 位幸运用户，每人领取 100U！\n\n🎁 除了抽奖，还有额外福利！\n\n🔥 Gate：永久自动 80% 返佣\n🔥 Bitget：永久自动 60% 返佣\n\n🎁 Gate VIP 及商城周边福利：\n\n* 交易量大的老板，可以联系我协助申请 VIP，享受更高等级的手续费优惠。\n* Gate 商城精美周边福利也可以安排，符合条件的用户可免费空投到家！\n\n📌 平台注册邀请码：\n\nGate：GATEAALL\n\nBitget：aelly\n\n新老用户均可开通，注册完成后把 UID 发给我！\n\n📩 TG 联系方式：https://t.me/Aellyy8\n\n手续费能省就省，福利能领就领！感谢各位老板一路支持，后面还有更多福利安排！❤️",
+    "url": "https://x.com/Aellyy8/status/2138612008098709513",
+    "permalink": "https://x.com/Aellyy8/status/2138612008098709513",
+    "author": "Aellyy8",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://t.me/Aellyy8"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138668679151968518": {
+   "date": "2026-12-31",
+   "summary": "喊单奖励能拿1.8w美金，真牛逼\nPump fun  在 X Layer 链上的第一名喊单奖励了1.8wu\n\nX Layer生态最近也是强度很高，随便农\n加上喊单的，赚麻了\n\n12月27号，OKX创始",
+   "reason": "Referral/callout bait for a pump.fun-style launch; rewards depend on hold-and-shill performance, not a fixed payout, and the post is promoti",
+   "project": "",
+   "tier": "cash",
+   "amount": "$400,000.00",
+   "post": {
+    "id": "x_2138668679151968518",
+    "title": "喊单奖励能拿1.8w美金，真牛逼\nPump fun  在 X Layer 链上的第一名喊单奖励了1.8wu\n\nX Layer生态最近也是强度很高，随便农\n加上喊单的，赚麻了\n\n12月27号，OKX创始",
+    "body": "喊单奖励能拿1.8w美金，真牛逼\nPump fun  在 X Layer 链上的第一名喊单奖励了1.8wu\n\nX Layer生态最近也是强度很高，随便农\n加上喊单的，赚麻了\n\n12月27号，OKX创始人徐明星 和PUMP创始人 @a1lon9 纷纷转发X layer和PUMP的合作\n在原本每天约 40万美金的基础奖池之外，每天额外加码 25万美金专门发给喊 X Layer 链代币的人\n\n然后30号 X Layer 又联合PUMP刚启动了 10 万 USDT 奖池的后量子黑客松\n\n是真的疯狂呀 \n——————————————————\n▪️ ▪️ ▪️ 具体怎么参与▪️ ▪️ ▪️ \n1/注册账号：https://pump.fun/u/BTCVIP\n邀请码：BTCVIP\n\n2/在PUMP里买入 X Layer 链的代币\n\n3/发 Callout （喊单）的前提是必须自己先持仓，最低1u即可\n\n其实喊单赚钱也是根据影响力来计算的，你影响力越大，喊单的角度独特，大家看你的角度点进来交易\n这样交易的金额越多，你喊单的奖励越多，其实多喊单也是可以的，喊的多，跟的才多，才有量\n\n大家可以试试\n\n@okx @XLayerOfficial",
+    "url": "https://x.com/GoldenCicada/status/2138668679151968518",
+    "permalink": "https://x.com/GoldenCicada/status/2138668679151968518",
+    "author": "GoldenCicada",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://pump.fun/u/BTCVIP"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-12-30",
+ "digest_sent": "2026-12-31",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
@@ -12043,6 +12243,11 @@
    "status": "unclear",
    "evidence": "couldn't read rillazndahood.xyz's terms — check manually",
    "checked": "2026-12-31"
+  },
+  "arenzo.xyz": {
+   "status": "unclear",
+   "evidence": "Excerpts show a wallet eligibility checker and winter drop but no mention of Nigeria or country restrictions. (arenzo.xyz)",
+   "checked": "2026-12-31"
   }
  },
  "force_catchup": false,
@@ -12254,14 +12459,14 @@
  "health": {
   "catchup_msg": 1798693215,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "8 of 34 answered in the last full scan",
-  "kw_fail_streak": 5
+  "accounts": "failing",
+  "keywords": "11 of 34 answered in the last full scan",
+  "kw_fail_streak": 6
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.093553,
+  "month_usd": 0.098782,
   "day": "2026-12-31",
-  "day_usd": 0.037531
+  "day_usd": 0.04276
  }
 }
