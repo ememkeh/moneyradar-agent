@@ -1,34 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2132557627028808111": {
-   "author": "HamzaQures66401",
-   "source": "x",
-   "project": "kinnetwork",
-   "summary": "Get 2 free KYN on signup; Google login, reserve username, complete daily tasks.",
-   "date": "2026-12-14"
-  },
-  "x_2132497852484251851": {
-   "author": "Akash2k41",
-   "source": "x",
-   "project": "buko",
-   "summary": "Live $BUKO airdrop claim; Twitter & Telegram tasks; withdraw & sell live now.",
-   "date": "2026-12-14"
-  },
-  "x_2132650764954751392": {
-   "author": "Ghost_818",
-   "source": "x",
-   "project": "bitget",
-   "summary": "Deposit ≥205 USDT, trade 1,000 USDT volume; earn $35 + $12 in vouchers.",
-   "date": "2026-12-15"
-  },
-  "x_2132677469111280113": {
-   "author": "airdropblogs",
-   "source": "x",
-   "project": "looty",
-   "summary": "Claim username, connect X/TG, refer friends; points → keys ($1 each) at launch.",
-   "date": "2026-12-15"
-  },
   "x_2132634972007645385": {
    "author": "Airdrophunjo",
    "source": "x",
@@ -2803,6 +2775,34 @@
    "project": "binance",
    "summary": "[Binance Wallet] Make 3 paid $4.44 VICE PACK pulls before Dec 29 to get a $4.44 voucher for a free PRACTICE PACK; claim by Jan 5.",
    "date": "2026-12-31"
+  },
+  "x_2138573398439850095": {
+   "author": "PUU60K1V",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance 'Hello 2027' photo wall: upload a photo, share with #币安2027 on X, repost the post; 27 winners get 100 USDT each.",
+   "date": "2026-12-31"
+  },
+  "x_2138578482817073215": {
+   "author": "feizoouu6",
+   "source": "x",
+   "project": "verba",
+   "summary": "Verba: free lifetime Pro (originally $59.99) via redeem code VERBA2027 on iOS, limited codes, promo ends Jan 3.",
+   "date": "2026-12-31"
+  },
+  "x_2138566586432950527": {
+   "author": "BS2027vip",
+   "source": "x",
+   "project": "gate",
+   "summary": "Gate: complete KYC, a 50U flash swap and a 100U spot trade to get blind-box draws for XRP and a 10,000 USDT pool; ends Jan 3.",
+   "date": "2026-12-31"
+  },
+  "x_2138551490335670682": {
+   "author": "jinxingBTC",
+   "source": "x",
+   "project": "infini",
+   "summary": "AI subscription cashback on crypto cards: Infini 30% (up to $10/mo), Gate AI Card 50% in USDT coupons, Bybit 2% basic, Bitget Wallet 2-3% plus 10% promo until Jan 5.",
+   "date": "2026-12-31"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.391921
+  "2026-12": 3.396574
  },
  "stats": {
   "2026-11-26": {
@@ -3106,11 +3106,11 @@
    "tweets": 4424
   },
   "2026-12-31": {
-   "alerts": 18,
-   "scanned": 1527,
-   "runs": 12,
-   "ai": 0.020319,
-   "tweets": 1409
+   "alerts": 22,
+   "scanned": 1975,
+   "runs": 13,
+   "ai": 0.024972,
+   "tweets": 1814
   }
  },
  "history": [
@@ -4233,6 +4233,22 @@
   },
   "xora.finance": {
    "created": "2026-02-16",
+   "checked": "2026-12-31"
+  },
+  "gatesee.com": {
+   "created": null,
+   "checked": "2026-12-31"
+  },
+  "linux.do": {
+   "created": null,
+   "checked": "2026-12-31"
+  },
+  "nodeseek.com": {
+   "created": "2022-08-31",
+   "checked": "2026-12-31"
+  },
+  "ozbargain.com.au": {
+   "created": null,
    "checked": "2026-12-31"
   }
  },
@@ -6275,8 +6291,8 @@
   "bs2027vip": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-18"
+   "alerts": 2,
+   "last": "2026-12-31"
   },
   "remitano": {
    "up": 0,
@@ -6797,8 +6813,8 @@
   "puu60k1v": {
    "up": 0,
    "down": 0,
-   "alerts": 2,
-   "last": "2026-12-29"
+   "alerts": 3,
+   "last": "2026-12-31"
   },
   "thorrlts": {
    "up": 0,
@@ -7029,6 +7045,18 @@
    "last": "2026-12-31"
   },
   "redleaf2008": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-31"
+  },
+  "feizoouu6": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-31"
+  },
+  "jinxingbtc": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -10102,6 +10130,230 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2138591018727719179": {
+   "date": "2026-12-31",
+   "summary": "2027 年，你最想用 #币贝积分 解锁什么福利？❄️\n\n仅从 11 月 4 日币贝积分上线以来，持有积分的伙伴就已经解锁了：\n🎁 100 万 HYPE 空投\n🎁 20,270 USDT 圣诞空投\n\n",
+   "reason": "Bitbase engagement post with a 5-winner 50 USDT draw; a prize draw with no per-user reward, not cash.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$20,270.00",
+   "post": {
+    "id": "x_2138591018727719179",
+    "title": "2027 年，你最想用 #币贝积分 解锁什么福利？❄️\n\n仅从 11 月 4 日币贝积分上线以来，持有积分的伙伴就已经解锁了：\n🎁 100 万 HYPE 空投\n🎁 20,270 USDT 圣诞空投\n\n",
+    "body": "2027 年，你最想用 #币贝积分 解锁什么福利？❄️\n\n仅从 11 月 4 日币贝积分上线以来，持有积分的伙伴就已经解锁了：\n🎁 100 万 HYPE 空投\n🎁 20,270 USDT 圣诞空投\n\n2027 马上到来，下一波福利由你来定！想要更多热门新币空投、限定周边、手续费返佣，还是专属 VIP 权益？大胆说出你的愿望，呼声最高的社区建议，真的可能写进我们的 2027 路线图。\n\n参与方式：\n1. 关注 @Bitbase_cn 并点赞本条推文\n2. 引用转发本推文，带话题 #BitbasePoints2027 写下你 2027 最想要的积分福利\n\n💰活动奖励：抽取 5 位幸运用户，每人送出 50 USDT 体验金。\n🕙 截止时间：2027 年 1 月 6 日 23:59（UTC+8）\n\n你的 2027 新年愿望，从此刻开始。",
+    "url": "https://x.com/Bitbase_cn/status/2138591018727719179",
+    "permalink": "https://x.com/Bitbase_cn/status/2138591018727719179",
+    "author": "Bitbase_cn",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138581140353266055": {
+   "date": "2026-12-31",
+   "summary": "500U 放 3 天，100% 年化，算下来利息也就 4.1U 左右。Gate 疯狂星期三这期给新用户的就是这个，额度卡死 500，别被年化两个字晃了眼。\n\n真能多拿点的是它 14 天 6% 的 US",
+   "reason": "Gate/Binance/Bitget promo roundup; the Gate new-user 500U yield is a deposit-based interest offer and the rest are vague or lottery-style.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$500.00",
+   "post": {
+    "id": "x_2138581140353266055",
+    "title": "500U 放 3 天，100% 年化，算下来利息也就 4.1U 左右。Gate 疯狂星期三这期给新用户的就是这个，额度卡死 500，别被年化两个字晃了眼。\n\n真能多拿点的是它 14 天 6% 的 US",
+    "body": "500U 放 3 天，100% 年化，算下来利息也就 4.1U 左右。Gate 疯狂星期三这期给新用户的就是这个，额度卡死 500，别被年化两个字晃了眼。\n\n真能多拿点的是它 14 天 6% 的 USDT 定期，但要活动期间净充值满 1000，上限 2 万，拿满大概 46U。$SOL 1 枚以内质押能到 16%。1 月 3 日下午截止。\n\n币安新年嘉年华 300 万 USDC 奖池，集字母饼干算积分。看年度回顾白拿 1 块，现货或闪兑满 100 刀每 8 小时再拿 1 块，顺手做，不值得专门刷。\n\nBitget 的 USDGO 持仓奖励续到 1 月底，VIP0 3.3%，手里有 USDGO 的会自动计息。\n\n我的习惯是高年化先看封顶额度，再看年化。\n\n邀请码放评论区了。跨年这几天你打算撸哪个？",
+    "url": "https://x.com/zc88866/status/2138581140353266055",
+    "permalink": "https://x.com/zc88866/status/2138581140353266055",
+    "author": "zc88866",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138575895938085278": {
+   "date": "2026-12-31",
+   "summary": "没香港银行卡？币圈朋友别愁！直接用USDT/USDC 7×24小时充值开户BIT证券，轻松拿新客福利，首笔入金留存30天最高可获250刀奖励+100刀平台费抵扣卡。\n\nBIT证券大陆ID在家开户，无需",
+   "reason": "BIT brokerage account-opening promo with a $250 bonus, but it requires a deposit and the post is an unofficial referral push; close enough t",
+   "project": "bit",
+   "tier": "cash",
+   "amount": "$250.00",
+   "post": {
+    "id": "x_2138575895938085278",
+    "title": "没香港银行卡？币圈朋友别愁！直接用USDT/USDC 7×24小时充值开户BIT证券，轻松拿新客福利，首笔入金留存30天最高可获250刀奖励+100刀平台费抵扣卡。\n\nBIT证券大陆ID在家开户，无需",
+    "body": "没香港银行卡？币圈朋友别愁！直接用USDT/USDC 7×24小时充值开户BIT证券，轻松拿新客福利，首笔入金留存30天最高可获250刀奖励+100刀平台费抵扣卡。\n\nBIT证券大陆ID在家开户，无需海外证明，支持真实美股正股交易、有分红投票权，还能转仓其他券商，0佣金超低费率，安全无CRS\n\n1月3日前用我邀请码63PJLX开户，官方+私返福利拉满，错过再等！抓紧行动，私信确认周边好礼，薅羊毛就趁现在。",
+    "url": "https://x.com/bossluo888/status/2138575895938085278",
+    "permalink": "https://x.com/bossluo888/status/2138575895938085278",
+    "author": "bossluo888",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138563146944295117": {
+   "date": "2026-12-31",
+   "summary": "刚算了一下今年交出去的手续费，心疼了半天。😂\n\n平时一笔交易赚了多少、亏了多少，心里都有数。唯独手续费，单笔看着没几个钱，年底加起来还真不少。\n\n按每次开仓1万U，开平仓各万二计算，来回一趟4U，一年",
+   "reason": "Personal fee complaint with MEXC promo mentions; the Launchpool needs 100U deposit and sponsored shilling, and the rest is a raffle or vague",
+   "project": "mexc",
+   "tier": "cash",
+   "amount": "$50,000.00",
+   "post": {
+    "id": "x_2138563146944295117",
+    "title": "刚算了一下今年交出去的手续费，心疼了半天。😂\n\n平时一笔交易赚了多少、亏了多少，心里都有数。唯独手续费，单笔看着没几个钱，年底加起来还真不少。\n\n按每次开仓1万U，开平仓各万二计算，来回一趟4U，一年",
+    "body": "刚算了一下今年交出去的手续费，心疼了半天。😂\n\n平时一笔交易赚了多少、亏了多少，心里都有数。唯独手续费，单笔看着没几个钱，年底加起来还真不少。\n\n按每次开仓1万U，开平仓各万二计算，来回一趟4U，一年做1000趟就是4000U。够我去普吉岛住上半个月了。\n\n今年这种行情，来回折腾了半天，没赚到几个钱，倒是把交易所的业绩做上去了。\n\n正好 @MEXCZH 抹茶的「日新行动」又更新了，除了100多个交易对零手续费，这次还有几项福利我挺感兴趣的。\n\n一、拿USDT挖BTC\n\n这次Launchpool的奖池有1.1枚BTC。以前挖新币还得琢磨一下项目有没有前景，这次挖比特币，倒是省心了。😂\n\n▪️VVIP专属，100U起质押\\\n▪️额度按活动期间净充值金额计算，最高5万U\\\n▪️随时赎回，满1小时即可计奖\\\n▪️活动至2027年1月12日18:00\n\n手里有闲置U的可以看看：https://www.mexc.com/launchpool/bitcoin/37?utm_source=region_media&utm_medium=tw/hk&utm_campaign=btc_lpool\n\n二、闲置U也有收益\n\nUSDT增息宝限时年化最高13%，合约赚币最高26.5% APR。符合条件的合约账户资金，交易的同时也能计息，具体看活动页面。\n\n行情不好的时候，我手里还是习惯多留点U。真等到想买的价格了，手里有钱比什么都强。\n\n三、华语区圣诞转转乐\n\n免费抽奖、老用户回归签到、邀请好友都有机会拿奖励，奖品里还有劳力士。年底了，希望能轮到我一次。🤣\n\n四、Alpha Trader A3+ 普吉岛之旅\n\n这个奖励我最喜欢。平时出去旅游，手机里开着仓位，吃饭睡觉都惦记着行情。哪天能空着仓去海边玩几天，不用看盘也不用交手续费，那才叫舒服。\n\n2027年希望自己交易少一点，赚得多一点，年底算账的时候，手续费这一栏能好看一点。😂\n\n其他活动入口放评论区了👇\n\n#MEXC @MEXCZH @Teddy_MEXC",
+    "url": "https://x.com/guiguziben/status/2138563146944295117",
+    "permalink": "https://x.com/guiguziben/status/2138563146944295117",
+    "author": "guiguziben",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.mexc.com/launchpool/bitcoin/37?utm_source=region_media&utm_medium=tw/hk&utm_campaign=btc_lpool"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138588839446987009": {
+   "date": "2026-12-31",
+   "summary": "🚀 Teneo Discord roles could boost your $TENEO airdrop allocation!\n\nHere’s the community-shared multi",
+   "reason": "Discussion of community-reported Discord multipliers with no confirmed official campaign; the post itself warns the table is unverified.",
+   "project": "teneo",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138588839446987009",
+    "title": "🚀 Teneo Discord roles could boost your $TENEO airdrop allocation!\n\nHere’s the community-shared multi",
+    "body": "🚀 Teneo Discord roles could boost your $TENEO airdrop allocation!\n\nHere’s the community-shared multiplier breakdown 👇\n\n• Friend of Teneo — 25% \n• Getting Busy — 100%\n• Mad Busy — 110% \n• In the Zone — 120% \n• Ahead of the Game — 130% \n• Straight to the Moon — 140% \n• Martian — 200% 🔥\n\nA higher Discord rank could mean a bigger eligible allocation.\n\nHow to rank up? \n➖ Earn points through social engagement. \n➖ Stay active on X. \n➖ Use the Discord rank-up system.\n\nImportant updates: \n• Epoch 1 snapshot: December 11, 2026 • Minimum Beacon uptime: 72 hours \n• Wallet + X account linking required \n• 20%+ of total supply allocated to community rewards.\n\n⚠️ These multipliers are community-reported, not an officially confirmed current table. Always follow @teneo_protocol for verified updates.\n\nNo official public airdrop checker has been confirmed. Stay alert for fake links.\n\nWhat's your Teneo Discord role? 👀",
+    "url": "https://x.com/heymhk/status/2138588839446987009",
+    "permalink": "https://x.com/heymhk/status/2138588839446987009",
+    "author": "heymhk",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138585781866299819": {
+   "date": "2026-12-31",
+   "summary": "Binance Old Users Check New Year Gift 🎁\n\n📆 Deadline: January 5th\n\nA chance to win $50,000 worth of G",
+   "reason": "Prize pool/raffle-style gift tied to a Binance gacha campaign with a deadline that is effectively a voucher requirement; not a clear per-use",
+   "project": "",
+   "tier": "cash",
+   "amount": "$50,000.00",
+   "post": {
+    "id": "x_2138585781866299819",
+    "title": "Binance Old Users Check New Year Gift 🎁\n\n📆 Deadline: January 5th\n\nA chance to win $50,000 worth of G",
+    "body": "Binance Old Users Check New Year Gift 🎁\n\n📆 Deadline: January 5th\n\nA chance to win $50,000 worth of Gacha vouchers in a joint initiative between @BinanceWallet x @BNBCHAIN\n\n🎯 Conditions: If you have opened at least 3 $4.44 VICE PACKs before December 29th, you may be eligible to receive a free PRACTICE PACK on @renaissxyz\n\nHow to claim Step-by-Step Guide 👇\n\n1: Open Binance App\n2: Go to Wallet → Markets → Gacha\n3: Find the PRACTICE PACK\n4: Claim your $4.44 voucher\n5: Open the next PRACTICE PACK for FREE\n\n⏳ Check your eligibility before the deadline and claim it Don't miss out on this free pack\n\nFollow @Airdrop_Farming for more early crypto guides & updates 🔔\n\n#Binance #BNBChain #Renaissxyz #CryptoAirdrop #NewYearGift #Web3",
+    "url": "https://x.com/Airdrop_Farming/status/2138585781866299819",
+    "permalink": "https://x.com/Airdrop_Farming/status/2138585781866299819",
+    "author": "Airdrop_Farming",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138582899112997058": {
+   "date": "2026-12-31",
+   "summary": "🎁 MyAge Airdrop – Grab 500 FREE Tokens! 🚀\n\nGuys, 500 free $MyAge tokens are up for grabs!\n\nUse the c",
+   "reason": "Unofficial code claim with first-come-first-served framing and no verifiable source or steps; looks like engagement bait.",
+   "project": "myage",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138582899112997058",
+    "title": "🎁 MyAge Airdrop – Grab 500 FREE Tokens! 🚀\n\nGuys, 500 free $MyAge tokens are up for grabs!\n\nUse the c",
+    "body": "🎁 MyAge Airdrop – Grab 500 FREE Tokens! 🚀\n\nGuys, 500 free $MyAge tokens are up for grabs!\n\nUse the code below to claim your reward. Hurry up, it’s FCFS (First Come, First Served), so don’t wait until it’s too late!\n\n🎟️ Code: 12utc\n\nGood luck, everyone! 👀🔥",
+    "url": "https://x.com/CryptoLakhan/status/2138582899112997058",
+    "permalink": "https://x.com/CryptoLakhan/status/2138582899112997058",
+    "author": "CryptoLakhan",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138570022427746593": {
+   "date": "2026-12-31",
+   "summary": "Update 👀\n\nOpened 3 packs before? Check Binance Wallet Gacha now.\nA free $4.44 Practice Pack voucher ",
+   "reason": "Account-specific voucher update with no clear claim steps for the general user, and the free voucher depends on prior pack openings.",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$4.44",
+   "post": {
+    "id": "x_2138570022427746593",
+    "title": "Update 👀\n\nOpened 3 packs before? Check Binance Wallet Gacha now.\nA free $4.44 Practice Pack voucher ",
+    "body": "Update 👀\n\nOpened 3 packs before? Check Binance Wallet Gacha now.\nA free $4.44 Practice Pack voucher may be waiting 🎁\n\nMine pulled a Theo Hernández card valued at $3.50.\nCheck yours fast!",
+    "url": "https://x.com/skcrypto24/status/2138570022427746593",
+    "permalink": "https://x.com/skcrypto24/status/2138570022427746593",
+    "author": "skcrypto24",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "tg_binance_announcements/9289": {
+   "date": "2026-12-31",
+   "summary": "BALLER SQUAD S2: NEW YEAR Is Coming — Team Up, Predict NBA, and Share 50,000 USDT!",
+   "reason": "Leaderboard-based prize pool (top 500 share 50,000 USDT), not a fixed per-user reward; closer to a prediction contest, and not available in ",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$50,000.00",
+   "post": {
+    "id": "tg_binance_announcements/9289",
+    "title": "BALLER SQUAD S2: NEW YEAR Is Coming — Team Up, Predict NBA, and Share 50,000 USDT!",
+    "body": "BALLER SQUAD S2: NEW YEAR Is Coming — Team Up, Predict NBA, and Share 50,000 USDT!\n\n\nBinance Wallet’s basketball prediction points campaign is back with its second round, Baller Squad S2: NEW YEAR! Predict NBA winners, build a winning streak, and team up with friends to complete tasks. Climb into the top 500 on the individual leaderboard to share 50,000 USDT worth of rewards.\n\n👉🏻 Learn more here \n\nDisclaimer: This is not available for users in the EEA.",
+    "url": "https://t.me/binance_announcements/9289",
+    "permalink": null,
+    "author": "binance_announcements",
+    "source": "telegram",
+    "lang": null,
+    "links": null
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138579158561353790": {
+   "date": "2026-12-31",
+   "summary": "BloFin: deposit from $100 or trade 100K volume via referral link to get 1 month VIP1 free and up to $1,600 USDT futures bonus; closes Jan 4.",
+   "reason": "Not open to Nigeria: Restricted Location includes Marshall Island, Afghanistan, Angola, Belarus, Burundi, Cameroon, Central African Republic",
+   "project": "blofin",
+   "tier": "cash",
+   "amount": "$1,600.00",
+   "post": {
+    "id": "x_2138579158561353790",
+    "title": "LIMITED — first 30 new users get 1 month of VIP1 FREE.\n\nCampaign is live NOW and closes Jan 4.\nOnly ",
+    "body": "LIMITED — first 30 new users get 1 month of VIP1 FREE.\n\nCampaign is live NOW and closes Jan 4.\nOnly 100 users total qualify under this link.\nMiss the slot, miss the tier.\n\n✅ Deposit from $100 / trade from 100K taker volume\n✅ Rewards stack up to $1,600 USDT futures bonus\n\n👉 Join here: https://blofin.com/register?referral_code=CRYPTOBLUR\n\n#BloFin #Crypto #Futures",
+    "url": "https://x.com/Crypt0Blur/status/2138579158561353790",
+    "permalink": "https://x.com/Crypt0Blur/status/2138579158561353790",
+    "author": "Crypt0Blur",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://blofin.com/register?referral_code=CRYPTOBLUR"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": true
   }
  },
  "rescue_queue": [],
@@ -11242,6 +11494,16 @@
    "status": "unclear",
    "evidence": "Jurisdictional availability remains to be confirmed (TBD); no Nigeria-specific listing or restriction found. (xora.finance)",
    "checked": "2026-12-31"
+  },
+  "linux.do": {
+   "status": "unclear",
+   "evidence": "couldn't read linux.do's terms — check manually",
+   "checked": "2026-12-31"
+  },
+  "gatesee.com": {
+   "status": "unclear",
+   "evidence": "couldn't read gatesee.com's terms — check manually",
+   "checked": "2026-12-31"
   }
  },
  "force_catchup": false,
@@ -11278,7 +11540,7 @@
    },
    "https://lemfi.com/en-us/promotions": {
     "checked": "2026-12-31",
-    "hash": "62539421c5d076b7",
+    "hash": "87c5cc98c93f4ddd",
     "status": "ok (0 offer(s))"
    },
    "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
@@ -11444,7 +11706,7 @@
     "last_seen": "2026-12-30"
    }
   },
-  "last_check": 1798693618,
+  "last_check": 1798715200,
   "seeded": true,
   "seed_count": 8
  },
@@ -11453,14 +11715,14 @@
  "health": {
   "catchup_msg": 1798693215,
   "ai": "working",
-  "accounts": "working",
+  "accounts": "failing",
   "keywords": "8 of 34 answered in the last full scan",
-  "kw_fail_streak": 1
+  "kw_fail_streak": 2
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.076341,
+  "month_usd": 0.080994,
   "day": "2026-12-31",
-  "day_usd": 0.020319
+  "day_usd": 0.024972
  }
 }
