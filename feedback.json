@@ -6951,28 +6951,6 @@
  "watched": [],
  "unwatched": [],
  "near_misses": {
-  "x_2137220681003942252": {
-   "date": "2026-12-27",
-   "summary": "Backpack: new users get 20 GoPro (GPRO) shares after registering, net deposit of at least 500 USDT a",
-   "reason": "Requires the user to deposit and trade at least 500 USDT of their own money, and the reward is a share distribution with unclear eligibility",
-   "project": "",
-   "tier": "cash",
-   "amount": "$500.00",
-   "post": {
-    "id": "x_2137220681003942252",
-    "title": "Backpack: new users get 20 GoPro (GPRO) shares after registering, net deposit of at least 500 USDT a",
-    "body": "Backpack: new users get 20 GoPro (GPRO) shares after registering, net deposit of at least 500 USDT and trading volume of at least 500 USDT\nWho can join: unknown\nCost / requirement: deposit and trade at least 500 USDT\nDeadline: Dec 25 20:00 to Jan 8 20:00, timezone unknown\n\n(summary of an X post, written by a research bot)",
-    "url": "https://x.com/fangxiaoguo/status/2137220681003942252",
-    "permalink": "https://x.com/fangxiaoguo/status/2137220681003942252",
-    "author": "fangxiaoguo",
-    "source": "x",
-    "lang": "en",
-    "links": []
-   },
-   "in_digest": true,
-   "rescued": false,
-   "hidden": false
-  },
   "x_2137601979035639954": {
    "date": "2026-12-28",
    "summary": "[Prize pool] KuCoin: new accounts with a 200 USDT futures trade volume can win 100 USDT; 200 winners, 25 Dec 2026 - 10 Jan 2027.",
@@ -10362,7 +10340,7 @@
  "ai_budget": {
   "month": "2026-12",
   "month_usd": 0.056022,
-  "day": "2026-12-30",
-  "day_usd": 0.032172
+  "day": "2026-12-31",
+  "day_usd": 0.0
  }
 }
