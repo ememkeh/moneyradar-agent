@@ -1,34 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2132497750558495116": {
-   "author": "ItsHiddenAlpha",
-   "source": "x",
-   "project": "kinidentity",
-   "summary": "Sign up free, get 2 $KYN welcome bonus; Google signup, claim if eligible.",
-   "date": "2026-12-14"
-  },
-  "x_2132529971675508935": {
-   "author": "SYED_AA1",
-   "source": "x",
-   "project": "kinidentity",
-   "summary": "Earn 2 KYN signup + 0.2 daily + 1 per ref + 0.4 per task; sign up, check in, complete tasks.",
-   "date": "2026-12-14"
-  },
-  "x_2132573059831959941": {
-   "author": "xbtnero",
-   "source": "x",
-   "project": "xcleardex",
-   "summary": "Sign up via referral link, receive 100 USDT trading bonus for forex/gold/index perps.",
-   "date": "2026-12-14"
-  },
-  "x_2132524083984363861": {
-   "author": "cryptowahab786",
-   "source": "x",
-   "project": "bko",
-   "summary": "Earn 40 BKO for simple tasks; sign up, complete tasks, withdraw (min 100 BKO).",
-   "date": "2026-12-14"
-  },
   "x_2132557627028808111": {
    "author": "HamzaQures66401",
    "source": "x",
@@ -2803,6 +2775,34 @@
    "project": "euphoria",
    "summary": "Euphoria referral rewards now live: claim USDm from Profile Rewards at 0.10 USDm; referrers get 40% of friends' net fees after a $25 threshold, up to 50 USDm per invite.",
    "date": "2026-12-31"
+  },
+  "x_2138549463383703601": {
+   "author": "GateTrenches",
+   "source": "x",
+   "project": "gate",
+   "summary": "[Gate new users] Trade 100 USDT cumulative volume in Solana tokens to get 10 USDT bonus; mystery box draws per 500 USDT traded. Ends Jan 3, 2027.",
+   "date": "2026-12-31"
+  },
+  "x_2138553246960570762": {
+   "author": "Elikrypt",
+   "source": "x",
+   "project": "xora",
+   "summary": "Deposit $25+ via referral link to get a $5 XRP welcome bonus; variable yields are not guaranteed.",
+   "date": "2026-12-31"
+  },
+  "x_2138552817275273393": {
+   "author": "redleaf2008",
+   "source": "x",
+   "project": "gate",
+   "summary": "Gate: contract loss rebates up to 250U in trial vouchers (not cash), live until Jan 14 4pm Beijing time.",
+   "date": "2026-12-31"
+  },
+  "x_2138560382327304629": {
+   "author": "btcoindown",
+   "source": "x",
+   "project": "binance",
+   "summary": "[Binance Wallet] Make 3 paid $4.44 VICE PACK pulls before Dec 29 to get a $4.44 voucher for a free PRACTICE PACK; claim by Jan 5.",
+   "date": "2026-12-31"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.386998
+  "2026-12": 3.391921
  },
  "stats": {
   "2026-11-26": {
@@ -3106,11 +3106,11 @@
    "tweets": 4424
   },
   "2026-12-31": {
-   "alerts": 14,
-   "scanned": 1198,
-   "runs": 8,
-   "ai": 0.015396,
-   "tweets": 1119
+   "alerts": 18,
+   "scanned": 1516,
+   "runs": 9,
+   "ai": 0.020319,
+   "tweets": 1398
   }
  },
  "history": [
@@ -3280,8 +3280,8 @@
    "checked": "2026-12-30"
   },
   "ether.fi": {
-   "created": null,
-   "checked": "2026-11-27"
+   "created": "2017-06-08",
+   "checked": "2026-12-31"
   },
   "blofin.com": {
    "created": "2019-08-02",
@@ -4229,6 +4229,10 @@
   },
   "hpp.io。": {
    "created": null,
+   "checked": "2026-12-31"
+  },
+  "xora.finance": {
+   "created": "2026-02-16",
    "checked": "2026-12-31"
   }
  },
@@ -6595,8 +6599,8 @@
   "btcoindown": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-24"
+   "alerts": 2,
+   "last": "2026-12-31"
   },
   "rhinobitcoin": {
    "up": 0,
@@ -6805,8 +6809,8 @@
   "gatetrenches": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-25"
+   "alerts": 2,
+   "last": "2026-12-31"
   },
   "nickfuryo_o": {
    "up": 0,
@@ -7013,6 +7017,18 @@
    "last": "2026-12-31"
   },
   "btclajiao": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-31"
+  },
+  "elikrypt": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-31"
+  },
+  "redleaf2008": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -9950,6 +9966,142 @@
    "in_digest": false,
    "rescued": false,
    "hidden": true
+  },
+  "x_2138538415997988932": {
+   "date": "2026-12-31",
+   "summary": "[Singo] Phase 3 tasks (app signup, X follow/repost, lotto and gashapon tickets) for 1 USDT cash plus SINGO tokens; deadline Jan 30, 2027.",
+   "reason": "Quest/task campaign on its own app with prize pool; the stated 1 USDT payout is per user but the post is a deadline-passed style task set wi",
+   "project": "singo",
+   "tier": "cash",
+   "amount": "$500.00",
+   "post": {
+    "id": "x_2138538415997988932",
+    "title": "🔥 Singo Phase 3 Campaign is LIVE! Total $500 USDT Cash Prize Pool — First Come, First Served\n\n⏰ Dead",
+    "body": "🔥 Singo Phase 3 Campaign is LIVE! Total $500 USDT Cash Prize Pool — First Come, First Served\n\n⏰ Deadline: Jan 30, 2027, 23:59 (UTC)\n⚠️ Rules: Limit 1 entry per person\n\n🎁 New Users:\n1. Visit http://singo.fans to download the App & register\n2. Verify your wallet address in \"Me - Profile\" (get 10 SINGO) & bind your X account\n3. Like & Repost this post\n4. Buy 1 ticket for BTC Lucky Lotto\n5. Complete 1 match in the Match-3 Challenge\n6. Buy 1 entry for Lucky Gashapon\n\n👑 Existing Users:\n1. Like & Repost this post\n2. Buy 1 ticket for BTC Lucky Lotto\n3. Complete 1 match in the Match-3 Challenge\n4. Buy 1 entry for Lucky Gashapon\n\n📩 Rewards & Distribution:\nAfter completing the tasks, in addition to SINGO token rewards and a chance to win prizes, you will receive 1 USDT in cash (sent directly to your bound Polygon address).\n\nImportant Notes:\n- Progress from previous phases has been reset. You must complete all tasks again for Phase 3.\n- No need to DM or notify us after finishing. We can't reply to every message, and rewards will be sent out based on your task completion timestamp (first come, first served).\n- Please double-check your tasks after completing them. Disqualified accounts will be skipped directly without notice.\n\n🔎 X Account Requirements:\n1. Account created before Nov 1, 2026\n2. Account is not suspended\n3. Account is not locked/private\n4. At least 20 posts published before Dec 31, 2026",
+    "url": "https://x.com/singo_io/status/2138538415997988932",
+    "permalink": "https://x.com/singo_io/status/2138538415997988932",
+    "author": "singo_io",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://singo.fans"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138544838748545105": {
+   "date": "2026-12-31",
+   "summary": "币安-新年盛典   12.31\n点亮2027，瓜分300万U\n\n1：完成任务，即可获得对应数量的字母曲奇奖励。\n2：集齐全部字母曲奇，点亮 NEW YEAR，即可合成终极曲奇「2027」。\n3：每块曲",
+   "reason": "Binance 'New Year' campaign is a prize pool split by points from trading tasks; reward is not a fixed per-user amount.",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$3,000,000.00",
+   "post": {
+    "id": "x_2138544838748545105",
+    "title": "币安-新年盛典   12.31\n点亮2027，瓜分300万U\n\n1：完成任务，即可获得对应数量的字母曲奇奖励。\n2：集齐全部字母曲奇，点亮 NEW YEAR，即可合成终极曲奇「2027」。\n3：每块曲",
+    "body": "币安-新年盛典   12.31\n点亮2027，瓜分300万U\n\n1：完成任务，即可获得对应数量的字母曲奇奖励。\n2：集齐全部字母曲奇，点亮 NEW YEAR，即可合成终极曲奇「2027」。\n3：每块曲奇都是积分，每块字母曲奇 = 1 积分，每块终极曲奇「2027」= 8 积分。\n\n不用集齐也能平分，积分越高，可瓜分的奖励越多。\n合成终极曲奇时将消耗所需的字母曲奇；\n但在合成过程中使用的每一张字母曲奇仍会计入您的积分。\n\n都是一些交易任务\n8小时一轮\n1：现货或闪兑交易100U --- 买卖都算\n2：bStocks交易200U\n3：指定现货交易100U---只算买入\n4：美股交易200U\n5：合约交易2000U\n\n主要就刷现货的\n指定现货就LINEA速刷\n有损耗是正常的\n刷交易不是做交易",
+    "url": "https://x.com/happyhaha0302/status/2138544838748545105",
+    "permalink": "https://x.com/happyhaha0302/status/2138544838748545105",
+    "author": "happyhaha0302",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138541007570419762": {
+   "date": "2026-12-31",
+   "summary": "年底最后一天，把最近大家容易漏掉的 20 条 Web3 空投、福利和截止日重新理了一遍。按紧急程度分好了类，手里有号的赶紧对照查一下，别等过期了才拍大腿。\n\n一、今天明天就截止，先看这几个\n\n@ent",
+   "reason": "Roundup of many campaigns; recap-style rather than a single verifiable live opportunity, and several items are quest-platform or unclear.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$1,000.00",
+   "post": {
+    "id": "x_2138541007570419762",
+    "title": "年底最后一天，把最近大家容易漏掉的 20 条 Web3 空投、福利和截止日重新理了一遍。按紧急程度分好了类，手里有号的赶紧对照查一下，别等过期了才拍大腿。\n\n一、今天明天就截止，先看这几个\n\n@ent",
+    "body": "年底最后一天，把最近大家容易漏掉的 20 条 Web3 空投、福利和截止日重新理了一遍。按紧急程度分好了类，手里有号的赶紧对照查一下，别等过期了才拍大腿。\n\n一、今天明天就截止，先看这几个\n\n@entropyIO 创作者计划第 3 周今天（12月31日）截止，发推聊新上线标的（含 $LMT、$BA）并提交到 Discord。\n@D3inc 的 Holiday Run 也是今天结束，每天签到给 250 分，12 天全勤多拿 1000 分。另外 1 月 1 日前新存 SOL Vault 有 5 倍积分，其他池子 2 倍。\n@variational_io 敲定 1 月 20 日 TGE，32% 分给空投且全解锁，Hyperliquid 盘前估值大概 8.88 亿美元（折合约 25 美元一分）。重点：1 月 7 日前一定要去 Omni 完成登记。另外它正在把 Omni 迁到 Arc，新测试网号现在都建在 Arc 上；@circle 也刚承诺给双方合作投 3 亿美元（含 1 亿美元 B 轮）。\n\n二、能领钱和查解锁的，别忘领\n\n@Galxe 的 Smart Balance 已经开放领取，以前从 Smart Savings 迁过来的资金也在里面，每个钱包要单独去点。\n@alignedlayer 之前分到超过 10,000 枚 $ALIGN 的，记得去查一下自己的解锁进度。\n@bulktrade 的 BULKmas 结束了，12 月 5 日到 25 日交易量超 10 万美元的，马上开放空投领取。\n\n三、零撸和低门槛，顺手就能做\n\n@fermah_xyz 在 Base 链的 UltraMint 开了 Season 0，3 月 1 日快照。不用入金也不用连钱包，邮箱注册加社交任务就能攒 FP 积分。\n@MetaMask 手机端 App 已经开放 MetaMask Social 用户名抢注，想占好名字的赶紧去。\n@RocX_official 官方 Discord 上线了，里面有游戏、任务、活动和专属身份组。\n@vangrid_io 拿了 HashKey、Animoca Brands 等 900 万美元融资，现在可以在 Discord 刷 Vanwarden、Vanchamp、Active Agent 身份组。\n@Bybit_Official 在招社区管理员和创作者大使，账号满 6 个月、粉丝 400 以上就能报，有月度报酬。\n\n四、手里有资金或交易量的可以看看\n\n@superformxyz 存 50 美元放满 30 天，送 5 到 500 美元不等的代币化股票。\n@OseroHQ 拿 sUSDS 就能自动攒 Drops 积分，100 美元起算，不用折腾。\n@QFEX 开了大户 VIP 计划，前 100 名过审用户 3 月 31 日前挂单 0 手续费；拉新用户在 14 天内吃单满 10 万美元，每拉一个给 1000 美元。\n\n五、另外几条值得顺眼盯一下的动态\n\n@jup_dao 以 83% 赞成票把 ASR 奖励延续到了 2027 年，1 亿枚 JUP 按季度发。\n@liquidtrading 上了 Stripe、Anduril、OpenAI、Ramp、Kalshi 和 Polymarket 的 Pre-IPO 交易，接下来还要上 Kraken。\n@jumperapp 因为正在完成和 http://LI.FI 的拆分，代币 TGE 推迟到了 2027 年一季度。\n@metricxyz 上了 Base 链，有个和 Galaxy Digital 相关的地址放了超 500 万美元，差不多占了总锁仓的 16%。\n\n建议先收藏，趁跨年前把今天截止和要登记的先清掉。",
+    "url": "https://x.com/caocaorich/status/2138541007570419762",
+    "permalink": "https://x.com/caocaorich/status/2138541007570419762",
+    "author": "caocaorich",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://LI.FI"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138532752215486694": {
+   "date": "2026-12-31",
+   "summary": "👁️ 币安新年盛典攻略丨实测一鱼两吃，0.16u 拿 2 块曲奇 🍪\n\n币安这次 300 万 USDC 的新年活动，我也花了点时间研究，实测了几个交易对的磨损，并重新测算了不同任务组合的预期收益。\n\n",
+   "reason": "Personal farming guide for Binance New Year campaign; prize-pool style with points split, and KOL commentary rather than official rules.",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$200.00",
+   "post": {
+    "id": "x_2138532752215486694",
+    "title": "👁️ 币安新年盛典攻略丨实测一鱼两吃，0.16u 拿 2 块曲奇 🍪\n\n币安这次 300 万 USDC 的新年活动，我也花了点时间研究，实测了几个交易对的磨损，并重新测算了不同任务组合的预期收益。\n\n",
+    "body": "👁️ 币安新年盛典攻略丨实测一鱼两吃，0.16u 拿 2 块曲奇 🍪\n\n币安这次 300 万 USDC 的新年活动，我也花了点时间研究，实测了几个交易对的磨损，并重新测算了不同任务组合的预期收益。\n\n特别感谢流萤老师 @lyteacher2 分享的 bStocks 一鱼两吃玩法，实测一次买卖就能同时完成两个任务！\n\n也感谢逸星老师 @yixing_web3 分享的积分及收益测算思路。\n\n———————————————\n\n一、活动入口及规则 📊\n\n活动路径：币安 APP → 首页下滑 → 公告 → 新年盛典（也可直接搜索「新年盛典」）\n\n活动截止至 2027/1/27 07:59（UTC+8）\n\n▪️ 每块字母曲奇计 1 分，重复也算\n▪️ 集齐 NEW YEAR 七款曲奇，合成「2027」额外获得 8 分\n▪️ 一套共计 15 分，可重复合成\n▪️ 按个人积分占全网有效积分的比例瓜分 300 万 USDC\n\n即使没有集齐一套，也可以参与瓜分！\n\n记得先查看年度账单，免费领取 1 块曲奇。\n\n想要更多曲奇就要做各类任务。\n\n———————————————\n\n二、低磨损实操教程 📝\n\n重点来了，bStocks 可以一鱼两吃！\n\n1️⃣ 现货账户准备 101u + 小量 BNB，开启手续费抵扣（交易界面 → 右上角三点 → 手续费 → 打开 BNB 手续费抵扣）。\n\n2️⃣ 进入币安现货，搜索 NVDAB/USDT（英伟达股票代币）。\n\n3️⃣ 市价买入约 101u，再市价卖出。\n\n我实测一次买卖，可以同时完成两个任务。\n\n✅ 普通现货交易 100u\n✅ bStocks 交易 200u\n\n手续费约 0.15u，交易磨损极低，暂按 0.01u 计算，合计约 0.16u，平均每块曲奇仅需 0.08u。\n\n每 8 小时刷新一次，我自己打算每天做两轮，拿 4 块曲奇，成本约 0.32u。\n\n活动页面的「任务列表」可能存在延迟，进度可以去「任务历史」查看，避免重复交易。\n\n⚠️ 关于零手续费，这里有个容易误解的地方。\n\n最近可能临近假期，币安客服一直没接通，感谢 Kim 哥 @moonkimbinance 帮我去了解了一下。\n\n零手续费是按照每笔订单判断的。\n\n以 bStocks 为例，目前挂单免手续费，吃单正常收费。\n\n▪️ 挂单成交，零手续费，不计入\n▪️ 吃单成交，正常收取手续费，可计入\n\n所以这次我选择市价吃单。\n\n而且活动细则有写：即使活动页面显示获得积分，通过零手续费交易虚增交易量，最终奖励仍可能被取消。\n\n———————————————\n\n三、指定现货任务值得做吗？🤔\n\n我也实测了几个指定交易对，均按市价买卖各约 101u 计算，以下成本均包含约 0.15u 手续费。\n\n▪️ LINEA 约 0.25u\n▪️ PLUME 约 0.27u\n▪️ GRAM 约 0.30u\n\nLINEA 磨损相对较低，但价格波动稍大，需要快速买卖。\n\nPLUME 和 GRAM 价格相对稳定，限价同价买卖有机会将交易磨损降至接近 0，但手续费仍需支付，也有挂单无法成交的风险。\n\n至于闪兑、币安美股、合约及 TradFi，综合考虑手续费、交易磨损及价格波动风险，个人觉得性价比不高，暂不考虑。\n\n———————————————\n\n四、预计能赚多少？💰\n\n按活动 28 天，每天 2 轮、累计完成 56 轮计算，仅做 bStocks，可获得 112 块曲奇，总成本约 8.96u。\n\n根据官方掉落概率测算，预计新增约 192 积分。\n\n扣除成本后的预期收益如下。\n\n▪️ 全网 1,000 万积分，赚 48.53u\n▪️ 全网 1,500 万积分，赚 29.37u\n▪️ 全网 2,000 万积分，赚 19.79u\n▪️ 全网 3,000 万积分，赚 10.20u\n▪️ 全网 5,000 万积分，赚 2.54u\n\n那么，值得额外做指定现货任务吗？\n\n以每轮成本 0.25u 的 LINEA 为例，56 轮额外投入 14u。\n\n▪️ 全网 1,000 万积分，多赚 16.82u\n▪️ 全网 2,000 万积分，多赚 1.41u\n▪️ 全网 3,000 万积分，反而少赚 3.73u\n\n分界点大约在全网 2,200 万积分。\n\n超过这个数，按目前的实测成本和掉落概率估算，额外做 LINEA 的预期收益就转负了。\n\n所以我个人暂时只做 bStocks，后续根据全网积分增长情况再决定是否增加其他任务。\n\n以上均为情景测算，实际收益还要看最终全网积分、个人曲奇掉落情况及交易磨损。\n\n———————————————\n\n最后，记得在活动结束前领取曲奇，集齐后及时合成「2027」🍪\n\n这可能是我 2026 年最后一篇撸毛攻略了，刚好和大家一起点亮「2027」。\n\n感谢大家这一年的陪伴，提前祝大家新年快乐！\n\n新的一年，磨损少一点，大毛多一点 🧧",
+    "url": "https://x.com/0xduyan/status/2138532752215486694",
+    "permalink": "https://x.com/0xduyan/status/2138532752215486694",
+    "author": "0xduyan",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138561142213468477": {
+   "date": "2026-12-31",
+   "summary": "New Year gift from @binance & @BNBCHAIN !\n\n$50,000 worth of Gacha vouchers for the community!\n\nCompl",
+   "reason": "Gacha voucher giveaway is a free pack claim tied to prior spending; the claim is a Binance in-app NFT/pack reward with no withdrawable cash.",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$50,000.00",
+   "post": {
+    "id": "x_2138561142213468477",
+    "title": "New Year gift from @binance & @BNBCHAIN !\n\n$50,000 worth of Gacha vouchers for the community!\n\nCompl",
+    "body": "New Year gift from @binance & @BNBCHAIN !\n\n$50,000 worth of Gacha vouchers for the community!\n\nCompleted 3+ draws on the $4.44 VICE PACK before Dec 29, 02:00 UTC?\n\nYou're eligible for a $4.44 FREE voucher to open another PRACTICE PACK!\n\n📅 Claim: Dec 31 – Jan 5\n⏳ Expiry: Jan 20, 2027\n\nHow to claim:\nBinance App → Wallet → Markets → Gacha → PRACTICE PACK.\n\nHappy New Year, collectors! 🧡",
+    "url": "https://x.com/heymhk/status/2138561142213468477",
+    "permalink": "https://x.com/heymhk/status/2138561142213468477",
+    "author": "heymhk",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138559745934143855": {
+   "date": "2026-12-31",
+   "summary": "🚨 FREE PACK ALERT!\n\n@BinanceWallet x @BNBCHAIN are giving away $50,000 worth of Gacha vouchers!\n\nOpe",
+   "reason": "Same Binance Gacha pack voucher promo as post 9; reward is a pack, not withdrawable cash.",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$50,000.00",
+   "post": {
+    "id": "x_2138559745934143855",
+    "title": "🚨 FREE PACK ALERT!\n\n@BinanceWallet x @BNBCHAIN are giving away $50,000 worth of Gacha vouchers!\n\nOpe",
+    "body": "🚨 FREE PACK ALERT!\n\n@BinanceWallet x @BNBCHAIN are giving away $50,000 worth of Gacha vouchers!\n\nOpened the $4.44 VICE PACK at least 3 times before December 29?\n\nYou're eligible to claim a FREE $4.44 PRACTICE PACK voucher on @renaissxyz.\n\nHow to claim:\n\n1. Open the Binance App.\n2. Go to Wallet ~ Markets ~ Gacha.\n3. Open PRACTICE PACK.\n4. Claim your $4.44 voucher.\n5. Open your next PRACTICE PACK for FREE!\n\n⏳ Deadline: January 5.\n\nDon't miss out on your FREE reward!",
+    "url": "https://x.com/META_STARx/status/2138559745934143855",
+    "permalink": "https://x.com/META_STARx/status/2138559745934143855",
+    "author": "META_STARx",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -11085,6 +11237,11 @@
    "status": "unclear",
    "evidence": "couldn't read hpp.io's terms — check manually",
    "checked": "2026-12-31"
+  },
+  "xora.finance": {
+   "status": "unclear",
+   "evidence": "Jurisdictional availability remains to be confirmed (TBD); no Nigeria-specific listing or restriction found. (xora.finance)",
+   "checked": "2026-12-31"
   }
  },
  "force_catchup": false,
@@ -11296,14 +11453,14 @@
  "health": {
   "catchup_msg": 1798693215,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "24 of 34 answered in the last full scan",
-  "kw_fail_streak": 0
+  "accounts": "failing",
+  "keywords": "8 of 34 answered in the last full scan",
+  "kw_fail_streak": 1
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.071418,
+  "month_usd": 0.076341,
   "day": "2026-12-31",
-  "day_usd": 0.015396
+  "day_usd": 0.020319
  }
 }
