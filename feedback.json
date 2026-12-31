@@ -1,48 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2132666555121250611": {
-   "author": "CandaceJ47942",
-   "source": "x",
-   "project": "stargatehpploopscalebinance",
-   "summary": "STG→ZRO swap (1:0.08634, claim today); HPP Season 3 rewards claimable today; Loopscale 5,000 free points; Binance ~1.3U new user bonus.",
-   "date": "2026-12-15"
-  },
-  "x_2132646928387358979": {
-   "author": "wobupingyong",
-   "source": "x",
-   "project": "cashmere",
-   "summary": "Cashmere Labs: connect past wallet addresses, check CSM airdrop eligibility via upcoming checker; 3330M CSM (5% supply) distributed across four categories.",
-   "date": "2026-12-15"
-  },
-  "x_2132639274734661716": {
-   "author": "Predmrktpicks",
-   "source": "x",
-   "project": "polymarket",
-   "summary": "$25 trading bonus for new users who deposit $10 with code PMP.",
-   "date": "2026-12-15"
-  },
-  "x_2132655906278293521": {
-   "author": "AIAIISWANG",
-   "source": "x",
-   "project": "gaea",
-   "summary": "Download GAEA Beta app, connect EVM wallet, sign in daily and complete tasks for GAEA airdrop eligibility; zero cost.",
-   "date": "2026-12-15"
-  },
-  "x_2132693477544882510": {
-   "author": "CryptoLakhan",
-   "source": "x",
-   "project": "bitget",
-   "summary": "Deposit 200 USDT, hold 24 hours, withdraw to claim 12 USDT reward on Bitget Winter Bonanza.",
-   "date": "2026-12-15"
-  },
-  "x_2132632496424808600": {
-   "author": "defuliu332748",
-   "source": "x",
-   "project": "bitkuo",
-   "summary": "$BKO airdrop live, 30M $BKO pool, TGE Jan 1; claim via link.",
-   "date": "2026-12-15"
-  },
   "x_2132587570525782359": {
    "author": "OntologyAU",
    "source": "x",
@@ -2803,6 +2761,48 @@
    "project": "bullshot",
    "summary": "Bullshot: complete 2 daily quests to unlock a free wheel spin, winning $0.10–$5 cash plus gems and energy.",
    "date": "2026-12-31"
+  },
+  "x_2138646029935505852": {
+   "author": "siponmahmud918",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance referral: invite a friend who verifies, deposits and trades $10; both unlock USDT Mystery Boxes worth $1-$25 until Jan 30, 2027.",
+   "date": "2026-12-31"
+  },
+  "x_2138638328824266846": {
+   "author": "Jiji715bnb",
+   "source": "x",
+   "project": "binancewallet",
+   "summary": "Binance Wallet: 3+ spins on the $4.44 VICE pack before Dec 29 unlocks a $4.44 voucher for a free Practice Pack; claim by Jan 5, 2027.",
+   "date": "2026-12-31"
+  },
+  "x_2138624153431269622": {
+   "author": "devakin01",
+   "source": "x",
+   "project": "sodex",
+   "summary": "SoDEX iOS beta on TestFlight: $500 trading volume or verified bug reports earn Blind Boxes; first 10,000 testers.",
+   "date": "2026-12-31"
+  },
+  "x_2138626747344065023": {
+   "author": "0xCheeta",
+   "source": "x",
+   "project": "popdex",
+   "summary": "PopDEX Trading Cup: trade perps on PopDEX (no signup or deposit needed) to compete for up to 124,000 USDT prize pools until Jan 11, 2027.",
+   "date": "2026-12-31"
+  },
+  "x_2138579921513652237": {
+   "author": "JoyHasan88",
+   "source": "x",
+   "project": "uxuy",
+   "summary": "UXUY app: register via referral link, buy $1 of $OFT, trade to earn points; 1,500 points = $10 cash, ends Jan 4 2027.",
+   "date": "2026-12-31"
+  },
+  "x_2138621554275606928": {
+   "author": "cryptodaddy75",
+   "source": "x",
+   "project": "weex",
+   "summary": "WEEX New Year: 100 USDT signup airdrop, 50 USDT on 100 USDT deposit, up to 4,000 USDT in trading milestones; ends Jan 6.",
+   "date": "2026-12-31"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.400623
+  "2026-12": 3.405204
  },
  "stats": {
   "2026-11-26": {
@@ -3106,11 +3106,11 @@
    "tweets": 4424
   },
   "2026-12-31": {
-   "alerts": 24,
-   "scanned": 2537,
-   "runs": 20,
-   "ai": 0.029021,
-   "tweets": 2333
+   "alerts": 30,
+   "scanned": 3221,
+   "runs": 21,
+   "ai": 0.033602,
+   "tweets": 2974
   }
  },
  "history": [
@@ -4249,6 +4249,14 @@
   },
   "ozbargain.com.au": {
    "created": null,
+   "checked": "2026-12-31"
+  },
+  "sodex.com": {
+   "created": "2000-10-28",
+   "checked": "2026-12-31"
+  },
+  "zendesk.com": {
+   "created": "2005-05-16",
    "checked": "2026-12-31"
   }
  },
@@ -5535,8 +5543,8 @@
   "cryptodaddy75": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-15"
+   "alerts": 2,
+   "last": "2026-12-31"
   },
   "yxl44": {
    "up": 0,
@@ -7057,6 +7065,36 @@
    "last": "2026-12-31"
   },
   "jinxingbtc": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-31"
+  },
+  "siponmahmud918": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-31"
+  },
+  "jiji715bnb": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-31"
+  },
+  "devakin01": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-31"
+  },
+  "0xcheeta": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2026-12-31"
+  },
+  "joyhasan88": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -10472,6 +10510,244 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2138621147579036128": {
+   "date": "2026-12-31",
+   "summary": "$DGH is doing something special on Robinhood chain.\n\nA new social media network for health and fitne",
+   "reason": "Social app reward of tokens per signup/post, but it is a token-denominated bonus with no clear current liveness or verifiable value; close t",
+   "project": "dgh",
+   "tier": "cash",
+   "amount": "$10,000.00",
+   "post": {
+    "id": "x_2138621147579036128",
+    "title": "$DGH is doing something special on Robinhood chain.\n\nA new social media network for health and fitne",
+    "body": "$DGH is doing something special on Robinhood chain.\n\nA new social media network for health and fitness.\n\nJoin and get 10,000 $DGH as a sign up bonus plus 5,000 $DGH per social media post.\n\n#Airdrop #airdrops #rhchain\n\nhttps://pulse.digihealthhub.com/socials/post/7720be6f-a6f4-419e-95ca-f201c2e19ed1\n\n$cashcat $wallet $stonkbroker",
+    "url": "https://x.com/Blocktrilly/status/2138621147579036128",
+    "permalink": "https://x.com/Blocktrilly/status/2138621147579036128",
+    "author": "Blocktrilly",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://pulse.digihealthhub.com/socials/post/7720be6f-a6f4-419e-95ca-f201c2e19ed1"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138561405590638980": {
+   "date": "2026-12-31",
+   "summary": "GM on the last day of 2026!\n\nFashionably late might work tonight, but it could cost you a spot on my",
+   "reason": "Futures trading referral with a deposit bonus that requires a 3-day hold and $50K+ volume; trading-volume conditions make it a conditional b",
+   "project": "blofin",
+   "tier": "cash",
+   "amount": "$50,000.00",
+   "post": {
+    "id": "x_2138561405590638980",
+    "title": "GM on the last day of 2026!\n\nFashionably late might work tonight, but it could cost you a spot on my",
+    "body": "GM on the last day of 2026!\n\nFashionably late might work tonight, but it could cost you a spot on my BloFin guest list. \n\nOnly the first 100 eligible new users qualify.\n\nYour invitation 👇\nhttp://partner.blofin.com/d/JimmySmalls\n\n🎟️ $600 BTC exposure (2 × 15 USDT at 20x)\n💰 20% first deposit Futures Bonus up to 500 USDT\n\nDoors close January 4th.\n\nDeposit bonus requires a 3-day hold and $50K+ qualifying Futures taker volume.",
+    "url": "https://x.com/MrPraetorian/status/2138561405590638980",
+    "permalink": "https://x.com/MrPraetorian/status/2138561405590638980",
+    "author": "MrPraetorian",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://partner.blofin.com/d/JimmySmalls"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138560805872214220": {
+   "date": "2026-12-31",
+   "summary": "🎊 STAR JOURNEY 2027 – PROSPEROUS SPRING! 🧧\n\n⭐ 5%–15% First Deposit Bonus\n🏆 Up to 1,500 USDT Quarterl",
+   "reason": "Forex broker deposit bonus and referral reward; gambling-adjacent trading promo with quarterly rewards that are not clearly cash, and it is ",
+   "project": "starwavefx",
+   "tier": "cash",
+   "amount": "$1,500.00",
+   "post": {
+    "id": "x_2138560805872214220",
+    "title": "🎊 STAR JOURNEY 2027 – PROSPEROUS SPRING! 🧧\n\n⭐ 5%–15% First Deposit Bonus\n🏆 Up to 1,500 USDT Quarterl",
+    "body": "🎊 STAR JOURNEY 2027 – PROSPEROUS SPRING! 🧧\n\n⭐ 5%–15% First Deposit Bonus\n🏆 Up to 1,500 USDT Quarterly Rewards\n🤝 50 USDT per Successful Referral\n\n✨ Start 2027 with StarWaveFX!\n\n🇬🇧 English: https://drive.google.com/file/d/1C5T4Ftmh2j1wBM-wM3YJB--USlU0zOX6/view?usp=drive_link\n\n🇻🇳 Vietnamese: https://drive.google.com/file/d/1wBatsX7mXd94kO1IBEabPJX30wlItN6q/view?usp=drive_link\n\n#StarWaveFX #forex",
+    "url": "https://x.com/starwavefx_X/status/2138560805872214220",
+    "permalink": "https://x.com/starwavefx_X/status/2138560805872214220",
+    "author": "starwavefx_X",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://drive.google.com/file/d/1C5T4Ftmh2j1wBM-wM3YJB--USlU0zOX6/view?usp=drive_link",
+     "https://drive.google.com/file/d/1wBatsX7mXd94kO1IBEabPJX30wlItN6q/view?usp=drive_link"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138622657566495204": {
+   "date": "2026-12-31",
+   "summary": "Another free testnet worth exploring before 2026 ends. 👀\n\nReal Finance Season 0 is running with a po",
+   "reason": "Testnet quest with an uncertain airdrop and a giveaway-style prize pool; the owner dislikes testnet and points farming with no guaranteed pa",
+   "project": "real",
+   "tier": "airdrop",
+   "amount": "$200,000.00",
+   "post": {
+    "id": "x_2138622657566495204",
+    "title": "Another free testnet worth exploring before 2026 ends. 👀\n\nReal Finance Season 0 is running with a po",
+    "body": "Another free testnet worth exploring before 2026 ends. 👀\n\nReal Finance Season 0 is running with a potential reward pool of up to $200,000.\n\nThey're also hosting a separate 500 USDC New Year giveaway.\n\n• Investment → $0\n• Giveaway → 5 winners × 100 USDC\n• Approved entry → 500 Points\n• Giveaway deadline → January 30, 2027\n\nHow to participate:\n\n1. Visit https://testnet.quests.real.finance/?ref=ntiuY6Db\n2. Connect a separate EVM wallet\n3. Verify your email\n4. Connect X, Telegram and Discord\n5. Claim testnet ASSET\n6. Mint your Genesis Passport\n7. Complete the social quests\n8. Enter the New Year giveaway\n9. Continue daily check-ins and weekly quests\n\nNo real deposit or token purchase required.\n\nThe USDC giveaway is confirmed, while Season 0 points don't guarantee a future airdrop.\n\nAdding this one to my 2027 farming list",
+    "url": "https://x.com/PoorWhale0x/status/2138622657566495204",
+    "permalink": "https://x.com/PoorWhale0x/status/2138622657566495204",
+    "author": "PoorWhale0x",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://testnet.quests.real.finance/?ref=ntiuY6Db"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138555961254318513": {
+   "date": "2026-12-31",
+   "summary": "OMG $AGE Listing Soon on BingX  Finally  $AGE Token Listing on CEX. \n  🔗https://bingx.com/vi/referra",
+   "reason": "Pre-listing hype with a referral link for a token airdrop; no stated amount and steps are only sign up, which resembles an airdrop claim but",
+   "project": "age",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138555961254318513",
+    "title": "OMG $AGE Listing Soon on BingX  Finally  $AGE Token Listing on CEX. \n  🔗https://bingx.com/vi/referra",
+    "body": "OMG $AGE Listing Soon on BingX  Finally  $AGE Token Listing on CEX. \n  🔗https://bingx.com/vi/referral-program/TZJTOQ » Open the link » Sign up with email and verify » Done  📷 you will not be able to do it anymore. To sell my token, you must open an account on BingX exchange.  #AGE #MyAge #Airdrop",
+    "url": "https://x.com/tuongThien14628/status/2138555961254318513",
+    "permalink": "https://x.com/tuongThien14628/status/2138555961254318513",
+    "author": "tuongThien14628",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://bingx.com/vi/referral-program/TZJTOQ"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138539081302712406": {
+   "date": "2026-12-31",
+   "summary": "Start earning with the DeNet Watcher Node 📱\n\nTurn your phone into a Watcher Node, earn $WN by valida",
+   "reason": "Points/token earning via a phone node with a welcome bonus of unspecified value and no instant conversion; resembles the speculative farming",
+   "project": "denet",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138539081302712406",
+    "title": "Start earning with the DeNet Watcher Node 📱\n\nTurn your phone into a Watcher Node, earn $WN by valida",
+    "body": "Start earning with the DeNet Watcher Node 📱\n\nTurn your phone into a Watcher Node, earn $WN by validating data on a decentralised network, and take part in the DeNet Airdrop.\n\n🎁 Sign up via this link to claim your welcome bonus:\nhttps://links.denet.app/mobile?app=watcher-node&referrer=0x7dcef0fefebb9230ca541b3ab0e1e1671b424d2d\n\n#WathcersEveryWhere @DeNetPro",
+    "url": "https://x.com/bihtihbee/status/2138539081302712406",
+    "permalink": "https://x.com/bihtihbee/status/2138539081302712406",
+    "author": "bihtihbee",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://links.denet.app/mobile?app=watcher-node&referrer=0x7dcef0fefebb9230ca541b3ab0e1e1671b424d2d"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138624222327177513": {
+   "date": "2026-12-31",
+   "summary": "Twenty minutes before midnight, the group chat needs 60 USDT sent, quick. I have the 60 USDT. I have",
+   "reason": "Promotional post for TokenPocket gas-fee subsidy; a tutorial/ad with no fixed per-user reward and the subsidy is limited and not guaranteed.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$60.00",
+   "post": {
+    "id": "x_2138624222327177513",
+    "title": "Twenty minutes before midnight, the group chat needs 60 USDT sent, quick. I have the 60 USDT. I have",
+    "body": "Twenty minutes before midnight, the group chat needs 60 USDT sent, quick. I have the 60 USDT. I have 0 TRX for the fee. Same chat, same panic, every year.\n\nI was that person. More than once.\n\nNow I just send it from @TokenPocket_TP and the fee comes out of the stablecoin. On TRON that's USDT or USDD, no TRX sitting in the wallet just in case. The transfer page has a Daily Subsidy too. Claim it before you send, check the deduction when you confirm, it can cover the whole fee. Daily pool, limited, first come first served. At 11:40 pm it might already be empty. Ask earlier in the day. I didn't.\n\nSolana does the same trick. Send screen, Network Fee, Payment Method, choose a supported stablecoin instead of SOL, read the amount, then sign. Supported tokens change, so your screen wins over screenshots. Even mine.\n\nSame on Ethereum, BNB Chain, Base, Polygon and Arbitrum. Some EVM networks ask for a smart account upgrade once, the first time. Do that before the countdown, trust me on the timing.\n\nSome of them cost nothing at all. On Ethereum, BNB Chain, Polygon and Base the eligible ones are marked Gas-Free, Free or 0, two a day, token depends on the chain. USDT and USDC on BNB Chain and Polygon, EURC on Ethereum, EURC and USDC on Base. No label on your screen, it isn't free.\n\nGuide with screenshots: https://www.tokenpocket.pro/en/blog/how-to-use-stablecoin-gas-payment-service\n\n#TokenPocket #StablecoinWallet",
+    "url": "https://x.com/yundoufu/status/2138624222327177513",
+    "permalink": "https://x.com/yundoufu/status/2138624222327177513",
+    "author": "yundoufu",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.tokenpocket.pro/en/blog/how-to-use-stablecoin-gas-payment-service"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138621876813336661": {
+   "date": "2026-12-31",
+   "summary": "Before using a new card, I want to know where the freeze button is.\n\nI also want to set a spending l",
+   "reason": "Promotional ad for a Binance Card cashback offer; the reward is a first-purchase cashback and the post is sponsored marketing rather than a ",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$5.00",
+   "post": {
+    "id": "x_2138621876813336661",
+    "title": "Before using a new card, I want to know where the freeze button is.\n\nI also want to set a spending l",
+    "body": "Before using a new card, I want to know where the freeze button is.\n\nI also want to set a spending limit and see a notification when a payment happens. Those are the details that make a card easier to manage after the first purchase.\n\nThe Binance Card dashboard includes those controls, along with tracking for authorisations, settlements and refunds. You can also choose which wallet and crypto fund your purchases.\n\nThere’s a first-transaction offer alongside those features: eligible new card users can receive 60% cashback, capped at 5 USDC, paid instantly to their Spot Wallet. Rewards are limited to the first 100,000 eligible users.\n\nAlready have a @binance account? Apply through the Binance Card page if needed, open the campaign page and tap Join Now, then make your first eligible card purchase. Opting in must come before the transaction.\n\nThe campaign ends 9 January 2027 at 5:00 AM Pakistan time. Read the official terms and confirm eligibility before taking part.\n\nThe reward is useful to understand. The controls are what I’d want to keep using afterwards.\n\nWhich card feature matters most to you: spending limits, an instant freeze option or payment notifications?\n\n#Ad #Binance #BinanceCard #CryptoCard #BinancePakistan",
+    "url": "https://x.com/Shahzadi_7979/status/2138621876813336661",
+    "permalink": "https://x.com/Shahzadi_7979/status/2138621876813336661",
+    "author": "Shahzadi_7979",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138651115000660384": {
+   "date": "2026-12-31",
+   "summary": "🚨 METEORA AIRDROP ALERT 📣\n\nThe $MET airdrop was one of Solana’s biggest in 2025. Now, @MeteoraAG is ",
+   "reason": "Requires staking 200 $MET and holding existing tokens; mainly protocol fee sharing and a waitlist, not a clear one-off reward a user can cla",
+   "project": "meteora",
+   "tier": "cash",
+   "amount": "$6,000,000.00",
+   "post": {
+    "id": "x_2138651115000660384",
+    "title": "🚨 METEORA AIRDROP ALERT 📣\n\nThe $MET airdrop was one of Solana’s biggest in 2025. Now, @MeteoraAG is ",
+    "body": "🚨 METEORA AIRDROP ALERT 📣\n\nThe $MET airdrop was one of Solana’s biggest in 2025. Now, @MeteoraAG is rewarding liquidity providers with ongoing $USDC incentives. 💸\n\n➜ Provide liquidity to earn trading fees.\n➜ Stake at least 200 $MET and earn $10 in eligible pool fees per cycle to share 10% of DLMM protocol fees.\n➜ Earn 8% of eligible protocol fees from users you refer, while they earn 2%.\n\n🆕 The DLMM Pro waitlist is open for early access.\n\n⏳ Final call for Season 2 Expert Contributors! Link your wallet by December 31 (UTC) to receive your share of the 6M $MET allocation 🪂\n\nEverything you need to know 👉 https://airdropalert.com/airdrops/meteora/\n\n#Airdrops #AirdropAlert #Solana #DeFi",
+    "url": "https://x.com/Airdropalertcom/status/2138651115000660384",
+    "permalink": "https://x.com/Airdropalertcom/status/2138651115000660384",
+    "author": "Airdropalertcom",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://airdropalert.com/airdrops/meteora/",
+     "https://x.com/MeteoraAG/status/2107384023320572171/video/1"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138629529388405100": {
+   "date": "2026-12-31",
+   "summary": "🚨 MyAge Airdrop – Official Listing & TGE Update Confirmed on BingX! 🔥\n\nGuys, $AGE is officially conf",
+   "reason": "Hype post about an upcoming token listing with holder brag and no concrete claim steps or stated per-user reward; the snapshot timing is vag",
+   "project": "myage",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138629529388405100",
+    "title": "🚨 MyAge Airdrop – Official Listing & TGE Update Confirmed on BingX! 🔥\n\nGuys, $AGE is officially conf",
+    "body": "🚨 MyAge Airdrop – Official Listing & TGE Update Confirmed on BingX! 🔥\n\nGuys, $AGE is officially confirmed for BingX Spot Listing! 🚀\n\n📌 Deposit: Dec 31\n📌 TGE / Trading: Jan 7\n📌 Withdrawals: Jan 8\n🎁 Airdrop claims expected before Jan 7.\n\nThe final airdrop allocation snapshot is expected around Jan 3, so stay ready!\n\n💰 Current estimated token price: $0.0015 (based on current fees).\n\nI’m holding 350K+ $AGE tokens. 👀\n\nHow many $AGE tokens do you guys have? 🔥",
+    "url": "https://x.com/CryptoLakhan/status/2138629529388405100",
+    "permalink": "https://x.com/CryptoLakhan/status/2138629529388405100",
+    "author": "CryptoLakhan",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -11325,8 +11601,8 @@
   },
   "popdex.xyz": {
    "status": "unclear",
-   "evidence": "Excerpts contain only marketing copy about trading features and rewards; no geographic availability or restrictions mentioned. (popdex.xyz)",
-   "checked": "2026-12-23"
+   "evidence": "couldn't read popdex.xyz's terms — check manually",
+   "checked": "2026-12-31"
   },
   "orangex.com": {
    "status": "unclear",
@@ -11622,6 +11898,11 @@
    "status": "unclear",
    "evidence": "couldn't read gatesee.com's terms — check manually",
    "checked": "2026-12-31"
+  },
+  "sodex.com": {
+   "status": "unclear",
+   "evidence": "couldn't read sodex.com's terms — check manually",
+   "checked": "2026-12-31"
   }
  },
  "force_catchup": false,
@@ -11833,14 +12114,14 @@
  "health": {
   "catchup_msg": 1798693215,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "12 of 34 answered in the last full scan",
-  "kw_fail_streak": 3
+  "accounts": "failing",
+  "keywords": "14 of 34 answered in the last full scan",
+  "kw_fail_streak": 4
  },
  "ai_budget": {
   "month": "2026-12",
-  "month_usd": 0.085043,
+  "month_usd": 0.089624,
   "day": "2026-12-31",
-  "day_usd": 0.029021
+  "day_usd": 0.033602
  }
 }
