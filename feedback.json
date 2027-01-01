@@ -2857,7 +2857,7 @@
  "spend": {
   "2026-11": 1.665632,
   "2026-12": 3.415581,
-  "2027-01": 0.027513
+  "2027-01": 0.029589
  },
  "stats": {
   "2026-11-26": {
@@ -3114,10 +3114,10 @@
   },
   "2027-01-01": {
    "alerts": 14,
-   "scanned": 3146,
-   "runs": 28,
-   "ai": 0.027513,
-   "tweets": 2821
+   "scanned": 3410,
+   "runs": 29,
+   "ai": 0.029589,
+   "tweets": 3044
   }
  },
  "history": [
@@ -12317,7 +12317,7 @@
      "https://pump.fun/u/earlyaccess"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   },
@@ -12339,7 +12339,7 @@
     "lang": null,
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   },
@@ -12363,7 +12363,7 @@
      "https://mykin.id/@damao"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   },
@@ -12387,7 +12387,7 @@
      "https://fablers.fun/?ref=ZR5UR43"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   },
@@ -12409,7 +12409,7 @@
     "lang": "zh",
     "links": []
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   },
@@ -12433,13 +12433,130 @@
      "https://rafa.ai/r/bw6k943j"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": false
+  },
+  "x_2139027513557107169": {
+   "date": "2027-01-01",
+   "summary": "🚀 Exploring the Conso Airdrop!\n\nJoin early, stay active, complete tasks, and explore new Web3 opport",
+   "reason": "Vague hype with no concrete reward or steps; only says 'complete tasks'.",
+   "project": "conso",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139027513557107169",
+    "title": "🚀 Exploring the Conso Airdrop!\n\nJoin early, stay active, complete tasks, and explore new Web3 opport",
+    "body": "🚀 Exploring the Conso Airdrop!\n\nJoin early, stay active, complete tasks, and explore new Web3 opportunities. 💜\n@conso_xyz \n#Conso #Airdrop #Web3 #Crypto",
+    "url": "https://x.com/tajamull1991/status/2139027513557107169",
+    "permalink": "https://x.com/tajamull1991/status/2139027513557107169",
+    "author": "tajamull1991",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": true,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139026102790299738": {
+   "date": "2027-01-01",
+   "summary": "🚀 Join the Dow Protocol Airdrop!\n\nComplete tasks, grow with the community, and explore the opportuni",
+   "reason": "Vague hype with no concrete reward amount or steps.",
+   "project": "dow",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139026102790299738",
+    "title": "🚀 Join the Dow Protocol Airdrop!\n\nComplete tasks, grow with the community, and explore the opportuni",
+    "body": "🚀 Join the Dow Protocol Airdrop!\n\nComplete tasks, grow with the community, and explore the opportunity to earn $DOW! 💎\n@DowProtocol \n#DowProtocol #Airdrop #Web3 #Crypto",
+    "url": "https://x.com/tajamull1991/status/2139026102790299738",
+    "permalink": "https://x.com/tajamull1991/status/2139026102790299738",
+    "author": "tajamull1991",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": true,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139053238917959959": {
+   "date": "2027-01-01",
+   "summary": "🚨 ORBINUM AIRDROP ALERT 📣\n\nPrivacy blockchain for confidential on-chain transactions 🔐\n\n🪂 Up to 20M ",
+   "reason": "Orbinum is a testnet quest airdrop with only points-style ORB Credits and an unspecified future allocation, which is speculative farming wit",
+   "project": "orbinum",
+   "tier": "cash",
+   "amount": "$20,000,000.00",
+   "post": {
+    "id": "x_2139053238917959959",
+    "title": "🚨 ORBINUM AIRDROP ALERT 📣\n\nPrivacy blockchain for confidential on-chain transactions 🔐\n\n🪂 Up to 20M ",
+    "body": "🚨 ORBINUM AIRDROP ALERT 📣\n\nPrivacy blockchain for confidential on-chain transactions 🔐\n\n🪂 Up to 20M $ORB (2% of total supply) allocated to Season 1.\n💸 Up to 1.5M $ORB in monthly rewards.\n\n➜ Complete free testnet quests.\n➜ Earn ORB Credits through social tasks, quizzes and weekly streaks.\n➜ Earn extra Credits for each verified referral.\n\nEverything you need to know 👇\nhttps://airdropalert.com/airdrops/orbinum-network-testnet/\n\n#Airdrops #AirdropAlert #Testnet @orbinumnetwork",
+    "url": "https://x.com/Airdropalertcom/status/2139053238917959959",
+    "permalink": "https://x.com/Airdropalertcom/status/2139053238917959959",
+    "author": "Airdropalertcom",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://airdropalert.com/airdrops/orbinum-network-testnet/"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139051623376900544": {
+   "date": "2027-01-01",
+   "summary": "Binance 2027 campaigns: $3M New Year rewards, $USD1 holding rewards, Simple Earn rewards, free USDC via Snowball Game, free BTC via Learn & Earn.",
+   "reason": "Not open to Nigeria: Participation open to EEA residents only, excluding Malta. Nigeria not listed as eligible jurisdiction. (airdropalert.c",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$5,000,000.00",
+   "post": {
+    "id": "x_2139051623376900544",
+    "title": "🚨 BINANCE AIRDROP ALERT 📣\n\n@Binance kicks off 2027 with millions in crypto rewards! 🎉\n\n🪂 Our updated",
+    "body": "🚨 BINANCE AIRDROP ALERT 📣\n\n@Binance kicks off 2027 with millions in crypto rewards! 🎉\n\n🪂 Our updated January guide features 12 campaigns, including:\n\n➜ $3M in New Year Festival rewards.\n➜ 5M $USD1 in stablecoin holding rewards.\n➜ $1M in midnight-3:native rewards through Simple Earn.\n➜ Free $USDC rewards through the Snowball Game.\n➜ Free $BTC rewards through Learn & Earn.\n\nDiscover which campaigns you qualify for & how to participate 👇\nhttps://airdropalert.com/airdrops/binance-campaigns/\n\n#Airdrops #AirdropAlert #Binance #BNB #Crypto",
+    "url": "https://x.com/Airdropalertcom/status/2139051623376900544",
+    "permalink": "https://x.com/Airdropalertcom/status/2139051623376900544",
+    "author": "Airdropalertcom",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://airdropalert.com/airdrops/binance-campaigns/"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false,
+   "hidden": true
+  },
+  "x_2139070649968554473": {
+   "date": "2027-01-01",
+   "summary": "🚨 REAL FINANCE AIRDROP ALERT 📣\n\n@RealFinOfficial is building a Layer 1 blockchain for real-world ass",
+   "reason": "Not open to Nigeria: Participation open to EEA residents only, excluding Malta. Nigeria not listed as eligible jurisdiction. (airdropalert.c",
+   "project": "real",
+   "tier": "airdrop",
+   "amount": "$29,000,000.00",
+   "post": {
+    "id": "x_2139070649968554473",
+    "title": "🚨 REAL FINANCE AIRDROP ALERT 📣\n\n@RealFinOfficial is building a Layer 1 blockchain for real-world ass",
+    "body": "🚨 REAL FINANCE AIRDROP ALERT 📣\n\n@RealFinOfficial is building a Layer 1 blockchain for real-world assets (RWAs), powered by @avax 🔺\n\nFinancial institutions can tokenize bonds, private credit and real estate with built-in asset verification, risk assessment and compliance.\n\n👤 Founded by @ivo_grigorov, @valdimitrv & @Hristo_Piyankov.\n\n💼 $29M in funding commitments from Nimbus Capital, Magnus Capital & Frekaz Group.\n\n🪂 Season 0 offers up to $200K in testnet rewards, split between tokenized gold ($100K) and $ASSET ($100K).\n\n➜ Mint your free Genesis Passport.\n➜ Complete daily, weekly & social quests to earn Points.\n➜ Earn 1,000 Points per qualified referral & unlock up to a 2× multiplier.\n\n🎁 Additional 500 $USDC giveaway until January 30.\n\n💡 Free to participate, no deposit required.\n\nEverything you need to know 👉\nhttps://airdropalert.com/airdrops/real-finance-testnet/\n\n#Airdrops #AirdropAlert #RWA #Avalanche",
+    "url": "https://x.com/Airdropalertcom/status/2139070649968554473",
+    "permalink": "https://x.com/Airdropalertcom/status/2139070649968554473",
+    "author": "Airdropalertcom",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://airdropalert.com/airdrops/real-finance-testnet/",
+     "https://x.com/RealFinOfficial/status/2086454870207234103/video/1"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false,
+   "hidden": true
   }
  },
  "rescue_queue": [],
- "digest_sent": "2026-12-31",
+ "digest_sent": "2027-01-01",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
@@ -13857,14 +13974,14 @@
  "health": {
   "catchup_msg": 1798779613,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "5 of 34 answered in the last full scan",
-  "kw_fail_streak": 1
+  "accounts": "failing",
+  "keywords": "6 of 34 answered in the last full scan",
+  "kw_fail_streak": 2
  },
  "ai_budget": {
   "month": "2027-01",
-  "month_usd": 0.027513,
+  "month_usd": 0.029589,
   "day": "2027-01-01",
-  "day_usd": 0.027513
+  "day_usd": 0.029589
  }
 }
