@@ -7159,30 +7159,6 @@
  "watched": [],
  "unwatched": [],
  "near_misses": {
-  "x_2137601979035639954": {
-   "date": "2026-12-28",
-   "summary": "[Prize pool] KuCoin: new accounts with a 200 USDT futures trade volume can win 100 USDT; 200 winners, 25 Dec 2026 - 10 Jan 2027.",
-   "reason": "Prize-pool style campaign (200 winners share 20,000 USDT) requires a futures trade with volume, so the reward is not a guaranteed per-user c",
-   "project": "kucoin",
-   "tier": "cash",
-   "amount": "$20,000.00",
-   "post": {
-    "id": "x_2137601979035639954",
-    "title": "🌇 NEW YEAR WITH KUKU: GOLDEN HOUR 2027 \nKuFam, look up! The sky is glowing, the sparklers are out, a",
-    "body": "🌇 NEW YEAR WITH KUKU: GOLDEN HOUR 2027 \nKuFam, look up! The sky is glowing, the sparklers are out, and Kuku has just flipped the magic hourglass. The golden hour before 2027 has begun, and the party is open to new friends! 🦊\n\nNew year, new account, new wins. Join Kuku and grab 100 USDT! \n\n💰 Prize pool: 20,000 USDT\n 🏆 200 winners, 100 USDT each\n\nHow to join:\n 1️⃣ Register a new KuCoin account\n 2️⃣ Complete your first Futures trade with at least 200 USDT in total trading volume on any Futures pair\n 3️⃣ Win 100 USDT instantly! \n\n📅 Campaign period: 25 Dec 2026 - 10 Jan 2027\nKuku is counting down, and the best seats are for those who arrive in the golden hour. Don't miss your moment to start 2027 with a win! \n\n👉 Join the party now:\nhttps://www.kucoin.com/campaigns/New_Year_With_KuKu?utm_source=New_Year_With_KuKu&utm_medium=Social&utm_campaign=New_Year_With_KuKu\n\nMore surprises, side events and magical stories are coming with Kuku, so stay tuned, KuFam! 💚\n\n#NewYearWithKuku #GoldenHour2027 #KuCoin",
-    "url": "https://x.com/kucoincom/status/2137601979035639954",
-    "permalink": "https://x.com/kucoincom/status/2137601979035639954",
-    "author": "kucoincom",
-    "source": "x",
-    "lang": null,
-    "links": [
-     "https://www.kucoin.com/campaigns/New_Year_With_KuKu?utm_source=New_Year_With_KuKu&utm_medium=Social&utm_campaign=New_Year_With_KuKu"
-    ]
-   },
-   "in_digest": true,
-   "rescued": false,
-   "hidden": false
-  },
   "x_2137866234926714998": {
    "date": "2026-12-29",
    "summary": "🎉 THE PARTY GATES ARE OPEN 🎉\n\nKuku unlocked the golden gates, and 20,000 USDT is waiting inside for ",
@@ -12572,9 +12548,9 @@
   "kw_fail_streak": 7
  },
  "ai_budget": {
-  "month": "2026-12",
-  "month_usd": 0.100001,
-  "day": "2026-12-31",
-  "day_usd": 0.043979
+  "month": "2027-01",
+  "month_usd": 0.0,
+  "day": "2027-01-01",
+  "day_usd": 0.0
  }
 }
