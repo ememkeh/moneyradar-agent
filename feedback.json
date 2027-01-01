@@ -1,20 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2132769225337180538": {
-   "author": "9e6hUeBpkwxYYaT",
-   "source": "x",
-   "project": "cashmerelabs",
-   "summary": "Cashmere Labs $CSM airdrop: 33.3M tokens, eligibility checker live this week, manual claim at TGE.",
-   "date": "2026-12-15"
-  },
-  "x_2132784229868089349": {
-   "author": "TheCardRadar",
-   "source": "x",
-   "project": "cardsoon",
-   "summary": "2500 Naira signup bonus to Cardsoon account; register with code CSCRX1.",
-   "date": "2026-12-15"
-  },
   "x_2132766873636700494": {
    "author": "FTIPS11",
    "source": "x",
@@ -2802,6 +2788,20 @@
    "project": "bitget",
    "summary": "Bitget old users may have received $5 of tokenized NVIDIA stock (rNVDA) free; check Assets for rNVDA balance.",
    "date": "2027-01-01"
+  },
+  "x_2138931626495422593": {
+   "author": "heymhk",
+   "source": "x",
+   "project": "noah",
+   "summary": "Noah AI Season 0 allocation: check eligibility at airdrop.trynoah.ai; 10% $NOAH claimable now, rest vests monthly over 12 months.",
+   "date": "2027-01-01"
+  },
+  "x_2138876467480297676": {
+   "author": "yangqisniper",
+   "source": "x",
+   "project": "backpack",
+   "summary": "Register via referral link, deposit net 500 USDT and trade 500 USDT in stocks to get 20 GoPro shares airdropped; new users only, one per KYC.",
+   "date": "2027-01-01"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "spend": {
   "2026-11": 1.665632,
   "2026-12": 3.415581,
-  "2027-01": 0.014139
+  "2027-01": 0.016873
  },
  "stats": {
   "2026-11-26": {
@@ -3113,11 +3113,11 @@
    "tweets": 4893
   },
   "2027-01-01": {
-   "alerts": 10,
-   "scanned": 1328,
-   "runs": 12,
-   "ai": 0.014139,
-   "tweets": 1185
+   "alerts": 12,
+   "scanned": 1908,
+   "runs": 13,
+   "ai": 0.016873,
+   "tweets": 1719
   }
  },
  "history": [
@@ -4313,6 +4313,10 @@
   "bingxdao.com": {
    "created": "2021-12-10",
    "checked": "2027-01-01"
+  },
+  "trynoah.ai": {
+   "created": "2025-10-07",
+   "checked": "2027-01-01"
   }
  },
  "commands_version": 7,
@@ -4734,8 +4738,8 @@
   "heymhk": {
    "up": 0,
    "down": 0,
-   "alerts": 5,
-   "last": "2026-12-30"
+   "alerts": 6,
+   "last": "2027-01-01"
   },
   "okktawhid": {
    "up": 0,
@@ -7210,6 +7214,12 @@
    "last": "2027-01-01"
   },
   "ishxcrypto": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2027-01-01"
+  },
+  "yangqisniper": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -11812,6 +11822,150 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2138911586664194263": {
+   "date": "2027-01-01",
+   "summary": "Week 3 is the first week of the Trading Cup that gets paid at the 75% unlock. Week 1 settled at 30% ",
+   "reason": "Trading competition with a prize pool ranked by leaderboard and volume; a prize pool is not a per-user reward, and ranking depends on unlock",
+   "project": "popdex",
+   "tier": "cash",
+   "amount": "$2,100,000,000.00",
+   "post": {
+    "id": "x_2138911586664194263",
+    "title": "Week 3 is the first week of the Trading Cup that gets paid at the 75% unlock. Week 1 settled at 30% ",
+    "body": "Week 3 is the first week of the Trading Cup that gets paid at the 75% unlock. Week 1 settled at 30% and Week 2 at 50%, and a finished week never gets topped up later.\n\nLive boards: https://app.popdex.xyz/en/campaigns/pop-into-2027-trading-cup\n\n99,000 of the 124,000 USDT prize pool is unlocked, and Week 2 daily leaderboard rewards have been fully distributed. I trade on PopDEX as a scalper, so I checked the rules and the live leaderboards to see what Week 3 pays.\n\n𝗪𝗵𝗲𝗿𝗲 𝘁𝗵𝗲 𝟵𝟵,𝟬𝟬𝟬 𝗰𝗼𝗺𝗲𝘀 𝗳𝗿𝗼𝗺\n\nDaily (14,000 USDT) and Variational (10,000) were fixed from the start. Weekly (up to 40,000) and Overall (up to 60,000) open in steps as cumulative taker volume grows:\n\n• 300M USD: 15%\n• 600M USD: 30%\n• 1B USD: 50%\n• 1.5B USD: 75%\n• 2.1B USD: 100%\n\nAt 75%, that 100,000 becomes 75,000. Add the 24,000 fixed and you get 99,000, about 79.8% of the maximum.\n\nAt the Jan 1, 08:00 UTC update, cumulative taker volume was about 1.583B USD, so roughly 517M USD is left to reach 2.1B and unlock the last 25,000. Volume has averaged close to 89M USD a day since Dec 14, while about 51M a day would be enough before the Cup ends on Jan 11, 11:59:59 UTC.\n\n𝗪𝗵𝗮𝘁 𝗪𝗲𝗲𝗸 𝟯 𝗽𝗮𝘆𝘀\n\nThe campaign data shows Week 1 settled with a 3,000 USDT weekly pool and Week 2 with 5,000. Week 3 (Dec 28, 12:00 UTC to Jan 4, 11:59:59 UTC) is at 7,500, and becomes 10,000 if 2.1B is reached before Monday's cutoff. At 75%, the top weekly trader gets 1,200 USDT and ranks 21 to 50 get 52 each.\n\n𝗛𝗼𝘄 𝘁𝗼 𝗷𝗼𝗶𝗻 𝘁𝗵𝗲 𝗪𝗲𝗲𝗸 𝟯 𝗦𝗽𝗿𝗶𝗻𝘁\n\n1. Open PopDEX on the web, the app, or an official partner terminal and connect your wallet.\n2. Trade futures. There's no registration and no minimum deposit, so trading during the Cup enters you automatically.\n3. Follow your volume and rank on the campaign page. Variational traders can connect their Variational address there to check eligibility.\n\n𝗪𝗵𝗶𝗰𝗵 𝘁𝗿𝗮𝗱𝗲𝘀 𝗰𝗼𝘂𝗻𝘁\n\nRankings, minimums and unlocks all use taker volume, and only futures count. Market orders that fill straight away count. Limit orders that rest on the book and fill later as maker orders don't, and neither does spot. Also excluded: your own bot or script on a non-official API, market maker accounts, and splitting volume across addresses. Only one primary address per device can take part, and sub-account volume is added to the master account.\n\n𝗧𝗵𝗲 𝗽𝗿𝗶𝘇𝗲 𝗽𝗼𝗼𝗹𝘀\n\n• Daily: fixed 14,000 USDT, 500 a day for the top 10. You need at least 1,000 USD of taker volume that day. First place gets 168 and ranks 4 to 10 get 18 each. Each day runs 12:00 UTC to 11:59:59 UTC the next day.\n• Weekly: up to 40,000 USDT, or up to 10,000 a week. You need at least 5,000 USD of taker volume in the week. 80% goes to the top 50 in All Traders and 20% to the top 10 newcomers.\n• New User: the newcomers' 20% share of the Weekly and Overall pools, up to 20,000 USDT at full unlock, on the same tiers. A newcomer hadn't traded on PopDEX before the period started and makes a first trade during it, maker or taker. For the weekly prize, that first trade has to land inside that week. Newcomers can compete in All Traders too, and the rewards stack. Overall needs at least 10,000 USD of taker volume.\n• Variational: fixed 10,000 USDT for addresses on the designated Variational list, top 100 over the whole Cup, from 500,000 USD of taker volume. Listed addresses can still compete on the other boards.\n\nThe same taker volume counts toward every board you qualify for at once: Daily, Weekly, Overall, and Variational if you're listed. A newcomer can add the newcomer board on top.\n\n𝗪𝗵𝗲𝗿𝗲 𝘁𝗵𝗲 𝗰𝘂𝘁𝗼𝗳𝗳𝘀 𝘀𝘁𝗼𝗼𝗱\n\nSame update, Jan 1, 08:00 UTC:\n\n• Daily, current day: rank 10 had about 939K USD of taker volume\n• Week 3 All Traders: rank 50 had about 379K USD\n• Week 3 Newcomers: rank 10 had about 289K USD\n• Overall All Traders: rank 50 had about 2.25M USD\n• Variational: 35 addresses were at or above the 500,000 USD minimum\n\nThe minimum makes you eligible. On the Daily, Weekly and Overall boards, the last paid rank sits far above it.\n\n𝗙𝗲𝗲𝘀 𝘃𝘀 𝗿𝗲𝘄𝗮𝗿𝗱𝘀\n\nAt the VIP 0 taker fee of 0.032%, 1,000 USD of taker volume costs 0.32 USD in fees, while a Daily prize pays 18 to 168 USDT. The Weekly minimum of 5,000 USD costs 1.60 USD. The bigger cost is trading more than you planned just to climb a board.\n\n𝗪𝗵𝗶𝗰𝗵 𝗯𝗼𝗮𝗿𝗱 𝗳𝗶𝘁𝘀 𝘆𝗼𝘂\n\n• A small scalper like me: the Daily minimum is easy to reach, but the current top 10 trades close to a million a day. I'd see Daily as a bonus on planned trades and watch Weekly.\n• A newcomer whose first PopDEX trade is in Week 3: you get a separate top 10 weekly board and can still place in All Traders.\n• A Variational trader with serious size: the fixed pool pays down to rank 100, but only past 500,000 USD.\n\nWhich board are you watching this week?\n\nCampaign page:\nhttps://app.popdex.xyz/en/campaigns/pop-into-2027-trading-cup\n\n@popdex_",
+    "url": "https://x.com/pcryptowoman/status/2138911586664194263",
+    "permalink": "https://x.com/pcryptowoman/status/2138911586664194263",
+    "author": "pcryptowoman",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://app.popdex.xyz/en/campaigns/pop-into-2027-trading-cup",
+     "https://app.popdex.xyz/en/campaigns/pop-into-2027-trading-cup"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138911541160530171": {
+   "date": "2027-01-01",
+   "summary": "99,000 USDT Unlocked | PopDEX Trading Cup Enters Week 3:\nWhat a way to close out 2026 for the @popde",
+   "reason": "Same PopDEX trading cup leaderboard prize pool rather than a fixed per-user reward.",
+   "project": "popdex",
+   "tier": "cash",
+   "amount": "$2,100,000,000.00",
+   "post": {
+    "id": "x_2138911541160530171",
+    "title": "99,000 USDT Unlocked | PopDEX Trading Cup Enters Week 3:\nWhat a way to close out 2026 for the @popde",
+    "body": "99,000 USDT Unlocked | PopDEX Trading Cup Enters Week 3:\nWhat a way to close out 2026 for the @popdex_ community.\n\nThe POP Into 2027 Trading Cup has officially crossed the $1.5 billion cumulative taker trading volume milestone, unlocking another significant portion of its reward pool.\n\nMeanwhile, all Week 2 daily leaderboard rewards have been successfully distributed.\n\nWith Week 3 already underway, I decided to explore the official campaign dashboard and competition rules to understand exactly how traders can participate, qualify and earn rewards.\n\nHere is everything you need to know. 👇\n\n1️⃣ Trading Cup Progress:\n🔹 Maximum Prize Pool - 124,000 USDT\n🔹 Unlocked Prize Pool - 99,000 USDT\n🔹 Remaining Locked Rewards - 25,000 USDT\n🔹 Total Prize Pool Unlocked - 79.84%\n🔹 Dynamic Prize Pool Unlocked - 75%\n🔹 Cumulative Taker Volume - $1.5B milestone reached\n🔹 Week 2 Daily Rewards - Distributed ✅\n\nThe next and final unlock milestone is $2.1 billion in cumulative eligible taker trading volume.\n\n2️⃣ How Does the Prize Pool Unlock?\nOne interesting aspect of this competition is how collective trading activity determines the available rewards.\n\nThe entire 124,000 USDT prize pool is divided into two categories.\n\nFixed Prize Pools - 24,000 USDT\n\n• Daily Leaderboard - 14,000 USDT\n• Variational Exclusive - 10,000 USDT\n\nDynamic Prize Pools - 100,000 USDT\n\n• Weekly Leaderboards - 40,000 USDT\n• Overall Leaderboards - 60,000 USDT\n\nThe dynamic pools unlock progressively based on cumulative eligible taker trading volume.\n\n➜ Below $300M - 0% - 24,000 USDT total\n➜ $300M - 15% - 39,000 USDT total\n➜ $600M - 30% - 54,000 USDT total\n➜ $1B - 50% - 74,000 USDT total\n➜ $1.5B - 75% - 99,000 USDT total ✅\n➜ $2.1B - 100% - 124,000 USDT total\n\nAt the current milestone:\n\n24,000 + 75,000 = 99,000 USDT unlocked.\n\nAn important detail many traders might overlook is that weekly rewards are settled at the end of each respective week.\n\nFuture unlocks do not increase previously settled rewards, and undistributed rewards do not roll over.\n\n3️⃣ How to Join the Week 3 Sprint:\n📅 December 28, 2026 – January 4, 2027\n⏰ 12:00 UTC | 5:30 PM IST\n\nGetting started is straightforward.\n\n• Visit the official Trading Cup campaign page.\n• Connect your wallet to PopDEX.\n• Fund your trading account if required.\n• Execute eligible futures trades.\n• Monitor your trading volume and leaderboard position.\n\nParticipation is automatic.\n\nThere is no separate registration requirement and no minimum campaign deposit requirement.\n\nYou can participate through:\n\n✅ Official PopDEX Web\n✅ PopDEX App\n✅ Official Partner Trading Terminals\n\n4️⃣ Which Trades Actually Count?\nThis is probably the most important section for anyone participating in the competition.\n\nAll leaderboard rankings, qualification thresholds and dynamic prize pool unlocks are calculated using eligible Taker Trading Volume.\n\nEligible trading activity includes:\n\n• Executed futures market orders that take liquidity.\n• Immediately executed portions of futures limit orders that take liquidity.\n• Eligible futures trades through official partner channels.\n\nThe following activities do not count towards competition volume:\n\n❌ Maker trading volume\n❌ Spot trading volume\n❌ Cancelled or unfilled orders\n❌ Self-developed API trading bots\n❌ Unofficial quantitative trading scripts or API channels\n\nSub-account trading volume is consolidated into the master account, and the master account participates as a single address.\n\nFor example, if you generate $100,000 in total futures trading volume, consisting of $70,000 in taker volume and $30,000 in maker volume, only $70,000 will count towards the Trading Cup.\n\n5️⃣ Daily Leaderboard | 14,000 USDT:\nThe Daily Leaderboard provides a fresh opportunity every 24 hours.\n\n• Fixed daily prize pool - 500 USDT\n• Total competition duration - 28 days\n• Total daily rewards - 14,000 USDT\n• Minimum daily taker volume - $1,000\n• Rewarded positions - Top 10\n• Daily reset - 12:00 UTC\n\nThe Daily Leaderboard operates independently of dynamic prize pool unlocks.\n\nReaching $1,000 in eligible daily taker volume makes you eligible to compete for rewards, but you must also finish within the Top 10.\n\n6️⃣ Weekly Leaderboard | Up to 40,000 USDT:\nThe competition consists of four weekly sprints, each offering up to 10,000 USDT.\n\nEach weekly prize pool is divided into two groups.\n\nWeekly All Traders\n\n• Allocation - 80%\n• Maximum weekly rewards - 8,000 USDT\n• Minimum weekly taker volume - $5,000\n• Rewarded positions - Top 50\n\nWeekly Newcomers\n\n• Allocation - 20%\n• Maximum weekly rewards - 2,000 USDT\n• Minimum weekly taker volume - $5,000\n• Rewarded positions - Top 10\n\nAt the current 75% unlock tier, the weekly reward structure is:\n\n➜ All Traders - 6,000 USDT.\n➜ Newcomers - 1,500 USDT.\n➜ Combined - 7,500 USDT.\n\nIf the next milestone is achieved before the weekly settlement, the available weekly rewards can increase to 10,000 USDT.\n\n7️⃣ New User Rewards | Up to 20,000 USDT:\nPopDEX has allocated 20% of both the Weekly and Overall dynamic prize pools specifically for newcomers.\n\nHow is a newcomer defined?\n\nA newcomer is an address that has never traded on PopDEX before the relevant competition period begins and completes its first trade during that period.\n\nThe first trade can be either a Maker or Taker order. However, only eligible taker volume contributes towards competition rankings.\n\nThe newcomer reward allocation consists of:\n\n• Weekly Newcomer Rewards - Up to 8,000 USDT across four weeks\n• Overall Newcomer Rewards - Up to 12,000 USDT\n• Combined Maximum - 20,000 USDT\n\nWhat makes this particularly interesting is that eligible newcomers can participate in both the All Traders and Newcomer leaderboards.\n\nIf they qualify for rewards in both categories, their rewards can stack.\n\nThese 20,000 USDT are already included within the 124,000 USDT maximum campaign prize pool.\n\n8️⃣ Variational Exclusive | 10,000 USDT:\nPopDEX has also introduced a dedicated fixed prize pool for eligible @variational_io traders.\n\nTo qualify, traders must:\n\n• Use an address included in the designated Variational eligibility list.\n• Generate at least $500,000 in eligible taker volume during the competition.\n• Finish within the Top 100 qualifying positions.\n\nPrize Distribution-\n🥇 Rank 1 - 1,600 USDT\n🥈 Rank 2 - 1,200 USDT\n🥉 Rank 3 - 1,000 USDT\n🏅 Rank 4–10 - 300 USDT each\n🏅 Rank 11–20 - 110 USDT each\n🏅 Rank 21–50 - 50 USDT each\n🏅 Rank 51–100 - 30 USDT each\n\nEligible Variational traders can also participate in other applicable Trading Cup leaderboards.\n\n9️⃣ Overall Leaderboard | Up to 60,000 USDT:\nThe Overall Leaderboard measures cumulative eligible taker trading volume throughout the entire 28-day competition.\n\nOverall All Traders\n\n• Allocation - 80%\n• Maximum rewards - 48,000 USDT\n• Minimum taker volume - $10,000\n• Rewarded positions - Top 50\n\nOverall Newcomers\n\n• Allocation - 20%\n• Maximum rewards - 12,000 USDT\n• Minimum taker volume - $10,000\n• Rewarded positions - Top 10\n\nAt the current 75% unlock tier:\n\n➜ Overall All Traders - 36,000 USDT\n➜ Overall Newcomers - 9,000 USDT\n➜ Combined - 45,000 USDT\n\nAt the current tier, the first-ranked trader on the Overall All Traders leaderboard would receive 7,200 USDT.\n\nAt 100% unlock, that reward increases to 9,600 USDT.\n\n🔟 Where to Track Your Progress?\nThe official campaign dashboard provides four main leaderboard sections.\n\n• Daily\n• Weekly\n• Overall\n• Variational\n\nSimply connect your wallet, select the relevant leaderboard and choose the appropriate competition period to monitor your progress.\n\nFor Week 3, navigate to the Weekly Leaderboard and select Week 3.\n\nYou can check your eligible trading volume, ranking and competition progress directly from the dashboard.\n\nAnother important rule is that if two traders have identical eligible trading volumes and only one position remains available, the trader who reached that volume first receives the higher ranking.\n\n1️⃣1️⃣ Trading Cup and MegaPop Together:\nAnother feature I appreciate is that traders can participate in the Trading Cup while continuing to earn eligible MegaPop rewards.\n\nDuring the Trading Cup, the trading fee allocation towards MegaPop has been temporarily adjusted from 40% to 35%.\n\nThe actual trading fee rates remain unchanged by this campaign adjustment.\n\nThis means eligible trading activity can contribute towards multiple opportunities simultaneously.\n\n➜ Daily Leaderboard.\n➜ Weekly Leaderboard.\n➜ Overall Leaderboard.\n➜ Newcomer Rewards, if eligible.\n➜ Variational Rewards, if eligible.\n➜ MegaPop Weekly Draws, subject to separate eligibility rules\nMy Personal Perspective.\n\nHaving experienced liquidation three times during my own trading journey, I understand how easily the excitement of chasing rewards can affect trading discipline.\n\nA leaderboard position means very little if achieving it costs you your trading capital.\n\nMy approach going into 2027 is simple.\n\n• Protect capital first.\n• Avoid unnecessary leverage.\n• Review previous mistakes through Trade Replay.\n• Calculate trading costs before entering positions.\n• Never force trades just to generate volume.\n\nLet competition rewards be an additional benefit of disciplined trading.\n\nWe are closing 2026 with 99,000 USDT unlocked and another 25,000 USDT remains to be unlocked.\n\nCan the PopDEX community reach the $2.1 billion milestone before the competition ends? 👀\n\n📅 Week 3 Ends - January 4, 2027\n\n🏁 Trading Cup Ends - January 11, 2027\n\n⏰ 12:00 UTC | 5:30 PM IST\n\nOfficial Campaign Link\nhttps://app.popdex.xyz/campaigns/pop-into-2027-trading-cup\n\nTrade responsibly. Learn from every trade. Enter 2027 with better discipline.\n\nTrade. Pop. Repeat.",
+    "url": "https://x.com/satishskda/status/2138911541160530171",
+    "permalink": "https://x.com/satishskda/status/2138911541160530171",
+    "author": "satishskda",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://app.popdex.xyz/campaigns/pop-into-2027-trading-cup"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138921992124273079": {
+   "date": "2027-01-01",
+   "summary": "宝子们 @popdex_ 的 POP Into 2027 交易杯已经进入第 3 周了。最高 124000 USDT 的奖池目前解锁了 99000 USDT，第 2 周的每日排行榜奖励也已经全部发放完毕",
+   "reason": "Same PopDEX trading cup leaderboard prize pool, explained in Chinese; not a fixed per-user payout.",
+   "project": "popdex",
+   "tier": "cash",
+   "amount": "$124,000.00",
+   "post": {
+    "id": "x_2138921992124273079",
+    "title": "宝子们 @popdex_ 的 POP Into 2027 交易杯已经进入第 3 周了。最高 124000 USDT 的奖池目前解锁了 99000 USDT，第 2 周的每日排行榜奖励也已经全部发放完毕",
+    "body": "宝子们 @popdex_ 的 POP Into 2027 交易杯已经进入第 3 周了。最高 124000 USDT 的奖池目前解锁了 99000 USDT，第 2 周的每日排行榜奖励也已经全部发放完毕。\n\n这个活动会持续到 1 月 11 日 12:00 UTC，也就是说还剩一周多的时间可以参与。\n \n我们先来说说奖池为什么会上涨。\n\n它不是赛前一次性定下来的，而是随着平台的有效吃单量（eligible taker volume）逐档解锁：3 亿到 39K，6 亿到 54K，10 亿到 74K，15 亿到 99K（现在这一档），21 亿到 124K。\n\n也就是说能不能拿满，取决于平台总成交量最后能不能到 21 亿。\n \n至于大家应该怎么参与第 3 周。👇\n\n首先进官方活动页，连接钱包或用已有账号登录，需要的话先充值，然后正常做永续交易，排名和有效成交量都能在活动面板上看。\n\n有一点要特别注意：只有吃单（taker）成交量计入排名，挂单不算。另外每日、每周、总榜、新用户榜都不用单独报名，交易会自动进榜。\n \n奖励按榜单分开算：每日榜每天前 10 名分 500 USDT；每周榜按当周吃单量排；总榜按整个活动期累计的吃单量；符合条件的用户另有 20K 的新用户奖池，并且能同时参加总榜和新用户榜，两边都能拿。\n \n有合规 Variational 地址的还有单独 10K 奖池，另外能拿每周 MegaPop 奖券和临时 VIP4 费率，前提是连对地址。\n \n奖池跟着平台成交量往上解锁这个设计我觉得挺有意思，但也别为了排名去刷量，交易本身是有风险的。\n \n交易杯：https://app.popdex.xyz/en/campaigns/pop-into-2027-trading-cup\n赛事规则：https://popdex.xyz/docs/product-docs/campaigns/pop-into-2027-trading-cup",
+    "url": "https://x.com/qxgy88/status/2138921992124273079",
+    "permalink": "https://x.com/qxgy88/status/2138921992124273079",
+    "author": "qxgy88",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://app.popdex.xyz/en/campaigns/pop-into-2027-trading-cup",
+     "https://popdex.xyz/docs/product-docs/campaigns/pop-into-2027-trading-cup"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138882039961329729": {
+   "date": "2027-01-01",
+   "summary": "新年的第一天，我们的百万之旅已经正式开启！\n如果你想获得交易奖励，充分利用自己的加密货币交易之旅，欢迎通过我的邀请链接注册 Bitget。\n🎁 根据交易活动及活动参与条件，有机会分享每月 5,000 ",
+   "reason": "Generic referral invite with a vague possible monthly reward pool and no fixed per-user payout.",
+   "project": "bitget",
+   "tier": "cash",
+   "amount": "$5,000.00",
+   "post": {
+    "id": "x_2138882039961329729",
+    "title": "新年的第一天，我们的百万之旅已经正式开启！\n如果你想获得交易奖励，充分利用自己的加密货币交易之旅，欢迎通过我的邀请链接注册 Bitget。\n🎁 根据交易活动及活动参与条件，有机会分享每月 5,000 ",
+    "body": "新年的第一天，我们的百万之旅已经正式开启！\n如果你想获得交易奖励，充分利用自己的加密货币交易之旅，欢迎通过我的邀请链接注册 Bitget。\n🎁 根据交易活动及活动参与条件，有机会分享每月 5,000 USDT 奖励池！\n让我们一起火力全开，迎接 2027！🔥\n\nhttps://partner.bitget.site/bg/54EWBZ",
+    "url": "https://x.com/Crypto_geek___/status/2138882039961329729",
+    "permalink": "https://x.com/Crypto_geek___/status/2138882039961329729",
+    "author": "Crypto_geek___",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://partner.bitget.site/bg/54EWBZ"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138840141213143047": {
+   "date": "2027-01-01",
+   "summary": "📝 中途漏签，连签奖励不想错过？先别急！\n\nHibt 7日开年签签乐上线补签卡机制，邀请好友并完成指定条件，双方都能获得补签卡！\n\n🎁 补签卡怎么获得？\n1️⃣ 邀请好友注册，并完成 ≥50 USDT",
+   "reason": "Referral-credit campaign for Hibt's check-in event, but the reward is a makeup card, not a money or token amount, so it does not qualify as ",
+   "project": "",
+   "tier": "cash",
+   "amount": "$50.00",
+   "post": {
+    "id": "x_2138840141213143047",
+    "title": "📝 中途漏签，连签奖励不想错过？先别急！\n\nHibt 7日开年签签乐上线补签卡机制，邀请好友并完成指定条件，双方都能获得补签卡！\n\n🎁 补签卡怎么获得？\n1️⃣ 邀请好友注册，并完成 ≥50 USDT",
+    "body": "📝 中途漏签，连签奖励不想错过？先别急！\n\nHibt 7日开年签签乐上线补签卡机制，邀请好友并完成指定条件，双方都能获得补签卡！\n\n🎁 补签卡怎么获得？\n1️⃣ 邀请好友注册，并完成 ≥50 USDT 入金\n2️⃣ 达成有效邀请条件后，邀请人与好友各获得 1 张补签卡\n3️⃣ 每人活动期间最多可获得 2 张补签卡，多名好友达标时，前2名好友先到先得\n\n📌 补签卡怎么使用？\n• 每张补签卡可补签 1 个错过的日期\n• 当天不可补签，次日起可自主选择此前需要补签的日期\n• 补签成功后，获得对应日期的签到奖励，并计入连续签到进度\n\n🔥 别让一次漏签错过整段福利！立即邀请新友、领取补签卡，把7日好礼收入囊中！",
+    "url": "https://x.com/HIBTchinese/status/2138840141213143047",
+    "permalink": "https://x.com/HIBTchinese/status/2138840141213143047",
+    "author": "HIBTchinese",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138950591728816139": {
+   "date": "2027-01-01",
+   "summary": "手里四张牌，最想知道的当然是第五张能摸到什么。🃏\n\nWEEX 这场跨年扑克派对，凑齐 5 张牌就能出牌攒积分。平时做现货的朋友，可以顺手点开任务页，看看今天的交易有没有给自己攒下抽牌机会。充值、合约交",
+   "reason": "WEEX promotional post with a prize pool and points-based card game; a pool/leaderboard is not a fixed per-user reward, and no concrete payou",
+   "project": "",
+   "tier": "cash",
+   "amount": "$150,000.00",
+   "post": {
+    "id": "x_2138950591728816139",
+    "title": "手里四张牌，最想知道的当然是第五张能摸到什么。🃏\n\nWEEX 这场跨年扑克派对，凑齐 5 张牌就能出牌攒积分。平时做现货的朋友，可以顺手点开任务页，看看今天的交易有没有给自己攒下抽牌机会。充值、合约交",
+    "body": "手里四张牌，最想知道的当然是第五张能摸到什么。🃏\n\nWEEX 这场跨年扑克派对，凑齐 5 张牌就能出牌攒积分。平时做现货的朋友，可以顺手点开任务页，看看今天的交易有没有给自己攒下抽牌机会。充值、合约交易和邀请好友也有对应的任务。\n\n我喜欢这里的每日奖池。榜首都冲过 26 万分了，今天刚来的人也能从手里这副牌开始玩。活动一直到北京时间 1 月 18 日，总奖池是 150,000 USDT。\n\n平时只在一个平台玩几天活动，跟打算长期把资金放在那儿，考虑的事儿还真不一样。要是朋友问起「WEEX交易所跑路」这类传言，我会跟他聊聊资金透明度。WEEX 在信任中心公布储备证明，除了看每期的快照时间，还能自己核验一个很具体的问题，那天我账户里的余额，有没有算进这期公布的数据里？\n\n今天第一手牌，你们凑出了什么牌型？\n\n做合约，来WEEX💛\n\n#WEEX #WEEX小丑牌 #新年好运局\n\n活动入口：https://app.sensor.weex.tech:8106/t/p82?vipCode=nlza&qrType=activity",
+    "url": "https://x.com/btcoindown/status/2138950591728816139",
+    "permalink": "https://x.com/btcoindown/status/2138950591728816139",
+    "author": "btcoindown",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://app.sensor.weex.tech:8106/t/p82?vipCode=nlza&qrType=activity"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -13007,6 +13161,11 @@
    "status": "unclear",
    "evidence": "couldn't read bitunix.site's terms — check manually",
    "checked": "2027-01-01"
+  },
+  "trynoah.ai": {
+   "status": "unclear",
+   "evidence": "couldn't read trynoah.ai's terms — check manually",
+   "checked": "2027-01-01"
   }
  },
  "force_catchup": false,
@@ -13043,13 +13202,13 @@
    },
    "https://lemfi.com/en-us/promotions": {
     "checked": "2027-01-01",
-    "hash": "94fe30dc7df7193a",
+    "hash": "5c5cfa7b4a524a85",
     "status": "ok (0 offer(s))"
    },
    "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
     "checked": "2027-01-01",
     "hash": "7bb837c670be930e",
-    "status": "ok (0 offer(s))"
+    "status": "ok (no change)"
    },
    "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes": {
     "checked": "2027-01-01",
@@ -13209,7 +13368,7 @@
     "last_seen": "2026-12-30"
    }
   },
-  "last_check": 1798779997,
+  "last_check": 1798801635,
   "seeded": true,
   "seed_count": 8
  },
@@ -13218,14 +13377,14 @@
  "health": {
   "catchup_msg": 1798779613,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "6 of 34 answered in the last full scan",
-  "kw_fail_streak": 10
+  "accounts": "failing",
+  "keywords": "11 of 34 answered in the last full scan",
+  "kw_fail_streak": 11
  },
  "ai_budget": {
   "month": "2027-01",
-  "month_usd": 0.014139,
+  "month_usd": 0.016873,
   "day": "2027-01-01",
-  "day_usd": 0.014139
+  "day_usd": 0.016873
  }
 }
