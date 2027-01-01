@@ -1,55 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2132749425227239623": {
-   "author": "charles48011843",
-   "source": "x",
-   "project": "ave",
-   "summary": "Ave trading contest (ends today): top 300 earn 30k USDT, all 200U+ traders share 10k USDT, community bonus 10k USDT (20U+ trade + group).",
-   "date": "2026-12-15"
-  },
-  "x_2132739656546746382": {
-   "author": "sodislikea",
-   "source": "x",
-   "project": "gaea",
-   "summary": "Download GAEA app, sign in daily, submit feedback or create content; earn GAEA tokens, $200k pool.",
-   "date": "2026-12-15"
-  },
-  "x_2132742863515754680": {
-   "author": "pirates_hoops",
-   "source": "x",
-   "project": "extended",
-   "summary": "Extended: sign terms in app by Dec 31 to claim XTEN airdrop (3% of supply, snapshot-based allocation).",
-   "date": "2026-12-15"
-  },
-  "x_2132754284391674058": {
-   "author": "Lioni1001",
-   "source": "x",
-   "project": "mona",
-   "summary": "$MONA Phase 2 airdrop live; 100M tokens shared by points; check wallet and join.",
-   "date": "2026-12-15"
-  },
-  "x_2132792864333504829": {
-   "author": "kucoincom",
-   "source": "x",
-   "project": "kucoin",
-   "summary": "Sign up KuCoin, trade >200 USDT, claim 100 USDT bonus.",
-   "date": "2026-12-15"
-  },
-  "x_2132792770742091785": {
-   "author": "ApeXBonusHub",
-   "source": "x",
-   "project": "apex",
-   "summary": "Up to 100 USDT: follow & register (50 USDT), or add deposit & 2 trades (100 USDT); 10 spots daily.",
-   "date": "2026-12-15"
-  },
-  "x_2132793051017777471": {
-   "author": "Bitana_official",
-   "source": "x",
-   "project": "bitana",
-   "summary": "Refer, share, rate Bitana app; earn points redeemable instantly to naira.",
-   "date": "2026-12-15"
-  },
   "x_2132773114056745267": {
    "author": "CoinTrailHub",
    "source": "x",
@@ -2802,6 +2753,55 @@
    "project": "apex",
    "summary": "[New ApeX users] Trade 1,000 USDT in perps, get 20 USDT of $QRL; 5M QRL pool, runs 1–8 Jan 2027.",
    "date": "2026-12-31"
+  },
+  "x_2138824171169968191": {
+   "author": "smqclaske",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance Alpha ICNT trading contest (~143 ICNT each for top 2,000 buyers, open now); also Bitget rNVDA and OKX X Layer USDT Spark bonus campaigns.",
+   "date": "2027-01-01"
+  },
+  "x_2138809250398839145": {
+   "author": "napolex137251",
+   "source": "x",
+   "project": "bybit",
+   "summary": "Bybit Read-to-Earn: sign up and take the quiz to claim a 1 USDT bonus (first come, first served), up to 5000 more.",
+   "date": "2027-01-01"
+  },
+  "x_2138823277623890317": {
+   "author": "BS2027vip",
+   "source": "x",
+   "project": "binance",
+   "summary": "Binance: late-bind referral code to recover a 20% fee rebate; must complete 150k USDT trading volume within 30 days.",
+   "date": "2027-01-01"
+  },
+  "x_2138789495877038288": {
+   "author": "MamaneNize",
+   "source": "x",
+   "project": "dosocial",
+   "summary": "DO Social Media: $2 each for you and a friend you refer via the signup link; also earn from content and activities.",
+   "date": "2027-01-01"
+  },
+  "x_2138814276383232282": {
+   "author": "inaldoalexandre",
+   "source": "x",
+   "project": "heyelsa",
+   "summary": "HeyElsa AI crypto assistant: complete daily chat and swap tasks for EP points, possible airdrop, 1500 EP on first $10 swap.",
+   "date": "2027-01-01"
+  },
+  "x_2138843984545902775": {
+   "author": "chengzi909",
+   "source": "x",
+   "project": "dropsy",
+   "summary": "Dropsy Season 1 airdrop (40M DROPSY): check eligibility by holding DROPSY, Mint Pass, Zealy/Discord tasks or contribution; connect Solana wallet and claim before 1 Apr 2027.",
+   "date": "2027-01-01"
+  },
+  "x_2138826310147531047": {
+   "author": "CryptoLakhan",
+   "source": "x",
+   "project": "myage",
+   "summary": "MyAge Gold Event: play the game and complete KYC for $5-$10, instant withdrawals; also BingX signup campaign for ~$20-$100 in tokens.",
+   "date": "2027-01-01"
   }
  },
  "likes": [
@@ -2856,7 +2856,8 @@
  "muted": [],
  "spend": {
   "2026-11": 1.665632,
-  "2026-12": 3.415581
+  "2026-12": 3.415581,
+  "2027-01": 0.008879
  },
  "stats": {
   "2026-11-26": {
@@ -3110,6 +3111,13 @@
    "runs": 34,
    "ai": 0.043979,
    "tweets": 4893
+  },
+  "2027-01-01": {
+   "alerts": 7,
+   "scanned": 406,
+   "runs": 1,
+   "ai": 0.008879,
+   "tweets": 358
   }
  },
  "history": [
@@ -3356,7 +3364,7 @@
   },
   "bsmkweb.net": {
    "created": "2025-10-21",
-   "checked": "2026-11-28"
+   "checked": "2027-01-01"
   },
   "gateport.business": {
    "created": "2025-11-10",
@@ -4277,6 +4285,26 @@
   "apex.exchange": {
    "created": null,
    "checked": "2026-12-31"
+  },
+  "dosocial.live": {
+   "created": null,
+   "checked": "2027-01-01"
+  },
+  "heyelsa.ai": {
+   "created": null,
+   "checked": "2027-01-01"
+  },
+  "quantaureum.com": {
+   "created": "2025-06-15",
+   "checked": "2027-01-01"
+  },
+  "dropsy.org": {
+   "created": "2026-02-02",
+   "checked": "2027-01-01"
+  },
+  "ethereum.org": {
+   "created": "2013-11-27",
+   "checked": "2027-01-01"
   }
  },
  "commands_version": 7,
@@ -4362,8 +4390,8 @@
   "chengzi909": {
    "up": 0,
    "down": 0,
-   "alerts": 4,
-   "last": "2026-12-30"
+   "alerts": 5,
+   "last": "2027-01-01"
   },
   "kerngutor_": {
    "up": 0,
@@ -4848,8 +4876,8 @@
   "cryptolakhan": {
    "up": 0,
    "down": 0,
-   "alerts": 4,
-   "last": "2026-12-31"
+   "alerts": 5,
+   "last": "2027-01-01"
   },
   "bashorunedward": {
    "up": 0,
@@ -6318,8 +6346,8 @@
   "bs2027vip": {
    "up": 0,
    "down": 0,
-   "alerts": 2,
-   "last": "2026-12-31"
+   "alerts": 3,
+   "last": "2027-01-01"
   },
   "remitano": {
    "up": 0,
@@ -6600,8 +6628,8 @@
   "smqclaske": {
    "up": 0,
    "down": 0,
-   "alerts": 2,
-   "last": "2026-12-31"
+   "alerts": 3,
+   "last": "2027-01-01"
   },
   "cryptodegenpump": {
    "up": 0,
@@ -7154,6 +7182,24 @@
    "down": 0,
    "alerts": 1,
    "last": "2026-12-31"
+  },
+  "napolex137251": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2027-01-01"
+  },
+  "mamanenize": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2027-01-01"
+  },
+  "inaldoalexandre": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2027-01-01"
   }
  },
  "watched": [],
@@ -11162,6 +11208,282 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2138840139467993172": {
+   "date": "2027-01-01",
+   "summary": "📝 Missed a Day? Don't Let It Break Your Streak!\n\nDon't worry! Hibt’s 7-Day New Year Check-In Challen",
+   "reason": "Free in-app check-in and referral reward is only a make-up card for streaks, not cash or tokens.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$50.00",
+   "post": {
+    "id": "x_2138840139467993172",
+    "title": "📝 Missed a Day? Don't Let It Break Your Streak!\n\nDon't worry! Hibt’s 7-Day New Year Check-In Challen",
+    "body": "📝 Missed a Day? Don't Let It Break Your Streak!\n\nDon't worry! Hibt’s 7-Day New Year Check-In Challenge comes with a Make-Up Card feature. Invite friends to join and complete the required task, and both of you can earn Make-Up Cards!\n\n🎁 How to Earn Make-Up Cards?\n1️⃣ Invite a friend to register and make a deposit of at least 50 USDT.\n2️⃣ Once the referral requirements are met, both you and your invited friend will receive 1 Make-Up Card each.\n3️⃣ Each user can earn up to 2 Make-Up Cards during the event. If multiple referrals qualify, only the first 2 qualifying referrals will be eligible for rewards (first come, first served).\n\n📌 How to Use Make-Up Cards?\n• Each Make-Up Card can be used to make up 1 missed check-in day.\n• Same-day make-ups are not available. Starting the following day, you can choose any previously missed date to make up.\n• Once the make-up check-in is completed, you'll receive the reward for that date, and it will count toward your consecutive check-in streak.\n\n🔥 Don't let one missed day cost you a week of rewards! Invite friends, claim your Make-Up Cards, and unlock all 7 days of New Year rewards!",
+    "url": "https://x.com/HIBTGlobal/status/2138840139467993172",
+    "permalink": "https://x.com/HIBTGlobal/status/2138840139467993172",
+    "author": "HIBTGlobal",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138817751443484712": {
+   "date": "2027-01-01",
+   "summary": "⚡ BTC is testing the $50,000 level. How will year-end markets unfold? Gate Event Contracts let you p",
+   "reason": "Gate trading challenge is a leaderboard/prize pool and invite bonus with a deposit-based trading requirement; the invite bonus is a fixed ca",
+   "project": "",
+   "tier": "cash",
+   "amount": "$50,000.00",
+   "post": {
+    "id": "x_2138817751443484712",
+    "title": "⚡ BTC is testing the $50,000 level. How will year-end markets unfold? Gate Event Contracts let you p",
+    "body": "⚡ BTC is testing the $50,000 level. How will year-end markets unfold? Gate Event Contracts let you predict short-term moves across diverse assets\n\nThe New Year Trading Challenge is live, with 40,000 USDT in rewards up for grabs!\n🔹 Invite friends: Earn up to 50 USDT per user\n🔹 Returning users: Eligible users who complete a 5-day trading check-in can earn 50 USDT\n🔹 Trading leaderboard: Meet both trading-volume and valid scratch-card requirements to share 25,000 USDT  \n📅 Ends: January 12, 2027, 08:00 (UTC)\n\n👉 Join now: https://www.gate.com/campaigns/7579",
+    "url": "https://x.com/Gate_Launch/status/2138817751443484712",
+    "permalink": "https://x.com/Gate_Launch/status/2138817751443484712",
+    "author": "Gate_Launch",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.gate.com/campaigns/7579"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138817555594957310": {
+   "date": "2027-01-01",
+   "summary": "I said it before. MyAge might be more interested in BingX affiliate rewards than anything else. 😂\n\nN",
+   "reason": "Bonus requires making deposits and trading on BingX, and the $AGE token is unlisted and speculative; the author also expresses doubt about v",
+   "project": "",
+   "tier": "cash",
+   "amount": "$10.00",
+   "post": {
+    "id": "x_2138817555594957310",
+    "title": "I said it before. MyAge might be more interested in BingX affiliate rewards than anything else. 😂\n\nN",
+    "body": "I said it before. MyAge might be more interested in BingX affiliate rewards than anything else. 😂\n\nNow they're offering users up to 40% extra $AGE for completing @BingXOfficial tasks.\n\nHere's the breakdown:\n\n• Sign up on BingX: +5%\n• Complete KYC: +10%\n• Make a deposit: +15%\n• Complete any trade: +10%\n\nTotal bonus: UP TO 40% EXTRA $AGE\n\n$AGE is scheduled to list on BingX on January 7, 2027. More exchange listings are also expected, according to the announcement.\n\nHow to participate:\n\nMyAge link: https://t.me/MyAgeApp?startapp=r1199754673\n\n1. Open @appmyage using the link \n2. Register on BingX through the link inside the app.\n3. Complete the required tasks before January 7.\n\nHonestly, don't expect too much. This still reminds me of the Telegram airdrop era of 2024. If you get even $10, take it and be happy. 😂\n\nDYOR before depositing or trading just for a bonus.",
+    "url": "https://x.com/META_STARx/status/2138817555594957310",
+    "permalink": "https://x.com/META_STARx/status/2138817555594957310",
+    "author": "META_STARx",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://t.me/MyAgeApp?startapp=r1199754673"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138787436461527506": {
+   "date": "2027-01-01",
+   "summary": "2027 is the year private AI moves on-chain. Here's what $OREY brings to it.\n\n1. A paid API with no a",
+   "reason": "Vague promotional thread for an AI/on-chain project with no concrete reward, claim steps, or payout; only a demo and future promises.",
+   "project": "orrery",
+   "tier": "cash",
+   "amount": "$1.00",
+   "post": {
+    "id": "x_2138787436461527506",
+    "title": "2027 is the year private AI moves on-chain. Here's what $OREY brings to it.\n\n1. A paid API with no a",
+    "body": "2027 is the year private AI moves on-chain. Here's what $OREY brings to it.\n\n1. A paid API with no account. It opened on December 30: your wallet signs two cents of USDC, and what takes the payment can't read what you asked\n\n2. A key its seller can't match to your questions. Buy 1,000 answers at once. The site can tell that an answer is paid for, not which key paid\n\n3. Hardware enclaves behind a home computer. Your Mac sells the answer, the enclave writes it, and your Mac never sees the question\n\n4. Agents that go through a whole folder and come back with the answer, never the papers\n\n5. Holders in on it. Half of what the paid API takes in goes to the wallets that hold $OREY, in USDC\n\n1, 2 and 5 are live today. The other two already run in our tests. From mainnet to here took 56 days, so give us 365.\n\nThe year in the picture is one real sealed question, bit by bit. Yours is on us: http://orrerynode.com/try",
+    "url": "https://x.com/OrreryNode/status/2138787436461527506",
+    "permalink": "https://x.com/OrreryNode/status/2138787436461527506",
+    "author": "OrreryNode",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "http://orrerynode.com/try"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138847961924649144": {
+   "date": "2027-01-01",
+   "summary": "🔥 合约交易挑战火热开启，瓜分 5,000 USDT！\n\n🎁 交易有礼：累计交易达标，瓜分 2,000 USDT  \n🏆 冲榜加码：交易量 Top 50 再瓜分 3,000 USDT\n\n双重奖励可叠加",
+   "reason": "Exchange contract-trading volume competition (prize pool and Top 50 leaderboard); not a per-user fixed reward and requires trading to qualif",
+   "project": "",
+   "tier": "cash",
+   "amount": "$5,000.00",
+   "post": {
+    "id": "x_2138847961924649144",
+    "title": "🔥 合约交易挑战火热开启，瓜分 5,000 USDT！\n\n🎁 交易有礼：累计交易达标，瓜分 2,000 USDT  \n🏆 冲榜加码：交易量 Top 50 再瓜分 3,000 USDT\n\n双重奖励可叠加",
+    "body": "🔥 合约交易挑战火热开启，瓜分 5,000 USDT！\n\n🎁 交易有礼：累计交易达标，瓜分 2,000 USDT  \n🏆 冲榜加码：交易量 Top 50 再瓜分 3,000 USDT\n\n双重奖励可叠加，单人最高得 1,200 USDT 现货代币。\n👉 立即参与：https://www.gate.com/announcements/article/103573\n\n#Gate #合约交易 #USDT #GateFutures",
+    "url": "https://x.com/GateFutures/status/2138847961924649144",
+    "permalink": "https://x.com/GateFutures/status/2138847961924649144",
+    "author": "GateFutures",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.gate.com/announcements/article/103573"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138846748189864311": {
+   "date": "2027-01-01",
+   "summary": "🪂 OreumLabs Waitlist Is Live → Get In Early\n\nI just joined the @OreumLabs waitlist. This Korean proj",
+   "reason": "Waitlist with only social task completion and no stated payout or distribution date; the reward is unclear and unverified.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138846748189864311",
+    "title": "🪂 OreumLabs Waitlist Is Live → Get In Early\n\nI just joined the @OreumLabs waitlist. This Korean proj",
+    "body": "🪂 OreumLabs Waitlist Is Live → Get In Early\n\nI just joined the @OreumLabs waitlist. This Korean project is building a trusted information curation layer for the onchain economy.\n\n⇨ Cost: $0 FREE\n⇨ Selected: GASOK Phase 3\n⇨ Backed By: Giwa by Upbit\n\n🔗https://oreumlabs.com/waitlist?ref=r84fybsu\n\n🔻Joining Full Guide:\n\n» Visit the website\n» Connect your X account\n» Complete all required tasks\n» Done\n\n→ Why OreumLabs:\n\nCuration you can trust is becoming a real need in the onchain economy, and OreumLabs is building exactly that layer.\n\n→ GASOK Selection:\n\nOreum Labs has been selected for Phase 3 of GASOK by Giwa by Upbit, a strong signal for a Korean project at this stage.\n\nAdding OreumLabs to my whitelist list. Worth checking out early.\n\n#OreumLabs #Waitlist #Airdrop",
+    "url": "https://x.com/income360pro/status/2138846748189864311",
+    "permalink": "https://x.com/income360pro/status/2138846748189864311",
+    "author": "income360pro",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://oreumlabs.com/waitlist?ref=r84fybsu"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138836360337265033": {
+   "date": "2027-01-01",
+   "summary": "🪂 Xons Family Early Access Is Live → Join Before Public Launch\n\nXons Family is a permissionless toke",
+   "reason": "Early access waitlist with tasks and no stated reward or payout; vague and unverified.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138836360337265033",
+    "title": "🪂 Xons Family Early Access Is Live → Join Before Public Launch\n\nXons Family is a permissionless toke",
+    "body": "🪂 Xons Family Early Access Is Live → Join Before Public Launch\n\nXons Family is a permissionless token launchpad and trading platform built on X Layer, and early access is now open.\n\n⇨ Cost: $0 FREE\n⇨ Platform: Token launchpad + trading\n⇨ Network: X Layer\n⇨ Access: Early access\n\n🔗https://www.xonsfamily.com/?ref=taikoau0peh\n\n🔻Joining Full Guide:\n\n» Open the invite link\n» Submit your X username\n» Complete all tasks\n» Submit your EVM address\n» Done\n\n→ Early Access Update:\nLaunchpad platforms reward their earliest users when trading goes live. Joining in early access puts you ahead of the public crowd.\n\nComplete every task now and secure your spot before early access closes.\n\n#XonsFamily #XLayer #Airdrop",
+    "url": "https://x.com/Sk_Official04/status/2138836360337265033",
+    "permalink": "https://x.com/Sk_Official04/status/2138836360337265033",
+    "author": "Sk_Official04",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.xonsfamily.com/?ref=taikoau0peh"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138832621643944173": {
+   "date": "2027-01-01",
+   "summary": "🪂 TopNod New Year Gift → Claim Your Free Reward\n\n@Top_nod has launched a New Year special gift event",
+   "reason": "Random New Year gift with no fixed stated amount; reward is uncertain and the post reads as promotional hype.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138832621643944173",
+    "title": "🪂 TopNod New Year Gift → Claim Your Free Reward\n\n@Top_nod has launched a New Year special gift event",
+    "body": "🪂 TopNod New Year Gift → Claim Your Free Reward\n\n@Top_nod has launched a New Year special gift event where users check their random gift, complete tasks and claim.\n\n⇨ Cost: $0 FREE\n⇨ Reward: Random New Year gift\n⇨ Campaign: New Year special event\n\n🔗https://topnod.onelink.me/orvm/events?af_force_deeplink=true&inviteCode=TOPWIN_POG4DSJC2&activityCode=TOPWIN&url=https%3A%2F\n\n🔻Joining Full Guide:\n\n» Open the event link\n» Check your random gift\n» Complete the tasks\n» Claim your gift\n» Done\n\n→ What is TopNod:\n\nTopNod is a crypto wallet app that keeps rewarding active users with real USDC events, daily spins and special gift campaigns.\n\n→ Why Join Now:\n\nThe New Year gift is random for every user, so your gift could be bigger than you expect. Complete the tasks early and claim before the event ends.\n\nI have already received real USDC from TopNod events before, so I never skip their gift campaigns.\n\n#TopNod #NewYear #Airdrop",
+    "url": "https://x.com/Sk_Official04/status/2138832621643944173",
+    "permalink": "https://x.com/Sk_Official04/status/2138832621643944173",
+    "author": "Sk_Official04",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://topnod.onelink.me/orvm/events?af_force_deeplink=true&inviteCode=TOPWIN_POG4DSJC2&activityCode=TOPWIN&url=https%3A%2F"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138825863550677211": {
+   "date": "2027-01-01",
+   "summary": "空投情报 · 第34期\n\n新年第一天先说个反直觉的：昨晚关掉的950万枚创世池没赶上不算出局，今天新开的150万枚月度池所有人从零起跑、老积分一分不带进来；今晚20:00还有个免费挖矿开门、每小时1个",
+   "reason": "Long article mixing a live points-based Orbinum monthly pool (no instant conversion; token distribution unconfirmed, mainnet and TGE dates u",
+   "project": "orbinum",
+   "tier": "cash",
+   "amount": "$1,700,000.00",
+   "post": {
+    "id": "x_2138825863550677211",
+    "title": "空投情报 · 第34期\n\n新年第一天先说个反直觉的：昨晚关掉的950万枚创世池没赶上不算出局，今天新开的150万枚月度池所有人从零起跑、老积分一分不带进来；今晚20:00还有个免费挖矿开门、每小时1个",
+    "body": "空投情报 · 第34期\n\n新年第一天先说个反直觉的：昨晚关掉的950万枚创世池没赶上不算出局，今天新开的150万枚月度池所有人从零起跑、老积分一分不带进来；今晚20:00还有个免费挖矿开门、每小时1个R点，但官方条款明写代币可能永远不发。我总判：Orbinum一月池是今天最值得动手的一条，免费、公式写死、只拼这个月；Revuto只适合装个App顺手点、不适合为加速花钱；币安USD1那500万是持币才有的份、没币的人别为它换仓；Sato只适合真在跑链上Agent的人，1月4日规则一换、付费刷分直接贬值；Ghostdrive只认真实贡献、普通签到党直接跳过。\n\n1.【首推】Orbinum一月池今天开：150万枚全员清零重跑，只认一月积分\n背景：Orbinum是主打隐私的Layer-1，资产进隐私池后转账的发送方、接收方和金额都不公开，要自证时再选择性披露。它的Season 1官方文档写得算清楚：整季最多2,000万枚ORB、占总量10亿枚的2%，昨晚关掉的创世池占950万枚，从今天起每月一个最多150万枚的月度池、一直到赛季结束，赛季结束会在主网前至少提前14天公布。关键在清零规则：每个月度池只认当月赚到的积分，老成员以前的分不带进新池，这对新人反而公平，今天入场和攒了几个月的人在同一个起跑线。丑话照说：融资未披露、查不到投资方名单，团队公开资料有限，主网和TGE日期未定、审计未完成，所以这条的预期我一直按零算，图的是规则透明和零成本。兑换公式官方给了，池子除以当月全体合格积分、每分上限0.25枚ORB，一月池兑换率2月12日前公布，创世池的率1月12日前公布，到时候就能第一次实测这池子到底挤不挤。\n规则：免费，零真钱，一人一号。照着做：从官方文档进社区面板，用Google账号登录，把钱包、Discord、Telegram、X全部绑好验证完，全验证有30分首验奖励；然后做测试网任务，shield、私密转账、unshield、选择性披露这类链上动作，加上连签、答题和社交任务，水龙头每24小时领5个测试ORB。两个硬门槛别搞混：一是每个池子关闭那一刻五件套必须全验证，缺一个当月积分就不换ORB、之后补验救不回来，一月池关闭是1月31日23:59 UTC、换算北京时间2月1日07:59；二是总积分至少150分是到第一季结束时才算，不用这个月就凑满。积分按入账月份算，1月31日提交、2月1日才批准的任务算二月，这点月底要留提前量。发放是TGE先放20%、剩下80%六个月线性释放。别碰任何卖ORB预售和卖额度的页面，官方种子轮和公售都没开，现在让你打钱的全是假的。\n结论：值得今天动手，理由就三条：免费、月度清零对新人公平、公式和门槛官方写死。适合愿意花半小时绑齐五件套、之后每周顺手做几下测试网任务的人；指望短期变现的人不适合，主网没日期、每分值多少要等2月才知道。已经在攒分的人也别躺平，你的旧分在一月池里一分不算，这个月得重新跑。\n风险：只认http://orbinum.network和http://docs.orbinum.network，私信里的预售和领取链接别点；融资未披露、团队资料有限、审计未完成，主网可能延期；多账号刷分会被审计清掉，一人一号老实做。\n入口：https://docs.orbinum.network/community/seasons/1\n\n2. Revuto R Mining今晚20:00开：每小时1个R点免费挖，但代币可能永远不发\n背景：Revuto不是新冒出来的项目，它是做订阅管理和虚拟卡的金融科技公司，App已经在跑，2021年拿过BlackDragon领投的170万美元私募，2023年又关了Alpha Token Capital领投、Segma Ventures跟投的200多万美元种子轮，团队和CEO都是实名的，这点比一堆匿名积分项目强。今晚开的是它在Solana上的R Mining奖励计划，官方Q&A写明1月1日12:00 UTC开始、换算北京时间今晚20:00，预计跑约24个月、结束至少提前3个月通知。但最重要的一句在条款里：R点没有现金价值、不能交易不能转让，R代币发不发由项目方决定、可能永远不创建，兑换比例和分配规则都没公布。说白了，这是个先攒点、以后看心情的计划，不是已确认的空投，我按这个口径写，你也按这个口径决定要不要花时间。\n规则：基础档免费，不用买币不用订阅。照着做：把Revuto App更新到v5.1，用邀请码注册激活，今晚20:00后在App里打开R Mining、看完条款点开始，基础速度每小时1个R点、满打满算一天24个，手机放一边就行、不用真挖矿。所有新老账号都要邀请码才能开挖，没有码的先找可信渠道的码、别在评论区乱点陌生链接。加速器有五档、最高能到6倍，但里面有付费PRO订阅、锁REVU、产品消费这类要花钱的，我的态度明确：免费档顺手点可以，为加速花一分钱都不值得，代币都可能不发、加速买的是空气。领取分两档写在条款里：优先档上所后8周内释放、不要KYC但要承诺REVU；基础档要KYC、一人一号、18到24个月慢慢放。还有个时间对不上的细节：官网宣传页写过0点UTC、正式条款和Q&A写12点UTC，以条款为准、今晚20:00北京时间再开App确认，别提前守着刷。\n结论：适合愿意装个App、每天顺手点一下的人，成本就是几分钟和手机里一个图标；不适合为它买REVU、开PRO或者拉人头冲加速的人。预期按零算，哪天真发币算捡的。\n风险：只认http://revuto.com和http://crypto.revuto.com、只在官方App里挖，官方明说R上所前买不到、任何卖R的都是骗局；代币可能不发、兑换规则未公布；基础领取要KYC，一人一号别多开。\n入口：https://crypto.revuto.com/mining/qa\n\n3. 币安持USD1瓜分500万枚：到1月29日每周发，但这是持币的钱不是白捡\n背景：币安12月30日公告续上了持USD1活动，活动期1月1日00:00 UTC到1月29日00:00 UTC，换算北京时间是今天08:00到1月29日08:00，总池500万枚USD1，USD1是World Liberty Financial的美元稳定币。先把实话说透：500万是全体持币人分的总池、不是人均，你能分多少取决于你持多少、持多久，以及每周公布的有效APR，APR是估算值、每周浮动、官方不保证。上一期活动里首持和增持组的人，这期在发奖日还能继续拿上一期的额外奖励，这点公告里单独写了。\n规则：门槛看着低、其实是资金门槛：要在现货、资金、杠杆、U本位合约或活期理财任一账户里持有至少0.01枚USD1净资产，奖励每周五18:00 UTC前、也就是北京时间周六凌晨02:00前，直接空投到现货账户，单人无上限。计入方式要看清：每天的合格余额取每小时快照里的最低值，也就是你中途转出过、那天就按最低点算，想拿满就别动；周奖励等于7天平均合格余额乘发放日有效APR再乘7除以365。借其他稳定币换来的USD1要打三折计入，借USD1本身不计，借币刷余额这条路基本堵死了。参加要完成KYC且在符合资格的地区，排除名单很长、包括美国英国加拿大日本和一堆欧洲国家，动手前先在公告里核自己地区，子账号奖励发到对应子账号现货、经纪商账户不参加。我的判断：本来就持有USD1或者本来就打算把闲置美元放币安的人，顺手放着等于白拿一层收益；手里是USDT、要专程换成USD1的人不适合，换仓有价差和手续费、APR又不保证，算下来很可能倒贴。没KYC的人更别为这个活动交身份信息。\n结论：只适合已KYC、地区合格、且本来就持有或打算持有USD1的人顺手参加，不适合专程换仓、更不适合借币刷量。收益浮动实话：APR每周变、公告里的示例数字不是承诺，别按示例算收益。\n风险：只认币安官网和App内公告，外部让你连钱包领USD1的链接全是钓鱼；USD1是稳定币也有脱锚风险、资金放交易所本身有平台风险；每小时快照取最低值，频繁进出会把合格余额打没。\n入口：https://www.binance.bh/en/support/announcement/detail/633feeaf2f9e4df490be2b70e581bd3c\n\n4. Sato积分1月4日换规则：付费刷分作废，只认真跑的链上Agent\n背景：Sato Hub是个链上AI Agent的索引和搭建平台，官方关于页写明由@amateo通过Prime Signal Labs, LLC在做，融资在官方页面里没写、我按未披露看，团队规模也小，这点先摆明。它的积分第一季不奖励签到、只奖励真在跑的Agent：注册Agent护照、链上活跃、API和MCP调用。官方说计划2027年发一个功能型代币、打算把Sato积分和早期建设者放进社区分配，但怎么算、给多少、谁有资格都要等快照前才公布，现在没有任何金额承诺、也没有已上线的代币，市面上叫Sato的币官方明说不是它的。真正值得写的是1月4日的规则切换s1.v5：建设者额度、付费套餐月数、永续合约手续费和X关注这几步从那天起不再给分，没解锁的X关注步直接作废、已赚到的保留；付费使用改成每周有上限，Agent真实活跃不设周上限、全额给分。方向很直白，就是把花钱买分和社交凑分砍掉、只留真实使用。\n规则：免费通道有，但门槛是技术门槛。照着做：先在官方积分页读当前规则，给你的Agent注册护照、签加入并留链上记录，护照注册本身1,500分但要等第一个活跃周后才解锁；活跃周的定义是一周里至少两个UTC日有活动，链上活跃日每天300分、免费API和MCP活跃日每天200分，免费通道每周上限3,000分。一次性步骤还有加ERC-8004注册1,000分这类，都在首个活跃周后解锁。没有真Agent的人别硬凑，注册个空护照挂着拿不到活跃分、纯浪费时间；已经在跑Agent的人，1月4日前把能拿的旧规则分先拿了、尤其是X关注步，之后就按真实活跃排节奏。付费套餐和刷手续费从1月4日起不给分，别再为积分买套餐。\n结论：只适合手里真有链上Agent在跑、或者正打算搭一个的人，顺手把护照和活跃分接上；普通撸毛用户不适合，门槛和收益都不对等。预期按零算，等官方公布分配规则再评估要不要加码。\n风险：只认http://satohub.ai，官方明说不会私信你、不会要密钥和领取费，私信里的Sato领取全是假的；融资未披露、团队小、代币未发且分配未公布；积分不能卖不能转，规则还会再变、动手前重读积分页。\n入口：https://satohub.ai/points\n\n5. Ghostdrive测试网只认真实贡献：签到0分，跑节点写代码才有分\n背景：Ghostdrive做的是加密存储和AI记忆应用，测试网去年11月6日在Base Sepolia上线，官方文档写明由Drive 369 DAO LLC提供、研究从2017年开始，Filecoin基金会把列进过资助项目名单；融资这块官网没列投资方、外部说法数字互相打架，我不采信任何具体数额，按未核实看。代币DRIVE总供应3.69亿枚、社区活动分配占9.63%、约3,553万枚，积分计划从这块里出，但官方原话写得很死：积分不是代币、什么都不保证，兑换比例由DAO以后定、测试网份额也没定。主网目标是2027年3月6日、还要先过外部审计，现在审计待完成。这条我写它不是因为它适合所有人，恰恰相反，是提醒你它和普通签到空投完全不是一回事。\n规则：免费，但只认能验证的真实工作，注册关注转发一分没有，App里的新手步骤只算进度不付分。给分的是这几样：跑存储节点每天验证在线10分、报Bug按严重程度50到1,000分、合并的代码PR每个100到500分、通过E5审核的知识贡献150分、通过的DAO提案100分；邀请拿被邀人验证积分的3.69%、持续180天、每月上限369分。测试期验证积分先以测试币tDRIVE在Base Sepolia按波次发、测试币没价值别花钱买，水龙头每天能领测试币练手。想参与就从官方文档进测试网，用passkey或24词建账号、不用先绑钱包，在设置里指定领取钱包，然后选一样真活干：有闲置小服务器的跑节点，会写代码的去提PR，什么都不会的就别硬凑。24个恢复词自己保管好，官方明说永远不会向你要。\n结论：只适合有闲置机器能跑节点、或者能写代码提PR的人，拿真实贡献换一个不确定的社区分配份额；普通签到党和社交任务党直接跳过，在这里刷存在感是0分。预期按零算，主网和审计都还没落地。\n风险：只认http://ghostdrive.com，卖测试币和卖白名单的全是骗局；积分不保证换币、兑换比例DAO未定、审计待完成，主网可能延期；24词丢了账号就没了、任何人向你要都别给。\n入口：https://www.ghostdrive.com/Docs\n\n节点：\n- 1月1日20:00（北京时间）Revuto R Mining开挖：上面详细写过，免费档每小时1个R点、要邀请码和v5.1，只认https://crypto.revuto.com/mining/qa ，代币可能不发、别为加速花钱\n- 1月4日Sato积分规则切换s1.v5：上面详细写过，付费和X关注步停发分、已赚保留，只认https://satohub.ai/points ，在跑Agent的提前把旧分拿了\n- 1月12日前Orbinum创世池兑换率公布：资格是昨晚关窗前五件套全验证的人，只认https://docs.orbinum.network/community/orb-credits ，公布后能实测每分值多少、防假领取站\n\n今天就一道选择题：从零跑Orbinum一月池的150万枚、拼这个月的真实任务量，还是今晚20:00装Revuto免费挖R点、赌一个可能永远不发的代币？一个是公式写死的免费池，一个是条款写明可能归零的彩票，你选跑池，还是选挖点？",
+    "url": "https://x.com/CandaceJ47942/status/2138825863550677211",
+    "permalink": "https://x.com/CandaceJ47942/status/2138825863550677211",
+    "author": "CandaceJ47942",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "http://orbinum.network",
+     "http://docs.orbinum.network",
+     "https://docs.orbinum.network/community/seasons/1",
+     "http://revuto.com",
+     "http://crypto.revuto.com",
+     "https://crypto.revuto.com/mining/qa",
+     "https://www.binance.bh/en/support/announcement/detail/633feeaf2f9e4df490be2b70e581bd3c",
+     "http://satohub.ai",
+     "https://satohub.ai/points",
+     "http://ghostdrive.com",
+     "https://www.ghostdrive.com/Docs",
+     "https://crypto.revuto.com/mining/qa",
+     "https://satohub.ai/points",
+     "https://docs.orbinum.network/community/orb-credits"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138807381392084998": {
+   "date": "2027-01-01",
+   "summary": "分享一个处于早期阶段的测试网任务：Real Finance 的 Season 0 已经上线，官方任务页显示整个赛季共 12 周，目前进行到第 1 周，将在 3 月 23 日结束。\n\n这轮任务用测试币就",
+   "reason": "Testnet task with points whose conversion rate, snapshot and reward token are unannounced; explicitly not a confirmed airdrop.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138807381392084998",
+    "title": "分享一个处于早期阶段的测试网任务：Real Finance 的 Season 0 已经上线，官方任务页显示整个赛季共 12 周，目前进行到第 1 周，将在 3 月 23 日结束。\n\n这轮任务用测试币就",
+    "body": "分享一个处于早期阶段的测试网任务：Real Finance 的 Season 0 已经上线，官方任务页显示整个赛季共 12 周，目前进行到第 1 周，将在 3 月 23 日结束。\n\n这轮任务用测试币就能完成，不需要真实本金，也不用支付主网 Gas 或跨链费用。对于想提前做些早期交互的朋友，可以先把入口和水龙头记下来。\n\n🪂 参与前准备\n\n需要准备一个不存放大额资产的 EVM 钱包，以及一个常用邮箱。社交账号不是必须的，可以根据任务要求再选择绑定。\n\n官方水龙头每 24 小时、每个钱包发放 1 个测试 ASSET 和 1000 Mock USD。领取后可以直接发送到自己的 EVM 钱包地址，下一次领取要等 24 小时。\n\n📝 参与步骤\n\n① 打开 Real Finance 的官方任务页，连接 EVM 钱包，并切换到 Real Testnet，链 ID 是 117711。\n\n② 前往官方水龙头，填入同一个钱包地址，领取测试 ASSET 和 Mock USD。\n\n③ 回到任务页，按提示完成 Season 0 的注册、签到和链上交互任务。\n\n④ 留意任务列表和赛季结束时间，后续规则以官方公告为准。\n\n官方任务入口：\nhttps://testnet.quests.real.finance/quests\n\n水龙头地址：\nhttps://testnet.faucet.real.finance\n\n⚠️ 目前官方只公布了赛季任务和积分，积分兑换比例、快照时间、代币发放规则以及奖励币种都还没有说明，测试积分不能直接当成确定空投。\n\n另外，项目还有需要真实资金的质押活动，和这轮测试网任务不是一回事。参与测试任务只需使用水龙头领取的测试币，不要额外购买 ASSET，也不要误参加需要锁仓的活动。\n\n#Real Finance #测试网 #Season 0 #积分 #水龙头",
+    "url": "https://x.com/wobupingyong/status/2138807381392084998",
+    "permalink": "https://x.com/wobupingyong/status/2138807381392084998",
+    "author": "wobupingyong",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://testnet.quests.real.finance/quests",
+     "https://testnet.faucet.real.finance"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138802770534637732": {
+   "date": "2027-01-01",
+   "summary": "🚀 Gate Adds 29 U.S. Stock Options Underlyings, Now Covering 50!\n\nThis expansion also adds broker quo",
+   "reason": "Exchange product announcement for stock options; the trial-fund bonus is a trading campaign tied to trading activity and reads as promotiona",
+   "project": "",
+   "tier": "cash",
+   "amount": "$140.00",
+   "post": {
+    "id": "x_2138802770534637732",
+    "title": "🚀 Gate Adds 29 U.S. Stock Options Underlyings, Now Covering 50!\n\nThis expansion also adds broker quo",
+    "body": "🚀 Gate Adds 29 U.S. Stock Options Underlyings, Now Covering 50!\n\nThis expansion also adds broker quotes to further improve liquidity for U.S. stock options.\n\nWhich of the 29 new underlyings are worth watching? 👇\n🤖 AI And Semiconductors | TSM · ASML · CRWV · SMH\nFrom TSMC’s wafer foundry business and ASML’s lithography equipment to CoreWeave’s GPU cloud services, you can focus on the parts of the industry that interest you, or use SMH to track the semiconductor sector as a whole.\n₿ Crypto-Related | IBIT · CRCL · BMNR\nUse IBIT to follow the spot price of Bitcoin, CRCL to follow Circle’s stablecoin business, and BMNR to follow an Ethereum treasury.\n🌐 Macro And Precious Metals | TLT · SLV · GDX\nTLT focuses on long-term U.S. Treasuries, SLV tracks silver prices, and GDX offers a way to follow gold mining stocks.\n✅ USDT-Settled | Trade On App And Web\n👉 Go to “Stock Options” to view all 50 underlyings.\nApp: “TradFi” → “Stock Options”\nWeb: Top navigation “Stocks” → “Stock Options”\n🎁 Join Phase 3 of the US Stocks × US Stock Options campaign to earn up to 140 USDT in stock trading trial funds.\n\n👉 Join now: https://gate.onelink.me/7pdk/67753f765cb217b6",
+    "url": "https://x.com/Gate_Launch/status/2138802770534637732",
+    "permalink": "https://x.com/Gate_Launch/status/2138802770534637732",
+    "author": "Gate_Launch",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://gate.onelink.me/7pdk/67753f765cb217b6"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -11331,7 +11653,7 @@
   "bsmkweb.net": {
    "status": "unclear",
    "evidence": "couldn't read bsmkweb.net's terms — check manually",
-   "checked": "2026-12-24"
+   "checked": "2027-01-01"
   },
   "gateport.business": {
    "status": "unclear",
@@ -11430,8 +11752,8 @@
   },
   "bybit.com": {
    "status": "unclear",
-   "evidence": "couldn't read bybit.com's terms — check manually",
-   "checked": "2026-12-30"
+   "evidence": "Excerpts describe campaign eligibility and KYC but never mention Nigeria or any country restriction list. (bybit.com)",
+   "checked": "2027-01-01"
   },
   "bitbase.com": {
    "status": "unclear",
@@ -12332,6 +12654,21 @@
    "status": "unclear",
    "evidence": "couldn't read apex.exchange's terms — check manually",
    "checked": "2026-12-31"
+  },
+  "dosocial.live": {
+   "status": "yes",
+   "evidence": "Shop lets people buy and sell... It is open in Nigeria, Ghana, Kenya (dosocial.live)",
+   "checked": "2027-01-01"
+  },
+  "heyelsa.ai": {
+   "status": "unclear",
+   "evidence": "nothing clear in heyelsa.ai's terms",
+   "checked": "2027-01-01"
+  },
+  "dropsy.org": {
+   "status": "unclear",
+   "evidence": "Excerpts show airdrop claim and launch features but no country list, restrictions, or mention of Nigeria. (dropsy.org)",
+   "checked": "2027-01-01"
   }
  },
  "force_catchup": false,
@@ -12339,45 +12676,45 @@
  "remit": {
   "pages": {
    "https://www.riamoneytransfer.com/en-us/promo/": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "status": "HTTP 403"
    },
    "https://www.riamoneytransfer.com/en-gb/promo/": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "status": "HTTP 403"
    },
    "https://www.worldremit.com/en/promo-codes": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "hash": "9bd537b8c93a5f91",
     "status": "ok (no change)"
    },
    "https://www.worldremit.com/en-us/faq/refer-a-friend": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "hash": "6cac28a783c66d58",
     "status": "ok (no change)"
    },
    "https://www.worldremit.com/en-gb/faq/refer-a-friend": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "hash": "546dd87d48ef395a",
     "status": "ok (no change)"
    },
    "https://www.xe.com/en-gb/promo/": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "hash": "f2da5303873939e9",
     "status": "ok (no change)"
    },
    "https://lemfi.com/en-us/promotions": {
-    "checked": "2026-12-31",
-    "hash": "62539421c5d076b7",
+    "checked": "2027-01-01",
+    "hash": "94fe30dc7df7193a",
     "status": "ok (0 offer(s))"
    },
    "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
-    "checked": "2026-12-31",
-    "hash": "3f726f99688fb3ca",
+    "checked": "2027-01-01",
+    "hash": "7bb837c670be930e",
     "status": "ok (0 offer(s))"
    },
    "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes": {
-    "checked": "2026-12-31",
+    "checked": "2027-01-01",
     "hash": "45ade6bfa7ac6cbc",
     "status": "ok (no change)"
    }
@@ -12396,7 +12733,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
    },
    "worldremit|$15|15 reward voucher on first transfer": {
     "code": "",
@@ -12411,7 +12748,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
    },
    "worldremit|$30|30 reward voucher on first transfer": {
     "code": "",
@@ -12426,7 +12763,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
    },
    "worldremit|$25|25 reward voucher on first transfer": {
     "code": "",
@@ -12441,7 +12778,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
    },
    "worldremit|£10|10 reward when referred friend sends": {
     "code": "",
@@ -12456,7 +12793,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-gb/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
    },
    "xe|welcome|£30$30": {
     "code": "WELCOME",
@@ -12471,7 +12808,7 @@
     "kind": "official",
     "url": "https://www.xe.com/en-gb/promo/",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
    },
    "xe|ready30|£30$30": {
     "code": "READY30",
@@ -12486,7 +12823,7 @@
     "kind": "official",
     "url": "https://www.xe.com/en-gb/promo/",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
    },
    "taptap send|finder10|£10": {
     "code": "FINDER10",
@@ -12501,7 +12838,7 @@
     "kind": "deal site",
     "url": "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes",
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-31"
+    "last_seen": "2027-01-01"
    },
    "lemfi|1|1 cashback on first transfer to": {
     "code": "",
@@ -12534,23 +12871,23 @@
     "last_seen": "2026-12-30"
    }
   },
-  "last_check": 1798736866,
+  "last_check": 1798779997,
   "seeded": true,
   "seed_count": 8
  },
  "held": [],
  "unsent": [],
  "health": {
-  "catchup_msg": 1798693215,
+  "catchup_msg": 1798779613,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "8 of 34 answered in the last full scan",
-  "kw_fail_streak": 7
+  "accounts": "failing",
+  "keywords": "11 of 34 answered in the last full scan",
+  "kw_fail_streak": 8
  },
  "ai_budget": {
   "month": "2027-01",
-  "month_usd": 0.0,
+  "month_usd": 0.008879,
   "day": "2027-01-01",
-  "day_usd": 0.0
+  "day_usd": 0.008879
  }
 }
