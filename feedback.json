@@ -1,13 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2132766873636700494": {
-   "author": "FTIPS11",
-   "source": "x",
-   "project": "agentic404",
-   "summary": "Genesis whitelist: provide .ai Agent ID, verify on X, complete tasks; guaranteed or first-come free NFT mints.",
-   "date": "2026-12-15"
-  },
   "x_2132769338390462603": {
    "author": "skcrypto24",
    "source": "x",
@@ -2802,6 +2795,13 @@
    "project": "backpack",
    "summary": "Register via referral link, deposit net 500 USDT and trade 500 USDT in stocks to get 20 GoPro shares airdropped; new users only, one per KYC.",
    "date": "2027-01-01"
+  },
+  "x_2138983916199629154": {
+   "author": "wobupingyong",
+   "source": "x",
+   "project": "elyon",
+   "summary": "新年第一波不用花 Gas 的积分活动来了。Elyon Quest 开启了 The Elyon New Year Campaign 2027，只持续 3 天，8 个任务全部完成可以拿到 1,100 分，",
+   "date": "2027-01-01"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "spend": {
   "2026-11": 1.665632,
   "2026-12": 3.415581,
-  "2027-01": 0.016873
+  "2027-01": 0.02234
  },
  "stats": {
   "2026-11-26": {
@@ -3113,11 +3113,11 @@
    "tweets": 4893
   },
   "2027-01-01": {
-   "alerts": 12,
-   "scanned": 1911,
-   "runs": 16,
-   "ai": 0.016873,
-   "tweets": 1722
+   "alerts": 13,
+   "scanned": 2609,
+   "runs": 17,
+   "ai": 0.02234,
+   "tweets": 2374
   }
  },
  "history": [
@@ -4317,6 +4317,14 @@
   "trynoah.ai": {
    "created": "2025-10-07",
    "checked": "2027-01-01"
+  },
+  "blockchain.ai": {
+   "created": "2025-10-31",
+   "checked": "2027-01-01"
+  },
+  "blockchain.ai、shopinx": {
+   "created": null,
+   "checked": "2027-01-01"
   }
  },
  "commands_version": 7,
@@ -5428,8 +5436,8 @@
   "wobupingyong": {
    "up": 0,
    "down": 0,
-   "alerts": 5,
-   "last": "2026-12-31"
+   "alerts": 6,
+   "last": "2027-01-01"
   },
   "predmrktpicks": {
    "up": 0,
@@ -11966,6 +11974,202 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2138964946067316999": {
+   "date": "2027-01-01",
+   "summary": "AIRDROP ALERT🚨 @MMIX_io \n\nRegister : \n- Connect wallet\n- Complete any social task\n- Post a content a",
+   "reason": "Vague registration steps with no stated reward or amount; unclear payout.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138964946067316999",
+    "title": "AIRDROP ALERT🚨 @MMIX_io \n\nRegister : \n- Connect wallet\n- Complete any social task\n- Post a content a",
+    "body": "AIRDROP ALERT🚨 @MMIX_io \n\nRegister : \n- Connect wallet\n- Complete any social task\n- Post a content about MMIX\n- Done",
+    "url": "https://x.com/Akbi68199/status/2138964946067316999",
+    "permalink": "https://x.com/Akbi68199/status/2138964946067316999",
+    "author": "Akbi68199",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138966956015309304": {
+   "date": "2027-01-01",
+   "summary": "🚀 2027 Could Be a Big Year for Sible Network!\n\n🔥 BIG AIRDROP\n✅ Global KYC & Token Migration Roadmap\n",
+   "reason": "Vague hype with a referral code and no concrete reward or task steps; speculative listing and airdrop language.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138966956015309304",
+    "title": "🚀 2027 Could Be a Big Year for Sible Network!\n\n🔥 BIG AIRDROP\n✅ Global KYC & Token Migration Roadmap\n",
+    "body": "🚀 2027 Could Be a Big Year for Sible Network!\n\n🔥 BIG AIRDROP\n✅ Global KYC & Token Migration Roadmap\n💳 P2P & Exchange\n📈 Q3 2027 Targeted Listing @⁨all⁩\n\nLink 🔗 https://mine.sible.network/Tsavikky\n\nInput Code 👉🏻 Tsavikky\n\n‼️Android user you can download the app and create an account",
+    "url": "https://x.com/Tsavikky/status/2138966956015309304",
+    "permalink": "https://x.com/Tsavikky/status/2138966956015309304",
+    "author": "Tsavikky",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://mine.sible.network/Tsavikky"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138863771548565599": {
+   "date": "2027-01-01",
+   "summary": "$79 USDT Received 🔥 Big Thanks @TwinTulips\n\n🎁 Join now for potential $10 - $500 HOUSE AIRDROP for El",
+   "reason": "Vague house airdrop range with a referral link and 'wallet scan' step; reads as low-quality bait with no clear fixed reward.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$500.00",
+   "post": {
+    "id": "x_2138863771548565599",
+    "title": "$79 USDT Received 🔥 Big Thanks @TwinTulips\n\n🎁 Join now for potential $10 - $500 HOUSE AIRDROP for El",
+    "body": "$79 USDT Received 🔥 Big Thanks @TwinTulips\n\n🎁 Join now for potential $10 - $500 HOUSE AIRDROP for Eligible Users \n\nHow to Get Started :\n\n1. Sign up using the referral link.\n2. Scan Your old Wallet \n3. Claim your free rewards\n\n🔗 Join here: https://t.me/Twin_Tulips_Ann\n\n📢 Source: @TwinTulips  DYOR | NFA | Rewards are not guaranteed. Terms may change.\n\n#Housebets #Airdrop #Crypto #Web3",
+    "url": "https://x.com/TwinTulips/status/2138863771548565599",
+    "permalink": "https://x.com/TwinTulips/status/2138863771548565599",
+    "author": "TwinTulips",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://t.me/Twin_Tulips_Ann",
+     "https://x.com/TwinTulips/status/2129584148591288505/photo/1"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138901884844773549": {
+   "date": "2027-01-01",
+   "summary": "🚨 $GCM ALLOCATION CLAIM IS LIVE!\nGoal Chain Manager January 2027 claim window is open. Eligible user",
+   "reason": "Vague claim announcement with no stated reward steps or verifiable official link.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138901884844773549",
+    "title": "🚨 $GCM ALLOCATION CLAIM IS LIVE!\nGoal Chain Manager January 2027 claim window is open. Eligible user",
+    "body": "🚨 $GCM ALLOCATION CLAIM IS LIVE!\nGoal Chain Manager January 2027 claim window is open. Eligible users can claim 10% of their verified GCM balance.\nCheck your KYC points and wallet details, and don't miss your allocation!\n#GCM #GoalChainManager",
+    "url": "https://x.com/SUTY010/status/2138901884844773549",
+    "permalink": "https://x.com/SUTY010/status/2138901884844773549",
+    "author": "SUTY010",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138969960080707931": {
+   "date": "2027-01-01",
+   "summary": "板块一 🔥【羊毛与福利快报】\n\n[AI 与 API 额度]\n⚡【A 级】免费 API 站 xevopay：帖称每天 1000 万额度，Google 账号直登手动领取\n【验证状态】单源待验证\n【值不值】",
+   "reason": "Roundup of mixed items; the free API site is unverified and risky, the rest are aggregated without confirmed live reward details.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2138969960080707931",
+    "title": "板块一 🔥【羊毛与福利快报】\n\n[AI 与 API 额度]\n⚡【A 级】免费 API 站 xevopay：帖称每天 1000 万额度，Google 账号直登手动领取\n【验证状态】单源待验证\n【值不值】",
+    "body": "板块一 🔥【羊毛与福利快报】\n\n[AI 与 API 额度]\n⚡【A 级】免费 API 站 xevopay：帖称每天 1000 万额度，Google 账号直登手动领取\n【验证状态】单源待验证\n【值不值】帖称每天 1000 万（单位帖内未注明），可用模型列为 GPT-6.3 Astra、6.2 Astra、6.2 Sol、6.1 Sol；帖内同时提醒免费账号经常掺水、速度不快，别当主力通道。\n【能不能薅】Google 账号直接登录领取，未提绑卡；第三方站有跑路与账号风险，别用主力 Google 账号、别往里充钱。\n【捷径与操作】打开注册地址用 Google 账号登录后手动领取，先小额测试模型真实性与速度再决定是否接入。\n【原链】https://linux.do/t/topic/3465436 （注册地址 https://xevopay.ru ）\n[虚拟工具与会员福利]\n⚡【A 级】网易云音乐 1 个月黑胶会员免费领\n【验证状态】单源待验证\n【值不值】1 个月黑胶会员卡，帖称含 20+ 会员权益，免费领取。\n【能不能薅】需打开网易云音乐 App 通过活动链接领取，是否限新用户或指定账号帖内未写明，以 App 页面为准。\n【捷径与操作】复制活动链接到网易云音乐 App 打开领取，领到后确认会员到期日再考虑是否续费。\n【原链】https://www.nodeseek.com/post-1173692-1 （活动链接 https://163cn.tv/boAIgEYw ）\n⚡【A 级】移动/电信话费口令券：电信两口令各领 0.66–100 元随机话费\n【验证状态】单源待验证\n【值不值】中国电信 App 口令「羊帆电信」「福羊添翼」各领一次 0.66–100 元随机话费；中国移动 App「灵犀」发口令「跨年领好券」抽至高 9 元话费券，另有「钟声迎新年」口令抽 1–9 元。\n【能不能薅】需对应运营商号码与官方 App，随机金额以到账为准，未提绑卡或付费。\n【捷径与操作】打开对应运营商 App 按口令兑换，两个电信口令都试，领完查话费券到账情况。\n【原链】https://www.nodeseek.com/post-1173637-1\n⚡【A 级】RelayX 社区版授权免费领（限此前领过指定机器的用户）\n【验证状态】单源待验证\n【值不值】社区版授权一份免费领，具体功能与有效期帖内未展开，价值以项目页为准。\n【能不能薅】帖称此前领过指定机器的用户可免费领一份社区授权，不符合条件的可能领不到。\n【捷径与操作】打开原帖按项目地址入口领取，确认授权范围后再部署使用。\n【原链】https://www.nodeseek.com/post-1173683-1\n[风控与反撸避坑]\n🛡️ B 级｜Antigravity 出现登不上与短信验证次数过多反馈：上午正常下午需重新登录却登不上、验证过的号码再验提示次数过多，重要任务别只押这一条通道，提前备好替代。原链 https://linux.do/t/topic/3465287 https://linux.do/t/topic/3465162\n🛡️ B 级｜有用户反馈 Codex 额度消耗明显变快：100 美元 Pro 档此前约可用 1B token，今天约四百多就用完，仅单帖观察未证实官方调整，大任务前先小步测试消耗。原链 https://linux.do/t/topic/3465368",
+    "url": "https://x.com/feizoouu6/status/2138969960080707931",
+    "permalink": "https://x.com/feizoouu6/status/2138969960080707931",
+    "author": "feizoouu6",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://linux.do/t/topic/3465436",
+     "https://xevopay.ru",
+     "https://www.nodeseek.com/post-1173692-1",
+     "https://163cn.tv/boAIgEYw",
+     "https://www.nodeseek.com/post-1173637-1",
+     "https://www.nodeseek.com/post-1173683-1",
+     "https://linux.do/t/topic/3465287",
+     "https://linux.do/t/topic/3465162",
+     "https://linux.do/t/topic/3465368"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138944571908489488": {
+   "date": "2027-01-01",
+   "summary": "🚨 币安新年盛典来了！300万美元奖励，单号预计有机会拿20–50美元？\n\n币安推出「点亮2027」新年活动，总奖励池高达300万美元。\n\n参与任务可获得曲奇饼干，再兑换成活动积分，具体奖励以最终兑换",
+   "reason": "Binance New Year campaign with a cookie/points reward that is not a fixed payout; the $20-50 figure is an estimate, and it requires repeated",
+   "project": "",
+   "tier": "cash",
+   "amount": "$3,000,000.00",
+   "post": {
+    "id": "x_2138944571908489488",
+    "title": "🚨 币安新年盛典来了！300万美元奖励，单号预计有机会拿20–50美元？\n\n币安推出「点亮2027」新年活动，总奖励池高达300万美元。\n\n参与任务可获得曲奇饼干，再兑换成活动积分，具体奖励以最终兑换",
+    "body": "🚨 币安新年盛典来了！300万美元奖励，单号预计有机会拿20–50美元？\n\n币安推出「点亮2027」新年活动，总奖励池高达300万美元。\n\n参与任务可获得曲奇饼干，再兑换成活动积分，具体奖励以最终兑换规则为准。\n\n分享一个极简参与教程，不需要完成所有分支任务，优先做核心任务：\n\n参与步骤：\n\n1️⃣ 打开币安APP → 首页 → 公告 → 搜索「币安新年盛典：点亮2027」，进入活动页面。\n\n2️⃣ 点击年度账单，完成一次即可。\n\n3️⃣ BTC/USDT现货任务：\n使用51 USDT限价买入BTC，再限价卖出，每8小时完成一次。\n\n4️⃣ LINEA/USDT现货任务：\n使用101 USDT限价买入LINEA，再限价卖出，每8小时完成一次。\n\n5️⃣ 返回活动页面，领取曲奇饼干。\n\n实测成本参考：\n\nBTC任务：约损耗0.06 USDT\nLINEA任务：约损耗0.05 USDT\n\n按照每天完成3轮计算，理论损耗约0.33 USDT。\n\n⚠️ 注意：\n\nLINEA指定任务需要使用101 USDT，不要用51 USDT替代。\n每个任务的刷新时间和奖励数量以活动页面为准。\n20–50美元只是预期估算，不是保底收益。\n限价单不保证成交，买卖还涉及手续费、价差和市场波动。\n先确认活动资格、任务规则及兑换比例，再决定是否参与。\n\n撸毛的核心不是任务越多越好，而是控制成本，优先完成性价比高的任务。\n\n#币安 #Binance #空投 #撸毛 #加密货币",
+    "url": "https://x.com/dongli168/status/2138944571908489488",
+    "permalink": "https://x.com/dongli168/status/2138944571908489488",
+    "author": "dongli168",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138967119123661305": {
+   "date": "2027-01-01",
+   "summary": "链上老玩家注意了！这次 Zapper 可能有机会白嫖一个 NFT 👀\n\n如果你过去 4-5 年一直活跃在链上，尤其是早期用过 @zapper_fi 的朋友，可以去翻翻自己的钱包，看看里面是不是还留着 ",
+   "reason": "Zapper x OpenSea NFT mint for past users is a free collectible with no stated cash or token reward, and the eligibility is unclear; not a cl",
+   "project": "zapper",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138967119123661305",
+    "title": "链上老玩家注意了！这次 Zapper 可能有机会白嫖一个 NFT 👀\n\n如果你过去 4-5 年一直活跃在链上，尤其是早期用过 @zapper_fi 的朋友，可以去翻翻自己的钱包，看看里面是不是还留着 ",
+    "body": "链上老玩家注意了！这次 Zapper 可能有机会白嫖一个 NFT 👀\n\n如果你过去 4-5 年一直活跃在链上，尤其是早期用过 @zapper_fi 的朋友，可以去翻翻自己的钱包，看看里面是不是还留着 Zapper 的 NFT。\n\n符合条件的话，现在可能可以免费铸造一个全新的 Zapper x OpenSea 联名 NFT。\n\n另外，Zapper 早在 2024 年就宣布过 TGE 计划，原本说当年 Q4 上线，结果到现在还是没动静 😂\n\n虽然代币迟迟不来，但至少这次还有个联名 NFT 可以参与一下。\n\n老玩家赶紧去看看，别错过了！\n\n铸造入口：https://opensea.io/collection/zapper-x-opensea/overview\n\n#Zapper #OpenSea #NFT #空投 #撸毛 #Web3 #链上交互",
+    "url": "https://x.com/taoba163/status/2138967119123661305",
+    "permalink": "https://x.com/taoba163/status/2138967119123661305",
+    "author": "taoba163",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://opensea.io/collection/zapper-x-opensea/overview"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138984336552509935": {
+   "date": "2027-01-01",
+   "summary": "🚨 This January transfer window you could win a share of $7,500 in Bitcoin.\n\nSix winners, plus a pote",
+   "reason": "Kraken transfer-prediction giveaway is a raffle with random winners, not a per-user reward, so it does not qualify as cash.",
+   "project": "kraken",
+   "tier": "cash",
+   "amount": "$10,000.00",
+   "post": {
+    "id": "x_2138984336552509935",
+    "title": "🚨 This January transfer window you could win a share of $7,500 in Bitcoin.\n\nSix winners, plus a pote",
+    "body": "🚨 This January transfer window you could win a share of $7,500 in Bitcoin.\n\nSix winners, plus a potential $10,000 BTC bonus to one winner if a qualifying transfer tops €135M.\n\nEnter now: https://app.kraken.com/JDNW/fabrizio-january \n\nEnds Feb 1st 2027. T&Cs: \nhttps://www.kraken.com/legal/fabrizio-romano-transfer-window",
+    "url": "https://x.com/krakenfx/status/2138984336552509935",
+    "permalink": "https://x.com/krakenfx/status/2138984336552509935",
+    "author": "krakenfx",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://app.kraken.com/JDNW/fabrizio-january",
+     "https://www.kraken.com/legal/fabrizio-romano-transfer-window"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -13166,6 +13370,11 @@
    "status": "unclear",
    "evidence": "couldn't read trynoah.ai's terms — check manually",
    "checked": "2027-01-01"
+  },
+  "blockchain.ai": {
+   "status": "unclear",
+   "evidence": "Section 8.4 lists sanctions restrictions but excerpt cuts off before naming countries, so Nigeria's status is unknown. (blockchain.ai)",
+   "checked": "2027-01-01"
   }
  },
  "force_catchup": false,
@@ -13377,14 +13586,14 @@
  "health": {
   "catchup_msg": 1798779613,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "11 of 34 answered in the last full scan",
-  "kw_fail_streak": 11
+  "accounts": "failing",
+  "keywords": "20 of 34 answered in the last full scan",
+  "kw_fail_streak": 0
  },
  "ai_budget": {
   "month": "2027-01",
-  "month_usd": 0.016873,
+  "month_usd": 0.02234,
   "day": "2027-01-01",
-  "day_usd": 0.016873
+  "day_usd": 0.02234
  }
 }
