@@ -2857,7 +2857,7 @@
  "spend": {
   "2026-11": 1.665632,
   "2026-12": 3.415581,
-  "2027-01": 0.024507
+  "2027-01": 0.027086
  },
  "stats": {
   "2026-11-26": {
@@ -3114,10 +3114,10 @@
   },
   "2027-01-01": {
    "alerts": 14,
-   "scanned": 2949,
-   "runs": 24,
-   "ai": 0.024507,
-   "tweets": 2669
+   "scanned": 3144,
+   "runs": 25,
+   "ai": 0.027086,
+   "tweets": 2819
   }
  },
  "history": [
@@ -12342,6 +12342,100 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2139042541093679259": {
+   "date": "2027-01-01",
+   "summary": "兄弟们，又有免费空投可以挖了\n\n这次必看的是 @KinIdentity\n\n目前这个项目很火🔥\n\n- 真人专属应用\n- 做任务 + 每天挖矿\n- App 已经上架，说明他们是认真的 🥶\n\n老猫已经挖到 ",
+   "reason": "KOL promo for a task/mining airdrop with no stated payout or concrete steps beyond a referral; speculative 'free airdrop' hype.",
+   "project": "kinidentity",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139042541093679259",
+    "title": "兄弟们，又有免费空投可以挖了\n\n这次必看的是 @KinIdentity\n\n目前这个项目很火🔥\n\n- 真人专属应用\n- 做任务 + 每天挖矿\n- App 已经上架，说明他们是认真的 🥶\n\n老猫已经挖到 ",
+    "body": "兄弟们，又有免费空投可以挖了\n\n这次必看的是 @KinIdentity\n\n目前这个项目很火🔥\n\n- 真人专属应用\n- 做任务 + 每天挖矿\n- App 已经上架，说明他们是认真的 🥶\n\n老猫已经挖到 89.7175 KYN\n\n连续打卡 19 天了\n\n注册链接：https://mykin.id/@damao\n\n加入时填我的用户名 @damao\n\n别等上线了才后悔没早点占位\n\n来吧，一起冲，把这个免费空投搞热起来 😂\n\n只做分享，不做投资建议（非广子）",
+    "url": "https://x.com/Damao22a/status/2139042541093679259",
+    "permalink": "https://x.com/Damao22a/status/2139042541093679259",
+    "author": "Damao22a",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://mykin.id/@damao"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139030825186505063": {
+   "date": "2027-01-01",
+   "summary": "朋友们， Ink 上新推出的@usefablers活动  \n\n现在抢先注册，通过链接进入 https://fablers.fun/?ref=ZR5UR43 填写邀请码 ZR5UR43    \n\n完成 ",
+   "reason": "Airdrop pass via quest steps on an unverified site; the 1400 FABLE amount is a stated token amount but the steps are vague and the post is a",
+   "project": "fablers",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139030825186505063",
+    "title": "朋友们， Ink 上新推出的@usefablers活动  \n\n现在抢先注册，通过链接进入 https://fablers.fun/?ref=ZR5UR43 填写邀请码 ZR5UR43    \n\n完成 ",
+    "body": "朋友们， Ink 上新推出的@usefablers活动  \n\n现在抢先注册，通过链接进入 https://fablers.fun/?ref=ZR5UR43 填写邀请码 ZR5UR43    \n\n完成 4 项任务即可获得包含 1400 FABLE$0.00000446空投的通行证。    \n\n项目只做分享，不做投资建议",
+    "url": "https://x.com/chao86473891/status/2139030825186505063",
+    "permalink": "https://x.com/chao86473891/status/2139030825186505063",
+    "author": "chao86473891",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://fablers.fun/?ref=ZR5UR43"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139009324844273997": {
+   "date": "2027-01-01",
+   "summary": "Real Finance 的 REAL 测试网刚跑过 10 万笔交易，Season 0 任务目前才第 1 周（一共 12 周，3 月 22 日截止）。不少人冲着页面写的「最高 20 万美元奖池」去零撸",
+   "reason": "Testnet with a prize pool unlocked by participant count, and the reward is a pool rather than a fixed per-user payout; the post is a caution",
+   "project": "realfinance",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139009324844273997",
+    "title": "Real Finance 的 REAL 测试网刚跑过 10 万笔交易，Season 0 任务目前才第 1 周（一共 12 周，3 月 22 日截止）。不少人冲着页面写的「最高 20 万美元奖池」去零撸",
+    "body": "Real Finance 的 REAL 测试网刚跑过 10 万笔交易，Season 0 任务目前才第 1 周（一共 12 周，3 月 22 日截止）。不少人冲着页面写的「最高 20 万美元奖池」去零撸，真动手前先把官方任务页里这几条看清，免得预期跑偏。\n\n1. 20 万美元不是现在就能分。奖池按完成验证的人数分 8 档解锁，目前页面显示已铸造 5,474 个 Genesis Passport，只开到第 4 档（2.5 万美元）。想解锁第 5 档的 5 万美元，要凑够 15,001 个验证用户，拉满 20 万还要更多人进场。\n\n2. 领水交互前得先铸 Genesis Passport。需要连钱包、验邮箱并绑定 X、Telegram 和 Discord；Passport 还分 5 档，积分倍率从 1.0 倍到 2.5 倍（OG 和老质押者自带更高起点），只做基础签到很容易被倍率甩开。\n\n3. 发奖周期长，折算细则也没定。就算最后解锁满额，20 万里也只有一半是代币化黄金，另一半是 $ASSET；全部要等主网上线才发，且 $ASSET 从发放日起线性解锁。官方页同时写明，积分本身没有货币价值，Season 0 结束后怎么折算要在赛季结束前才公布。\n\n纯测试网零成本，早期顺手铸个 Passport 跑跑周任务，搭进去的主要是时间。但别把「最高 20 万」当成稳到手的大毛，按当前 2.5 万档位和 12 周战线来评估投入更实在。\n\n这种按人数解锁奖池、战线拉到 12 周的测试网，大家一般会每周跟满，还是先铸个号观望？",
+    "url": "https://x.com/MaoHeShui_Web3/status/2139009324844273997",
+    "permalink": "https://x.com/MaoHeShui_Web3/status/2139009324844273997",
+    "author": "MaoHeShui_Web3",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139043071358906803": {
+   "date": "2027-01-01",
+   "summary": "RAFA Finance Testnet is LIVE! ~ FULL VIDEO GUIDE! @RAFA_AI\n\n• Raised : $21M Funding \n• Cost: $0 (FRE",
+   "reason": "Testnet task guide with an unconfirmed airdrop and hype framing; speculative, no stated per-user payout.",
+   "project": "rafa",
+   "tier": "airdrop",
+   "amount": "$21,000,000.00",
+   "post": {
+    "id": "x_2139043071358906803",
+    "title": "RAFA Finance Testnet is LIVE! ~ FULL VIDEO GUIDE! @RAFA_AI\n\n• Raised : $21M Funding \n• Cost: $0 (FRE",
+    "body": "RAFA Finance Testnet is LIVE! ~ FULL VIDEO GUIDE! @RAFA_AI\n\n• Raised : $21M Funding \n• Cost: $0 (FREE)\n• Reward : $RAFA Confirmed Airdrop' 🪂\n• Backed : COINBASE VENTURES , arrington CAPITAL , NGC VENTURES, REPUBLIC & Top tier 1 Vc.'\n\n13% of the total $RAFA supply is reserved for the COMMUNITY.\n\n*\"** RAFA Finance is live on @base Sepolia, and it's worth checking out before more users jump in.\n\nHere's how to get started:\n\nVisit : https://rafa.ai/r/bw6k943j\n\n- Connect your wallet and switch to Base Sepolia.\n- Go to Request a market switch to Testnet ~ RAFA rewards \n- Claim testnet tokens from the faucet.\n- Stake & Withdrawal tUSDC.\n- Go to Request a market ~ Create\n- Go & Claim profile with X\n- Repeat Takes 🔁 \n- Done'\n\nDon't Miss Early Opportunity.\n\nBookmark this guide 🔖\n\n❤️ Like\n🔁 RT & Comment , To help others find it.",
+    "url": "https://x.com/META_STARx/status/2139043071358906803",
+    "permalink": "https://x.com/META_STARx/status/2139043071358906803",
+    "author": "META_STARx",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://rafa.ai/r/bw6k943j"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -13588,7 +13682,7 @@
    },
    "https://lemfi.com/en-us/promotions": {
     "checked": "2027-01-01",
-    "hash": "5c5cfa7b4a524a85",
+    "hash": "94fe30dc7df7193a",
     "status": "ok (0 offer(s))"
    },
    "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
@@ -13598,8 +13692,8 @@
    },
    "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes": {
     "checked": "2027-01-01",
-    "hash": "45ade6bfa7ac6cbc",
-    "status": "ok (no change)"
+    "hash": "de0370910f619947",
+    "status": "ok (1 offer(s))"
    }
   },
   "offers": {
@@ -13710,12 +13804,12 @@
    },
    "taptap send|finder10|£10": {
     "code": "FINDER10",
-    "offer": "£10 off your first transfer over £20",
+    "offer": "£10 off your first transfer when you send £20 or more",
     "value": "£10",
-    "who": "new UK customers",
+    "who": "new UK customers, new users only",
     "minimum": "£20",
     "ends": "",
-    "how": "enter code FINDER10 at checkout",
+    "how": "enter code at checkout",
     "app": "Taptap Send",
     "region": "UK",
     "kind": "deal site",
@@ -13754,7 +13848,7 @@
     "last_seen": "2026-12-30"
    }
   },
-  "last_check": 1798801635,
+  "last_check": 1798823122,
   "seeded": true,
   "seed_count": 8
  },
@@ -13763,14 +13857,14 @@
  "health": {
   "catchup_msg": 1798779613,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "21 of 34 answered in the last full scan",
-  "kw_fail_streak": 0
+  "accounts": "failing",
+  "keywords": "5 of 34 answered in the last full scan",
+  "kw_fail_streak": 1
  },
  "ai_budget": {
   "month": "2027-01",
-  "month_usd": 0.024507,
+  "month_usd": 0.027086,
   "day": "2027-01-01",
-  "day_usd": 0.024507
+  "day_usd": 0.027086
  }
 }
