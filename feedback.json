@@ -1,27 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2132773114056745267": {
-   "author": "CoinTrailHub",
-   "source": "x",
-   "project": "binance",
-   "summary": "Binance C2C: buy 10–3000 USDT, complete trades, earn 1–99 USDT cashback; until Jan 14, 2027.",
-   "date": "2026-12-15"
-  },
-  "x_2132765497254932505": {
-   "author": "BruceIrabaruta",
-   "source": "x",
-   "project": "binance",
-   "summary": "Binance Mystery Box giveaway: unlock rewards up to $5; limited, first come first served.",
-   "date": "2026-12-15"
-  },
-  "x_2132776757795467628": {
-   "author": "RZSaimun",
-   "source": "x",
-   "project": "4dlabs",
-   "summary": "4Dlabs $4D airdrop live: connect X, complete tasks, daily check-in.",
-   "date": "2026-12-15"
-  },
   "x_2132769225337180538": {
    "author": "9e6hUeBpkwxYYaT",
    "source": "x",
@@ -2802,6 +2781,27 @@
    "project": "myage",
    "summary": "MyAge Gold Event: play the game and complete KYC for $5-$10, instant withdrawals; also BingX signup campaign for ~$20-$100 in tokens.",
    "date": "2027-01-01"
+  },
+  "x_2138900533658235277": {
+   "author": "income360pro",
+   "source": "x",
+   "project": "age",
+   "summary": "Daily check-in in My Age App: +200 $AGE on day 2, rising to +1,000 on day 7, free, before BingX trading 7 Jan.",
+   "date": "2027-01-01"
+  },
+  "x_2138897309853474944": {
+   "author": "iSHxCRYPTO",
+   "source": "x",
+   "project": "bitunix",
+   "summary": "Bitunix: first 100 new users get a deposit bonus of up to 200 USDT in futures bonus, ends Jan 11.",
+   "date": "2027-01-01"
+  },
+  "x_2138915631051477377": {
+   "author": "Airdrop_Farming",
+   "source": "x",
+   "project": "bitget",
+   "summary": "Bitget old users may have received $5 of tokenized NVIDIA stock (rNVDA) free; check Assets for rNVDA balance.",
+   "date": "2027-01-01"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "spend": {
   "2026-11": 1.665632,
   "2026-12": 3.415581,
-  "2027-01": 0.011575
+  "2027-01": 0.014139
  },
  "stats": {
   "2026-11-26": {
@@ -3113,11 +3113,11 @@
    "tweets": 4893
   },
   "2027-01-01": {
-   "alerts": 7,
-   "scanned": 849,
-   "runs": 8,
-   "ai": 0.011575,
-   "tweets": 753
+   "alerts": 10,
+   "scanned": 1322,
+   "runs": 9,
+   "ai": 0.014139,
+   "tweets": 1179
   }
  },
  "history": [
@@ -4305,6 +4305,14 @@
   "ethereum.org": {
    "created": "2013-11-27",
    "checked": "2027-01-01"
+  },
+  "bitunix.site": {
+   "created": "2024-02-17",
+   "checked": "2027-01-01"
+  },
+  "bingxdao.com": {
+   "created": "2021-12-10",
+   "checked": "2027-01-01"
   }
  },
  "commands_version": 7,
@@ -4714,8 +4722,8 @@
   "income360pro": {
    "up": 0,
    "down": 0,
-   "alerts": 7,
-   "last": "2026-12-31"
+   "alerts": 8,
+   "last": "2027-01-01"
   },
   "mrptechofficial": {
    "up": 0,
@@ -5212,8 +5220,8 @@
   "airdrop_farming": {
    "up": 0,
    "down": 0,
-   "alerts": 5,
-   "last": "2026-12-31"
+   "alerts": 6,
+   "last": "2027-01-01"
   },
   "yzq6868": {
    "up": 0,
@@ -7196,6 +7204,12 @@
    "last": "2027-01-01"
   },
   "inaldoalexandre": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2027-01-01"
+  },
+  "ishxcrypto": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -11677,6 +11691,127 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2138902145890213898": {
+   "date": "2027-01-01",
+   "summary": "[Unverified terms] TheFXBuddy: deposit $20 to get a $200 welcome bonus on forex, metals and crypto trading.",
+   "reason": "Deposit-bonus offer from a forex/crypto broker; a $200 welcome bonus requires a $20 deposit the user makes, but this is a brokerage promo wi",
+   "project": "thefxbuddy",
+   "tier": "cash",
+   "amount": "$200.00",
+   "post": {
+    "id": "x_2138902145890213898",
+    "title": "🎁 Get a $200 Welcome Bonus with TheFXBuddy! Deposit just $20 and explore Forex, Metals & Crypto trad",
+    "body": "🎁 Get a $200 Welcome Bonus with TheFXBuddy! Deposit just $20 and explore Forex, Metals & Crypto trading. Start your trading journey today! 🚀\n\n🌐 Register: https://trading.thefxbuddy.com/register\n\n#TheFXBuddy #WelcomeBonus #ForexTrading #CryptoTrading",
+    "url": "https://x.com/TheFxBuddy/status/2138902145890213898",
+    "permalink": "https://x.com/TheFxBuddy/status/2138902145890213898",
+    "author": "TheFxBuddy",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://trading.thefxbuddy.com/register"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138822315358261440": {
+   "date": "2027-01-01",
+   "summary": "How to claim QMS test :\n\n1. Go here https://faucet.testnet.qms.finance/\n\n2. Enter wallet address \n\n3",
+   "reason": "Testnet faucet claims with no conversion to money or tokens that the user can count on; it is testnet activity, not a confirmed payout.",
+   "project": "qms",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138822315358261440",
+    "title": "How to claim QMS test :\n\n1. Go here https://faucet.testnet.qms.finance/\n\n2. Enter wallet address \n\n3",
+    "body": "How to claim QMS test :\n\n1. Go here https://faucet.testnet.qms.finance/\n\n2. Enter wallet address \n\n3. Complete the Captcha \n\n4. Tap or click Star mining\n\n• Minimum claim 1 QMS\n• Maximum Claim 10 QMS \n• Claim limit 4x in 24 hours\n\n@QMSNetwork",
+    "url": "https://x.com/oxkripto/status/2138822315358261440",
+    "permalink": "https://x.com/oxkripto/status/2138822315358261440",
+    "author": "oxkripto",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://faucet.testnet.qms.finance/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138904384037622174": {
+   "date": "2027-01-01",
+   "summary": "MemeBitcoin airdrop: connect X, complete tasks, submit EVM address, and mint a daily-checked SBT.",
+   "reason": "Live airdrop with concrete steps (connect X, complete tasks, submit EVM address, mint SBT), but the memecoin-style project has no stated rew",
+   "project": "memebitcoin",
+   "tier": "airdrop",
+   "amount": "1096361BTC",
+   "post": {
+    "id": "x_2138904384037622174",
+    "title": "🪂 @1096361BTC Airdrop is Live!\n\nMemeBitcoin is a Bitcoin-inspired community project focused on memes",
+    "body": "🪂 @1096361BTC Airdrop is Live!\n\nMemeBitcoin is a Bitcoin-inspired community project focused on memes, Satoshi’s legacy, and expanding Bitcoin culture.\n\nJoin here : https://www.memebitcoin.org/register?r=t5epapvs\n-Connect X and Complete all task\n-Submit your EVM address\n-Mint your SBT and Check it daily",
+    "url": "https://x.com/oussou_eric/status/2138904384037622174",
+    "permalink": "https://x.com/oussou_eric/status/2138904384037622174",
+    "author": "oussou_eric",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.memebitcoin.org/register?r=t5epapvs"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138866306443366477": {
+   "date": "2027-01-01",
+   "summary": "这两天 #RGB 进来不少人，问黑马怎么用、空投怎么弄、马蹄铁怎么搞，我把攻略汇总一下：\n\n黑马官网：http://dhorse.fun\n1/ 注册。可以用比特币钱包签名登录，也可以直接用邮箱。电脑上",
+   "reason": "Platform guide for a Bitcoin/RGB trading site mixing fees, token points and unconfirmed airdrop promises; the mechanics are speculative and ",
+   "project": "darkhorse",
+   "tier": "cash",
+   "amount": "5,000 sats",
+   "post": {
+    "id": "x_2138866306443366477",
+    "title": "这两天 #RGB 进来不少人，问黑马怎么用、空投怎么弄、马蹄铁怎么搞，我把攻略汇总一下：\n\n黑马官网：http://dhorse.fun\n1/ 注册。可以用比特币钱包签名登录，也可以直接用邮箱。电脑上",
+    "body": "这两天 #RGB 进来不少人，问黑马怎么用、空投怎么弄、马蹄铁怎么搞，我把攻略汇总一下：\n\n黑马官网：http://dhorse.fun\n1/ 注册。可以用比特币钱包签名登录，也可以直接用邮箱。电脑上装它的 Chrome 插件钱包，手机上用 App，官方说插件在手机上用不了\n\n2/ 充值。目前只开放 BTC，RGB、USDT 和闪电网络都还没开。到账要等 1 到 2 个区块，先小额试一笔，别卡着开盘才转\n\n3/ 交易。充进来的 BTC 就在站内余额里，直接在 DarkHorse Market 用 BTC 买卖，网页、手机网页和 App 都能用。站内交易走平台自己的账本，不付矿工费，但每笔收 1% 手续费，另加 50 sats\n\n4/ 自己发币。12 月 31 日上了一键发币 PUMP：上传 logo，填代码，选马上发还是定时发，发一个币收 5,000 sats。每个币总量 10 亿，卖出 80% 就毕业，毕业时收一次 1%。毕业之后还能给池子加流动性，赚 LP 那份手续费\n\n5/ 提现。至少要开两种安全验证才能提，余额还得够付提现费，BTC 收 1,000 sats，RGB 资产收 2,000 sats。RGB 资产可以提到 DarkHorse 自己的钱包，或者任何支持 RGB v0.11 的钱包\n\n6/ 站内转给别人要看清楚。发到还没注册的邮箱，或者发到比特币地址，对方 7 天内不领就销毁\n\n首发投票和 $BADGER 的超募预售都已经结束了。预售多出来的 BTC 要自己去领，不会自动到账。\n\n【怎么攒马蹄铁】\n马蹄铁是积分，不是币。任务、签到和挖矿都在活动站：http://genesis.dhorse.fun\n1/ 做完骑士任务给 1,000 个，同时成为骑士\n2/ 每天签到 20 个，北京时间 08:00 重置\n3/ 邀请：直推的人做完任务你拿 200 个，二级拿 50 个，绑一次长期有效，可以去搜一个邀请码\n4/ 挖矿：按快照日之前持有的 BTC、铭文和符文算算力，攒满 1 个就能领，一个周期结束没领的作废。下线每次领取，一级邀请人额外拿 10%，二级拿 5%\n5/ 在主站绑邀请码给 300 个，要具备活动资格\n6/ 第一笔链上充值到账给 50 个\n7/ 合伙人审核通过给 10,000 个，一共 300 个名额，已经有 212 人\n\n马蹄铁能拿来干什么：\n1/ 投票，1 个算 1 票，投完不扣\n2/ 领项目空投。$BADGER 和 $BITCAT 都开了马蹄铁池，满 300 个能领，每个换 0.3 枚。$BADGER 的 1 月 5 日 22:36 截止，$BITCAT 的 1 月 7 日 19:39 截止\n\n3/ 以后平台要是发币，马蹄铁对应总量的最多 6%，但平台币还没发，也没有日期\n\n【钱怎么分】\n1/ 交易费毕业前是创建者 20%、平台 80%，毕业后是创建者 10%、LP 55%、平台 35%\n2/ $BADGER 募到的 0.15 BTC 里，0.12 进池子并销毁 LP，0.0255 给项目方做营销，0.0045 是平台费\n3/ 合伙人每季分平台利润的 10%，现在还没开始发\n4/ 首月净利润的 70% 是拿去扶持表现最好的 meme，不是分给持币的人。帖子里说池子有 0.231 BTC，公开钱包目前到账 0.1 BTC，具体规则还没出",
+    "url": "https://x.com/Crypto1000xCN/status/2138866306443366477",
+    "permalink": "https://x.com/Crypto1000xCN/status/2138866306443366477",
+    "author": "Crypto1000xCN",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://dhorse.fun",
+     "http://genesis.dhorse.fun"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138908083984515373": {
+   "date": "2027-01-01",
+   "summary": "How many milestones can you spot from the film? \n\nJoin us to win $500: https://x.com/MEXC/status/213",
+   "reason": "Trivia giveaway with a prize pool/raffle for winners rather than a fixed per-user reward.",
+   "project": "mexc",
+   "tier": "cash",
+   "amount": "$500.00",
+   "post": {
+    "id": "x_2138908083984515373",
+    "title": "How many milestones can you spot from the film? \n\nJoin us to win $500: https://x.com/MEXC/status/213",
+    "body": "How many milestones can you spot from the film? \n\nJoin us to win $500: https://x.com/MEXC/status/2138251257622241752​\n\nEnds on Jan 5.",
+    "url": "https://x.com/MEXC/status/2138908083984515373",
+    "permalink": "https://x.com/MEXC/status/2138908083984515373",
+    "author": "MEXC",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://x.com/MEXC/status/2138251257622241752"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -12862,6 +12997,16 @@
    "status": "unclear",
    "evidence": "Excerpts show airdrop claim and launch features but no country list, restrictions, or mention of Nigeria. (dropsy.org)",
    "checked": "2027-01-01"
+  },
+  "bingxdao.com": {
+   "status": "unclear",
+   "evidence": "couldn't read bingxdao.com's terms — check manually",
+   "checked": "2027-01-01"
+  },
+  "bitunix.site": {
+   "status": "unclear",
+   "evidence": "couldn't read bitunix.site's terms — check manually",
+   "checked": "2027-01-01"
   }
  },
  "force_catchup": false,
@@ -13073,14 +13218,14 @@
  "health": {
   "catchup_msg": 1798779613,
   "ai": "working",
-  "accounts": "working",
+  "accounts": "failing",
   "keywords": "6 of 34 answered in the last full scan",
-  "kw_fail_streak": 9
+  "kw_fail_streak": 10
  },
  "ai_budget": {
   "month": "2027-01",
-  "month_usd": 0.011575,
+  "month_usd": 0.014139,
   "day": "2027-01-01",
-  "day_usd": 0.011575
+  "day_usd": 0.014139
  }
 }
