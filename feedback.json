@@ -1,13 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2132769338390462603": {
-   "author": "skcrypto24",
-   "source": "x",
-   "project": "conso",
-   "summary": "Conso mining airdrop: download, create account, submit code CONSO-WJ4E8, complete tasks.",
-   "date": "2026-12-15"
-  },
   "x_2132791083457532212": {
    "author": "yjy040604",
    "source": "x",
@@ -2802,6 +2795,13 @@
    "project": "elyon",
    "summary": "新年第一波不用花 Gas 的积分活动来了。Elyon Quest 开启了 The Elyon New Year Campaign 2027，只持续 3 天，8 个任务全部完成可以拿到 1,100 分，",
    "date": "2027-01-01"
+  },
+  "x_2138991573446860840": {
+   "author": "SajibAlpha",
+   "source": "x",
+   "project": "topnod",
+   "summary": "TopNod New Year gift: log in, check gift, complete tasks to win $0.10–$100 USDT (existing users only).",
+   "date": "2027-01-01"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "spend": {
   "2026-11": 1.665632,
   "2026-12": 3.415581,
-  "2027-01": 0.02234
+  "2027-01": 0.024507
  },
  "stats": {
   "2026-11-26": {
@@ -3113,11 +3113,11 @@
    "tweets": 4893
   },
   "2027-01-01": {
-   "alerts": 13,
-   "scanned": 2613,
-   "runs": 20,
-   "ai": 0.02234,
-   "tweets": 2378
+   "alerts": 14,
+   "scanned": 2947,
+   "runs": 21,
+   "ai": 0.024507,
+   "tweets": 2667
   }
  },
  "history": [
@@ -3204,7 +3204,7 @@
   },
   "btcc.com": {
    "created": "1995-06-02",
-   "checked": "2026-11-27"
+   "checked": "2027-01-01"
   },
   "zoomex.com": {
    "created": "1999-06-23",
@@ -4324,6 +4324,10 @@
   },
   "blockchain.ai、shopinx": {
    "created": null,
+   "checked": "2027-01-01"
+  },
+  "topnod.com": {
+   "created": "2016-12-30",
    "checked": "2027-01-01"
   }
  },
@@ -7228,6 +7232,12 @@
    "last": "2027-01-01"
   },
   "yangqisniper": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2027-01-01"
+  },
+  "sajibalpha": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -12170,6 +12180,168 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2138991586562257043": {
+   "date": "2027-01-01",
+   "summary": "MMIX Points Program\nComplete Tasks > Earn Points > Become eligible for MMIX Airdrop & NFTs at \n@MMIX",
+   "reason": "Vague points program with no concrete steps or stated payout, only speculative future airdrop eligibility.",
+   "project": "mmix",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138991586562257043",
+    "title": "MMIX Points Program\nComplete Tasks > Earn Points > Become eligible for MMIX Airdrop & NFTs at \n@MMIX",
+    "body": "MMIX Points Program\nComplete Tasks > Earn Points > Become eligible for MMIX Airdrop & NFTs at \n@MMIX_io",
+    "url": "https://x.com/ramyx99z/status/2138991586562257043",
+    "permalink": "https://x.com/ramyx99z/status/2138991586562257043",
+    "author": "ramyx99z",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138999242479763654": {
+   "date": "2027-01-01",
+   "summary": "Don’t forget to claim your Ink Points everyday for a potential airdrop!\n\nJust create an account on K",
+   "reason": "Speculative Ink Points farming for a possible future airdrop with no stated payout or conversion.",
+   "project": "ink",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138999242479763654",
+    "title": "Don’t forget to claim your Ink Points everyday for a potential airdrop!\n\nJust create an account on K",
+    "body": "Don’t forget to claim your Ink Points everyday for a potential airdrop!\n\nJust create an account on Kraken and finish KYC and claim daily!",
+    "url": "https://x.com/JurekSol/status/2138999242479763654",
+    "permalink": "https://x.com/JurekSol/status/2138999242479763654",
+    "author": "JurekSol",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138986131119329440": {
+   "date": "2027-01-01",
+   "summary": "🟢 OG KYC IS LIVE!\n\nOnly 500 slots. First come, first served.\n\nInvite 3 friends, verify your ID and u",
+   "reason": "Speculative testnet-style mining and referral perks with no stated payout; resembles points farming for a future token.",
+   "project": "oreum",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138986131119329440",
+    "title": "🟢 OG KYC IS LIVE!\n\nOnly 500 slots. First come, first served.\n\nInvite 3 friends, verify your ID and u",
+    "body": "🟢 OG KYC IS LIVE!\n\nOnly 500 slots. First come, first served.\n\nInvite 3 friends, verify your ID and unlock:\n- 2x mining\n- 2x referral rewards\n- OG badge\n- Early testnet access\n\n🌍 The app now speaks 7 new languages.\n\n📲 Update your app and grab your slot.\n@oreumnetwork",
+    "url": "https://x.com/Atta1982Sible/status/2138986131119329440",
+    "permalink": "https://x.com/Atta1982Sible/status/2138986131119329440",
+    "author": "Atta1982Sible",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139003477875650924": {
+   "date": "2027-01-01",
+   "summary": "2027年1月份的OKX预言家已经开启啦🔮\n\n上个月各项预测活动加上年度预测王，一共30万U的奖池，不知道大家领到了多少？\n\nMisa社区福利又来啦\n引本帖晒出你的预言家预测截图，抽迈凯伦模型三个🛻\n",
+   "reason": "Prediction-market XP with only a vague conversion path, and the post is a KOL's personal prediction list.",
+   "project": "okx",
+   "tier": "cash",
+   "amount": "$300,000.00",
+   "post": {
+    "id": "x_2139003477875650924",
+    "title": "2027年1月份的OKX预言家已经开启啦🔮\n\n上个月各项预测活动加上年度预测王，一共30万U的奖池，不知道大家领到了多少？\n\nMisa社区福利又来啦\n引本帖晒出你的预言家预测截图，抽迈凯伦模型三个🛻\n",
+    "body": "2027年1月份的OKX预言家已经开启啦🔮\n\n上个月各项预测活动加上年度预测王，一共30万U的奖池，不知道大家领到了多少？\n\nMisa社区福利又来啦\n引本帖晒出你的预言家预测截图，抽迈凯伦模型三个🛻\n\n预言家已经成为我们的常态化陪伴了，每个月一起研究新闻、看财报、看比赛，顺便争取赚一点零花钱。\n\n目前已经上线10道题，分享一下我的初步预测：\n\n▪️美联储1月加息25个基点：YES\n▪️苹果1月8日收盘价高于340美元：NO\n▪️英伟达1月8日收盘价高于137美元：NO\n▪️Anthropic 1月8日收盘价高于156美元：NO\n▪️谷歌1月8日收盘价高于282美元：暂时观望\n▪️Strategy 1月8日收盘价高于67美元：NO\n▪️美国12月新增非农就业人数：5万至不足10万\n▪️独行侠vs火箭：火箭胜\n▪️湖人vs公牛：湖人胜\n▪️尼克斯vs掘金：掘金胜\n\n另外，发现很多人到现在还有一个误区，以为XP只是游戏积分，没有实际价值。\n\nXP虽然不能直接提现，但可以用来参与预测，符合活动规则并达到奖励名次，就有机会获得USDT奖励。\n\n大家可以邀请朋友一起玩，完成邀请任务，给自己赚取更多XP。\n\n官方教程：https://www.okx.com/zh-hans/help/okx-outcomes-faq\n\n2027年继续陪大家一起玩预言家，多多参与Misa社区活动，你的周边和奖励也会拿到手软～ \n\n进群：\nhttps://x.com/i/chat/group_join/g2077421809591280092/zf9ynV9vi7",
+    "url": "https://x.com/misaENFP/status/2139003477875650924",
+    "permalink": "https://x.com/misaENFP/status/2139003477875650924",
+    "author": "misaENFP",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.okx.com/zh-hans/help/okx-outcomes-faq",
+     "https://x.com/i/chat/group_join/g2077421809591280092/zf9ynV9vi7"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138991363089629224": {
+   "date": "2027-01-01",
+   "summary": "融资 2,900 万美元、主网目标定在 2027 年第一季度的 RWA 专用 L1——Real Finance（@RealFinOfficial），12 月 29 日刚开放 REAL Testnet ",
+   "reason": "Testnet quest with only a prize pool that has not been unlocked and no stated conversion; the post is a testnet-quest analysis.",
+   "project": "real",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138991363089629224",
+    "title": "融资 2,900 万美元、主网目标定在 2027 年第一季度的 RWA 专用 L1——Real Finance（@RealFinOfficial），12 月 29 日刚开放 REAL Testnet ",
+    "body": "融资 2,900 万美元、主网目标定在 2027 年第一季度的 RWA 专用 L1——Real Finance（@RealFinOfficial），12 月 29 日刚开放 REAL Testnet Quests（Season 0）。官方写明做测试网任务攒积分，可分最高 20 万美元奖励池，全程用测试币，零成本就能上手。\n\n先把核实过的信息理清楚：\n• 融资：FinanceFeeds 2025 年 12 月报道，项目共获 2,900 万美元支持，其中 Nimbus Capital 承诺出资 2,500 万美元，Magnus Capital 与 Frekaz Group 参与另外 400 万美元。\n• 背景：Crypto Briefing 2026 年 12 月 8 日报道，项目选择 Avalanche 搭建自己的 L1，主网目标为 2027 年第一季度。$ASSET 已经在交易，这次任务并不是官方承诺的代币空投。\n• 规则：官宣要求先铸造 Genesis Passport，再做每日签到和每周链上任务。最高 20 万美元的奖励池会随验证测试者增加分档解锁，官方称在主网启动时发放，但没说明用什么币支付，也没公布积分怎么换算。\n\n零成本 3 步：\n1. 用没有真实资产的新 EVM 钱包打开官方任务页 https://testnet.quests.real.finance/ ，按提示添加 REAL Testnet。\n2. 验证邮箱，从水龙头领取测试 ASSET，再铸造 Genesis Passport，费用用测试币支付。\n3. 做每日签到、测试币转账和 Swap，以及每周发行测试代币等链上任务。社交绑定可以顺手做，别为了积分倍率去拉人，也别往测试网转真资产。\n\n风险提醒：20 万美元是上限，不是已经解锁的金额。有中文作者 12 月 31 日称页面显示奖池只解锁到第 3 档、约 1 万美元，实际以任务页为准。Season 0 结束日期的社区说法有 3 月 22 日和 23 日两种。只认 http://real.finance 域名，别点来路不明的领取链接。\n\n你会为这个兑换规则还没公布的 RWA 测试网，花十几分钟先把免费护照铸上吗？评论区聊聊👇",
+    "url": "https://x.com/laoz1987/status/2138991363089629224",
+    "permalink": "https://x.com/laoz1987/status/2138991363089629224",
+    "author": "laoz1987",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://testnet.quests.real.finance/",
+     "http://real.finance"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138985246292836517": {
+   "date": "2027-01-01",
+   "summary": "🚨 2027 JUST STARTED, AND REWARDS ARE ALREADY COMING IN!\n\nThe rewards keep rolling in!\n\nOne of my fol",
+   "reason": "Promotes a Pumpfun referral with unverifiable 'rewards keep coming' claims and no firm per-user reward; reads as referral hype with future r",
+   "project": "",
+   "tier": "cash",
+   "amount": "$10,000.00",
+   "post": {
+    "id": "x_2138985246292836517",
+    "title": "🚨 2027 JUST STARTED, AND REWARDS ARE ALREADY COMING IN!\n\nThe rewards keep rolling in!\n\nOne of my fol",
+    "body": "🚨 2027 JUST STARTED, AND REWARDS ARE ALREADY COMING IN!\n\nThe rewards keep rolling in!\n\nOne of my followers just received $59 USDT from @Pumpfun for staying active and generating trading volume.\n\nAnd that's not all. I also received $130 + $59 from my OLD Pumpfun accounts!\n\nHere's the reward breakdown: Example \n\n• Account 1: $10K+ trading volume = $130 received.\n• Account 2: $5K+ trading volume = $59 received.\n• Total from my two old accounts: $189!\n\nSome users have already received their rewards, while others are still waiting. Don't panic if you haven't received anything yet. Keep checking your wallet for updates.\n\nBoth Pumpfun offers are also still available:\n\n• $10 Offer\n• $50 Offer\n\nNEW USERS CAN STILL JOIN!\n\n🔗 Join here: https://pump.fun/u/earlyaccess\n\n🎟️ Referral code: earlyaccess\n\n𝐈𝐌𝐏𝐎𝐑𝐓𝐀𝐍𝐓: 𝐔𝐬𝐞 𝐭𝐡𝐞 𝐫𝐞𝐟𝐞𝐫𝐫𝐚𝐥 𝐜𝐨𝐝𝐞 𝐝𝐮𝐫𝐢𝐧𝐠 𝐫𝐞𝐠𝐢𝐬𝐭𝐫𝐚𝐭𝐢𝐨𝐧 𝐭𝐨 𝐪𝐮𝐚𝐥𝐢𝐟𝐲 𝐟𝐨𝐫 𝐭𝐡𝐞 𝐫𝐞𝐟𝐞𝐫𝐫𝐚𝐥 𝐛𝐨𝐧𝐮𝐬.\n\nHow to get started:\n\n1. Open my referral link.\n2. Sign up with a new email address.\n3. Go to the Deposit section.\n4. Choose the $10 or $50 offer.\n5. Follow the instructions and complete the required tasks.\n\nFor new users:\n\nStart building trading volume and stay active on Pumpfun. Keep an eye on upcoming campaigns, leaderboard competitions and future reward distributions.\n\nRemember, future rewards are not guaranteed.\n\nAlready have an old Pumpfun account? Check your wallet. You might have rewards waiting!\n\nNew to Pumpfun? You can still join.\n\n2027 has barely started, and the rewards are already coming in. Let's see what's next!\n\nHow much have you received from Pumpfun so far? Share your rewards below!\n\nNFA. DYOR \n\nBookmark this guide 🔖\n\n❤️ Like\n🔁 RT & Comment , To help others find it.",
+    "url": "https://x.com/META_STARx/status/2138985246292836517",
+    "permalink": "https://x.com/META_STARx/status/2138985246292836517",
+    "author": "META_STARx",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://pump.fun/u/earlyaccess"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2138989649867509980": {
+   "date": "2027-01-01",
+   "summary": "持有至少 1 个 Variational 积分的账户，要在上海时间 1 月 7 日 08:00 前于 Omni 应用完成登记并签署空投条款，才能在 1 月 20 日的首次发放中拿到 VAR。\n\nVar",
+   "reason": "Speculative points-to-token airdrop with no instant conversion; the allocation is tied to a future distribution date and requires registrati",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2138989649867509980",
+    "title": "持有至少 1 个 Variational 积分的账户，要在上海时间 1 月 7 日 08:00 前于 Omni 应用完成登记并签署空投条款，才能在 1 月 20 日的首次发放中拿到 VAR。\n\nVar",
+    "body": "持有至少 1 个 Variational 积分的账户，要在上海时间 1 月 7 日 08:00 前于 Omni 应用完成登记并签署空投条款，才能在 1 月 20 日的首次发放中拿到 VAR。\n\nVariational 官方账号 @variational_io 在上海时间 12 月 25 日公布的代币说明写明，总量的 32% 按积分比例空投给积分持有者，首次发放在 Arc 上进行，这部分代币在 TGE 时全部解锁。\n\n错过 1 月 7 日的账户，仍可在上海时间 2 月 27 日 08:00 前登记并签署，之后在后续发放中领取。到这个时间仍未完成的，这部分代币会被销毁。",
+    "url": "https://x.com/niutq0/status/2138989649867509980",
+    "permalink": "https://x.com/niutq0/status/2138989649867509980",
+    "author": "niutq0",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -13375,6 +13547,11 @@
    "status": "unclear",
    "evidence": "Section 8.4 lists sanctions restrictions but excerpt cuts off before naming countries, so Nigeria's status is unknown. (blockchain.ai)",
    "checked": "2027-01-01"
+  },
+  "topnod.com": {
+   "status": "unclear",
+   "evidence": "couldn't read topnod.com's terms — check manually",
+   "checked": "2027-01-01"
   }
  },
  "force_catchup": false,
@@ -13586,14 +13763,14 @@
  "health": {
   "catchup_msg": 1798779613,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "20 of 34 answered in the last full scan",
+  "accounts": "failing",
+  "keywords": "21 of 34 answered in the last full scan",
   "kw_fail_streak": 0
  },
  "ai_budget": {
   "month": "2027-01",
-  "month_usd": 0.02234,
+  "month_usd": 0.024507,
   "day": "2027-01-01",
-  "day_usd": 0.02234
+  "day_usd": 0.024507
  }
 }
