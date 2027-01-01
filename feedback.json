@@ -2857,7 +2857,7 @@
  "spend": {
   "2026-11": 1.665632,
   "2026-12": 3.415581,
-  "2027-01": 0.029589
+  "2027-01": 0.030245
  },
  "stats": {
   "2026-11-26": {
@@ -3114,10 +3114,10 @@
   },
   "2027-01-01": {
    "alerts": 14,
-   "scanned": 3411,
-   "runs": 32,
-   "ai": 0.029589,
-   "tweets": 3045
+   "scanned": 3667,
+   "runs": 33,
+   "ai": 0.030245,
+   "tweets": 3261
   }
  },
  "history": [
@@ -12553,6 +12553,78 @@
    "in_digest": true,
    "rescued": false,
    "hidden": true
+  },
+  "x_2139082228772557255": {
+   "date": "2027-01-01",
+   "summary": "[Eligibility required] pump.fun: up to $100 deposit bonus with code OGPeach.",
+   "reason": "Deposit bonus offer from a trading/launchpad platform requires the user's own deposit to qualify and the bonus is conditional; no clear with",
+   "project": "pumpfun",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2139082228772557255",
+    "title": "Join a community that lives for Solana launches.\n\nGet up to $100 deposit bonus if eligible!\n• Join: ",
+    "body": "Join a community that lives for Solana launches.\n\nGet up to $100 deposit bonus if eligible!\n• Join: https://pump.fun/u/OGPeach\n• Code: OGPeach\n\n#PumpFun #Crypto #Solana #Trading",
+    "url": "https://x.com/Honeybunn030/status/2139082228772557255",
+    "permalink": "https://x.com/Honeybunn030/status/2139082228772557255",
+    "author": "Honeybunn030",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://pump.fun/u/OGPeach"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139066804970364979": {
+   "date": "2027-01-01",
+   "summary": "BloFin: deposit $100 to get $20 futures bonus, with 3-day hold and $50K volume needed; ends Jan 4.",
+   "reason": "Deposit-and-trade futures bonus with volume requirements and a holding period; the user must deposit their own money and meet trading volume",
+   "project": "blofin",
+   "tier": "cash",
+   "amount": "$50,000.00",
+   "post": {
+    "id": "x_2139066804970364979",
+    "title": "BloFin's deposit bonus is still live! 💚\n\nDeposit and unlock up to $1,000 in Futures Bonuses:\n\n🎁 $100",
+    "body": "BloFin's deposit bonus is still live! 💚\n\nDeposit and unlock up to $1,000 in Futures Bonuses:\n\n🎁 $100 → $20\n🎁 $500 → $100\n🎁 $1,000 → $200\n🎁 $2,500 → $500\n🎁 $10,000 → $1,000\n\nA few things to note:\n• Keep funds in your account for at least 3 days.\n• Reach $50K in taker trading volume to qualify.\n• New users get 30 days of free VIP1.\n\n⏳ Ends January 4. Don't miss out!\n\n👉 Join here: https://blofin.com/register?referral_code=YutiTrades\n\n#BloFin #Crypto #Futures",
+    "url": "https://x.com/yuticrypt/status/2139066804970364979",
+    "permalink": "https://x.com/yuticrypt/status/2139066804970364979",
+    "author": "yuticrypt",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://blofin.com/register?referral_code=YutiTrades"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139024242096136358": {
+   "date": "2027-01-01",
+   "summary": "YUBIT: 10% deposit bonus up to 1,000 USDT plus futures and check-in rewards; T&Cs apply.",
+   "reason": "Exchange promotion requiring deposits and trading volume for bonuses, with T&Cs applying; conditional on the user's own funding, similar to ",
+   "project": "yubit",
+   "tier": "cash",
+   "amount": "$50,000.00",
+   "post": {
+    "id": "x_2139024242096136358",
+    "title": "🤠 NEW YEAR REWARDS, DESPERADOS! 🔥\n\nKick off 2027 with YUBIT!\n\n🎁 10% Deposit Bonus up to 1,000 USDT\n ",
+    "body": "🤠 NEW YEAR REWARDS, DESPERADOS! 🔥\n\nKick off 2027 with YUBIT!\n\n🎁 10% Deposit Bonus up to 1,000 USDT\n 📈 Up to $50K in Futures Bonuses \n💰 Up to $10K in CFD Bonuses \n🎯 Up to 50 USDT in Check-In Rewards\n\n👉 https://www.yubit.com/en-US/register?inviteCode=GBXB\n\nT&Cs apply.",
+    "url": "https://x.com/TradeDesperados/status/2139024242096136358",
+    "permalink": "https://x.com/TradeDesperados/status/2139024242096136358",
+    "author": "TradeDesperados",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://www.yubit.com/en-US/register?inviteCode=GBXB"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -13974,14 +14046,14 @@
  "health": {
   "catchup_msg": 1798779613,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "6 of 34 answered in the last full scan",
-  "kw_fail_streak": 2
+  "accounts": "failing",
+  "keywords": "7 of 34 answered in the last full scan",
+  "kw_fail_streak": 3
  },
  "ai_budget": {
   "month": "2027-01",
-  "month_usd": 0.029589,
+  "month_usd": 0.030245,
   "day": "2027-01-01",
-  "day_usd": 0.029589
+  "day_usd": 0.030245
  }
 }
