@@ -1,41 +1,6 @@
 {
- "offset": 100371483,
+ "offset": 100371486,
  "alerts": {
-  "x_2132824793334579393": {
-   "author": "JonSnowfev",
-   "source": "x",
-   "project": "conso",
-   "summary": "Conso: sign up with code CONSO-U37XL, connect X/Discord/Telegram, complete tasks for airdrop.",
-   "date": "2026-12-15"
-  },
-  "x_2132862557874536876": {
-   "author": "soil_farm",
-   "source": "x",
-   "project": "soil",
-   "summary": "SOIL year-end rewards: $30,000 pool, first-come-first-served, new users until Dec 31.",
-   "date": "2026-12-15"
-  },
-  "x_2132855201019367931": {
-   "author": "linkex2027",
-   "source": "x",
-   "project": "bitgetwallet",
-   "summary": "Bitget Wallet U Card: earn 5 USDT referral bonus + invite friend for 20 USDT; 10% cashback on dining Dec 15–Jan 5.",
-   "date": "2026-12-15"
-  },
-  "x_2132879356771131717": {
-   "author": "airdrops_io",
-   "source": "x",
-   "project": "mexc",
-   "summary": "Deposit $100+ on MEXC, earn 6 USDT; trade futures for up to $1,000 bonus by Dec 21.",
-   "date": "2026-12-15"
-  },
-  "x_2132861156008317191": {
-   "author": "jialol1",
-   "source": "x",
-   "project": "thena",
-   "summary": "THENA: claim fee compensation (~997k THE) if you voted veTHE or staked theNFT; check eligibility and claim by Jan 13, 2027.",
-   "date": "2026-12-15"
-  },
   "x_2132855144656306642": {
    "author": "Rekibchoudhury_",
    "source": "x",
@@ -2802,6 +2767,41 @@
    "project": "orbinum",
    "summary": "Orbinum monthly campaign: verify account, do testnet transactions, quizzes and quests for share of 1.5M ORB pool; deadline Jan 31.",
    "date": "2027-01-02"
+  },
+  "x_2139295452549779679": {
+   "author": "AGrup9994379",
+   "source": "x",
+   "project": "bingx",
+   "summary": "BingX January deposit boost: up to 1,000 USDT trial funds for VIPs and up to 1,500 USDT vouchers on deposits; starts from 1 USDT, needs KOL code CESSDROP.",
+   "date": "2027-01-02"
+  },
+  "x_2139336660978708567": {
+   "author": "0xcrazybxe",
+   "source": "x",
+   "project": "okx",
+   "summary": "OKX Outcomes prediction contest, free to join via app XP; ranked weekly/monthly prizes of 6–40 USDT, claim in My Rewards.",
+   "date": "2027-01-02"
+  },
+  "x_2139330880158269470": {
+   "author": "income360pro",
+   "source": "x",
+   "project": "meteora",
+   "summary": "Five airdrop claims closing in January (Meteora Jan 10, Jupiter Jan 12, Axis Robotics Jan 21, Grass Jan 22, USD-AI Jan 31); check eligibility at official links.",
+   "date": "2027-01-02"
+  },
+  "x_2139338757606121659": {
+   "author": "OlatunjiAyokan2",
+   "source": "x",
+   "project": "",
+   "summary": "[Nigeria] Paid one-month app diary study paying $200 after screeners, plus $50 referral bonus when a referral earns $100.",
+   "date": "2027-01-02"
+  },
+  "x_2139343250351931636": {
+   "author": "CryptoLakhan",
+   "source": "x",
+   "project": "teneo",
+   "summary": "Teneo Protocol airdrop: check your allocation percentage via Discord role in their server; eligibility from app points and extension activity.",
+   "date": "2027-01-02"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "spend": {
   "2026-11": 1.665632,
   "2026-12": 3.415581,
-  "2027-01": 0.057017
+  "2027-01": 0.063316
  },
  "stats": {
   "2026-11-26": {
@@ -3120,11 +3120,11 @@
    "tweets": 3261
   },
   "2027-01-02": {
-   "alerts": 11,
-   "scanned": 1724,
-   "runs": 16,
-   "ai": 0.026772,
-   "tweets": 1578
+   "alerts": 16,
+   "scanned": 2250,
+   "runs": 17,
+   "ai": 0.033071,
+   "tweets": 2071
   }
  },
  "history": [
@@ -3559,7 +3559,7 @@
   },
   "bingx.com": {
    "created": "2015-04-29",
-   "checked": "2026-11-30"
+   "checked": "2027-01-02"
   },
   "bitcoin.com": {
    "created": "2008-01-04",
@@ -4360,6 +4360,14 @@
   "orbinum.network": {
    "created": null,
    "checked": "2027-01-02"
+  },
+  "99airdrops.com": {
+   "created": "2018-04-10",
+   "checked": "2027-01-02"
+  },
+  "meteora.ag": {
+   "created": null,
+   "checked": "2027-01-02"
   }
  },
  "commands_version": 7,
@@ -4769,8 +4777,8 @@
   "income360pro": {
    "up": 0,
    "down": 0,
-   "alerts": 8,
-   "last": "2027-01-01"
+   "alerts": 9,
+   "last": "2027-01-02"
   },
   "mrptechofficial": {
    "up": 0,
@@ -4931,8 +4939,8 @@
   "cryptolakhan": {
    "up": 0,
    "down": 0,
-   "alerts": 5,
-   "last": "2027-01-01"
+   "alerts": 6,
+   "last": "2027-01-02"
   },
   "bashorunedward": {
    "up": 0,
@@ -7293,6 +7301,24 @@
    "last": "2027-01-02"
   },
   "pump_incentives": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2027-01-02"
+  },
+  "agrup9994379": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2027-01-02"
+  },
+  "0xcrazybxe": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2027-01-02"
+  },
+  "olatunjiayokan2": {
    "up": 0,
    "down": 0,
    "alerts": 1,
@@ -13375,6 +13401,326 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2139324822920577065": {
+   "date": "2027-01-02",
+   "summary": "Free-to-play crypto games with real rewards that I play daily 👇\n🎮 RollerCoin — Bitcoin mining simula",
+   "reason": "Browser and mini-game referral links with vague 'starter rewards' and no concrete stated payout; the bitcoin sats bonus is minor and the off",
+   "project": "",
+   "tier": "cash",
+   "amount": "1,000 sats",
+   "post": {
+    "id": "x_2139324822920577065",
+    "title": "Free-to-play crypto games with real rewards that I play daily 👇\n🎮 RollerCoin — Bitcoin mining simula",
+    "body": "Free-to-play crypto games with real rewards that I play daily 👇\n🎮 RollerCoin — Bitcoin mining simulator (get 1000 Satoshi sign-up bonus):\nhttps://rollercoin.com/?r=le1uhfdu\n🌱 Chainers — Browser farming & mini-games (open in Chrome/Safari to claim starter rewards):\nhttps://chainers.io/?r=m1t4hchx",
+    "url": "https://x.com/robocopsha7578/status/2139324822920577065",
+    "permalink": "https://x.com/robocopsha7578/status/2139324822920577065",
+    "author": "robocopsha7578",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://rollercoin.com/?r=le1uhfdu",
+     "https://chainers.io/?r=m1t4hchx"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139330182469304467": {
+   "date": "2027-01-02",
+   "summary": "ZetaChain tasks for potential airdrop 🎄\n\nZetaLabs waitlist is open. Private AI on Solana for crypto,",
+   "reason": "Waitlist with speculative 'potential' airdrop rewards and no stated steps or distribution date; explicitly 'no guarantee'.",
+   "project": "zetachain",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139330182469304467",
+    "title": "ZetaChain tasks for potential airdrop 🎄\n\nZetaLabs waitlist is open. Private AI on Solana for crypto,",
+    "body": "ZetaChain tasks for potential airdrop 🎄\n\nZetaLabs waitlist is open. Private AI on Solana for crypto, stock and prediction markets.\n\nJoin here: https://labs.zetachain.com/\n\nConnect wallet or enter email. 9,895 traders already on the list, live in 26 days.\n\nPotential rewards, no guarantee. Use a fresh wallet if you connect.",
+    "url": "https://x.com/mrchrismast_/status/2139330182469304467",
+    "permalink": "https://x.com/mrchrismast_/status/2139330182469304467",
+    "author": "mrchrismast_",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://labs.zetachain.com/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139314936757014658": {
+   "date": "2027-01-02",
+   "summary": "Ordellum Airdrop Season 1 is live.\n\nUse our products, complete tasks, and collect points recorded on",
+   "reason": "Points-based campaign with no stated conversion rate to money or tokens; speculative points farming.",
+   "project": "ordellum",
+   "tier": "points",
+   "amount": "",
+   "post": {
+    "id": "x_2139314936757014658",
+    "title": "Ordellum Airdrop Season 1 is live.\n\nUse our products, complete tasks, and collect points recorded on",
+    "body": "Ordellum Airdrop Season 1 is live.\n\nUse our products, complete tasks, and collect points recorded on our append-only ledger:\n\nhttps://ordellum.com/airdrop",
+    "url": "https://x.com/TheOrdellum/status/2139314936757014658",
+    "permalink": "https://x.com/TheOrdellum/status/2139314936757014658",
+    "author": "TheOrdellum",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://ordellum.com/airdrop"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139313752248070466": {
+   "date": "2027-01-02",
+   "summary": "🚀 Exploring the Conso Airdrop!\n\nJoin early, stay active, complete tasks, and explore new Web3 opport",
+   "reason": "Names the project but gives no concrete steps or claim date; only vague 'complete tasks'. Near miss.",
+   "project": "conso",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139313752248070466",
+    "title": "🚀 Exploring the Conso Airdrop!\n\nJoin early, stay active, complete tasks, and explore new Web3 opport",
+    "body": "🚀 Exploring the Conso Airdrop!\n\nJoin early, stay active, complete tasks, and explore new Web3 opportunities. @conso_xyz \n\n#Conso #Airdrop #Web3 #Crypto",
+    "url": "https://x.com/tajamull1991/status/2139313752248070466",
+    "permalink": "https://x.com/tajamull1991/status/2139313752248070466",
+    "author": "tajamull1991",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139304617506672763": {
+   "date": "2027-01-02",
+   "summary": "Join FoxiGrow to complete tasks and earn rewards! Sign up with my link — just a few taps on simple t",
+   "reason": "Referral-driven earnings claim ('steady $30-50 a month') with simple tasks, but the reward is unverifiable and the wording resembles a gener",
+   "project": "foxigrow",
+   "tier": "cash",
+   "amount": "$30.00",
+   "post": {
+    "id": "x_2139304617506672763",
+    "title": "Join FoxiGrow to complete tasks and earn rewards! Sign up with my link — just a few taps on simple t",
+    "body": "Join FoxiGrow to complete tasks and earn rewards! Sign up with my link — just a few taps on simple tasks, earn a steady $30-50 a month! https://foxigrow.com/login?ref=ref_6Rxjc8nN\nAirdrop instan min WD $2 \nCome join \n#airdrop #airdropinstant #airdrops",
+    "url": "https://x.com/bondans825/status/2139304617506672763",
+    "permalink": "https://x.com/bondans825/status/2139304617506672763",
+    "author": "bondans825",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://foxigrow.com/login?ref=ref_6Rxjc8nN"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139326275823022312": {
+   "date": "2027-01-02",
+   "summary": "Kin airdrop new update - KYC requirements, wallet setup & how to send tokens.\nDo this now to qualify",
+   "reason": "Names the Kin airdrop with concrete steps (KYC, wallet setup, sign-up) and a qualification window, but it is a personal walkthrough with an ",
+   "project": "kin",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139326275823022312",
+    "title": "Kin airdrop new update - KYC requirements, wallet setup & how to send tokens.\nDo this now to qualify",
+    "body": "Kin airdrop new update - KYC requirements, wallet setup & how to send tokens.\nDo this now to qualify for the 50,000 KYC slots.\n(30-Day Rule)\nHow to claim milestones.\n\nSign up \nhttps://mykin.id/@eldavid\n\n#kinnetwork #kinairdrop",
+    "url": "https://x.com/elDavidNetwork/status/2139326275823022312",
+    "permalink": "https://x.com/elDavidNetwork/status/2139326275823022312",
+    "author": "elDavidNetwork",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://mykin.id/@eldavid"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139336098321195186": {
+   "date": "2027-01-02",
+   "summary": "有没有什么办法可以领取Bybit这1美元的空投？",
+   "reason": "Question asking how to claim a Bybit $1 airdrop; no verifiable live campaign or steps described.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$1.00",
+   "post": {
+    "id": "x_2139336098321195186",
+    "title": "有没有什么办法可以领取Bybit这1美元的空投？",
+    "body": "有没有什么办法可以领取Bybit这1美元的空投？",
+    "url": "https://x.com/Tangwcn/status/2139336098321195186",
+    "permalink": "https://x.com/Tangwcn/status/2139336098321195186",
+    "author": "Tangwcn",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139334243046322332": {
+   "date": "2027-01-02",
+   "summary": "今日空投速递｜3Jane\n\n✅ Paradigm 支持的链上信贷协议，流动性挖矿直接发放锁定的 $JANE\n⏰ 计划仍在进行，奖励每 7 天可领；最终铸造和转账推迟到 2027 年 Q1，此前领取的 ",
+   "reason": "Liquidity mining requires the user to deposit USDC and rewards are locked with delayed distribution, so it is not a free earning opportunity",
+   "project": "",
+   "tier": "cash",
+   "amount": "$3.00",
+   "post": {
+    "id": "x_2139334243046322332",
+    "title": "今日空投速递｜3Jane\n\n✅ Paradigm 支持的链上信贷协议，流动性挖矿直接发放锁定的 $JANE\n⏰ 计划仍在进行，奖励每 7 天可领；最终铸造和转账推迟到 2027 年 Q1，此前领取的 ",
+    "body": "今日空投速递｜3Jane\n\n✅ Paradigm 支持的链上信贷协议，流动性挖矿直接发放锁定的 $JANE\n⏰ 计划仍在进行，奖励每 7 天可领；最终铸造和转账推迟到 2027 年 Q1，此前领取的 JANE 保持锁定\n📌 存入 USDC 参与 USD3、sUSD3 等仓位可获得排放；需要投入资金，不是免费领取\n\n官方入口：https://app.3jane.xyz/farm\n\n以上内容只分享不做任何投资推荐。",
+    "url": "https://x.com/jingshuila/status/2139334243046322332",
+    "permalink": "https://x.com/jingshuila/status/2139334243046322332",
+    "author": "jingshuila",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://app.3jane.xyz/farm"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139313991856029718": {
+   "date": "2027-01-02",
+   "summary": "1.2 饼子雷达 | 黑马开放空投中心，UniSat规划RGB结算\n\n一、🔥 Alpha / 早期机会\n\n1️⃣：🔥Alpha｜早期基础设施｜黑马上线空投与挖矿中心\n@RGBHorse 黑马开放RGB",
+   "reason": "Weekly newsletter-style roundup listing multiple items; the airdrop-center and mining items are not live and lack concrete steps or rewards.",
+   "project": "",
+   "tier": "cash",
+   "amount": "0.00032 BTC",
+   "post": {
+    "id": "x_2139313991856029718",
+    "title": "1.2 饼子雷达 | 黑马开放空投中心，UniSat规划RGB结算\n\n一、🔥 Alpha / 早期机会\n\n1️⃣：🔥Alpha｜早期基础设施｜黑马上线空投与挖矿中心\n@RGBHorse 黑马开放RGB",
+    "body": "1.2 饼子雷达 | 黑马开放空投中心，UniSat规划RGB结算\n\n一、🔥 Alpha / 早期机会\n\n1️⃣：🔥Alpha｜早期基础设施｜黑马上线空投与挖矿中心\n@RGBHorse 黑马开放RGB空投与持币挖矿中心，项目方可设持仓门槛、名额和周期。公告时11个矿池均已满，流动性挖矿尚未开放。\n原文：https://x.com/RGBHorse/status/2139074772957057237\n（标签：Alpha｜想参与挖矿，先看新池何时开放。）\n\n二、🎯 打新观察\n\n2️⃣：SKULL PUNK MAXI首批40枚\n@0xKillers SKULL PUNK MAXI于北京1月2日19:05在http://ord.net随机开铸，每枚15000聪，总量500枚，首批40枚。\n原文：https://x.com/0xKillers/status/2138956798480855161 https://x.com/ord_net/status/2139147717607919727\n（标签：打新观察｜早期高风险，单钱包上限未写。）\n\n3️⃣：CABITULATION公布首批限额\n@DeadOrdinals 1月3日在http://ord.net开铸，时区待核。总量1998枚，首批400枚，每枚0.00032 BTC，每钱包限3枚。\n原文：https://x.com/DeadOrdinals/status/2136854555312992610 https://x.com/DeadOrdinals/status/2139103468908687377\n（标签：打新观察｜早期高风险，试玩者、合作方和持有人优先，有余量才公售。）\n\n4️⃣：SLICE仍在预计领取期内\n@mork1e 曾持有SLICE或参与奶酪金库的用户可在Pizza Fun的Gifts查资格。开发者12月24日答复称领取期30天。\n原文：https://x.com/mork1e/status/2135932720375288251 https://x.com/mork1e/status/2135996619589886417\n（标签：打新观察｜早期高风险，领取起止时间未明确。）\n\n5️⃣：BADGER双池继续分期发放\n@BadgerRGB 黑马称BADGER两个空投池共7792万枚。已获配者可即领三成、销毁七成，也可分30天领全额。申领截止未写。\n原文：https://x.com/BadgerRGB/status/2137953987441893771 https://x.com/RGBHorse/status/2139074789675540963\n（标签：打新观察｜早期高风险，马蹄铁池早帖要求至少300个马蹄铁。）\n\n三、钱包 / RGB\n\n6️⃣：UniSat计划支持RGB版USDT\n@lorenzonical UniSat一季度将研究抗量子方案对现有资产的影响。今年拟接入Utexo桥接的RGB版USDT，供BRC-20与符文交易结算。\n原文：https://x.com/lorenzonical/status/2139000808213725616 https://x.com/unisat_wallet/status/2139002365244260744\n（标签：钱包｜团队称无需因这项研究转移资产。）\n\n7️⃣：UniSat持有人榜等链上确认\n@unisat_wallet UniSat回应用户提问，市场合集页的持有人榜会在转账获得链上确认后更新。转账刚广播时，页面显示的持仓可能还没变。\n原文：https://x.com/unisat_wallet/status/2139018413280579622\n（标签：钱包｜先看转账确认进度。）\n\n8️⃣：WIZ排查领取异常\n@secretwiz_rgb WIZ已关闭领取，正和MASKED排查UniSat钱包用户反馈的问题。遇到领取异常的用户可在Telegram联系项目方。\n原文：https://x.com/secretwiz_rgb/status/2138945321661034726\n（标签：RGB｜留意问题处理进度。）\n\n四、BRC-20 / Runes\n\n9️⃣：Ordi Network说明测试网结算规则\n@ordinetwork Ordi Network称，测试网上任何人都能结算一批交易并获得报酬，质押32枚ORDI可加入执行网络。主网仍是今年的目标。\n原文：https://x.com/ordinetwork/status/2139074754308895120\n（标签：BRC-20｜结算与执行的门槛不同。）\n\n1️⃣0️⃣：BTTY公布部署区块和持有人数\n@BTTY_ON_BITCOIN BTTY项目方称，代币于2023年5月10日部署在789022号区块，2100万枚已全部铸完，现有814名持有人。\n原文：https://x.com/BTTY_ON_BITCOIN/status/2138954107662557455\n（标签：BRC-20｜链上数量未独立复核。）\n\n1️⃣1️⃣：Etchy计划接入更多交易终端\n@EtchydotFun Etchy计划今年接入更多钱包和交易终端，吸引已有符文社区参与。平台称已开源开发工具包，方便开发者连接其流动性。\n原文：https://x.com/EtchydotFun/status/2139002426224947221 https://x.com/EtchydotFun/status/2139002423821689037\n（标签：Runes｜看后续接入名单。）\n\n五、BTCFi / 质押\n\n1️⃣2️⃣：Stacks第五期仅一家机构参与\n@Stacks Stacks预计第五期将使BTC质押总量增加近两成，唯一的机构伙伴拟于周一揭晓。个人可经Xverse参与至1月3日。\n原文：https://x.com/Stacks/status/2139115279913509016\n（标签：BTCFi｜截止时区未写。）\n\n六、节点 / 闪电网络\n\n1️⃣3️⃣：Bitcoin Core发布32.2版\n@bitcoincoreorg Bitcoin Core团队公布32.2版下载地址，并另附版本说明链接。这条公告未列出具体修复项及兼容性变化。\n原文：https://x.com/bitcoincoreorg/status/2139125309069017209\n（标签：节点｜升级前先核对版本说明。）\n\n1️⃣4️⃣：BitcoinVN暂时关闭自家闪电节点\n@bitcoinvn_io BitcoinVN称，出于谨慎已暂时关闭自己的闪电网络节点，团队正在跟踪AlbyHub事件，目前没有迹象显示影响扩大到整个网络。\n原文：https://x.com/bitcoinvn_io/status/2139172345122095596\n（标签：闪电网络｜恢复时间待定。）\n\n七、链上 / 矿业\n\n1️⃣5️⃣：符文占去年链上交易笔数的56%\n@f2pool 据鱼池统计，2026年比特币链上交易达2.16亿笔，符文占比从上年的27%升至56%。全年手续费合计1060枚BTC。\n原文：https://x.com/f2pool/status/2138993644971622479\n（标签：链上｜笔数与手续费要分开看。）\n\n1️⃣6️⃣：蜘蛛矿池单块打包12023笔交易\n@mononautical 据作者统计，蜘蛛矿池在982692号区块打包了12023笔交易，单块笔数排历史第二，仍低于2015年的12239笔。\n原文：https://x.com/mononautical/status/2139172220739981641 https://x.com/mononautical/status/2139173216652525818\n（标签：矿业｜单块容量还受铸造方式和矿工配置影响。）\n\n打新跟进：\n$SHIT：元旦排期已过，今日无官方更新。\nJust0utliers：已开铸，中午余量待核。原文：https://x.com/Ord_Dropz/status/2139090387792974132\nSKULL PUNK MAXI：今晚随机铸造。原文：https://x.com/0xKillers/status/2138956798480855161\nCABITULATION：首批400枚，补充帖尾文待核。原文：https://x.com/DeadOrdinals/status/2139103468908687377\nSLICE：今日无官方更新。\nBADGER：黑马确认双池仍在发放。原文：https://x.com/RGBHorse/status/2139074789675540963\n\n北辰观察：\n黑马开放了建池入口，公告时11个矿池却都满了。看RGB空投，我会先查还有没有名额，再算即领要销毁多少、分期要等多久。\n\n接下来关注：\n北京1月2日19:05看SKULL PUNK MAXI。1月3日看CABITULATION，时区待核。\n\n欢迎点赞转发评论，打开小铃铛。\n\n#Bitcoin #RGB #Ordinals #BRC20 #Runes #Lightning #BTCFi",
+    "url": "https://x.com/0x7776/status/2139313991856029718",
+    "permalink": "https://x.com/0x7776/status/2139313991856029718",
+    "author": "0x7776",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://x.com/RGBHorse/status/2139074772957057237",
+     "http://ord.net",
+     "https://x.com/0xKillers/status/2138956798480855161",
+     "https://x.com/ord_net/status/2139147717607919727",
+     "http://ord.net",
+     "https://x.com/DeadOrdinals/status/2136854555312992610",
+     "https://x.com/DeadOrdinals/status/2139103468908687377",
+     "https://x.com/mork1e/status/2135932720375288251",
+     "https://x.com/mork1e/status/2135996619589886417",
+     "https://x.com/BadgerRGB/status/2137953987441893771",
+     "https://x.com/RGBHorse/status/2139074789675540963",
+     "https://x.com/lorenzonical/status/2139000808213725616",
+     "https://x.com/unisat_wallet/status/2139002365244260744",
+     "https://x.com/unisat_wallet/status/2139018413280579622",
+     "https://x.com/secretwiz_rgb/status/2138945321661034726",
+     "https://x.com/ordinetwork/status/2139074754308895120",
+     "https://x.com/BTTY_ON_BITCOIN/status/2138954107662557455",
+     "https://x.com/EtchydotFun/status/2139002426224947221",
+     "https://x.com/EtchydotFun/status/2139002423821689037",
+     "https://x.com/Stacks/status/2139115279913509016",
+     "https://x.com/bitcoincoreorg/status/2139125309069017209",
+     "https://x.com/bitcoinvn_io/status/2139172345122095596",
+     "https://x.com/f2pool/status/2138993644971622479",
+     "https://x.com/mononautical/status/2139172220739981641",
+     "https://x.com/mononautical/status/2139173216652525818",
+     "https://x.com/Ord_Dropz/status/2139090387792974132",
+     "https://x.com/0xKillers/status/2138956798480855161",
+     "https://x.com/DeadOrdinals/status/2139103468908687377",
+     "https://x.com/RGBHorse/status/2139074789675540963"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139303673003913489": {
+   "date": "2027-01-02",
+   "summary": "North Island Ventures 领投 750 万美元种子轮的 AI 智能合约公链 GenLayer（@GenLayer），12 月 31 日刚搞了一波「GenDay」：把所有提前领空投而作",
+   "reason": "Post recaps an already-running GenLayer airdrop and staking program; the claim is not a new actionable offer with a stated payout and is mos",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139303673003913489",
+    "title": "North Island Ventures 领投 750 万美元种子轮的 AI 智能合约公链 GenLayer（@GenLayer），12 月 31 日刚搞了一波「GenDay」：把所有提前领空投而作",
+    "body": "North Island Ventures 领投 750 万美元种子轮的 AI 智能合约公链 GenLayer（@GenLayer），12 月 31 日刚搞了一波「GenDay」：把所有提前领空投而作废的 $GEN，直接补发给了还没领的老用户。之前跑过测试网没手快点领取的兄弟，赶紧去查一眼！\n\n核实过的关键规则（千万别踩坑）：\n1️⃣ 一次性领取注意避免损失：$GEN 创世总量 42 亿枚，12 月 15 日开放查询，首日解锁 20%，剩余 80% 分 4 个月线性解锁。官方明确领取是「一次性交易」——没全解锁就提前点 Claim，未解锁部分直接永久作废！想拿满 100% 必须等 4 个月全部解锁后再领。\n2️⃣ 锁仓自动攒分：只要不提前领，你锁仓的空投 $GEN 已经自动在主网前质押里每天累积 Staking Points，同时这次 GenDay 补发的份额也会直接加到原分配里。\n3️⃣ The Chamber 与 Season 2：目前 GLP Season 2 已开，在官方门户质押至少 42 枚 GEN 就能进 The Chamber（锁仓空投已自动计入），按档位最高给 3 倍 GenLayer Points 倍率，并解锁专属任务，同时竞争主网 400 个验证者席位。\n\n官方核实入口：\n• 空投额度查询：https://airdrop.genlayer.com\n• The Chamber 质押页：https://portal.genlayer.foundation/chamber\n\n⚠️ 风险提醒：\n• 只查额度、千万别误点提前 Claim，一次操作不可逆；\n• 场外买币凑 42 GEN 质押属于非零成本操作，需自担 $GEN 币价波动风险；\n• 官方尚未公布 Season 2 积分的具体代币兑换比例，谨防假冒领取网站，只认 @GenLayer 官推链接。\n\n你的 $GEN 空投是早早领了 20% 落袋，还是稳住等 4 个月顺便吃了这波 GenDay 补发？评论区晒晒你多涨了多少！",
+    "url": "https://x.com/laoz1987/status/2139303673003913489",
+    "permalink": "https://x.com/laoz1987/status/2139303673003913489",
+    "author": "laoz1987",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://airdrop.genlayer.com",
+     "https://portal.genlayer.foundation/chamber"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139320801761636661": {
+   "date": "2027-01-02",
+   "summary": "别让手续费悄悄吃掉本金：币安、欧易注册与长期返佣的账本 省下的每一笔费用，都是真正留下的钱。 \n💰 币安注册：https://www.binance.com/zh-CN/join?ref=D8866 ",
+   "reason": "Referral-link promotion mixed with paid/unverifiable claims, 'permanent rebate' and unclear enforceable terms; reads as affiliate promotion ",
+   "project": "",
+   "tier": "cash",
+   "amount": "$2,250.00",
+   "post": {
+    "id": "x_2139320801761636661",
+    "title": "别让手续费悄悄吃掉本金：币安、欧易注册与长期返佣的账本 省下的每一笔费用，都是真正留下的钱。 \n💰 币安注册：https://www.binance.com/zh-CN/join?ref=D8866 ",
+    "body": "别让手续费悄悄吃掉本金：币安、欧易注册与长期返佣的账本 省下的每一笔费用，都是真正留下的钱。 \n💰 币安注册：https://www.binance.com/zh-CN/join?ref=D8866 \n🔔 币安备用：https://www.bsmkweb.net/join?ref=D8866 \n🌻 欧易OKX注册：https://www.mitxcqvwnhj.com/join/D8866 \n🍎 邀请码 D8866｜20%手续费优惠｜永久返佣服务、自动返佣，我不另设考核条件 \n✨ 电报 https://t.me/dongxie206，也可私信、留言或币安欧易站内信联系我。  很多人交易的时候，会很认真地比较进场价格、止盈位置甚至网络延迟，却不太愿意把账单翻出来看一看。我建议先把最近一个完整月的成交明细下载下来，将现货、合约和其他交易费用分开记，不把提现网络费、资金费率、滑点混在一起。这样才知道自己的钱究竟花在了哪里。交易次数不多的人，也许只差一顿饭钱；持续交易的人却有可能面对完全不同的年度账单。不要为了拿返佣多做一笔交易，原本没有必要发生的交易费，优惠再高也不是省钱。  跨境服务各有边界 至于Wise、iFAST、Neverless、U卡与Binance Pay，可以把它们分别理解为需要独立审查服务范围的不同工具。可能涉及银行服务、跨境汇款、数字资产或消费结算，不能默认任意两个账户都互通。我可以做中文操作沟通，帮你理解币安、欧易与各类支付产品的入口和限制，不接管账户，不代收代转资金，不提供绕过银行审查的中介服务。涉及跨境支付时核对费用和所需文件。  股票交易这一部分，币安推出了面向符合资格用户的美股、港股相关产品，其中包括股票及股票代币产品。部分适用的币种可用于购买相关产品，USDT是支持的支付资产之一。欧易 OKX 也提供追踪部分美股价格的永续合约及股票代币相关产品入口。美股合约用USDT等作为相关合约的保证金时，仍面临价格波动与强平风险，港股相关产品的具体入口需按账户资格查看。  如果把Coinbase、HTX 火币列入注册开户的候选名单，先看各家对你所在地区的服务资格，再从目标交易品种、报价深度和操作便利性比较。我比较看重币安 Binance 和欧易 OKX 的产品生态、交易工具、安全机制以及较广泛的用户基础。无论使用哪个平台，都应该先熟悉目标产品的规则与报价，不照搬别人的仓位。  把平台选择也看作成本管理的一环。行业里出现过经营失败、提款困难的历史事件，大平台的安全投入和用户基础值得考虑，但托管风险仍然需要自己管理。  费用账本 💰 费用可以用一个算式讲明白。关于手续费，Bitget、http://Crypto.com、Kraken 海妖这些名字常出现在大家的比较清单里。但不同交易类型的扣费方式各异，不能仅凭广告数字对照。假设每日已经产生75U符合条件的手续费，持续30天，累计费用是2,250U，按20%计算可返还450U。这只是按20%推算的示例，不代表实际返佣金额；相关账户和手续费类型要符合返还资格。  邀请码D8866对应我的长期手续费优惠服务，自动返佣适用的账户可按账单核对，不用把省下的费用当盈利。  我还想强调一件事：交易费用不是交易本金。举例写下100U手续费，指的是已经产生的费用，不是用100U买入资产，也不是成交量为100U。如果一笔交易发生了0.1U可返费用，就应当用这0.1U乘以约定的返还比例，而不能拿成交金额直接乘20%。这个区别听起来特别基础，却能避免对返佣的预期出现很大的偏差。对账时也要区分手续费抵扣、按期返还与平台其他活动奖励。  💎 U卡是稳定币消费相关卡片的常见叫法。欧易OKX的OKX Pay和OKX Card在部分地区提供与稳定币相关的卡片支付，具体发行方式、支持资产和商户范围取决于卡片服务地区。对ChatGPT、Claude、Gemini等AI订阅、海外软件会员、网上购物、日常消费和旅行付款而言，只有商户、卡片发行方、账单地区等条件都支持时才可能完成支付。  🌏 Binance Pay提供面向符合条件用户的数字资产支付。在日本，符合资格的国际游客可以使用支持的PayPay二维码渠道；越南开放了适用的VietQR、Momo游客扫码支付；柬埔寨的KHQR也在其支持网络之中。旅行、餐厅、购物消费时，可在支持的商户打开Pay并扫描二维码，核对金额、汇率和商户，按页面进行安全验证；预备银行卡和现金更稳妥。  关于长期服务 我在币圈已经12年，专注返佣服务五年。接触过长期交易和高频用户，也希望大家从真实费用明细判断服务的价值，保持清楚的合作关系。  🍎 Apple ID的应用商店地区会影响搜索结果，日本、韩国、新加坡、中国台湾都有各自的上架和服务政策。不要随便购买陌生人提供的账号，更不要修改不真实的地区信息。美国的http://Binance.US和国际版Binance App不是同一个交易应用，服务主体及产品范围不同。网络不稳定时先检查连接，VPN节点不能改变真实居住地或账户资格；不能借此绕过平台地区限制。  若日常本来就需要苹果礼品卡，不妨查看币安数字商城是否有对应地区的商品。把面额、结算费用及兑换限制比较清楚，不因所谓优惠多买。  不确定返佣先查账户 已经有币安账户？登录后查看邀请返佣相关页面及资金或交易账单中的返佣明细，若不清楚邀请关系，可以联系平台客服查询。在欧易OKX App，可从个人账户设置、个人资料找到邀请奖励相关入口；没有入口还需要进一步确认。币安有忘填邀请码后的补绑流程，但通常要求注册30天内、无已有邀请关系、尚未充值或交易等多项条件；已经绑定的不能直接更换。欧易也需检查是否存在邀请关系以及个别账户能否使用补绑入口，不向任何人保证必成。  沉默账户的召回另外判断：先恢复原号的正常访问，再查看是否收到了适用的重新激活邀请；不要以为无交易便可自动重设返佣关系。  我喜欢把这件事理解成经营一个小店：收入有波动，成本却可以事先管理。若有一天市场行情平淡，交易减少，手续费自然会少；若行情活跃，也不应被奖励诱导增加仓位。长期能控制的，是计划、投入、风险和固定支出。注册的时候把邀请关系搞清楚，以后每个月花五分钟看明细，发现账单里的返佣项目，就比每天纠结各种短期活动更实在。  先从核验域名开始，然后把常用的个人邮箱或手机号填进注册页面，按提示验证联系方式，检查邀请栏是D8866，设置独立密码完成开户。这比从陌生安装包里直接注册更容易理清流程。有中国身份证或护照的朋友不必提前猜证件是否可用，先看真实居住地对应的认证选项。注册地区没有出现就暂停，不能借他人身份绕过限制。常用QQ邮箱等可用于支持的邮箱注册，身份认证及人脸验证由本人完成。  谈充值与提现时，KuCoin 库币、Pionex 派网、Gate 芝麻开门也常被提及；无论开哪个账户，选对网络和收款地址都重要。开户这件事只有到安全设置做好才算完成。安装App、登录本人账户，再启用通行密钥、谷歌验证器等功能，备份恢复信息，核对充值和提现页面，熟悉风险提示。  🔔 有注册、下载、认证、返佣或安全设置问题，私信、留言、币安欧易站内信、Telegram电报都可以找到我。长期在线，能帮你解决的都会及时协助。",
+    "url": "https://x.com/Ple_BB02/status/2139320801761636661",
+    "permalink": "https://x.com/Ple_BB02/status/2139320801761636661",
+    "author": "Ple_BB02",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://www.binance.com/zh-CN/join?ref=D8866",
+     "https://www.bsmkweb.net/join?ref=D8866",
+     "https://www.mitxcqvwnhj.com/join/D8866",
+     "https://t.me/dongxie206",
+     "http://Crypto.com",
+     "http://Binance.US"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139296893641400433": {
+   "date": "2027-01-02",
+   "summary": "[not US/UK/Canada] Solana perps exchange Pacifica shares 10M points weekly; $10 minimum deposit; no airdrop announced.",
+   "reason": "Not open to Nigeria: the offer is limited to: not US/UK/Canada",
+   "project": "pacifica",
+   "tier": "points",
+   "amount": "$10.00",
+   "post": {
+    "id": "x_2139296893641400433",
+    "title": "Solana perps exchange Pacifica (@pacifica_fi) shares 10 million points a week. No airdrop is announc",
+    "body": "Solana perps exchange Pacifica (@pacifica_fi) shares 10 million points a week. No airdrop is announced.\n\n• $10 minimum deposit\n• Not for US, UK or Canada\n\nGuide: https://99airdrops.com/airdrops/pacifica/\nGet real time notifications on Telegram: https://t.me/official99airdrops",
+    "url": "https://x.com/99airdrops/status/2139296893641400433",
+    "permalink": "https://x.com/99airdrops/status/2139296893641400433",
+    "author": "99airdrops",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://99airdrops.com/airdrops/pacifica/",
+     "https://t.me/official99airdrops"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": true
   }
  },
  "rescue_queue": [],
@@ -13609,7 +13955,7 @@
   "okx.com": {
    "status": "unclear",
    "evidence": "couldn't read okx.com's terms — check manually",
-   "checked": "2026-11-28"
+   "checked": "2027-01-02"
   },
   "conso.tg": {
    "status": "unclear",
@@ -13769,7 +14115,7 @@
   "bingx.com": {
    "status": "unclear",
    "evidence": "couldn't read bingx.com's terms — check manually",
-   "checked": "2026-12-16"
+   "checked": "2027-01-02"
   },
   "ondoperps.xyz": {
    "status": "unclear",
@@ -14605,6 +14951,11 @@
    "status": "unclear",
    "evidence": "couldn't read orbinum.network's terms — check manually",
    "checked": "2027-01-02"
+  },
+  "meteora.ag": {
+   "status": "unclear",
+   "evidence": "couldn't read meteora.ag's terms — check manually",
+   "checked": "2027-01-02"
   }
  },
  "force_catchup": false,
@@ -14816,14 +15167,14 @@
  "health": {
   "catchup_msg": 1798866018,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "7 of 34 answered in the last full scan",
-  "kw_fail_streak": 1
+  "accounts": "failing",
+  "keywords": "20 of 34 answered in the last full scan",
+  "kw_fail_streak": 0
  },
  "ai_budget": {
   "month": "2027-01",
-  "month_usd": 0.057017,
+  "month_usd": 0.063316,
   "day": "2027-01-02",
-  "day_usd": 0.026772
+  "day_usd": 0.033071
  }
 }
