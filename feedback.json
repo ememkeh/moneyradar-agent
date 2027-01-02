@@ -2857,7 +2857,7 @@
  "spend": {
   "2026-11": 1.665632,
   "2026-12": 3.415581,
-  "2027-01": 0.056606
+  "2027-01": 0.057017
  },
  "stats": {
   "2026-11-26": {
@@ -3121,10 +3121,10 @@
   },
   "2027-01-02": {
    "alerts": 11,
-   "scanned": 1711,
-   "runs": 15,
-   "ai": 0.026361,
-   "tweets": 1565
+   "scanned": 1724,
+   "runs": 16,
+   "ai": 0.026772,
+   "tweets": 1578
   }
  },
  "history": [
@@ -13351,6 +13351,30 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2139332001630916856": {
+   "date": "2027-01-02",
+   "summary": "January Referral Tournament: Invite Friends, Climb the Leaderboard and Earn Up to 1,000 USDC in Toke",
+   "reason": "Leaderboard tournament with a prize pool of up to 1,000 USDC; the reward depends on ranking rather than a guaranteed per-user payout, so it ",
+   "project": "binance",
+   "tier": "cash",
+   "amount": "$1,000.00",
+   "post": {
+    "id": "x_2139332001630916856",
+    "title": "January Referral Tournament: Invite Friends, Climb the Leaderboard and Earn Up to 1,000 USDC in Toke",
+    "body": "January Referral Tournament: Invite Friends, Climb the Leaderboard and Earn Up to 1,000 USDC in Token Vouchers\n\n👉  https://www.binance.com/en/support/announcement/detail/3b59c11dd366477682ae4c0dbff3d629",
+    "url": "https://x.com/binance/status/2139332001630916856",
+    "permalink": "https://x.com/binance/status/2139332001630916856",
+    "author": "binance",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.binance.com/en/support/announcement/detail/3b59c11dd366477682ae4c0dbff3d629"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -14798,8 +14822,8 @@
  },
  "ai_budget": {
   "month": "2027-01",
-  "month_usd": 0.056606,
+  "month_usd": 0.057017,
   "day": "2027-01-02",
-  "day_usd": 0.026361
+  "day_usd": 0.026772
  }
 }
