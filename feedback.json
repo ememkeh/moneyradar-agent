@@ -1,13 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2132850516250206385": {
-   "author": "AirdropHunt720",
-   "source": "x",
-   "project": "conso",
-   "summary": "Conso: free airdrop, download app, enter code CONSO-VAOJB, earn NFT/token rewards.",
-   "date": "2026-12-15"
-  },
   "x_2132824793334579393": {
    "author": "JonSnowfev",
    "source": "x",
@@ -2802,6 +2795,13 @@
    "project": "voltra",
    "summary": "VOLTRA (VLTR): join official Telegram channels and submit your BEP-20 wallet via the official bot to get 10 VLTR; first 1,000 spots.",
    "date": "2027-01-02"
+  },
+  "x_2139314110479454263": {
+   "author": "Sk_Official04",
+   "source": "x",
+   "project": "orbinum",
+   "summary": "Orbinum monthly campaign: verify account, do testnet transactions, quizzes and quests for share of 1.5M ORB pool; deadline Jan 31.",
+   "date": "2027-01-02"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "spend": {
   "2026-11": 1.665632,
   "2026-12": 3.415581,
-  "2027-01": 0.054099
+  "2027-01": 0.056606
  },
  "stats": {
   "2026-11-26": {
@@ -3120,11 +3120,11 @@
    "tweets": 3261
   },
   "2027-01-02": {
-   "alerts": 10,
-   "scanned": 1484,
-   "runs": 12,
-   "ai": 0.023854,
-   "tweets": 1372
+   "alerts": 11,
+   "scanned": 1711,
+   "runs": 13,
+   "ai": 0.026361,
+   "tweets": 1565
   }
  },
  "history": [
@@ -4356,6 +4356,10 @@
   "backpack.exchange": {
    "created": "2023-05-15",
    "checked": "2027-01-02"
+  },
+  "orbinum.network": {
+   "created": null,
+   "checked": "2027-01-02"
   }
  },
  "commands_version": 7,
@@ -5347,8 +5351,8 @@
   "sk_official04": {
    "up": 0,
    "down": 0,
-   "alerts": 6,
-   "last": "2026-12-31"
+   "alerts": 7,
+   "last": "2027-01-02"
   },
   "0x_janeee": {
    "up": 0,
@@ -13252,6 +13256,101 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2139309476717248825": {
+   "date": "2027-01-02",
+   "summary": "Kin app update unlocks a new quest for $KYN rewards; reward amount not stated.",
+   "reason": "Kin app quest with a $KYN reward, but the reward is unspecified and the quest is vague; the post is promotional without a stated payout amou",
+   "project": "kin",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139309476717248825",
+    "title": "🪂 Kin App Update Live → New Quest Added\n\n@KinIdentity users, update your app from PlayStore and comp",
+    "body": "🪂 Kin App Update Live → New Quest Added\n\n@KinIdentity users, update your app from PlayStore and complete the new quest to earn more $KYN.\n\n⇨ Cost: $0 FREE\n⇨ Update: PlayStore\n⇨ New Quest: Live\n⇨ Reward: $KYN\n\n🔗https://mykin.id/@Claim\n\n🔻Joining Full Guide:\n\n» Open PlayStore link\n» Update Kin App\n» Open Kin App\n» Login with same Gmail\n» Complete new quest\n» Done\n\n→ PlayStore Link: https://play.google.com/store/apps/details?id=com.kin.id\n\n→ My Take\nNew quest miss korle points pichiye jabe, update kore ekhoni complete koro.\n\n#KinApp #KYN #Airdrop",
+    "url": "https://x.com/income360pro/status/2139309476717248825",
+    "permalink": "https://x.com/income360pro/status/2139309476717248825",
+    "author": "income360pro",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://mykin.id/@Claim",
+     "https://play.google.com/store/apps/details?id=com.kin.id"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139303184925622418": {
+   "date": "2027-01-02",
+   "summary": "RedSeal free NFT mint with whitelist checker; mint Jan 4 for Horse NFT and gift.",
+   "reason": "Mint whitelist checker for an NFT on Bitcoin RGB; an NFT mint with no stated cash or token payout, and the rewards are speculative gift pack",
+   "project": "redseal",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139303184925622418",
+    "title": "🪂 RedSeal FREE Mint Checker Live\n\n@RedSealBTC whitelist checker is live, check your free mint status",
+    "body": "🪂 RedSeal FREE Mint Checker Live\n\n@RedSealBTC whitelist checker is live, check your free mint status before mint day.\n\n⇨ Cost: FREE Mint\n⇨ Mint: Jan 4, 14:00 UTC\n⇨ Chain: Bitcoin RGB\n⇨ Inside: Horse NFT + Gift\n\n🔗https://redseal.live/mint/\n\n🔻Joining Full Guide:\n\n» Open mint checker\n» Enter Bitcoin address or X handle\n» Check status\n» Guaranteed / Approved / Applied\n» Keep follow on @RedSealBTC\n» Ready for Jan 4 mint\n» Done\n\n→ Whitelist Rule\nOG holders get guaranteed free mint. Invite 10 friends also gives guaranteed free mint.\n\n→ Wallet Note\nTo claim and open packets, DarkHorse wallet RGB invoice will be needed. Plain BTC address will not work for claim.\n\n#RedSeal #FreeMint #Bitcoin",
+    "url": "https://x.com/income360pro/status/2139303184925622418",
+    "permalink": "https://x.com/income360pro/status/2139303184925622418",
+    "author": "income360pro",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://redseal.live/mint/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139300015151669271": {
+   "date": "2027-01-02",
+   "summary": "🚀 Verio Network Points Campaign is LIVE!\n\nAnother AI-related points campaign worth checking out.\n\n@v",
+   "reason": "Points-only quest campaign with no instant conversion; tokens only 'may' come later, and it runs on a quest board.",
+   "project": "verio",
+   "tier": "points",
+   "amount": "",
+   "post": {
+    "id": "x_2139300015151669271",
+    "title": "🚀 Verio Network Points Campaign is LIVE!\n\nAnother AI-related points campaign worth checking out.\n\n@v",
+    "body": "🚀 Verio Network Points Campaign is LIVE!\n\nAnother AI-related points campaign worth checking out.\n\n@verio_network is building an open hub for AI data and models. You can earn points and badges by completing quests and contributing to the ecosystem.\n\nHow to get started:\n\n1. Visit https://verio.network/quests\n2. Connect your EVM wallet (Base)\n3. Complete available quests\n4. Claim your daily check-in\n5. Stay active and collect points\n\n🎯 Daily check-ins, weekly quests, quizzes and other contributions can help you earn more points.\n\nPoints may convert into $VERIO tokens in the future.\n\nFree to start. Don't miss the early opportunity!\n\nDYOR and stay consistent. 👀",
+    "url": "https://x.com/heymhk/status/2139300015151669271",
+    "permalink": "https://x.com/heymhk/status/2139300015151669271",
+    "author": "heymhk",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://verio.network/quests"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139305448239173729": {
+   "date": "2027-01-02",
+   "summary": "🚨 Dawn Network Community Airdrop Allocation & Official TGE Update Now Live 🤯\n\nGuys, Dawn Network Tok",
+   "reason": "Speculative points-to-token conversion not officially confirmed, TGE timing uncertain; no doable eligibility steps.",
+   "project": "dawn",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139305448239173729",
+    "title": "🚨 Dawn Network Community Airdrop Allocation & Official TGE Update Now Live 🤯\n\nGuys, Dawn Network Tok",
+    "body": "🚨 Dawn Network Community Airdrop Allocation & Official TGE Update Now Live 🤯\n\nGuys, Dawn Network Tokenomics is finally here! You can now check the complete token allocation details.\n\n🔥 TGE Confirmed For Q1 2027!\nIf market conditions remain favorable, the TGE could happen in January. Otherwise, the timeline may change.🥺\n\nCoinbase listing has also been mentioned on the official roadmap. 👀\n\nTotal Token Supply: 1,000,000,000 DAWN\n\nToken Allocation:\n→ Distribution Nodes: 25%\n→ 3rd Party Service Providers: 7%\n→ Ecosystem Partners: 3%\n→ Other Stakeholders: 5%\n→ Treasury: 20%\n→ Team: 20%\n→ Investors: 20%\n\n🎁 Community Allocation: 250M Tokens (25%)\n\nIf divided equally across the 3 Node categories:\n→ Border Nodes: 83.33M\n→ Distribution Nodes: 83.33M\n→ Access Nodes: 83.33M\n\n😱 Estimated Airdrop Conversion:\n1 Token per 500–1,000 Points (not officially confirmed).\n\nGuys, market conditions will play an important role in the final outcome.\n\nHow many points do you currently have? Calculate your estimated allocation and share your points in the comments! 👇",
+    "url": "https://x.com/CryptoLakhan/status/2139305448239173729",
+    "permalink": "https://x.com/CryptoLakhan/status/2139305448239173729",
+    "author": "CryptoLakhan",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -14477,6 +14576,11 @@
    "status": "unclear",
    "evidence": "Excerpts mention planned features depending on partners and regulation, but never name Nigeria or state country eligibility. (voltratoken.finance)",
    "checked": "2027-01-02"
+  },
+  "orbinum.network": {
+   "status": "unclear",
+   "evidence": "couldn't read orbinum.network's terms — check manually",
+   "checked": "2027-01-02"
   }
  },
  "force_catchup": false,
@@ -14513,13 +14617,13 @@
    },
    "https://lemfi.com/en-us/promotions": {
     "checked": "2027-01-02",
-    "hash": "f999fcc4c0110d62",
+    "hash": "f4432c636a91f700",
     "status": "ok (0 offer(s))"
    },
    "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
     "checked": "2027-01-02",
     "hash": "a3ade01591e8fee2",
-    "status": "ok (0 offer(s))"
+    "status": "ok (no change)"
    },
    "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes": {
     "checked": "2027-01-02",
@@ -14679,7 +14783,7 @@
     "last_seen": "2026-12-30"
    }
   },
-  "last_check": 1798866380,
+  "last_check": 1798887939,
   "seeded": true,
   "seed_count": 8
  },
@@ -14688,14 +14792,14 @@
  "health": {
   "catchup_msg": 1798866018,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "24 of 34 answered in the last full scan",
-  "kw_fail_streak": 0
+  "accounts": "failing",
+  "keywords": "7 of 34 answered in the last full scan",
+  "kw_fail_streak": 1
  },
  "ai_budget": {
   "month": "2027-01",
-  "month_usd": 0.054099,
+  "month_usd": 0.056606,
   "day": "2027-01-02",
-  "day_usd": 0.023854
+  "day_usd": 0.026361
  }
 }
