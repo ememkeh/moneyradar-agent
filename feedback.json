@@ -1,27 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2132791083457532212": {
-   "author": "yjy040604",
-   "source": "x",
-   "project": "ibox",
-   "summary": "iBox airdrop Dec 15–25: sign in and retweet IP poster to claim 2 airdrops; one per ID.",
-   "date": "2026-12-15"
-  },
-  "x_2132764900455850132": {
-   "author": "p600kk",
-   "source": "x",
-   "project": "bitget",
-   "summary": "Bitget: new user via referral link gets 60% fee rebate + 1-month VIP + raffle entry per 100 USDT C2C deposit.",
-   "date": "2026-12-15"
-  },
-  "x_2132811522607096036": {
-   "author": "du2123hs74",
-   "source": "x",
-   "project": "gatecard",
-   "summary": "Sign up Gate Card, verify ID, complete consumption task with referral code VAMVXVLWAA, earn 2 USDT reward voucher.",
-   "date": "2026-12-15"
-  },
   "x_2132808641564803213": {
    "author": "yujuhao",
    "source": "x",
@@ -2802,6 +2781,27 @@
    "project": "topnod",
    "summary": "TopNod New Year gift: log in, check gift, complete tasks to win $0.10–$100 USDT (existing users only).",
    "date": "2027-01-01"
+  },
+  "x_2139225180505317825": {
+   "author": "MEXC",
+   "source": "x",
+   "project": "mexc",
+   "summary": "MEXC comeback campaign: invite inactive referrals to trade and earn up to 1,000 USDT futures bonus plus up to 50% commission.",
+   "date": "2027-01-02"
+  },
+  "x_2139186281561407971": {
+   "author": "smqclaske",
+   "source": "x",
+   "project": "binance",
+   "summary": "Roundup of live exchange campaigns: Binance Alpha ICNT trading contest (286,000 ICNT), Binance January invite tournament (up to 1,000 USDC), Binance Telegram snowball game (5,000 USDC).",
+   "date": "2027-01-02"
+  },
+  "x_2139195300950499545": {
+   "author": "niutq0",
+   "source": "x",
+   "project": "rgbvox",
+   "summary": "RGBVOX NFT holders claim 2,520 VOX per verified NFT now on MASKED; snapshot closed, 1,800 sats packaging fee.",
+   "date": "2027-01-02"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "spend": {
   "2026-11": 1.665632,
   "2026-12": 3.415581,
-  "2027-01": 0.030245
+  "2027-01": 0.04211
  },
  "stats": {
   "2026-11-26": {
@@ -3118,6 +3118,13 @@
    "runs": 34,
    "ai": 0.030245,
    "tweets": 3261
+  },
+  "2027-01-02": {
+   "alerts": 3,
+   "scanned": 491,
+   "runs": 1,
+   "ai": 0.011865,
+   "tweets": 452
   }
  },
  "history": [
@@ -3180,7 +3187,7 @@
   },
   "memebitcoin.org": {
    "created": "2025-10-10",
-   "checked": "2026-11-27"
+   "checked": "2027-01-02"
   },
   "pexelexchange.com": {
    "created": "2026-11-19",
@@ -4329,6 +4336,10 @@
   "topnod.com": {
    "created": "2016-12-30",
    "checked": "2027-01-01"
+  },
+  "remitly.com": {
+   "created": null,
+   "checked": "2027-01-02"
   }
  },
  "commands_version": 7,
@@ -5356,8 +5367,8 @@
   "mexc": {
    "up": 0,
    "down": 0,
-   "alerts": 3,
-   "last": "2026-12-29"
+   "alerts": 4,
+   "last": "2027-01-02"
   },
   "motta27k": {
    "up": 0,
@@ -6460,8 +6471,8 @@
   "niutq0": {
    "up": 0,
    "down": 0,
-   "alerts": 4,
-   "last": "2026-12-31"
+   "alerts": 5,
+   "last": "2027-01-02"
   },
   "mej50749": {
    "up": 0,
@@ -6652,8 +6663,8 @@
   "smqclaske": {
    "up": 0,
    "down": 0,
-   "alerts": 3,
-   "last": "2027-01-01"
+   "alerts": 4,
+   "last": "2027-01-02"
   },
   "cryptodegenpump": {
    "up": 0,
@@ -12082,6 +12093,603 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2139200122994999652": {
+   "date": "2027-01-02",
+   "summary": "Another free airdrop to keep an eye on after the $AGE project: @KinIdentity\n\n- Layer 1 network\n- Com",
+   "reason": "Vague promotion of an unlaunched project with only tasks and mining mentioned, no concrete steps or reward stated.",
+   "project": "kin",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139200122994999652",
+    "title": "Another free airdrop to keep an eye on after the $AGE project: @KinIdentity\n\n- Layer 1 network\n- Com",
+    "body": "Another free airdrop to keep an eye on after the $AGE project: @KinIdentity\n\n- Layer 1 network\n- Complete tasks + mining\n- Gold checkmark + an app on the Play Store means they're serious 🥶\n\nSign-up link: https://mykin.id/@abdeee\n\nI signed up early, but I'm giving it another shot",
+    "url": "https://x.com/_WAZOBIA_/status/2139200122994999652",
+    "permalink": "https://x.com/_WAZOBIA_/status/2139200122994999652",
+    "author": "_WAZOBIA_",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://mykin.id/@abdeee"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139193097464828154": {
+   "date": "2027-01-02",
+   "summary": "9-day streak and counting 🔥\n\n313.1 $SIB mined so far just from my phone. No hardware, no battery dra",
+   "reason": "Mining-style app with no fixed payout; SIB amounts are unconverted and the reward is speculative.",
+   "project": "sible",
+   "tier": "cash",
+   "amount": "$313.10",
+   "post": {
+    "id": "x_2139193097464828154",
+    "title": "9-day streak and counting 🔥\n\n313.1 $SIB mined so far just from my phone. No hardware, no battery dra",
+    "body": "9-day streak and counting 🔥\n\n313.1 $SIB mined so far just from my phone. No hardware, no battery drain, just tap daily and complete tasks.\nhttps://mine.sible.network/donny21\nCode: donny21\n#SibleNetwork #SIB #Web3 #CryptoMining #Airdrop",
+    "url": "https://x.com/sdoni0389/status/2139193097464828154",
+    "permalink": "https://x.com/sdoni0389/status/2139193097464828154",
+    "author": "sdoni0389",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://mine.sible.network/donny21"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139214797535326389": {
+   "date": "2027-01-02",
+   "summary": "🧧RedSeal mint · jan 4 · 14:00 UTC🐴\n\neligibility checker is live: \nhttps://redseal.live/mint\n\n4,999 s",
+   "reason": "Bitcoin RGB mint with eligibility checker, but no claimable per-user reward amount and the mint is a paid invoice.",
+   "project": "redseal",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139214797535326389",
+    "title": "🧧RedSeal mint · jan 4 · 14:00 UTC🐴\n\neligibility checker is live: \nhttps://redseal.live/mint\n\n4,999 s",
+    "body": "🧧RedSeal mint · jan 4 · 14:00 UTC🐴\n\neligibility checker is live: \nhttps://redseal.live/mint\n\n4,999 sealed packets on bitcoin RGB.\nfree for the chosen + WL.\nno wallet connect. just an invoice.\n\nNot in yet? WL still open",
+    "url": "https://x.com/RedSealBTC/status/2139214797535326389",
+    "permalink": "https://x.com/RedSealBTC/status/2139214797535326389",
+    "author": "RedSealBTC",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://redseal.live/mint"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139157011262517607": {
+   "date": "2027-01-02",
+   "summary": "Memebitcoin (MBTC) is Airdrop is live, Join memebitcoin (MBTC) today with my referral code: zk4zprg8",
+   "reason": "Vague referral hype for an unnamed airdrop with no stated reward or concrete steps beyond a referral code.",
+   "project": "",
+   "tier": "cash",
+   "amount": "1096361BTC",
+   "post": {
+    "id": "x_2139157011262517607",
+    "title": "Memebitcoin (MBTC) is Airdrop is live, Join memebitcoin (MBTC) today with my referral code: zk4zprg8",
+    "body": "Memebitcoin (MBTC) is Airdrop is live, Join memebitcoin (MBTC) today with my referral code: zk4zprg8 @1096361BTC Airdrop still going strong and solid, Don't forget to join the MBTC family using my referral code above. #mbtc #MemeBitcoin #memebitcoin #MBTC",
+    "url": "https://x.com/biggest_hater3/status/2139157011262517607",
+    "permalink": "https://x.com/biggest_hater3/status/2139157011262517607",
+    "author": "biggest_hater3",
+    "source": "x",
+    "lang": "en",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139140178035785930": {
+   "date": "2027-01-02",
+   "summary": "Airdrop: 🔥GTE Edge AI Access🔥\nReward Pool: 💵Early Access💵\nReferral: Yes\nRate: ⭐️⭐️⭐️⭐️ (4/5)\n\nHow to",
+   "reason": "Early-access airdrop is speculative with no stated reward, and the referral code and steps are vague; points-style interaction for a possibl",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139140178035785930",
+    "title": "Airdrop: 🔥GTE Edge AI Access🔥\nReward Pool: 💵Early Access💵\nReferral: Yes\nRate: ⭐️⭐️⭐️⭐️ (4/5)\n\nHow to",
+    "body": "Airdrop: 🔥GTE Edge AI Access🔥\nReward Pool: 💵Early Access💵\nReferral: Yes\nRate: ⭐️⭐️⭐️⭐️ (4/5)\n\nHow to Join 👇\n💎Visit GTE Dex Perp page.\n💎Try code Freecoins24 or check your waitlist email.\n💎Ask Edge about volume and open interest. \n💎Interact to build momentum for future potential airdrop.\n\n🌐 Claim Now 👉 https://freecoins24.io/airdrops/gte/",
+    "url": "https://x.com/freecoins24/status/2139140178035785930",
+    "permalink": "https://x.com/freecoins24/status/2139140178035785930",
+    "author": "freecoins24",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://freecoins24.io/airdrops/gte/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139224738472104190": {
+   "date": "2027-01-02",
+   "summary": "兄弟们，有手机就能免费挖 $ZNR\n\n测试网、免费服务器节点、钱包已经上线！手机浏览器直接挖矿！\n\n每8小时登录首页领取一次奖励即可\n\n注册链接🔗\nhttps://app.zenoranetwork.",
+   "reason": "Mining/testnet offer with no stated payout and a migration date years away; speculative future token claim.",
+   "project": "zenora",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139224738472104190",
+    "title": "兄弟们，有手机就能免费挖 $ZNR\n\n测试网、免费服务器节点、钱包已经上线！手机浏览器直接挖矿！\n\n每8小时登录首页领取一次奖励即可\n\n注册链接🔗\nhttps://app.zenoranetwork.",
+    "body": "兄弟们，有手机就能免费挖 $ZNR\n\n测试网、免费服务器节点、钱包已经上线！手机浏览器直接挖矿！\n\n每8小时登录首页领取一次奖励即可\n\n注册链接🔗\nhttps://app.zenoranetwork.com/register?ref=ZNR99999\n\n官方已经确定2027年9月份即将主网上线，挖的币1:1迁移至钱包！\n\n官方X:@ZenoraNetwork\n\n#mining #Airdrop  #空投\n#零撸 #Crypto",
+    "url": "https://x.com/huangwenyu99999/status/2139224738472104190",
+    "permalink": "https://x.com/huangwenyu99999/status/2139224738472104190",
+    "author": "huangwenyu99999",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://app.zenoranetwork.com/register?ref=ZNR99999"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139209083102367994": {
+   "date": "2027-01-02",
+   "summary": "绑定Kin邀请码的且正在手机免费挖矿的用户我会选出10名获奖者每人获得支付宝口令红包100元现金红包\n\n还在候补名单阶段的 Kin ID，现在 App 已经正式开放下载，挖矿也对所有人免费开放了。\n\n",
+   "reason": "Kin mining is a free mining app with a speculative future token launch and no stated per-user reward; the 100 RMB draw is a raffle among 10 ",
+   "project": "kin",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139209083102367994",
+    "title": "绑定Kin邀请码的且正在手机免费挖矿的用户我会选出10名获奖者每人获得支付宝口令红包100元现金红包\n\n还在候补名单阶段的 Kin ID，现在 App 已经正式开放下载，挖矿也对所有人免费开放了。\n\n",
+    "body": "绑定Kin邀请码的且正在手机免费挖矿的用户我会选出10名获奖者每人获得支付宝口令红包100元现金红包\n\n还在候补名单阶段的 Kin ID，现在 App 已经正式开放下载，挖矿也对所有人免费开放了。\n\n可能有些朋友对 Kin ID 还不太熟悉，简单说一下。这是一个强调真人账号的网络，一人一账号，不需要连接钱包，也不用交押金，用一个邮箱注册之后就能在手机里开启挖矿。\n\n这次官方路线图把「Launch and mining」的进度标成了 Out now，iPhone、Android 和官方 APK 都可以下载，挖矿会一直开放到 2027 年 8 月 31 日。\n\n🪂 挖矿与奖励\n\n• 总量上限 15 亿枚 $KYN，其中 70% 分配给挖矿和社区奖励。\n\n• 基础速度从每小时 0.2 枚 KYN 开始，随着已挖份额释放会逐步减半。\n\n• 每次开启会话持续 6 小时，时间到了回来重开就行，期间关掉 App 不影响。\n\n• 每天连续挖矿会累积连续天数加成，邀请真实朋友加入可以提高速度。\n\n• 看广告加速是可选功能，不涉及付费；另外 App 的 Apps 标签里也有官方任务和小应用。\n\n📝 参与方法\n\n① 从官网入口下载 App，App Store、Google Play 和官方 Android APK 都可以。\n\n② 在 App 内创建账号，注意遵守一人一账号的要求，官方明确不接受小号和批量账号。\n\n③ 进入 Mine 页面，先看清屏幕上显示的当前每小时速度，再点 Start 开始会话。\n\n④ 每天回来重开会话，保持连续天数，顺便看看邀请和 Apps 里的任务。\n\n⚠️ 关于之后的领取，有几点需要提前留意。\n\n官方计划在 2027 年 7 月 1 日向挖矿用户开放真人核验，计划中的发放只面向通过核验的真人账户，是否落地尚未确认。目前这一步还不要求自拍或身份证件，但如果到时候核验没有通过，会失去领取资格，所以账号还是建议只留一个自己用的。\n\n按官网路线图，已挖的 $KYN 拟于 2027 年 9 月 30 日 TGE 时发放，领取窗口 180 天。不过官方也明确说明，这些日期是目标而不是承诺，发币和空投计划取决于法律审批等条件，后续可能有变动，官方并没有承诺一定会发空投。\n\n另外计划 2027 年 1 月会有上链相关的安排，App 里应该会有通知。\n\n📌 参与成本：全程零本金，不需要钱包、Gas 和跨链，普通用户用手机挖矿就可以了。\n\n🔗 官方入口：http://mykin.id/@zxiaozhang\n\n邀请码@zxiaozhang\n\n#Kin  #手机挖矿 #app挖矿 #免费挖矿 #免费参与",
+    "url": "https://x.com/zxz199242/status/2139209083102367994",
+    "permalink": "https://x.com/zxz199242/status/2139209083102367994",
+    "author": "zxz199242",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://mykin.id/@zxiaozhang"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139185703783461001": {
+   "date": "2027-01-02",
+   "summary": "又多了一个项目空投BITCAT\n也是分期领取的话全部能领完\n每24小时解锁一次/120期\n一次领取完的话能领30%\n不值钱就留着慢慢解锁了\nhttps://dhorse.fun/airdrop/adc",
+   "reason": "Dhorse airdrop with a 30% immediate claim and vesting; no named project steps, and the post is a personal promo with invite link.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139185703783461001",
+    "title": "又多了一个项目空投BITCAT\n也是分期领取的话全部能领完\n每24小时解锁一次/120期\n一次领取完的话能领30%\n不值钱就留着慢慢解锁了\nhttps://dhorse.fun/airdrop/adc",
+    "body": "又多了一个项目空投BITCAT\n也是分期领取的话全部能领完\n每24小时解锁一次/120期\n一次领取完的话能领30%\n不值钱就留着慢慢解锁了\nhttps://dhorse.fun/airdrop/adc_8d432d451a126978691e5b13?network=mainnet&invite=RBMFJ8",
+    "url": "https://x.com/lipengyouup/status/2139185703783461001",
+    "permalink": "https://x.com/lipengyouup/status/2139185703783461001",
+    "author": "lipengyouup",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://dhorse.fun/airdrop/adc_8d432d451a126978691e5b13?network=mainnet&invite=RBMFJ8"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139181306651034058": {
+   "date": "2027-01-02",
+   "summary": "Variational $VAR: register and sign terms on Omni before 01.07 UTC to get 32% unlock at TGE; also Jupiter ASR Q3 50M JUP for staked users.",
+   "reason": "Daily airdrop digest naming several projects with deadlines and claim steps, but the reward amounts are mostly unstated and it is a compiled",
+   "project": "variational",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139181306651034058",
+    "title": "🚨 Web3空投日报 | 01.02\n\n⏰ 紧急截止\n• Variational $VAR：注册/签署截止 01.07 00:00 UTC（TGE 01.20）\n  → 在 Omni 注册并签署条款，",
+    "body": "🚨 Web3空投日报 | 01.02\n\n⏰ 紧急截止\n• Variational $VAR：注册/签署截止 01.07 00:00 UTC（TGE 01.20）\n  → 在 Omni 注册并签署条款，确保 TGE 日领取 32% 解锁份额\n  🔗 https://omni.variational.io\n\n📅 明日/本周重点\n• Jupiter ASR Q3：领取截止 01.12 14:00 UTC\n  50M JUP 季度奖励，符合条件的质押用户可领\n• Cashmere $CSM：领取至 01.20\n  已开放 claims，注意窗口\n• Axis Robotics $AXIS：领取至 01.21 12:00 UTC\n  未领将被销毁",
+    "url": "https://x.com/Mark87390491/status/2139181306651034058",
+    "permalink": "https://x.com/Mark87390491/status/2139181306651034058",
+    "author": "Mark87390491",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://omni.variational.io"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139168742668181816": {
+   "date": "2027-01-02",
+   "summary": "之前还在候补名单阶段的 Kin ID，现在 App 已经正式开放下载，挖矿也对所有人免费开放了。\n\n可能有些朋友对 Kin ID 还不太熟悉，简单说一下。这是一个强调真人账号的网络，一人一账号，不需要",
+   "reason": "Kin ID mining is speculative: the $KYN distribution is an unconfirmed target with no stated user payout and a possible future identity verif",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139168742668181816",
+    "title": "之前还在候补名单阶段的 Kin ID，现在 App 已经正式开放下载，挖矿也对所有人免费开放了。\n\n可能有些朋友对 Kin ID 还不太熟悉，简单说一下。这是一个强调真人账号的网络，一人一账号，不需要",
+    "body": "之前还在候补名单阶段的 Kin ID，现在 App 已经正式开放下载，挖矿也对所有人免费开放了。\n\n可能有些朋友对 Kin ID 还不太熟悉，简单说一下。这是一个强调真人账号的网络，一人一账号，不需要连接钱包，也不用交押金，用一个邮箱注册之后就能在手机里开启挖矿。\n\n这次官方路线图把「Launch and mining」的进度标成了 Out now，iPhone、Android 和官方 APK 都可以下载，挖矿会一直开放到 2027 年 8 月 31 日。\n\n🪂 挖矿与奖励\n\n• 总量上限 15 亿枚 $KYN，其中 70% 分配给挖矿和社区奖励。\n\n• 基础速度从每小时 0.2 枚 KYN 开始，随着已挖份额释放会逐步减半。\n\n• 每次开启会话持续 6 小时，时间到了回来重开就行，期间关掉 App 不影响。\n\n• 每天连续挖矿会累积连续天数加成，邀请真实朋友加入可以提高速度。\n\n• 看广告加速是可选功能，不涉及付费；另外 App 的 Apps 标签里也有官方任务和小应用。\n\n📝 参与方法\n\n① 从官网入口下载 App，App Store、Google Play 和官方 Android APK 都可以。\n\n② 在 App 内创建账号，注意遵守一人一账号的要求，官方明确不接受小号和批量账号。\n\n③ 进入 Mine 页面，先看清屏幕上显示的当前每小时速度，再点 Start 开始会话。\n\n④ 每天回来重开会话，保持连续天数，顺便看看邀请和 Apps 里的任务。\n\n⚠️ 关于之后的领取，有几点需要提前留意。\n\n官方计划在 2027 年 7 月 1 日向挖矿用户开放真人核验，计划中的发放只面向通过核验的真人账户，是否落地尚未确认。目前这一步还不要求自拍或身份证件，但如果到时候核验没有通过，会失去领取资格，所以账号还是建议只留一个自己用的。\n\n按官网路线图，已挖的 $KYN 拟于 2027 年 9 月 30 日 TGE 时发放，领取窗口 180 天。不过官方也明确说明，这些日期是目标而不是承诺，发币和空投计划取决于法律审批等条件，后续可能有变动，官方并没有承诺一定会发空投。\n\n另外计划 2027 年 1 月会有上链相关的安排，App 里应该会有通知。\n\n📌 参与成本：全程零本金，不需要钱包、Gas 和跨链，普通用户用手机挖矿就可以了。\n\n🔗 官方入口：https://kinidentity.com/kin-id\n\n#Kin ID #Kin Identity #$KYN #App 挖矿 #免费参与",
+    "url": "https://x.com/wobupingyong/status/2139168742668181816",
+    "permalink": "https://x.com/wobupingyong/status/2139168742668181816",
+    "author": "wobupingyong",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://kinidentity.com/kin-id"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139161230661333248": {
+   "date": "2027-01-02",
+   "summary": "REAL Finance @RealFinOfficial 测试网 Season 0空投指南 ⬇️👇！\n\n空投入口：http://testnet.quests.real.finance\n\n1️⃣ 准备",
+   "reason": "REAL Finance testnet quest board with points rewards; points are not convertible to money or tokens at a stated rate.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139161230661333248",
+    "title": "REAL Finance @RealFinOfficial 测试网 Season 0空投指南 ⬇️👇！\n\n空投入口：http://testnet.quests.real.finance\n\n1️⃣ 准备",
+    "body": "REAL Finance @RealFinOfficial 测试网 Season 0空投指南 ⬇️👇！\n\n空投入口：http://testnet.quests.real.finance\n\n1️⃣ 准备一个 EVM 钱包，MetaMask 或 Rabby 都行，建议用个不放钱的小号钱包。\n\n2️⃣ 打开任务站连接钱包，按提示添加并切换到 Real Testnet，签个名登录，不花手续费。要手动加网络的话，链 ID 填 117711，币种符号 ASSET。\n\n3️⃣ 验证邮箱，然后绑定 X、Telegram、Discord。三个都得绑，不然铸不了护照。注意绑上就自己解不了了，想好用哪个号。\n\n4️⃣ 领测试币。任务站里能直接领，或者去官方水龙头 http://testnet.faucet.real.finance，一个钱包 24 小时领一次。\n\n5️⃣ 铸造创世护照 Mint Passport，钱包里确认一下就行，用的是测试币。\n\n6️⃣把一次性任务做掉：进 Discord、进 Telegram、关注官方号，还有个读文章答 3 道题的，给 500 分。\n\n之后每天花两分钟：\n做一笔测试网交易就算签到，连签 7 天多一次抽奖机会，每天早上 8 点刷新。\n\n按当天的兑换方向换一次模拟美元，100 分。\n\n有空再给别的用户转 10 个模拟美元，150 分；发条体验推文提交链接，200 分。\n\n每周还有两个大任务，创建测试代币 2000 分，发布测试发行项目 2500 分，步骤多一点，周末弄就行。",
+    "url": "https://x.com/VIP8888883/status/2139161230661333248",
+    "permalink": "https://x.com/VIP8888883/status/2139161230661333248",
+    "author": "VIP8888883",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://testnet.quests.real.finance",
+     "http://testnet.faucet.real.finance"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139197480667648353": {
+   "date": "2027-01-02",
+   "summary": "OKX交易所的预测家，你们真的不去了解吗？？\n\n这是零撸最容易获得 U 奖励的预测活动\n\n玩法：\n1、通过链接进入https://oyidl.co/ul/GXvUhST\n（没注册的需要先注册，已注册的",
+   "reason": "Prediction-game rewards paid in XP that convert to USDT only via a referral-linked promo; vague steps and unclear conversion, affiliate-styl",
+   "project": "okx",
+   "tier": "cash",
+   "amount": "$20.00",
+   "post": {
+    "id": "x_2139197480667648353",
+    "title": "OKX交易所的预测家，你们真的不去了解吗？？\n\n这是零撸最容易获得 U 奖励的预测活动\n\n玩法：\n1、通过链接进入https://oyidl.co/ul/GXvUhST\n（没注册的需要先注册，已注册的",
+    "body": "OKX交易所的预测家，你们真的不去了解吗？？\n\n这是零撸最容易获得 U 奖励的预测活动\n\n玩法：\n1、通过链接进入https://oyidl.co/ul/GXvUhST\n（没注册的需要先注册，已注册的直接进）\n2、进交易所页面，点击星球、找到预测家\n\n获得XP，需要先做签到互动任务\n之后去点击okx大师进去预测\n\n分周榜、月榜等\n\n每天签到做任务就能获得几十XP\n\n上一期预测获得几百个XP就能赚了5-10U，上千xp的能获得20U\n\n这期也开始了，大家可以先进去赚XP",
+    "url": "https://x.com/wen394428142129/status/2139197480667648353",
+    "permalink": "https://x.com/wen394428142129/status/2139197480667648353",
+    "author": "wen394428142129",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://oyidl.co/ul/GXvUhST"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139225178362294708": {
+   "date": "2027-01-02",
+   "summary": "🚨 Variational TGE Is Getting Closer!\n\nThe Variational Foundation is now officially on X.\n\nHere's wha",
+   "reason": "Hype about an upcoming token launch and airdrop with no concrete steps or live claim yet; speculation only.",
+   "project": "variational",
+   "tier": "airdrop",
+   "amount": "$1,000,000,000.00",
+   "post": {
+    "id": "x_2139225178362294708",
+    "title": "🚨 Variational TGE Is Getting Closer!\n\nThe Variational Foundation is now officially on X.\n\nHere's wha",
+    "body": "🚨 Variational TGE Is Getting Closer!\n\nThe Variational Foundation is now officially on X.\n\nHere's what we know about $VAR:\n\n→ TGE: January 20, 2027\n→ Total Supply: 1 Billion $VAR\n→ Genesis Airdrop: 32% (320M $VAR)\n→ Airdrop Unlock: 100% at TGE\n\nOnly 19 days left until one of the most anticipated airdrops of 2027.\n\nFollow @VarFND for upcoming announcements and avoid fake claim links.\n\nHope Variational will one of the biggest airdrop ever.",
+    "url": "https://x.com/Sk_Official04/status/2139225178362294708",
+    "permalink": "https://x.com/Sk_Official04/status/2139225178362294708",
+    "author": "Sk_Official04",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139217626337268174": {
+   "date": "2027-01-02",
+   "summary": "🪂 Ink Airdrop→ TGE Countdown Has Officially Begun\n\n@inkonchain kicks off 2027 with another reminder ",
+   "reason": "Speculative pre-announcement hype; no eligibility criteria, snapshot, or claim date yet.",
+   "project": "ink",
+   "tier": "airdrop",
+   "amount": "$1,000,000,000.00",
+   "post": {
+    "id": "x_2139217626337268174",
+    "title": "🪂 Ink Airdrop→ TGE Countdown Has Officially Begun\n\n@inkonchain kicks off 2027 with another reminder ",
+    "body": "🪂 Ink Airdrop→ TGE Countdown Has Officially Begun\n\n@inkonchain kicks off 2027 with another reminder of its upcoming token launch.\n\n→ TGE Target: Q1 2027\n→ Total Supply: 1B $INK\n→ Ecosystem Allocation: 50%\n\nNow we're waiting for:\n\n• Airdrop eligibility criteria\n• Snapshot details\n• Community allocation\n• Official claim date\n\nHope January bring the Ink airdrop announcement 👀",
+    "url": "https://x.com/Sk_Official04/status/2139217626337268174",
+    "permalink": "https://x.com/Sk_Official04/status/2139217626337268174",
+    "author": "Sk_Official04",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139170524983095491": {
+   "date": "2027-01-02",
+   "summary": "THE ODDZ NFT whitelist on Ethereum: apply on the site, complete 6 tasks, submit EVM wallet; mint date and price TBA.",
+   "reason": "NFT whitelist with tasks and mint price TBA; no stated payout or token distribution.",
+   "project": "theoddz",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139170524983095491",
+    "title": "THE ODDZ is opening its whitelist on Ethereum.\n\nA collection of 1,111 unique characters with a fun l",
+    "body": "THE ODDZ is opening its whitelist on Ethereum.\n\nA collection of 1,111 unique characters with a fun low-poly, papercraft style.\n\nHow to join:\n• Visit the website\n🔗 https://theoddz.fun/\n• Apply for the whitelist\n• Complete the 6 tasks\n• Submit your EVM wallet\n\nMint date & price: TBA.\n\nIf you're into unique NFT art, worth checking out.\n\nDYOR and good luck! 🫡",
+    "url": "https://x.com/heymhk/status/2139170524983095491",
+    "permalink": "https://x.com/heymhk/status/2139170524983095491",
+    "author": "heymhk",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://theoddz.fun/"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139149682215657750": {
+   "date": "2027-01-02",
+   "summary": "[Global] TopNod New Year gift of ~25.52 APT (~$26) via referral link, auto-sent Jan 11.",
+   "reason": "Gift is confirmed but pending until Jan 11; post is a personal recap with an affiliate link, and the claim is not yet live.",
+   "project": "topnod",
+   "tier": "cash",
+   "amount": "$26.03",
+   "post": {
+    "id": "x_2139149682215657750",
+    "title": "🤯 $26 $APT Gift → TopNod New Year Reward\n\n25.52 $APT confirmed on @TopNod, gift amount ≈$26.03 pendi",
+    "body": "🤯 $26 $APT Gift → TopNod New Year Reward\n\n25.52 $APT confirmed on @TopNod, gift amount ≈$26.03 pending, auto-sent on Jan 11.\n\n⇨ Gift: 25.52 APT\n⇨ Value: ≈$26.03\n⇨ Eligibility: New Year Gift for All\n\n🔗https://topnod.onelink.me/orvm/events?af_force_deeplink=true&inviteCode=ODYSSEY3R_TEVKABOVI&activityCode=ODYSSEY3R&url=https%3A%2F%2Fmarketing.topnod.com%2Findex.html%3FinviteCode%3DODYSSEY3R_TEVKABOVI%23%2Fannual-recap\n\n🔻Joining Full Guide:\n\n» Open the link above\n» Download and open TopNod\n» Claim your New Year APT gift\n» Wait for auto-send date\n» Done\n\n→ Gomr Fash\nGift is confirmed but still pending. Money lands on Jan 11, not today. Patience first, celebration later.\n\n#TopNod #APT #Airdrop",
+    "url": "https://x.com/income360pro/status/2139149682215657750",
+    "permalink": "https://x.com/income360pro/status/2139149682215657750",
+    "author": "income360pro",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://topnod.onelink.me/orvm/events?af_force_deeplink=true&inviteCode=ODYSSEY3R_TEVKABOVI&activityCode=ODYSSEY3R&url=https%3A%2F%2Fmarketing.topnod.com%2Findex.html%3FinviteCode%3DODYSSEY3R_TEVKABOVI%23%2Fannual-recap"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139138600776163672": {
+   "date": "2027-01-02",
+   "summary": "Existing TopNod users: random USDT gift ($0.10–$100) via login and tasks.",
+   "reason": "Random-reward offer for existing TopNod users with no guaranteed amount and vague terms; reads as low-quality promo.",
+   "project": "topnod",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2139138600776163672",
+    "title": "🤯Free $0.10–$100 USDT Rewards for Old TopNod Users New Year Special Gift.\n\nHow to Claim:-\n→Go To: ht",
+    "body": "🤯Free $0.10–$100 USDT Rewards for Old TopNod Users New Year Special Gift.\n\nHow to Claim:-\n→Go To: https://topnod.onelink.me/orvm/events?af_force_deeplink=true&inviteCode=TOPWIN_POG4DSJC2&activityCode=TOPWIN&url=https%3A%2F%2Fmarketing.topnod.com%2Findex.html%23%2Fdailypredict%3Factivitycode%3DTOPWIN\n→Register - Log in\n→Check Your Random Gift \n→Complete Tasks & Claim Rewards \n\nNote: For existing TopNod users only. Rewards are not guaranteed; terms are subject to change.\n\nSource: @Top_nod | Dyor. NFA",
+    "url": "https://x.com/Sk_Official04/status/2139138600776163672",
+    "permalink": "https://x.com/Sk_Official04/status/2139138600776163672",
+    "author": "Sk_Official04",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://topnod.onelink.me/orvm/events?af_force_deeplink=true&inviteCode=TOPWIN_POG4DSJC2&activityCode=TOPWIN&url=https%3A%2F%2Fmarketing.topnod.com%2Findex.html%23%2Fdailypredict%3Factivitycode%3DTOPWIN"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139136740376117711": {
+   "date": "2027-01-02",
+   "summary": "[Global] BTSE signup: $5–$100 bonus after email verification, KYC and spin.",
+   "reason": "Exchange bonus with a stated range, but the steps require KYC and spin rewards that are not clearly a fixed per-user payout.",
+   "project": "btse",
+   "tier": "cash",
+   "amount": "$100.00",
+   "post": {
+    "id": "x_2139136740376117711",
+    "title": "Free $5–$100 Instant Bonus From BTSE Exchange.🔥🔥\n\n✅Sign-Up Link:-\nhttps://www.btse.com/referral/005g",
+    "body": "Free $5–$100 Instant Bonus From BTSE Exchange.🔥🔥\n\n✅Sign-Up Link:-\nhttps://www.btse.com/referral/005gAECP\n\n→ Sign Up with Email\n→ Verify Your Email\n→ Complete BTSE Exchange KYC\n→ Claim Free Spins\n→ Spin & Win Rewards",
+    "url": "https://x.com/Sk_Official04/status/2139136740376117711",
+    "permalink": "https://x.com/Sk_Official04/status/2139136740376117711",
+    "author": "Sk_Official04",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.btse.com/referral/005gAECP"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139131478982447194": {
+   "date": "2027-01-02",
+   "summary": "RAFA testnet live on Base Sepolia: faucet, stake, create markets and complete tasks for potential token rewards.",
+   "reason": "Live testnet with concrete steps, but it is a community testnet farm with no confirmed token distribution or dated claim, and the post is pr",
+   "project": "rafa",
+   "tier": "airdrop",
+   "amount": "$21,000,000.00",
+   "post": {
+    "id": "x_2139131478982447194",
+    "title": "🪂 RAFA Finance Testnet Is LIVE → Free Farming Opportunity!\n\n@RAFA_AI has launched its testnet on Bas",
+    "body": "🪂 RAFA Finance Testnet Is LIVE → Free Farming Opportunity!\n\n@RAFA_AI has launched its testnet on Base Sepolia.\n\n📊 Project Details:\n\n⇨ Funding: $21M\n⇨ Cost: $0 (FREE)\n⇨ Community Allocation: 13% of Total Supply\n⇨ Backers: Coinbase Ventures, Arrington Capital, NGC Ventures, Republic & Others\n\n🔻 How to Participate:\n\n1. Visit the official platform.\n2. Connect your wallet and switch to Base Sepolia.\n3. Request a market switch to Testnet.\n4. Claim testnet tokens from the faucet.\n5. Stake and withdraw tUSDC.\n6. Create a market through the Request a Market section.\n7. Claim your profile using X.\n8. Repeat available tasks regularly.\n\n🔗 https://rafa.ai/r/yau7q26k\n\n👀 RAFA is worth exploring while the testnet is live.\n\n13% community allocation makes this project interesting to watch, but rewards and eligibility should always be checked against official announcements.\n\n📌 Bookmark this guide!\n\n❤️ Like | 🔁 Repost | 💬 Comment\n\n#RAFA #Base #Airdrop",
+    "url": "https://x.com/Sk_Official04/status/2139131478982447194",
+    "permalink": "https://x.com/Sk_Official04/status/2139131478982447194",
+    "author": "Sk_Official04",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://rafa.ai/r/yau7q26k"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139186672625730036": {
+   "date": "2027-01-02",
+   "summary": "币安用了几年，手续费还全价交的，先别光骂行情，顺手也骂骂自己。\n\n一个月交500U手续费，返20%就是100U，一年1200U。交了这么久一分没回来，想想都肉疼。\n\n老号能补绑，邀请码填 AJT520",
+   "reason": "Exchange fee-rebate referral, but it requires trading 150k USDT within 30 days to qualify, and the post is personal commentary rather than a",
+   "project": "",
+   "tier": "cash",
+   "amount": "$150,000.00",
+   "post": {
+    "id": "x_2139186672625730036",
+    "title": "币安用了几年，手续费还全价交的，先别光骂行情，顺手也骂骂自己。\n\n一个月交500U手续费，返20%就是100U，一年1200U。交了这么久一分没回来，想想都肉疼。\n\n老号能补绑，邀请码填 AJT520",
+    "body": "币安用了几年，手续费还全价交的，先别光骂行情，顺手也骂骂自己。\n\n一个月交500U手续费，返20%就是100U，一年1200U。交了这么久一分没回来，想想都肉疼。\n\n老号能补绑，邀请码填 AJT520。但有个坑先说清：补绑后30天内得交易满15万U，够不着就先别绑，更别为了达标硬刷交易，刷出来的手续费比返的还多，那叫自己给自己挖坑。\n\n量够的直接去补：\nhttps://www.bsmkweb.net/activity/referral/bind-ref",
+    "url": "https://x.com/BS2027vip/status/2139186672625730036",
+    "permalink": "https://x.com/BS2027vip/status/2139186672625730036",
+    "author": "BS2027vip",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.bsmkweb.net/activity/referral/bind-ref"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139183974350254391": {
+   "date": "2027-01-02",
+   "summary": "🚨 MyAge Airdrop Users - Claim Your Extra 70% Allocation Bonus! 🎁\n\nGuys, great news! MyAge users can ",
+   "reason": "Referral-linked bonus for an existing airdrop, but the 70% extra allocation is vague and requires a BingX deposit, KYC and trading; similar ",
+   "project": "",
+   "tier": "cash",
+   "amount": "$500.00",
+   "post": {
+    "id": "x_2139183974350254391",
+    "title": "🚨 MyAge Airdrop Users - Claim Your Extra 70% Allocation Bonus! 🎁\n\nGuys, great news! MyAge users can ",
+    "body": "🚨 MyAge Airdrop Users - Claim Your Extra 70% Allocation Bonus! 🎁\n\nGuys, great news! MyAge users can now claim up to 70% extra $AGE allocation on their existing airdrop rewards! 🔥\n\nPreviously, you were getting a 40% bonus, but now the total bonus can go up to 70%.\n\nHow to Claim:\n\n🔗 Go To - https://t.me/MyAgeApp?startapp=r1808116072\n→ Open the link and click on the BingX Exchange event.\n→ Register through the provided link.\n→ Enter your BingX UID.\n→ Complete KYC, make a deposit, and perform your first trade if required.\n\nDepending on your allocation and completed tasks, you could receive $10–$500+ worth of free tokens!\n\nI’ve already claimed mine. Don’t miss this opportunity, guys. 🚀\n\nCheck your eligibility and claim your bonus now!",
+    "url": "https://x.com/CryptoLakhan/status/2139183974350254391",
+    "permalink": "https://x.com/CryptoLakhan/status/2139183974350254391",
+    "author": "CryptoLakhan",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://t.me/MyAgeApp?startapp=r1808116072"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139174364201513420": {
+   "date": "2027-01-02",
+   "summary": "币安Alpha空投（1/2） \n1、周末愉快\n今天的工作是\n把我女儿的海岛披萨店组装好\n\n2、现货交易赛\nUSDC交易对好刷\nUSDT都是些没有深度的\nZEC- 1月6日18点结束\n\n混个低保就行了\n",
+   "reason": "Personal commentary and trading-competition discussion with no concrete official campaign link or stated fixed reward to claim.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139174364201513420",
+    "title": "币安Alpha空投（1/2） \n1、周末愉快\n今天的工作是\n把我女儿的海岛披萨店组装好\n\n2、现货交易赛\nUSDC交易对好刷\nUSDT都是些没有深度的\nZEC- 1月6日18点结束\n\n混个低保就行了\n",
+    "body": "币安Alpha空投（1/2） \n1、周末愉快\n今天的工作是\n把我女儿的海岛披萨店组装好\n\n2、现货交易赛\nUSDC交易对好刷\nUSDT都是些没有深度的\nZEC- 1月6日18点结束\n\n混个低保就行了\n相当于拿手续费换BNB\n1000名以后按交易量均分奖池\n现货500交易量\n251一买一卖也就0.5U左右的手续费\n\n交易赛排名有风险\n容易被反撸，参与需慎重\n记得打开BNB手续费折扣\n可以打7.5折\n拿到奖励还是继续换成BNB，慢慢屯\n\n3、ALPHA 交易赛\n目前没有4倍积分币种交易赛\n刷分前多观察，被夹就要果断割\n\n每天刷16分交易量，有机会就刷交易赛币种\n磨损其实差不多，还可以搏一手交易赛奖励\n\n4、币圈有多少种赚钱机会，\nMeme，合约，现货，理财，打新，空投等，\n人一定要赚自己认知范围内的钱\n找到那个更适合自己路",
+    "url": "https://x.com/happyhaha0302/status/2139174364201513420",
+    "permalink": "https://x.com/happyhaha0302/status/2139174364201513420",
+    "author": "happyhaha0302",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139126947578003741": {
+   "date": "2027-01-02",
+   "summary": "EPISODE #564\nhttps://youtu.be/wgzTt-AKJDQ?is=-a5nHelEjhA5UZOe\n\n🚨 $HIMS: $16 COMEBACK OR MORE DOWNSID",
+   "reason": "Price technical analysis video with an exchange sign-up bonus tacked on; the offer is secondary to market commentary.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$200.00",
+   "post": {
+    "id": "x_2139126947578003741",
+    "title": "EPISODE #564\nhttps://youtu.be/wgzTt-AKJDQ?is=-a5nHelEjhA5UZOe\n\n🚨 $HIMS: $16 COMEBACK OR MORE DOWNSID",
+    "body": "EPISODE #564\nhttps://youtu.be/wgzTt-AKJDQ?is=-a5nHelEjhA5UZOe\n\n🚨 $HIMS: $16 COMEBACK OR MORE DOWNSIDE?\n\nNovember 4:\n🔹 Price: $26.75\n🔹 Head & shoulders target: $11.34\n🔹 Actual low: $11.62\n\nOver 56% downside following our previous analysis. 🎯\n\nNow I'm watching:\n\n🟢 Above $13.85 → Potential $16 relief rally\n🔴 Below $11.62 → Potential $9, $8.45 and $6.55\n\nIs HIMS finally bottoming in 2027?\n\n📊 Full technical analysis | EP. 564\n\n🟣 Join my FREE Discord for trading setups, education, technical analysis & more!\n🔗 https://discord.gg/flexcandletrading\n\n🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥\n\n💰 Get a $40 BONUS W/ 200 USDT deposit!\n\n🔥 BTCC Exchange is Rewarding New Users!\n\n🔥 CLAIM YOUR BONUS! 👇\nhttps://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX\n\n📈 Get 20% on your first deposit of 200 USDT or more!\n\n💎 PLUS EXCLUSIVE VIP 3 STATUS!\n\n✅ NO KYC or VPN\n✅ Trade Stocks & Crypto\n✅ Established Since 2011\n\nNOT FINANCIAL ADVICE — I'M NOT A FINANCIAL ADVISOR 🚫\n\n#HIMS #TechnicalAnalysis #BTCC #StockMarket",
+    "url": "https://x.com/FlexCandle/status/2139126947578003741",
+    "permalink": "https://x.com/FlexCandle/status/2139126947578003741",
+    "author": "FlexCandle",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://youtu.be/wgzTt-AKJDQ?is=-a5nHelEjhA5UZOe",
+     "https://discord.gg/flexcandletrading",
+     "https://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139126212920275226": {
+   "date": "2027-01-02",
+   "summary": "[Not verified] BTCC: 20% bonus on a first deposit of 200 USDT or more, plus $40 bonus via KOL link.",
+   "reason": "Promotional exchange-bonus post mixed with trade-setup content; the bonus is a deposit bonus (deposit 200 USDT, get $40/20%), which is a rea",
+   "project": "btcc",
+   "tier": "cash",
+   "amount": "$200.00",
+   "post": {
+    "id": "x_2139126212920275226",
+    "title": "🎯 $HIMS — ANOTHER FLEXCANDLE WIN!\n\nNovember 4, 2026 | EP. 515\n\n🔹 Weekly head & shoulders\n🔹 Entry lev",
+    "body": "🎯 $HIMS — ANOTHER FLEXCANDLE WIN!\n\nNovember 4, 2026 | EP. 515\n\n🔹 Weekly head & shoulders\n🔹 Entry level: $26.75\n🔹 Target: $11.34\n🔹 Actual low: $11.62\n\n📉 56.56% downside.\n🎯 Only 28 cents from our projected target.\n\nWe identified the pattern before the neckline breakdown.\n\nCongratulations to everyone who capitalized on this setup! 💪\n\n🟣 Join my FREE Discord for trading setups, education, technical analysis & more!\n🔗 https://discord.gg/flexcandletrading\n\n🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥\n\n💰 Get a $40 BONUS W/ 200 USDT deposit!\n\n🔥 BTCC Exchange is Rewarding New Users!\n\n🔥 CLAIM YOUR BONUS! 👇\nhttps://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX\n\n📈 Get 20% on your first deposit of 200 USDT or more!\n\n💎 PLUS EXCLUSIVE VIP 3 STATUS!\n\n✅ NO KYC or VPN\n✅ Trade Stocks & Crypto\n✅ Established Since 2011\n\nBIGGER BONUS. LOWER DEPOSIT. LOWER TRADING FEES. 🔥\n\nNOT FINANCIAL ADVICE — I'M NOT A FINANCIAL ADVISOR 🚫\n\n#HIMS #TechnicalAnalysis #BTCC #StockTrading",
+    "url": "https://x.com/FlexCandle/status/2139126212920275226",
+    "permalink": "https://x.com/FlexCandle/status/2139126212920275226",
+    "author": "FlexCandle",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://discord.gg/flexcandletrading",
+     "https://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139149675349336474": {
+   "date": "2027-01-02",
+   "summary": "[Not verified] Bitget: up to 30,000 USDT deposit bonus tiers, requires net deposit and trading volume.",
+   "reason": "Exchange deposit bonus (up to 30,000 USDT) with a real net deposit and volume requirement, but the post is a paid affiliate promotion with n",
+   "project": "bitget",
+   "tier": "cash",
+   "amount": "$30,000.00",
+   "post": {
+    "id": "x_2139149675349336474",
+    "title": "🚨Bitget Offer Alert! 🚨\n\nWant to earn a massive deposit bonus? Bitget is offering up to 30,000 USDT i",
+    "body": "🚨Bitget Offer Alert! 🚨\n\nWant to earn a massive deposit bonus? Bitget is offering up to 30,000 USDT in rewards. 💸💸💸\n\n👌Just sign up via the link, make your net deposit, and meet the trading volume requirements to qualify for your tier.\n\n👉 Get started here:  https://partner.bitget.com/bg/CheekyCrypto30k\n\n📌 UK viewers: Promotional crypto offers are restricted in your region, so these links are disabled.\n\n🔔 EU Viewers: Crypto Disclaimer 🔔Please read before clicking Exchange Links: https://cheekycrypto.medium.com/eu-viewers-crypto-disclaimer-35c4bd0bf00b \n\n⚠️ Crypto trading involves risks. Do your own research before using any exchange. #Bitget #CryptoBonus #USDT #Trading #AD",
+    "url": "https://x.com/CheekyCrypto/status/2139149675349336474",
+    "permalink": "https://x.com/CheekyCrypto/status/2139149675349336474",
+    "author": "CheekyCrypto",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://partner.bitget.com/bg/CheekyCrypto30k",
+     "https://cheekycrypto.medium.com/eu-viewers-crypto-disclaimer-35c4bd0bf00b"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -12146,7 +12754,7 @@
   "binance.com": {
    "status": "unclear",
    "evidence": "couldn't read binance.com's terms — check manually",
-   "checked": "2026-12-31"
+   "checked": "2027-01-02"
   },
   "mec.me": {
    "status": "unclear",
@@ -12545,8 +13153,8 @@
   },
   "mexc.com": {
    "status": "unclear",
-   "evidence": "Excerpts never name Nigeria or list country restrictions; no availability statement covering Nigeria. (mexc.com)",
-   "checked": "2026-12-29"
+   "evidence": "Excerpts show \"en-NG English (Nigeria)\" locale only; no explicit statement on Nigerian eligibility for signup, KYC or rewards. (mexc.com)",
+   "checked": "2027-01-02"
   },
   "web.app": {
    "status": "unclear",
@@ -13299,47 +13907,47 @@
  "remit": {
   "pages": {
    "https://www.riamoneytransfer.com/en-us/promo/": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "status": "HTTP 403"
    },
    "https://www.riamoneytransfer.com/en-gb/promo/": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "status": "HTTP 403"
    },
    "https://www.worldremit.com/en/promo-codes": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "hash": "9bd537b8c93a5f91",
     "status": "ok (no change)"
    },
    "https://www.worldremit.com/en-us/faq/refer-a-friend": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "hash": "6cac28a783c66d58",
     "status": "ok (no change)"
    },
    "https://www.worldremit.com/en-gb/faq/refer-a-friend": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "hash": "546dd87d48ef395a",
     "status": "ok (no change)"
    },
    "https://www.xe.com/en-gb/promo/": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "hash": "f2da5303873939e9",
     "status": "ok (no change)"
    },
    "https://lemfi.com/en-us/promotions": {
-    "checked": "2027-01-01",
-    "hash": "94fe30dc7df7193a",
+    "checked": "2027-01-02",
+    "hash": "f999fcc4c0110d62",
     "status": "ok (0 offer(s))"
    },
    "https://www.bossmoney.com/en-us/blog/boss-money-promo-codes": {
-    "checked": "2027-01-01",
-    "hash": "7bb837c670be930e",
-    "status": "ok (no change)"
+    "checked": "2027-01-02",
+    "hash": "a3ade01591e8fee2",
+    "status": "ok (0 offer(s))"
    },
    "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "hash": "de0370910f619947",
-    "status": "ok (1 offer(s))"
+    "status": "ok (no change)"
    }
   },
   "offers": {
@@ -13356,7 +13964,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
    },
    "worldremit|$15|15 reward voucher on first transfer": {
     "code": "",
@@ -13371,7 +13979,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
    },
    "worldremit|$30|30 reward voucher on first transfer": {
     "code": "",
@@ -13386,7 +13994,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
    },
    "worldremit|$25|25 reward voucher on first transfer": {
     "code": "",
@@ -13401,7 +14009,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-us/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
    },
    "worldremit|£10|10 reward when referred friend sends": {
     "code": "",
@@ -13416,7 +14024,7 @@
     "kind": "official",
     "url": "https://www.worldremit.com/en-gb/faq/refer-a-friend",
     "first_seen": "2026-12-23",
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
    },
    "xe|welcome|£30$30": {
     "code": "WELCOME",
@@ -13431,7 +14039,7 @@
     "kind": "official",
     "url": "https://www.xe.com/en-gb/promo/",
     "first_seen": "2026-12-23",
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
    },
    "xe|ready30|£30$30": {
     "code": "READY30",
@@ -13446,7 +14054,7 @@
     "kind": "official",
     "url": "https://www.xe.com/en-gb/promo/",
     "first_seen": "2026-12-23",
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
    },
    "taptap send|finder10|£10": {
     "code": "FINDER10",
@@ -13461,7 +14069,7 @@
     "kind": "deal site",
     "url": "https://www.finder.com/uk/international-money-transfers/taptap-send-promo-codes",
     "first_seen": "2026-12-23",
-    "last_seen": "2027-01-01"
+    "last_seen": "2027-01-02"
    },
    "lemfi|1|1 cashback on first transfer to": {
     "code": "",
@@ -13494,23 +14102,23 @@
     "last_seen": "2026-12-30"
    }
   },
-  "last_check": 1798823122,
+  "last_check": 1798866380,
   "seeded": true,
   "seed_count": 8
  },
  "held": [],
  "unsent": [],
  "health": {
-  "catchup_msg": 1798779613,
+  "catchup_msg": 1798866018,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "7 of 34 answered in the last full scan",
-  "kw_fail_streak": 3
+  "accounts": "failing",
+  "keywords": "15 of 34 answered in the last full scan",
+  "kw_fail_streak": 4
  },
  "ai_budget": {
   "month": "2027-01",
-  "month_usd": 0.030245,
+  "month_usd": 0.04211,
   "day": "2027-01-02",
-  "day_usd": 0.0
+  "day_usd": 0.011865
  }
 }
