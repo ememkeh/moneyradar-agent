@@ -3122,7 +3122,7 @@
   "2027-01-02": {
    "alerts": 3,
    "scanned": 491,
-   "runs": 1,
+   "runs": 2,
    "ai": 0.011865,
    "tweets": 452
   }
@@ -14111,7 +14111,7 @@
  "health": {
   "catchup_msg": 1798866018,
   "ai": "working",
-  "accounts": "failing",
+  "accounts": "working",
   "keywords": "15 of 34 answered in the last full scan",
   "kw_fail_streak": 4
  },
