@@ -1,13 +1,6 @@
 {
  "offset": 100371486,
  "alerts": {
-  "x_2132899369389322267": {
-   "author": "kellyjinx6123",
-   "source": "x",
-   "project": "blofin",
-   "summary": "BloFin deposit bonus up to $3,000, trading bonus up to $5,999, cashback up to $1,000; Dec 15–27.",
-   "date": "2026-12-15"
-  },
   "x_2132906755692871933": {
    "author": "BigVybzB",
    "source": "x",
@@ -2802,6 +2795,13 @@
    "project": "gate",
    "summary": "Gate Trenches sprint: register, trade Robinhood chain tokens, earn 10 USDT returning-user or 2 USDT daily rewards, ends Jan 8.",
    "date": "2027-01-02"
+  },
+  "x_2139395175705415792": {
+   "author": "sohag_rewards",
+   "source": "x",
+   "project": "kin",
+   "summary": "KIN ID Task Center: complete 5 social tasks (like, repost, comment, react, share) to claim 0.75 KYN total.",
+   "date": "2027-01-02"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "spend": {
   "2026-11": 1.665632,
   "2026-12": 3.415581,
-  "2027-01": 0.06761
+  "2027-01": 0.070512
  },
  "stats": {
   "2026-11-26": {
@@ -3120,11 +3120,11 @@
    "tweets": 3261
   },
   "2027-01-02": {
-   "alerts": 19,
-   "scanned": 2765,
-   "runs": 28,
-   "ai": 0.037365,
-   "tweets": 2522
+   "alerts": 20,
+   "scanned": 3026,
+   "runs": 29,
+   "ai": 0.040267,
+   "tweets": 2751
   }
  },
  "history": [
@@ -6617,8 +6617,8 @@
   "sohag_rewards": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-23"
+   "alerts": 2,
+   "last": "2027-01-02"
   },
   "elenaincy65175": {
    "up": 0,
@@ -13740,7 +13740,7 @@
      "https://t.me/official99airdrops"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
    "rescued": false,
    "hidden": true
   },
@@ -13881,13 +13881,254 @@
      "https://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX"
     ]
    },
-   "in_digest": false,
+   "in_digest": true,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139435973532582008": {
+   "date": "2027-01-02",
+   "summary": "Kin ID signup via referral code sujitt: reserve username, sign up with Google, complete tasks and check in daily for 2 KYN bonus.",
+   "reason": "Kin ID signup bonus with concrete steps and a referral code; live, but the 2 KYN amount has no stated value, so it is borderline but fits th",
+   "project": "kin",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139435973532582008",
+    "title": "🪂 Kin Identity Airdrop \n🎁Reward: Get 2 KYN Sing-Up Bonus \n👉 Code - sujitt\n\n➡️Offer Link:-\nhttps://my",
+    "body": "🪂 Kin Identity Airdrop \n🎁Reward: Get 2 KYN Sing-Up Bonus \n👉 Code - sujitt\n\n➡️Offer Link:-\nhttps://mykin.id/@sujitt\n\n🟢Reserve Your Username \n🟢Sing-Up with Google \n🟢Scroll Down & Complete Tasks \n🟢Check in Daily \n🟢Done",
+    "url": "https://x.com/Web3DropRadar/status/2139435973532582008",
+    "permalink": "https://x.com/Web3DropRadar/status/2139435973532582008",
+    "author": "Web3DropRadar",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://mykin.id/@sujitt"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139378278326825206": {
+   "date": "2027-01-02",
+   "summary": "📢 $50-$500 Free Money Opportunity 😱\n\nEarn 8,000 TruthTensor Points for Future Airdrop 🤑\n\n👉 Join: htt",
+   "reason": "Earns TruthTensor points for a future airdrop with no instant conversion; the $50-$500 claim is vague hype.",
+   "project": "truthtensor",
+   "tier": "cash",
+   "amount": "$500.00",
+   "post": {
+    "id": "x_2139378278326825206",
+    "title": "📢 $50-$500 Free Money Opportunity 😱\n\nEarn 8,000 TruthTensor Points for Future Airdrop 🤑\n\n👉 Join: htt",
+    "body": "📢 $50-$500 Free Money Opportunity 😱\n\nEarn 8,000 TruthTensor Points for Future Airdrop 🤑\n\n👉 Join: https://truthtensor.com/signup?ref=TRUTH-D9CMGZA3\n\n1️⃣ Sign up with X\n2️⃣ Connect Twitter (+6,000)\n3️⃣ Complete daily tasks\n\nSource: @TruthTensor | DYOR. NFA.",
+    "url": "https://x.com/AdnanCk2412/status/2139378278326825206",
+    "permalink": "https://x.com/AdnanCk2412/status/2139378278326825206",
+    "author": "AdnanCk2412",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://truthtensor.com/signup?ref=TRUTH-D9CMGZA3"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139377012288651370": {
+   "date": "2027-01-02",
+   "summary": "📢 $10,000 Total Prize Pool Reward Opportunity 😱\n\nEarn VOICE Clout Points for Future Airdrop 🤑\n\n👉 Joi",
+   "reason": "Clout points for a future airdrop; the $10,000 is a prize pool, not a per-user reward.",
+   "project": "voice",
+   "tier": "cash",
+   "amount": "$10,000.00",
+   "post": {
+    "id": "x_2139377012288651370",
+    "title": "📢 $10,000 Total Prize Pool Reward Opportunity 😱\n\nEarn VOICE Clout Points for Future Airdrop 🤑\n\n👉 Joi",
+    "body": "📢 $10,000 Total Prize Pool Reward Opportunity 😱\n\nEarn VOICE Clout Points for Future Airdrop 🤑\n\n👉 Join: https://voice.cc/socialcamp/AdnanCk2412?ref=JUSGY9\n\n1️⃣ Connect X\n2️⃣ Complete tasks & polls\n3️⃣ Earn Clout daily\n\nSource: @voicecc | DYOR. NFA.",
+    "url": "https://x.com/AdnanCk2412/status/2139377012288651370",
+    "permalink": "https://x.com/AdnanCk2412/status/2139377012288651370",
+    "author": "AdnanCk2412",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://voice.cc/socialcamp/AdnanCk2412?ref=JUSGY9"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139426478450499751": {
+   "date": "2027-01-02",
+   "summary": "Claim $5 $Kausd instant Free Reward for all user 💰\n\nNew crypto card app Sykka. Create an account and",
+   "reason": "KaUSD is not withdrawable cash, only for virtual card spending; does not meet the cash criteria.",
+   "project": "sykka",
+   "tier": "cash",
+   "amount": "$5.00",
+   "post": {
+    "id": "x_2139426478450499751",
+    "title": "Claim $5 $Kausd instant Free Reward for all user 💰\n\nNew crypto card app Sykka. Create an account and",
+    "body": "Claim $5 $Kausd instant Free Reward for all user 💰\n\nNew crypto card app Sykka. Create an account and get 5 KaUSD instantly. Just 2 minute work.\n\n𝗛𝗢𝗪 𝗧𝗢 𝗝𝗢𝗜𝗡:\n1. Go to : https://m.sykka.com/h5/invite/landing?code=PHY39E\nOr code: PHY39E\n2. Download the Sykka app\n3. Sign up with Google\n4. Check your reward in Assets \n\n➜ KaUSD is not withdrawable cash. It's for eligible virtual card spending. I will share more update about withdrawal soon . \n\nFollow for more update and more upcoming airdrop 👇\n\n-Source :@sykka_official | DYOR. NFA\n\n#Sykka #Airdrop #Crypto",
+    "url": "https://x.com/HaqweShams58551/status/2139426478450499751",
+    "permalink": "https://x.com/HaqweShams58551/status/2139426478450499751",
+    "author": "HaqweShams58551",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://m.sykka.com/h5/invite/landing?code=PHY39E"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139424484331495786": {
+   "date": "2027-01-02",
+   "summary": "Claim $5 $Kausd instant Free Reward for all user 💰\n\nNew crypto card app Sykka. Create an account and",
+   "reason": "Same Sykka offer: KaUSD is not withdrawable cash, only for virtual card spending.",
+   "project": "sykka",
+   "tier": "cash",
+   "amount": "$5.00",
+   "post": {
+    "id": "x_2139424484331495786",
+    "title": "Claim $5 $Kausd instant Free Reward for all user 💰\n\nNew crypto card app Sykka. Create an account and",
+    "body": "Claim $5 $Kausd instant Free Reward for all user 💰\n\nNew crypto card app Sykka. Create an account and get 5 KaUSD instantly. Just 2 minute work.\n\n𝗛𝗢𝗪 𝗧𝗢 𝗝𝗢𝗜𝗡:\n1. Go to :https://m.sykka.com/h5/invite/landing?code=EUETCU\n2. Download the Sykka app\n3. Sign up with Google\n4. Check your reward in Assets \n\n➜ KaUSD is not withdrawable cash. It's for eligible virtual card spending. I will share more update about withdrawal soon . \n\nFollow for more update and more upcoming airdrop 👇\n\n-Source :@sykka_official | DYOR. NFA\n\n#Sykka #Airdrop #Crypto",
+    "url": "https://x.com/CryptoKopakupi/status/2139424484331495786",
+    "permalink": "https://x.com/CryptoKopakupi/status/2139424484331495786",
+    "author": "CryptoKopakupi",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://m.sykka.com/h5/invite/landing?code=EUETCU"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139421408476479564": {
+   "date": "2027-01-02",
+   "summary": "🚨 FREE MINT ON BITCOIN RGB\n\nNew opportunity just dropped @RedSealBTC is launching 4,999 sealed packe",
+   "reason": "Free mint of NFT packets with a stated $RSEAL allocation, but the packets are speculative and the mint requires a whitelist with no concrete",
+   "project": "redseal",
+   "tier": "cash",
+   "amount": "$200,000,000.00",
+   "post": {
+    "id": "x_2139421408476479564",
+    "title": "🚨 FREE MINT ON BITCOIN RGB\n\nNew opportunity just dropped @RedSealBTC is launching 4,999 sealed packe",
+    "body": "🚨 FREE MINT ON BITCOIN RGB\n\nNew opportunity just dropped @RedSealBTC is launching 4,999 sealed packets on January 4 at 14:00 UTC \n\nHere’s what’s inside:\n\n- Every packet contains a Pixel Horse NFT\n- Random $RSEAL token allocation\n- Some packets will also contain BTC sats\n- 200M $RSEAL sealed inside the packets\n\nMint details:\n- Free mint for guaranteed whitelist wallets\n- Phase 1: Whitelist mint\n- Public mint: First come, first served\n\nNo wallet connection\nNo signatures\nNo approvals\n\nJust your BTC address, X handle and RGB blinded invoice\n\nI’ve got guaranteed access 👀\n\nCheck your eligibility: https://redseal.live/mint\n\nWho’s joining this mint?",
+    "url": "https://x.com/Ryven2o/status/2139421408476479564",
+    "permalink": "https://x.com/Ryven2o/status/2139421408476479564",
+    "author": "Ryven2o",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://redseal.live/mint"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139423636679451121": {
+   "date": "2027-01-02",
+   "summary": "InkCaster 是往日开的老项目，白名单 12 月 30 日 17:24（北京时间）就开放了，$INKC 明天晚上 22:00 才开打。\n\n链接：http://inkcaster.ink\n\n这是 ",
+   "reason": "Inscription mint with a possible $INKC airdrop, but the whitelist has closed and the airdrop is speculative; follow/repost tasks are vague a",
+   "project": "inkcaster",
+   "tier": "airdrop",
+   "amount": "0.00008 ETH",
+   "post": {
+    "id": "x_2139423636679451121",
+    "title": "InkCaster 是往日开的老项目，白名单 12 月 30 日 17:24（北京时间）就开放了，$INKC 明天晚上 22:00 才开打。\n\n链接：http://inkcaster.ink\n\n这是 ",
+    "body": "InkCaster 是往日开的老项目，白名单 12 月 30 日 17:24（北京时间）就开放了，$INKC 明天晚上 22:00 才开打。\n\n链接：http://inkcaster.ink\n\n这是 Ink 链上的铭文，通过 Farcaster 小程序铸造，总量 2100 万，每笔最多打 500 个，一笔 0.00008 ETH。官方说白名单有 $INKC 空投，之后的 NFT 还能免费铸造，登记要做几个关注转发任务。当时官推说早期登记 30 小时后结束，现在官网还能打开登记页。",
+    "url": "https://x.com/gxs272813/status/2139423636679451121",
+    "permalink": "https://x.com/gxs272813/status/2139423636679451121",
+    "author": "gxs272813",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "http://inkcaster.ink"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139374254227423552": {
+   "date": "2027-01-02",
+   "summary": "周末把几家交易所还没结束的低门槛福利理了一遍，按截止先后看就行。\n\n欧易开了预测玩法的一月新赛季，高手争榜的预测池 1 月 6 日截止。八周年这周先做机器人任务，选网格而不是定投，磨损大约 0.6U，",
+   "reason": "Roundup of exchange promotions, but it is a commentary recap with no official links and the offers are described loosely; it is a summary ra",
+   "project": "",
+   "tier": "cash",
+   "amount": "$10.00",
+   "post": {
+    "id": "x_2139374254227423552",
+    "title": "周末把几家交易所还没结束的低门槛福利理了一遍，按截止先后看就行。\n\n欧易开了预测玩法的一月新赛季，高手争榜的预测池 1 月 6 日截止。八周年这周先做机器人任务，选网格而不是定投，磨损大约 0.6U，",
+    "body": "周末把几家交易所还没结束的低门槛福利理了一遍，按截止先后看就行。\n\n欧易开了预测玩法的一月新赛季，高手争榜的预测池 1 月 6 日截止。八周年这周先做机器人任务，选网格而不是定投，磨损大约 0.6U，预估拿 5U 左右，1 月 7 日下午结束。\n\n币安理财假日季：26 或 27 日申购一千美元等值稳定币活期，凑满五千任务分，估计 1.6 到 5U，28 日晚收官，中途别赎回。答题活动答满五题分四枚 BNB，没开始的难追了。\n\nGate 站的新人创作福利报名后发首帖，送 10U 体验券，月底前截止。\n\n本文仅作梳理，规则以各平台公告为准。\n#空投 #币圈",
+    "url": "https://x.com/wnglu2432/status/2139374254227423552",
+    "permalink": "https://x.com/wnglu2432/status/2139374254227423552",
+    "author": "wnglu2432",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": true,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139426541314703528": {
+   "date": "2027-01-02",
+   "summary": "EPISODE #565\nhttps://youtu.be/iVsjLBbU3Jg?is=VsPhQqWv_tx6-3w4\n\n🚨 GOLD PRICE PREDICTION 2027 🥇\n\nTwo b",
+   "reason": "Trading analysis post; the BTCC bonus is a KOL referral promo, but it's embedded in market commentary and requires a 200 USDT deposit the us",
+   "project": "btcc",
+   "tier": "cash",
+   "amount": "$4,062.00",
+   "post": {
+    "id": "x_2139426541314703528",
+    "title": "EPISODE #565\nhttps://youtu.be/iVsjLBbU3Jg?is=VsPhQqWv_tx6-3w4\n\n🚨 GOLD PRICE PREDICTION 2027 🥇\n\nTwo b",
+    "body": "EPISODE #565\nhttps://youtu.be/iVsjLBbU3Jg?is=VsPhQqWv_tx6-3w4\n\n🚨 GOLD PRICE PREDICTION 2027 🥇\n\nTwo bearish calls played out in our favor!\n\n🏆 Weekly Head & Shoulders: $4,062 ➡️ $3,426\n🏆 Daily Bear Flag: $3,750 ➡️ $3,513\n\nNow gold faces a critical decision.\n\n🔴 $3,000 breakdown?\n🟢 $4,000 comeback?\n⚠️ $3,670 critical resistance.\n\nFull GOLD / XAUUSD technical analysis in EP. 565.\n\nBulls or bears — who's taking control in 2027?\n\n👓 Read The 🕯Candles. 💪 Flex The Moves\n\n🟣 Join my FREE Discord for trading setups, education, technical analysis & more!\n🔗 https://discord.gg/flexcandletrading\n\n🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥\n\n💰 Get a $40 BONUS W/ 200 USDT deposit!\n\n🔥 BTCC Exchange is Rewarding New Users!\n\n🔥 CLAIM YOUR BONUS! 👇\nhttps://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX\n\n📈 Get 20% on your first deposit of 200 USDT or more!\n\nNOT FINANCIAL ADVICE! I'M NOT A FINANCIAL ADVISOR 🚫\n\n#Gold #XAUUSD",
+    "url": "https://x.com/FlexCandle/status/2139426541314703528",
+    "permalink": "https://x.com/FlexCandle/status/2139426541314703528",
+    "author": "FlexCandle",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://youtu.be/iVsjLBbU3Jg?is=VsPhQqWv_tx6-3w4",
+     "https://discord.gg/flexcandletrading",
+     "https://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX"
+    ]
+   },
+   "in_digest": true,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139426259000054164": {
+   "date": "2027-01-02",
+   "summary": "🏆 TWO WINNING GOLD SETUPS! 🥇\n\n✅ Weekly Head & Shoulders\n$4,062 ➡️ $3,426\n📉 15.66% decline\n\n✅ Daily B",
+   "reason": "Gold trading recap; the BTCC deposit bonus is a KOL promo appended to a news/analysis post, not a standalone offer, and the rest is a recap ",
+   "project": "btcc",
+   "tier": "cash",
+   "amount": "$4,062.00",
+   "post": {
+    "id": "x_2139426259000054164",
+    "title": "🏆 TWO WINNING GOLD SETUPS! 🥇\n\n✅ Weekly Head & Shoulders\n$4,062 ➡️ $3,426\n📉 15.66% decline\n\n✅ Daily B",
+    "body": "🏆 TWO WINNING GOLD SETUPS! 🥇\n\n✅ Weekly Head & Shoulders\n$4,062 ➡️ $3,426\n📉 15.66% decline\n\n✅ Daily Bear Flag\n$3,750 ➡️ $3,513\n📉 6.32% decline\n\nThe second setup was shared right here on X and inside my FREE Discord!\n\nBoth calls traveled substantial portions of their projected moves.\n\nCongratulations to the FlexCandle community! 💪\n\n👓 Read The 🕯Candles. 💪 Flex The Moves\n\n🟣 Join my FREE Discord for trading setups, education, technical analysis & more!\n🔗 https://discord.gg/flexcandletrading\n\n🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥\n\n💰 Get a $40 BONUS W/ 200 USDT deposit!\n\n🔥 BTCC Exchange is Rewarding New Users!\n\n🔥 CLAIM YOUR BONUS! 👇\nhttps://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX\n\n📈 Get 20% on your first deposit of 200 USDT or more!\n\nNOT FINANCIAL ADVICE! I'M NOT A FINANCIAL ADVISOR 🚫\n\n#Gold #XAUUSD",
+    "url": "https://x.com/FlexCandle/status/2139426259000054164",
+    "permalink": "https://x.com/FlexCandle/status/2139426259000054164",
+    "author": "FlexCandle",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://discord.gg/flexcandletrading",
+     "https://www.btcc.com/en-US/market-events/kol/new-standard?name=FLEX"
+    ]
+   },
+   "in_digest": true,
    "rescued": false,
    "hidden": false
   }
  },
  "rescue_queue": [],
- "digest_sent": "2027-01-01",
+ "digest_sent": "2027-01-02",
  "digest_now": false,
  "elig_cache": {
   "kucoin.com": {
@@ -15335,14 +15576,14 @@
  "health": {
   "catchup_msg": 1798866018,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "17 of 34 answered in the last full scan",
-  "kw_fail_streak": 1
+  "accounts": "failing",
+  "keywords": "18 of 34 answered in the last full scan",
+  "kw_fail_streak": 0
  },
  "ai_budget": {
   "month": "2027-01",
-  "month_usd": 0.06761,
+  "month_usd": 0.070512,
   "day": "2027-01-02",
-  "day_usd": 0.037365
+  "day_usd": 0.040267
  }
 }
