@@ -1,34 +1,6 @@
 {
  "offset": 100371483,
  "alerts": {
-  "x_2132808641564803213": {
-   "author": "yujuhao",
-   "source": "x",
-   "project": "loafmarkets",
-   "summary": "Loaf Markets Alpha testnet: invite users, rank top 10, receive 50–250 USD capital for private mainnet trading competition.",
-   "date": "2026-12-15"
-  },
-  "x_2132818917009871223": {
-   "author": "Airdrop_Farming",
-   "source": "x",
-   "project": "genlayer",
-   "summary": "GenLayer airdrop claim live; connect wallet, check allocation, claim $GEN tokens with vesting over 4 months.",
-   "date": "2026-12-15"
-  },
-  "x_2132799999662596350": {
-   "author": "Aetherrob1",
-   "source": "x",
-   "project": "bitgetwallet",
-   "summary": "Pick a spend category, earn 10% cashback on up to $200 (max $20), ends Jan 5.",
-   "date": "2026-12-15"
-  },
-  "x_2132840386867658827": {
-   "author": "GateUS_Official",
-   "source": "x",
-   "project": "gateus",
-   "summary": "[US eligible] Gate US: complete KYC (5 USDT) + deposit 25 USD+ (15 USDT) + trade 25 USDT+ (15 USDT) = up to 35 USDT total.",
-   "date": "2026-12-15"
-  },
   "x_2132837036352536738": {
    "author": "Ucan_Coin",
    "source": "x",
@@ -2802,6 +2774,34 @@
    "project": "rgbvox",
    "summary": "RGBVOX NFT holders claim 2,520 VOX per verified NFT now on MASKED; snapshot closed, 1,800 sats packaging fee.",
    "date": "2027-01-02"
+  },
+  "x_2139193834374631696": {
+   "author": "PoorWhale0x",
+   "source": "x",
+   "project": "kucoin",
+   "summary": "[KYC required] KuCoin Learn & Earn for OceanSky OCN: complete quiz and tasks for 20-120 OCN (~$3-$17), first come first served until Jan 16.",
+   "date": "2027-01-02"
+  },
+  "x_2139215791799374051": {
+   "author": "athik03",
+   "source": "x",
+   "project": "age",
+   "summary": "[BingX users] Claim $AGE in the app, submit BingX UID, deposit $AGE to BingX to unlock +40% bonus; trading starts Jan 7.",
+   "date": "2027-01-02"
+  },
+  "x_2139255632368922854": {
+   "author": "wobupingyong",
+   "source": "x",
+   "project": "jupiter",
+   "summary": "Jupiter ASR Q3 2026: claim your share of 50M JUP if you averaged 50+ JUP staked; claim on jup.ag before Jan 12, 2027.",
+   "date": "2027-01-02"
+  },
+  "x_2139239617769709699": {
+   "author": "EarningAlert24",
+   "source": "x",
+   "project": "wizart",
+   "summary": "Wizart on Ink: free whitelist mint (550 spots, 24 hrs) and public mint at 0.005 ETH; earn Wizart points for launches and spending.",
+   "date": "2027-01-02"
   }
  },
  "likes": [
@@ -2857,7 +2857,7 @@
  "spend": {
   "2026-11": 1.665632,
   "2026-12": 3.415581,
-  "2027-01": 0.04211
+  "2027-01": 0.048076
  },
  "stats": {
   "2026-11-26": {
@@ -3120,11 +3120,11 @@
    "tweets": 3261
   },
   "2027-01-02": {
-   "alerts": 3,
-   "scanned": 492,
-   "runs": 4,
-   "ai": 0.011865,
-   "tweets": 453
+   "alerts": 7,
+   "scanned": 1149,
+   "runs": 5,
+   "ai": 0.017831,
+   "tweets": 1072
   }
  },
  "history": [
@@ -4340,6 +4340,14 @@
   "remitly.com": {
    "created": null,
    "checked": "2027-01-02"
+  },
+  "wizartnft.ink": {
+   "created": "2026-12-21",
+   "checked": "2027-01-02"
+  },
+  "jup.ag": {
+   "created": null,
+   "checked": "2027-01-02"
   }
  },
  "commands_version": 7,
@@ -5451,8 +5459,8 @@
   "wobupingyong": {
    "up": 0,
    "down": 0,
-   "alerts": 6,
-   "last": "2027-01-01"
+   "alerts": 7,
+   "last": "2027-01-02"
   },
   "predmrktpicks": {
    "up": 0,
@@ -6879,8 +6887,8 @@
   "earningalert24": {
    "up": 0,
    "down": 0,
-   "alerts": 1,
-   "last": "2026-12-24"
+   "alerts": 2,
+   "last": "2027-01-02"
   },
   "justwaddle_": {
    "up": 0,
@@ -7253,6 +7261,18 @@
    "down": 0,
    "alerts": 1,
    "last": "2027-01-01"
+  },
+  "poorwhale0x": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2027-01-02"
+  },
+  "athik03": {
+   "up": 0,
+   "down": 0,
+   "alerts": 1,
+   "last": "2027-01-02"
   }
  },
  "watched": [],
@@ -12690,6 +12710,218 @@
    "in_digest": false,
    "rescued": false,
    "hidden": false
+  },
+  "x_2139249200768655427": {
+   "date": "2027-01-02",
+   "summary": "$10K BTC Giveaway on Polyester Testnet \n\nPolyester has launched another giveaway, and this time ther",
+   "reason": "Testnet giveaway with a prize pool and winner selection, no guaranteed per-user reward; testnet-style campaign.",
+   "project": "polyester",
+   "tier": "airdrop",
+   "amount": "$10,000.00",
+   "post": {
+    "id": "x_2139249200768655427",
+    "title": "$10K BTC Giveaway on Polyester Testnet \n\nPolyester has launched another giveaway, and this time ther",
+    "body": "$10K BTC Giveaway on Polyester Testnet \n\nPolyester has launched another giveaway, and this time there's $10,000 worth of BTC up for grabs!\n\nI joined their previous campaign and received around $20 in BONK + 50 ZEC. So I'm definitely giving this one a try.\n\nHow to participate:\n\n🔗 https://testnet.polyester.com/markets/spot\n\n1. Create an account using your preferred username.\n2. Connect your social account.\n3. Claim free Paper LTC from the daily faucet.\n4. Transfer LTC to your trading account.\n5. Visit the spot market and complete a trade.\n6. Explore the AI features as well.\n\nDon't miss the giveaway requirements:\n\n- Like & repost the official giveaway post.\n- Log in to Polyester Testnet.\n- Complete at least one trade on any available pair.\n- Reply to the giveaway post with your Polyester username.\n\nKeep collecting your daily Paper LTC and explore more features while the campaign is active.\n\nMy previous experience was rewarding. Let's see what happens this time!\n\nGood luck, everyone! \n\nRewards are not guaranteed for every participant.",
+    "url": "https://x.com/athik03/status/2139249200768655427",
+    "permalink": "https://x.com/athik03/status/2139249200768655427",
+    "author": "athik03",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://testnet.polyester.com/markets/spot"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139232724351057965": {
+   "date": "2027-01-02",
+   "summary": "A $10K BTC giveaway is bringing another reason to spend some time on the @polyester  Bitcoin Testnet",
+   "reason": "Testnet giveaway with a prize pool and winner selection, no guaranteed per-user reward; same campaign as post 4.",
+   "project": "polyester",
+   "tier": "airdrop",
+   "amount": "$10,000.00",
+   "post": {
+    "id": "x_2139232724351057965",
+    "title": "A $10K BTC giveaway is bringing another reason to spend some time on the @polyester  Bitcoin Testnet",
+    "body": "A $10K BTC giveaway is bringing another reason to spend some time on the @polyester  Bitcoin Testnet\n\nI’ve had a good experience with their earlier giveaway. I received around $20 worth of BONK and 50+ ZEC, so this new campaign definitely caught my attention\n\nIf you want to join, first visit the testnet:\n\n🔗https://testnet.polyester.com/markets/spot\n\nCreate an account with your preferred username and connect your social account\n\nThen claim free Paper LTC through the daily faucet and move it into your trading account\n\nOnce your balance is ready, head over to the spot market and make an LTC trade\n\nYou can also spend some time exploring the AI features\n\nDon't forget the giveaway entry requirements:\n• Like and repost the official giveaway post\n• Log in to Polyester Testnet\n• Complete a trade on any available pair\n• Reply to the giveaway post with your Polyester username\n\nTry out more than just one feature, and remember to collect your daily Paper LTC while the campaign is running\n\nI've already had a nice surprise from the previous campaign Curious to see how this $10K BTC giveaway turns out\n\nGood luck, everyone\n\nRewards aren't guaranteed for every testnet participant",
+    "url": "https://x.com/shadatofficial1/status/2139232724351057965",
+    "permalink": "https://x.com/shadatofficial1/status/2139232724351057965",
+    "author": "shadatofficial1",
+    "source": "x",
+    "lang": "en",
+    "links": [
+     "https://testnet.polyester.com/markets/spot"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139140524191932889": {
+   "date": "2027-01-02",
+   "summary": "Bybit U卡（Bybit Card）申请流程与返现说明（截至2027年1月最新信息）\n\n一、申请条件与注意事项\nBybit Card 是一张加密货币预付卡（支持 Mastercard/Visa），",
+   "reason": "Tutorial on applying for the Bybit Card; cashback is a general card feature, not a time-limited campaign with a specific stated reward offer",
+   "project": "",
+   "tier": "cash",
+   "amount": "$26.00",
+   "post": {
+    "id": "x_2139140524191932889",
+    "title": "Bybit U卡（Bybit Card）申请流程与返现说明（截至2027年1月最新信息）\n\n一、申请条件与注意事项\nBybit Card 是一张加密货币预付卡（支持 Mastercard/Visa），",
+    "body": "Bybit U卡（Bybit Card）申请流程与返现说明（截至2027年1月最新信息）\n\n一、申请条件与注意事项\nBybit Card 是一张加密货币预付卡（支持 Mastercard/Visa），消费时直接从 Bybit 资金账户扣款（支持 USDT、USDC 等），不需要提前往卡里充值。\n\n官方限制：\n\n中国大陆、香港、新加坡、美国、加拿大等地区不支持申请（按居住地限制）。\n支持地区因版本不同而异（亚太、拉美、AIFC 等），以 App 内实际可选为准。\n申请时必须选择真实居住地，并可能要求地址证明。虚假信息有账户被冻结风险。\n\n申请前准备：\n\n已注册并登录 Bybit 账户\n完成身份认证（KYC），可能需要更新更严格的认证\n绑定 Google 验证器（2FA）\n准备好居住地址（英文填写）\n\n二、申请步骤（虚拟卡）\n\n打开 Bybit App 或网页版，进入 「金融 / Finance」→「卡片 / Card」。\n点击 「立即申请 / Apply Now」。\n\n选择你的居住国家/地区。(国人建议先用台湾地区申请，如果想要实体卡，可修改成格鲁尼亚)\n\n完成资格检查 + 身份认证（可能需要重新上传证件、人脸识别）。\n填写居住地址（建议全英文）。\n确认邮箱、手机号，绑定 Google 2FA。\n\n阅读并同意条款后提交。\n审核时间：通常几分钟，最长可能需要 7 个工作日。通过后虚拟卡立即可用，可绑定 Apple Pay / Google Pay（视地区支持情况）。\n\n实体卡：必须先成功开通虚拟卡后，再在同一页面申请。实体卡有少量开卡费（部分地区约 5 USDT，VIP 可能免费），邮寄需时间。\n\n三、使用优惠与返现规则（重点）\n\n返现只针对用加密货币支付的交易（从 2026 年 10 月 5 日起，法币支付不计返现）。日常消费返现（积分制，可兑换成 USDT）\n\n其他优惠\n新用户迎新任务：最高约 26 USDT（需在开卡后 15 天内报名并完成消费任务，具体以页面为准）。\n订阅 100% 返现：部分订阅服务（如 ChatGPT Plus、Netflix、Spotify、TradingView 等）在较高等级（通常 Tier 3 及以上或 VIP）可享受接近 100% 返现，计入月上限。\n\n无年费，虚拟卡开卡免费。\n资金账户余额可自动赚取利息（活期理财）。",
+    "url": "https://x.com/JB7TUSC3Gj42942/status/2139140524191932889",
+    "permalink": "https://x.com/JB7TUSC3Gj42942/status/2139140524191932889",
+    "author": "JB7TUSC3Gj42942",
+    "source": "x",
+    "lang": "zh",
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139178970335838550": {
+   "date": "2027-01-02",
+   "summary": "周六一早125,213个BuzzChain席位隔夜还是没补回，你押今天先添回一位还是作者先凑齐？\n我的#2114继续押着；发条原创提一下 @buzzchain_io 凑作者位，够1赞就算，测试网不承诺",
+   "reason": "BuzzChain testnet post with no stated reward or concrete claim; testnet rewards explicitly not promised.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139178970335838550",
+    "title": "周六一早125,213个BuzzChain席位隔夜还是没补回，你押今天先添回一位还是作者先凑齐？\n我的#2114继续押着；发条原创提一下 @buzzchain_io 凑作者位，够1赞就算，测试网不承诺",
+    "body": "周六一早125,213个BuzzChain席位隔夜还是没补回，你押今天先添回一位还是作者先凑齐？\n我的#2114继续押着；发条原创提一下 @buzzchain_io 凑作者位，够1赞就算，测试网不承诺收益 https://testnet.buzzchain.xyz\n#BuzzChain #BUZZ #空投",
+    "url": "https://x.com/0xhualuo/status/2139178970335838550",
+    "permalink": "https://x.com/0xhualuo/status/2139178970335838550",
+    "author": "0xhualuo",
+    "source": "x",
+    "lang": "zh",
+    "links": [
+     "https://testnet.buzzchain.xyz"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139247822855963017": {
+   "date": "2027-01-02",
+   "summary": "Claim your $AGE and Deposit to Bingx Exchange +40% allocations 🪂\n\n1: Open app $AGE BOT : https://t.m",
+   "reason": "Task-based airdrop but no stated reward amount or clear project substance; mostly engagement-bait with a referral link and vague steps.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139247822855963017",
+    "title": "Claim your $AGE and Deposit to Bingx Exchange +40% allocations 🪂\n\n1: Open app $AGE BOT : https://t.m",
+    "body": "Claim your $AGE and Deposit to Bingx Exchange +40% allocations 🪂\n\n1: Open app $AGE BOT : https://t.me/MyAgeApp?startapp=r1224201841\n2: Submit UID Bingx\n3: Complete All Task\n4: Done\n\nAre you participating? Let us know in the comments below 👇\n\nFollow @Airdrop_Farming to get the latest crypto updates first 🔔\n\n#MyAge #AGE #BingX #CryptoAirdrop #AirdropAlert #Web3 #FreeCrypto",
+    "url": "https://x.com/Airdrop_Farming/status/2139247822855963017",
+    "permalink": "https://x.com/Airdrop_Farming/status/2139247822855963017",
+    "author": "Airdrop_Farming",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://t.me/MyAgeApp?startapp=r1224201841"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139238250732765475": {
+   "date": "2027-01-02",
+   "summary": "🔥 BTSE is giving new users a chance to earn up to $10 - 50+ in rewards!\n\n🎁 $20 sign-up reward\n🎁 $15 ",
+   "reason": "Sign-up reward offer, but the rewards are vouchers usable only for trading fee rebates, not withdrawable cash, and the amounts are vague.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$20.00",
+   "post": {
+    "id": "x_2139238250732765475",
+    "title": "🔥 BTSE is giving new users a chance to earn up to $10 - 50+ in rewards!\n\n🎁 $20 sign-up reward\n🎁 $15 ",
+    "body": "🔥 BTSE is giving new users a chance to earn up to $10 - 50+ in rewards!\n\n🎁 $20 sign-up reward\n🎁 $15 for completing KYC Level 1\n\nHow to get started?\n\n→ Sign up using the link below. -: https://t.me/CryptoNexxt/8291\n\n→ Verify your email.\n→ Complete KYC Level 1. [ DYOR ] \n→ Visit the Rewards Hub and claim your eligible rewards.\n\nOne thing to remember: BTSE Cash is used for trading fee rebates, not direct withdrawals. So don't confuse these vouchers with free withdrawable USDT.\n\nCheck the reward conditions before participating. Offers may vary by user and region.\n\nDYOR. NFA.",
+    "url": "https://x.com/META_STARx/status/2139238250732765475",
+    "permalink": "https://x.com/META_STARx/status/2139238250732765475",
+    "author": "META_STARx",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://t.me/CryptoNexxt/8291"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139235237267972102": {
+   "date": "2027-01-02",
+   "summary": "🪂 25,000 USDT Bybit Rush → Top Prize 1,300 USDT\n\nTop 200 referrers share 25,000 USDT on @Bybit_Offic",
+   "reason": "Referral contest where the prize depends on rank among top referrers, not a fixed per-user reward; treated as a leaderboard, not cash.",
+   "project": "",
+   "tier": "cash",
+   "amount": "$25,000.00",
+   "post": {
+    "id": "x_2139235237267972102",
+    "title": "🪂 25,000 USDT Bybit Rush → Top Prize 1,300 USDT\n\nTop 200 referrers share 25,000 USDT on @Bybit_Offic",
+    "body": "🪂 25,000 USDT Bybit Rush → Top Prize 1,300 USDT\n\nTop 200 referrers share 25,000 USDT on @Bybit_Official until January 10, qualified referees decide your rank.\n\n⇨ 25,000 USDT Prize Pool\n⇨ Top Prize 1,300 USDT\n⇨ KYC Plus First Trade Counts\n\n🔗https://www.bybit.com/invite?ref=D81ZMA&medium=referral&utm_campaign=evergreen&share_to=link\n\n🔻Joining Full Guide:\n\n» Open the link above\n» Sign up and complete KYC\n» Invite quality users\n» Make first trade count\n» Done\n\n→ My Take\nInvite quality users, not just clicks. Rank will decide your reward.\n\n#Bybit #USDT #Referral",
+    "url": "https://x.com/income360pro/status/2139235237267972102",
+    "permalink": "https://x.com/income360pro/status/2139235237267972102",
+    "author": "income360pro",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://www.bybit.com/invite?ref=D81ZMA&medium=referral&utm_campaign=evergreen&share_to=link"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139248934774292928": {
+   "date": "2027-01-02",
+   "summary": "🚨 Variational Foundation Official Account LIVE | TGE & Airdrop Checker Updates Incoming! 🔥\n\nGuys, th",
+   "reason": "Hype and TGE date news with no concrete steps to qualify or stated reward; speculative farming.",
+   "project": "",
+   "tier": "airdrop",
+   "amount": "",
+   "post": {
+    "id": "x_2139248934774292928",
+    "title": "🚨 Variational Foundation Official Account LIVE | TGE & Airdrop Checker Updates Incoming! 🔥\n\nGuys, th",
+    "body": "🚨 Variational Foundation Official Account LIVE | TGE & Airdrop Checker Updates Incoming! 🔥\n\nGuys, the official Foundation account is now live, and the official TG date has been confirmed for January 20!\n\nThe Airdrop Checker is expected to go live this week. More updates regarding the checker, TGE, exchange listing, and distribution are expected within the next 1–2 weeks.\n\nIf you’ve been farming Variational, stay ready! 👀\n\nThis could be one of the BIGGEST airdrops of 2026, with distribution expected this January. 💰\n\nHow many points have you collected so far?\n\nAnd if you haven’t worked on this project, just sit back and watch others enjoy the rewards! 😂🚀",
+    "url": "https://x.com/CryptoLakhan/status/2139248934774292928",
+    "permalink": "https://x.com/CryptoLakhan/status/2139248934774292928",
+    "author": "CryptoLakhan",
+    "source": "x",
+    "lang": null,
+    "links": []
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
+  },
+  "x_2139251097642635493": {
+   "date": "2027-01-02",
+   "summary": "币安补绑这事，卡住人的往往就一句话：码有了，在哪儿填？\n\n图里这位就是。码 AJT520 发过去，他第一反应不是填，是问入口在哪。找到入口提交完，第二天就绑好了。\n\n你要是老号还没绑，先别急着自己瞎点",
+   "reason": "Exchange referral-rebate promotion tied to a volume requirement and direct-message funnel; reads as a paid-referral push with unclear, condi",
+   "project": "",
+   "tier": "cash",
+   "amount": "$150,000.00",
+   "post": {
+    "id": "x_2139251097642635493",
+    "title": "币安补绑这事，卡住人的往往就一句话：码有了，在哪儿填？\n\n图里这位就是。码 AJT520 发过去，他第一反应不是填，是问入口在哪。找到入口提交完，第二天就绑好了。\n\n你要是老号还没绑，先别急着自己瞎点",
+    "body": "币安补绑这事，卡住人的往往就一句话：码有了，在哪儿填？\n\n图里这位就是。码 AJT520 发过去，他第一反应不是填，是问入口在哪。找到入口提交完，第二天就绑好了。\n\n你要是老号还没绑，先别急着自己瞎点。顺序记好：先确认30天能不能交易满15万U，量够再去补绑入口填 AJT520，返20%；量不够就先放着，为了一点返佣硬刷交易，那账怎么算都亏。\n\n拿不准的私信我，我先帮你看量够不够，再说绑不绑。\nhttps://t.me/dndndn778",
+    "url": "https://x.com/BS2027vip/status/2139251097642635493",
+    "permalink": "https://x.com/BS2027vip/status/2139251097642635493",
+    "author": "BS2027vip",
+    "source": "x",
+    "lang": null,
+    "links": [
+     "https://t.me/dndndn778"
+    ]
+   },
+   "in_digest": false,
+   "rescued": false,
+   "hidden": false
   }
  },
  "rescue_queue": [],
@@ -12698,8 +12930,8 @@
  "elig_cache": {
   "kucoin.com": {
    "status": "unclear",
-   "evidence": "Excerpts show KYC process steps and a Exclusive Guide for Indian Users, but no explicit list naming Nigeria as supported or restricted. (kucoin.com)",
-   "checked": "2026-12-31"
+   "evidence": "Excerpts never mention Nigeria or a worldwide availability statement; no country eligibility list shown. (kucoin.com)",
+   "checked": "2027-01-02"
   },
   "zoomex.com": {
    "status": "unclear",
@@ -13900,6 +14132,16 @@
    "status": "unclear",
    "evidence": "couldn't read topnod.com's terms — check manually",
    "checked": "2027-01-01"
+  },
+  "jup.ag": {
+   "status": "unclear",
+   "evidence": "Excerpts describe campaign timelines and eligibility rules but never mention Nigeria or any country-level availability or restrictions. (jup.ag)",
+   "checked": "2027-01-02"
+  },
+  "wizartnft.ink": {
+   "status": "unclear",
+   "evidence": "couldn't read wizartnft.ink's terms — check manually",
+   "checked": "2027-01-02"
   }
  },
  "force_catchup": false,
@@ -14111,14 +14353,14 @@
  "health": {
   "catchup_msg": 1798866018,
   "ai": "working",
-  "accounts": "working",
-  "keywords": "15 of 34 answered in the last full scan",
-  "kw_fail_streak": 4
+  "accounts": "failing",
+  "keywords": "22 of 34 answered in the last full scan",
+  "kw_fail_streak": 0
  },
  "ai_budget": {
   "month": "2027-01",
-  "month_usd": 0.04211,
+  "month_usd": 0.048076,
   "day": "2027-01-02",
-  "day_usd": 0.011865
+  "day_usd": 0.017831
  }
 }
